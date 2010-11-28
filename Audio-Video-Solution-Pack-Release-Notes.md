@@ -2,9 +2,9 @@
 
 - Introduction
 - Ingest
-  * Browser limitations
-  * UX projects
-  * Server settings
+  * Browser support
+  * Server support
+  * Repository support
 - Management
   * Metadata extraction + storage
   * Datastream storage and management
@@ -16,30 +16,43 @@
 
 -----------------------
 
-This report will walk through the life-cycle of large media objects within a digital repository ecosystem, starting from initial ingest and dealing with software limitations to management and preservation concerns to access and playback issues. While, on the surface, similar to issues around large scientific datasets, with large media files one likely encounters additional challenges including monolithic (and un-segmentable) datastreams, heterogenous, proprietary encoding schemes, intellectual property rights (including third-party and appearance rights), a nascent community without large scale support, etc.  I will look at each section from both the server-side infrastructure and client-side user experience challenges.  While many of the tools and approaches are infrastructure agnostic, I will dive into some of the concerns specifically around the Fedora Commons repository architecture, the Islandora (Drupal) and Blacklight/Hydra (Ruby on Rails) stack. Much of this information is drawn from my experiences implementing media interfaces for [WGBH's Open Vault website](http://openvault.wgbh.org).
-
-
+This report will walk through the life-cycle of large media objects within a digital repository ecosystem, starting from initial ingest and dealing with software limitations to management and preservation concerns to access and playback issues. While, on the surface, similar to issues around large scientific datasets, with large media files one likely encounters additional challenges including monolithic (and un-segmentable) datastreams, heterogenous, proprietary encoding schemes, intellectual property rights (including third-party and appearance rights), a nascent community without large scale support, etc.  I will look at each section from both the server-side infrastructure and client-side user experience challenges.  While many of the tools and approaches are infrastructure agnostic, I will dive into some of the concerns specifically around the Fedora Commons repository architecture, the [[Islandora|http://github.com/Islandora/islandora]] (Drupal) and [[Blacklight|http://github.com/projectblacklight]]/Hydra (Ruby on Rails) stack. Much of this information is drawn from my experiences implementing media interfaces for [[WGBH's Open Vault website|http://openvault.wgbh.org]].
 
 # Ingest Challenges for Large Media Files
 
-Dealing with large files sizes on the Internet is a challenge in "normal" web development, only compounded by the many connected components used in a digital repository context. Web browers are generally limited to 2GB (sometimes as much as 4GB for newer versions), when the file size exceeds the limit, it may be silently truncated or failed to upload. A variety of work-arounds exist, using Flash (swfupload, uploadify) Java (JUpload, postlet) or some asynchronous file-base workflow (FTP and then process). The default file upload handler does not provide the user with feedback during the upload process, which is another feature available in the above work-around (as well as some HTML + JS upload scripts, and possibly standardized in HTML5).
+Dealing with large files sizes on the Internet is a challenge in normal web development, and is only compounded by the many uses of an object within a digital repository context. Within recent years there has been much progress in the user<->provider space, however much remains to be done to fully support large media files within the digital object lifecycle.
 
-On the server side, different web server modules and applications may add additional file restrictions,
+## User expectations
 
-Apache: [LimitRequestBody Directive](http://httpd.apache.org/docs/2.0/mod/core.html#limitrequestbody), disabled by default. Depending on the extent of post-processing needed, installing a webserver module like [mod_porter](http://modporter.com/) to do the heavy lifting may be advisable (lighttpd has the X-SendFile header and nginx has something equivalent). 
+## Browser support
 
-PHP: The PHP documentation has an [entire section devoted to file upload problems](http://www.php.net/manual/en/features.file-upload.common-pitfalls.php).
+Web browser support for large, preservation-quality file sizes is problematic, with user-agent implementations restricting the maximum `POST`/`PUT` size, offering varying levels of user feedback, and sometimes silently failing. Newer browsers implementations generally have better support. As of this writing, a `2GB` size limit is normal, although new versions of both Opera and Google Chrome have no restriction [[http://www.motobit.com/help/scptutl/pa98.htm]]. The default file upload handler in these user-agents provides little feedback, although Javascript or HTML5 approaches can provide this functionality.
 
-Drupal: Many of the client-side workarounds have Drupal modules for integrating client-side plugins with the Drupal upload module. For dealing with video files, there are also bundled plugins like [media_mover](http://drupal.org/project/media_mover).
+Unlike large textual datasets, media files are not easily or efficiently compressed or chunked making two simple approaches less useful.
 
-Fedora: When digital repository developers are thinking about large-scale data applications, they seem to consider and prioritize many smaller objects over a few large objects. Large datastream challenges are currently tracked in JIRA and [on a wiki page](https://wiki.duraspace.org/display/FCREPO/Roadmap+Theme+-+Storage+-+Large+Datastreams) (which has been relatively stagnant for over a year; hopefully the core refactoring to the Spring framework wil incidentally fix some of the problems.)
+A variety of client-side work-arounds exist, including browser-plugin based upload clients for Flash ([[SWFUpload|http://www.swfupload.org]], [[Uploadify|http://www.uploadify.com]] or Java ([[JUpload|http://jupload.biz/]], [[postlet|http://postlet.com/]]). 
 
-Historically, until Fedora 3.2, uploaded file content was stored entirely on the heap, limiting file sizes to free memory, however until Fedora 3.4, managed datastreams larger than [2GB were not checksumable](https://jira.duraspace.org/browse/FCREPO-696). There is an ongoing effort to [globally refactor file handling](https://jira.duraspace.org/browse/FCREPO-718) for Fedora 3.5.
+Finally, a third option is to use asynchronous or off-line file transfer via existing infrastructure (FTP, network fileshares, etc). While requiring additional intervention or maintenance by repository staff, this approach is certainly the most consistent and reliable.
 
-For implementors using older version of Fedora, externally managed and redirect datastreams were the only reliable way to handle large datastream sizes, which worked, more-or-less, for predictable use cases.
+The *Audio/Video Solution Pack* release does not require, expect or provide support for any of these approaches, allowing individual implementations to make choices (taking into account user needs and user experience) and provide standard upload implementations across content models. 
 
-Other restrictions: In the Duracloud pilot, we discovered that cloud storage providers may also implement file storage restrictions (e.g. AWS S3 has a maximum file size of 5GB, other providers may be less), which required "chunking" large, preservation quality files into smaller pieces and reconstituting them later, which is less than ideal.
+## Server support
 
+In addition to the client-side challenges, different web server modules and applications may add additional restrictions on file uploads.
+
+Apache provides a number of tools to the server administration to manage or restrict the file upload capabilities within the HTTP server. The `[[LimitRequestBody Directive|http://httpd.apache.org/docs/2.0/mod/core.html#limitrequestbody]]`, perhaps the most common approach, restricts the size of the request body, is disabled by default (but third-party distributions may enable).
+
+After the file transfer, different modules may perform additional filtering or processing on the file. The PHP documentation has an [entire section devoted to file upload problems](http://www.php.net/manual/en/features.file-upload.common-pitfalls.php). As application processing of larger files may lead to performance issues, there are third-party modules for Apache (and other web servers) such as [[mod_porter|http://modporter.com/]] that manage the file management within the web server and provide only a reference to the application.
+
+Within the Drupal community, there has been [[significant work|http://groups.drupal.org/node/20291]] to support the aforementioned client-side file upload work-arounds. For dealing with some content types, there are also bundled plugins like [media_mover](http://drupal.org/project/media_mover), which provides support asynchronous workflows.
+
+Finally, the operating system or filesystem configuration may add additional restrictions on the maximum size of files. This may be an issue for client, server, or transfer workflows, especially when dealing with third-party providers or off-line file transfer. During a Duracloud pilot, we discovered that cloud storage providers often have unusual maximum file sizes (AWS S3 restricted files to `5GB`), and transferring large, preservation quality files on external disks may require very specific disk cluster sizes.
+
+## Repository support
+
+Large datastream challenges within Fedora are currently tracked in JIRA and [on a roadmap theme](https://wiki.duraspace.org/display/FCREPO/Roadmap+Theme+-+Storage+-+Large+Datastreams). The high-level storage architecture, currently in a brainstorm phase, may address some or all of these issues. 
+
+Historically,until Fedora 3.2, uploaded file content was stored entirely on the heap, limiting the maximum file upload size to the amount of free memory. Even until Fedora 3.4, managed datastreams larger than [[2GB were not checksumable|(https://jira.duraspace.org/browse/FCREPO-696]]. There is an ongoing effort to [[globally refactor file handling|https://jira.duraspace.org/browse/FCREPO-718]] for Fedora 3.5. For implementors using older version of Fedora, externally managed and redirect datastreams were the only reliable way to handle large datastream sizes, which worked for predictable use cases, at the risk of making digital object management and preservation workflows more complex.
 
 # Media Management Challenges
 
