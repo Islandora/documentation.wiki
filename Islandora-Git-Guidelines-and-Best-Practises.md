@@ -32,3 +32,4 @@ pc044:islandora aoneill$ git push islandora-master :ISLANDORA-153
 To git@github.com:Islandora/islandora.git
  - [deleted]         ISLANDORA-153
 ```
+Once the merge with master is complete, change the fix status of the JIRA ticket to 'Fixed'.
