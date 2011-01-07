@@ -15,6 +15,6 @@ Using the git command line tool you can add multi-line commit messages by typing
 ```console
 $ git commit -m "ISLANDORA-110 Cannot delete content model when there is only one left.\
 \
-Remove logic that prevents delete widget from being drawn.
+Remove logic that prevents delete widget from being drawn."
 $ 
 ```
