@@ -1,6 +1,6 @@
-1. 1. Drupal 7 Design Document - 
+## Drupal 7 Design Document 
 
-1. 1. Overview and General Architecture/Philosophy
+# Overview and General Architecture/Philosophy
 1. 1. Coding Best Practices (global conventions)
 1. 1. * Every module must have a read-me
 1. 1. * If it installs something, it must have an install file
