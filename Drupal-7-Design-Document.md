@@ -1,11 +1,11 @@
 ## Drupal 7 Design Document 
 
-# Overview and General Architecture/Philosophy
-1. 1. Coding Best Practices (global conventions)
-1. 1. * Every module must have a read-me
-1. 1. * If it installs something, it must have an install file
-1. 1. * Tests
-1. 1. * Documentation
+### Overview and General Architecture/Philosophy
+1. 1. Coding Best Practices (global conventions)  
+Every module must have a read-me  
+If it installs something, it must have an install file  
+Tests  
+Documentation
 1. 1. Drupal 6 UML Document
 1. 1. Drupal 7 UML Document
 1. 1. Menu System
