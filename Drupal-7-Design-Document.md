@@ -1,8 +1,11 @@
 # Drupal 7 Design Document 
 
 ## Overview and General Architecture/Philosophy
+
 ## Islandora 7 Core
+
 ### Menu System
+
 * Islandora 6 Menu Paths
  * admin/settings/fedora_repository
  * admin/settings/fedora_repository/collection
@@ -29,6 +32,7 @@
  * fedora/repository/add_search_results_to_basket
 
 ### Hooks
+
 * Ingest
  * hook_islandora_pre_ingest
  * hook_islandora_post_ingest
@@ -41,7 +45,9 @@
 * Edit Metadata
 * View Object
 * View Collection
+
 ### Permissions
+
 * Existing Permissions
  * add fedora datastreams	
  * edit fedora meta data		
@@ -56,19 +62,35 @@
  * purge
  * view collection
  * view object
+
 ### Coding Best Practices (global conventions)  
+
 ### Every module must have a read-me  
+
 ### If it installs something, it must have an install file  
+
 ### Tests  
+
 ### Documentation
+
 ### Drupal 6 UML Document
+
 ### Drupal 7 UML Document
+
 ### Modules
+
 ### What is a Module?
+
 ### What is a Content Module?
+
 ### What is a Solution Pack?
+
 ### Islandora-specific datastreams
+
 ### Collection Policies
+
 ### Ingesting (omn0mnOM)
+
 ### Use Cases
+
 ### Security
