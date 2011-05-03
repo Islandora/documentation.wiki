@@ -10,6 +10,14 @@
 * Drupal 7 UML Document
 * Menu System
 * Hooks
+* Permissions
+** add fedora datastreams	
+** edit fedora meta data		
+** ingest new fedora objects		
+** purge objects and datastreams		
+** view detailed list of content		
+** view fedora collection	
+
 * Modules
 * What is a Module?
 * What is a Content Module?
