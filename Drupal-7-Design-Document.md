@@ -31,14 +31,15 @@ Edit the metadata of `{pid}/{dsid}`. Should we specify the DSID here? This will 
 This would call the purge datastream hook. Things like this seem to be replicated in that this path exists, but there is also a form that does the same thing in core. Is that okay? Does this belong to a restful path API instead of here?  
 * `islandora/replaceStream/{pid}/{dsid}/{label}/{collection}`
 This would call a hook as well. Do we need this? Do we replace streams that often. Seems like a strange path to me. 
-* islandora/purgeObject/{pid}/{name}
+* `islandora/purgeObject/{pid}/{name}`
 Allows to purge an object.
-* islandora/addStream
+* `islandora/addStream/{collection_pid}/{collection_name}`  
+Does this add an object to a collection or add a stream to an object. It seems to do the latter, but it is named like it would do the former. We should potentially clean this up. This can't be used very often because it is broken in the current code. It references a undefined variable that is indeed undefined.
+* `islandora/collection/{pid}`
+This page presents a collection view. I don't think this is necessary. We should probably not distinguish between an object and a collection that deeply.  
+* 'islandora/ingestObject/{collection_pid}/{collection_label}/{content_model}'
+Ingest a new object. Hooks around this. Only way to access this?
 
-* islandora/collection
-* islandora/mnpl_advanced_search
-* islandora/ingestObject
-* islandora/list_terms
 
 **Menu paths removed**  
 
@@ -48,13 +49,14 @@ This menu path seems superfluous. It displays the same settings as `admin/settin
 Because we are separating out the visual aspect, this should be removed from core. 
 * `collection_policy.xsd`  
 See above
-
- * fedora/tagging/add_tag/js
- * fedora/basket
- * fedora/repository/addToBasket
- * fedora/repository/removeFromBasket
- * fedora/repository/add_search_results_to_basket
-
+* islandora/mnpl_advanced_search
+* fedora/tagging/add_tag/js
+* fedora/basket
+* fedora/repository/addToBasket
+* fedora/repository/removeFromBasket
+* fedora/repository/add_search_results_to_basket
+* islandora/list_terms  
+this can go into the solr module, not here
 ### Hooks
 
 * Ingest
