@@ -4,24 +4,37 @@
 
 ## Islandora 7 Core
 ### Menu System
-**Islandora 7 Menu Paths**
-I think that we should replace fedora_repository with islandora in islandora 7. It does pose a migration issue however. The question is do we register both menu paths or do we make a clean break. 
-+ admin/settings/islandora
-The main islandora admin page. Has all the options for core islandora. We could continue using the tabbed interface and allow other islandora modules to expand this page by adding their own menu paths and display them in tabs. I think this is a reasonable way to handle solution packs. We will have a solution pack module that adds to this path, like `admin/settings/fedora_repository/demoobjects` in islandora 6.
-* General Paths
- + islandora
+**Islandora 7 Menu Paths**  
+I think that we should replace fedora_repository with islandora in islandora 7. It does pose a migration issue however. The question is do we register both menu paths or do we make a clean break?
 
+We should decide on a convention, either:  
+`islandora/{pid}/{dsid}/{function}`  
+`islandora/{function}/{pid}/{dsid}` 
+So we are consistant throughout the path API.
 
+* `admin/settings/islandora`  
+The main islandora admin page. Has all the options for core islandora. We could continue using the tabbed interface and allow other islandora modules to expand this page by adding their own menu paths and display them in tabs. I think this is a reasonable way to handle solution packs. We will have a solution pack module that adds to this path, like `admin/settings/fedora_repository/demoobjects` in islandora 6. Should the solution pack module stay part of core so that the inital demo objects can be installed?  
+* `admin/settings/demoobjects`  
+See the question above.
+* `islandora`  
+  * `/`  
+This brings up the collection view of the top level collection that is specified in the admin page. The display collection hook will be called with the argument of the top level collection.
+  * `/{pid}`  
+Brings up the `{pid}` in question. It will call the view object ( and view collection ) hooks.  
+* `islandora/service/{pid}/{service_pid}/{service_method}`  
+This is a way to get the dissemination of `{pid}` using the `{service_method}` of `{service_pid}`. Not sure if we should keep this one. I don't see anyone using it currently. This could potentially go into the restful path module that Nigel would like to create. Would this invoke a hook for dissemination? I'm not sure I see a use case for that hook.
+* `islandora/object_download/{pid}/{dsid}`  
+This will prompt to download `{dsid}` of object `{pid}`. Very similar to `islandora/{pid}/{dsid}` except that this prompts to download. I wonder if we should put all the functions to deal with datastreams under a path of: `islandora/{pid}/{dsid}/{function}` so this would become something like `islandora/{pid}/{dsid}/download`. 
 
-* Islandora 6 Menu Paths
- * admin/settings/fedora_repository
- * admin/settings/fedora_repository/collection
- * admin/settings/fedora_repository/demoobjects
- * islandoracm.xsd
- * collection_policy.xsd
- * fedora
- * fedora/repository
- * fedora/repository/service
+**Menu paths removed**  
+
+* `admin/settings/islandora/collection`  
+This menu path seems superfluous. It displays the same settings as `admin/settings/islandora`. If needed it can be kept.
+* `islandoracm.xsd`  
+Because we are separating out the visual aspect, this should be removed from core. 
+* `collection_policy.xsd`  
+See above
+
  * fedora/repository/object_download
  * fedora/repository/editmetadata
  * fedora/repository/purgeStream
