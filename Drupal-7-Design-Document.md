@@ -27,6 +27,7 @@
  * fedora/repository/addToBasket
  * fedora/repository/removeFromBasket
  * fedora/repository/add_search_results_to_basket
+
 ### Hooks
 * Ingest
  * hook_islandora_pre_ingest
