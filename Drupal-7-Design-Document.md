@@ -90,6 +90,38 @@ this can go into the solr module, not here
  * view object
 
 ### Coding Best Practices (global conventions)  
+Adding a settings page to your module:  
+The Islandora 7 Core module sets up a Islandora settings page. This page is a form that has a vertical tabset where every module that plugs into islandora will put its settings. 
+
+Here is the general form for doing this:
+`
+/**
+ * Function documentation header that we all should be using.
+ */
+function [module_name]_form_islandora_admin_settings_alter(&$form, &$form_state, $form_id) {
+  // Add yourself a new fieldset which will be rendered as a tab on the islandora settings page
+  $form['module_name'] = array(
+    '#type' => 'fieldset',
+    '#title' => t('Jonathans Amazing Settings'), // The name of your settings page
+    '#weight' => -8,
+    '#group' => 'settings',
+  );
+
+  $form['module_name']['setting_name'] = array(
+    '#type' => 'textfield',
+    '#title' => t('Amazingness Factor'),
+    '#default_value' => variable_get('setting_name', '52'),
+    '#description' => t('On a scale of 1 - Amazing, how amazing is it?'),
+    '#required' => TRUE,
+  );
+
+  $form['module_name']['other_setting_name'] = array(
+    '#type' => 'checkbox',
+    '#title' => t('Another Setting!'),
+    '#default_value' => variable_get('other_setting_name', '1'),
+  );
+}
+`
 
 ### Every module must have a read-me  
 
