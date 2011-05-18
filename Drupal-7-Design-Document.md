@@ -93,8 +93,10 @@ this can go into the solr module, not here
 Adding a settings page to your module:  
 The Islandora 7 Core module sets up a Islandora settings page. This page is a form that has a vertical tabset where every module that plugs into islandora will put its settings. 
 
-Here is the general form for doing this:
-`
+Here is the general form for doing this:  
+
+```
+<?php
 /**
  * Function documentation header that we all should be using.
  */
@@ -110,6 +112,9 @@ function [module_name]_form_islandora_admin_settings_alter(&$form, &$form_state,
   $form['module_name']['setting_name'] = array(
     '#type' => 'textfield',
     '#title' => t('Amazingness Factor'),
+    // the setting is saved as the name of the field
+    // as with everything in drupal this should be prefixed with the module name 
+    // to avoid collisions
     '#default_value' => variable_get('setting_name', '52'),
     '#description' => t('On a scale of 1 - Amazing, how amazing is it?'),
     '#required' => TRUE,
@@ -121,7 +126,8 @@ function [module_name]_form_islandora_admin_settings_alter(&$form, &$form_state,
     '#default_value' => variable_get('other_setting_name', '1'),
   );
 }
-`
+```
+This is all passed into system_settings_form.
 
 ### Every module must have a read-me  
 
