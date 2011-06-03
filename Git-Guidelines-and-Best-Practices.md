@@ -35,12 +35,4 @@ All JIRA issues should be worked on in separate git branches. The branch name sh
 
 When working on a branch, before committing and merging it's best to pull updates from the master branch into your own branch. This makes for more graceful merge logic and more intuitive-looking github graphs. This is discussed extensively in the [[Development in a local branch|https://wiki.duraspace.org/display/FCREPO/Git+Guidelines+and+Best+Practices#GitGuidelinesandBestPractices-Developmentinalocalbranch]] section of the fcrepo git guidelines.
 
-Before merging changes in a branch into master, which should be done as **agreed upon in the weekly committers call**, the JIRA ticket should be resolved with a status of 'Ready to test'.  After merging with master, the local git and github branches are no longer needed.  To delete the branches run the following commands
-```console
-pc044:islandora aoneill$ git branch -d ISLANDORA-153
-Deleted branch ISLANDORA-153 (was 06fcef3).
-pc044:islandora aoneill$ git push islandora-master :ISLANDORA-153
-To git@github.com:Islandora/islandora.git
- - [deleted]         ISLANDORA-153
-```
-Once the merge with master is complete, change the fix status of the JIRA ticket to 'Fixed'.
+When ready to have a branch merged into master, the JIRA ticket should be resolved with a status of 'Ready to test'. We will discuss the changes at the weekly committers call and then if agreed upon the release manager will merge the changes into master and delete the topic branch. Once the merge with master is complete, change the fix status of the JIRA ticket to 'Fixed'.
