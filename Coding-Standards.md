@@ -10,6 +10,8 @@ Here are a couple ones:
 
 Much can be summed up about the benefits of coding for themers in the document [Using the theme layer (Drupal 7.x)](http://drupal.org/node/933976) or [Using the theme layer (Drupal 6.x)](http://drupal.org/node/165706) on drupal.org. 
 
+### CSS Standards
+
 > A well-made Drupal module allows all elements of its presentation to be overridden by the theme of the site on which it is used. In order for this theme layer to be usable, a module must be written to take advantage of it.
 
 # Documentation
