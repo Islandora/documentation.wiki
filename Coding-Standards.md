@@ -6,7 +6,7 @@ Here are a couple ones:
 [Netbeans](http://drupal.org/node/1019816) - What most people use  
 [VIM](http://drupal.org/node/29325)
 
-# Module Theming Guidelines
+## Module Theming Guidelines
 
 Much can be summed up about the benefits of coding for themers in the document [Using the theme layer (Drupal 7.x)](http://drupal.org/node/933976) or [Using the theme layer (Drupal 6.x)](http://drupal.org/node/165706) on drupal.org. 
 
