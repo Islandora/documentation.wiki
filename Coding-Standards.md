@@ -8,7 +8,7 @@ Here are a couple ones:
 
 # Module Theming Guidelines
 
-Much can be summed up about the benefits of coding for themers in the document on drupal.org called [Using the theme layer (Drupal 7.x)](http://drupal.org/node/933976). 
+Much can be summed up about the benefits of coding for themers in the document on drupal.org called [Using the theme layer (Drupal 7.x)](http://drupal.org/node/933976) on drupal.org. 
 
 > A well-made Drupal module allows all elements of its presentation to be overridden by the theme of the site on which it is used. In order for this theme layer to be usable, a module must be written to take advantage of it.
 
