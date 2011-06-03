@@ -15,7 +15,7 @@ Much can be summed up about the benefits of coding for themers in the document [
 Guidelines to note:
 
 * Strongly avoid manually printing HTML tags and use drupal API calls as much as possible. This also helps avoid unnecessary container usage, and helps ensure your module's output fits with the enabled theme's look-and-feel.
-* When using module css files, name/structure them properly [CSS Cleanup](http://drupal.org/node/1089868)
+* When using module css files, name/structure them properly [CSS Cleanup](http://drupal.org/node/1089868) (this applies to core and contrib modules)
 
 # Documentation
 
