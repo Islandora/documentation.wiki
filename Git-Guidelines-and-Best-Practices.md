@@ -18,6 +18,9 @@ $ git commit -m "ISLANDORA-110 Cannot delete content model when there is only on
 Remove logic that prevents delete widget from being drawn."
 $ 
 ```
+# Tags
+
+Each major release of Islandora has a tag associated with it. This tag will point to a commit in a `-release` branch, that is the code actually released in the zip files on the islandora website. This way we will have an easily accessible archive of past releases.
 
 # Branches
 
