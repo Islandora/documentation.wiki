@@ -17,3 +17,4 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 To see all of the current pages on this wiki its best to click the pages link above, as this page doesn't always get updated.
 
 [[Coding Standards]]
+[[Git guidelines and best practices]]
