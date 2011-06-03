@@ -6,6 +6,12 @@ Here are a couple ones:
 [Netbeans](http://drupal.org/node/1019816) - What most people use  
 [VIM](http://drupal.org/node/29325)
 
+# Module Theming Guidelines
+
+Much can be summed up about the benefits of coding for themers in the document on drupal.org called [Using the theme layer (Drupal 7.x)](http://drupal.org/node/933976). 
+
+> A well-made Drupal module allows all elements of its presentation to be overridden by the theme of the site on which it is used. In order for this theme layer to be usable, a module must be written to take advantage of it.
+
 # Documentation
 
 This page covers the standards for documentation in Islandora code. Most of this page is taken directly from the [Drupal Doxygen and comment formatting conventions](http://drupal.org/node/1354). There have been some modifications specifically for Islandora. Where there is question refer to the Drupal standards.
