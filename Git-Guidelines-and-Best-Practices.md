@@ -20,6 +20,14 @@ $
 ```
 
 # Branches
+
+## Main Project Branches
+
+Many of our projects are dependent on Drupal, and we have projects with multiple `master` branches, one for each supported version of Drupal, the main branches for each projects repository are named after the version of Drupal that is supported by that version of the project. For example Islandora has `6.x` for Drupal 6 and `7.x` for Drupal 7. These branches should be treated as the `master` branch for each version, and not developed on top of as is mentioned above.  All of our projects should follow this naming convention for their `master` branch for consistency. 
+
+There are also release branches associated with each of the master branches. These are named after the master branch they correspond to. For example: `6.x-release` and `7.x-release`. These branches are are an archive of the "blessed" released code. They exist mainly so that we can do things like modify the module.info files for releases and cherry-pick commits from the master branch to backport bugfixes into a release.
+
+## Issue / Topic Branches
 All JIRA issues should be worked on in separate git branches. The branch name should be the same as the JIRA issue number, including all-caps, so ISLANDORA-153, ISLANDORA-118, etc.
 
 When working on a branch, before committing and merging it's best to pull updates from the master branch into your own branch. This makes for more graceful merge logic and more intuitive-looking github graphs. This is discussed extensively in the [[Development in a local branch|https://wiki.duraspace.org/display/FCREPO/Git+Guidelines+and+Best+Practices#GitGuidelinesandBestPractices-Developmentinalocalbranch]] section of the fcrepo git guidelines.
