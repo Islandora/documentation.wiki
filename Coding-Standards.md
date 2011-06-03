@@ -33,7 +33,7 @@ Non-header or in-line comments are strongly encouraged. A general  rule of thumb
 
 If each line of a list needs a separate comment, the comments may be  given on the same line and may be formatted to a uniform indent for  readability.
 
-C style comments (/\* \*/) and standard C+\+ comments (//) are both fine, though the former is discouraged within functions (even for multiple lines, repeat the // single-line comment). Use of Perl/shell style comments (#) is discouraged.
+C style comments `(/\* \*/)` and standard C+\+ comments `(//)` are both fine, though the former is discouraged within functions (even for multiple lines, repeat the // single-line comment). Use of Perl/shell style comments (#) is discouraged.
 
 ## General header documentation syntax
 
@@ -117,7 +117,7 @@ Lists can appear anywhere in Doxygen. The documentation parser requires  you to 
      * @see http://drupal.org/node/1354
      */
 
-The @see directive may be used to link to (existing) functions, files,  classes, methods, constants, groups/topics, URLs, etc.  @see directives  should always be placed on their own line, and generally at the bottom  of the documentation header. Use the same format in @see that you would  for automatic links (see below).
+The `@see` directive may be used to link to (existing) functions, files,  classes, methods, constants, groups/topics, URLs, etc.  `@see` directives  should always be placed on their own line, and generally at the bottom  of the documentation header. Use the same format in `@see` that you would  for automatic links (see below).
 
 ### Automatic links
 
@@ -137,7 +137,7 @@ Any function, file, constant, class, etc. in the documentation will  automatical
      * @endcode
      * Text to immediately follow the code block.
 
-Code examples can be embedded in the Doxygen documentation using @code and @endcode directives.  Any code in between will be output preformatted.
+Code examples can be embedded in the Doxygen documentation using `@code` and `@endcode` directives.  Any code in between will be output preformatted.
 
 ### Todos
 
@@ -148,7 +148,7 @@ Code examples can be embedded in the Doxygen documentation using @code and @endc
      *   diam voluptua.
      */
 
-To document known issues and development tasks in code, @todo statements  may be used.  Each @todo should form an atomic task.  They should wrap  at 80 chars, if required.  Additionally, any following lines should be indented by 2 spaces, to clarify where the @todo starts and ends.
+To document known issues and development tasks in code, `@todo` statements  may be used.  Each `@todo` should form an atomic task.  They should wrap  at 80 chars, if required.  Additionally, any following lines should be indented by 2 spaces, to clarify where the `@todo` starts and ends.
 
     // @todo Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
     //   nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat,
@@ -156,7 +156,7 @@ To document known issues and development tasks in code, @todo statements  may be
     // We explicitly delete all comments.
     comment_delete($cid);
 
-@todo statements in inline comments follow the same rules as above, especially regarding indentation of subsequent comments.
+`@todo` statements in inline comments follow the same rules as above, especially regarding indentation of subsequent comments.
 
 ## Documenting files
 
@@ -170,7 +170,7 @@ Each file should start with a comment describing what the file does. For example
      * customized by user themes.
      */
 
-The line immediately following the @file directive is a *summary* that will be shown in the list of all file in the generated documentation. If the line begins with a verb, that  verb should be in present tense, e.g., "Handles file uploads."  Further  description may follow after a blank line.
+The line immediately following the `@file` directive is a *summary* that will be shown in the list of all file in the generated documentation. If the line begins with a verb, that  verb should be in present tense, e.g., "Handles file uploads."  Further  description may follow after a blank line.
 
 ## Documenting functions and methods
 
@@ -189,10 +189,10 @@ All functions and methods, whether meant to be private or public,  should be doc
      */
     function valid_email_address($mail) {
 
-After the long description, each parameter should be listed with a @param directive, with a description indented by two extra spaces on the  following line or lines. If there are no parameters, omit the @param section entirely. Do not include any blank lines in the @param section.
+After the long description, each parameter should be listed with a `@param` directive, with a description indented by two extra spaces on the  following line or lines. If there are no parameters, omit the `@param` section entirely. Do not include any blank lines in the `@param` section.
 
-After all the parameters, a @return directive should be used to document the return value if there is one. There should be a blank line between the @param section and @return directive.
-If there is no return value, omit the @return directive entirely.
+After all the parameters, a `@return` directive should be used to document the return value if there is one. There should be a blank line between the `@param` section and `@return` directive.
+If there is no return value, omit the `@return` directive entirely.
 
 Functions that are easily described in one line may use the function summary only, for example:
 
@@ -203,7 +203,7 @@ Functions that are easily described in one line may use the function summary onl
 
 If the abbreviated syntax is used, the parameters and return value must be described within the one-line summary.
 
-If the data type of a parameter or return value is not obvious or  expected to be of a special class or interface, it is recommended to  specify the data type in the @param or @return directive:
+If the data type of a parameter or return value is not obvious or  expected to be of a special class or interface, it is recommended to  specify the data type in the `@param` or `@return` directive:
 
     /**
      * Executes an arbitrary query string against the active database.
@@ -318,16 +318,16 @@ Notes:
 
 * Leave a blank line between class declaration and first docblock.
 * Use a 3rd person verb to begin the description of a class, interface, or method (e.g. Represents not Represent).
-* For a member variable, use @var to tell what data type the variable is.
-* Use @throws if your method can throw an exception, followed by the  name of the exception class. If the exception class is not specific  enough to explain why the exception will be thrown, you should probably  define a new exception class.
+* For a member variable, use `@var` to tell what data type the variable is.
+* Use `@throws` if your method can throw an exception, followed by the  name of the exception class. If the exception class is not specific  enough to explain why the exception will be thrown, you should probably  define a new exception class.
 * Make sure when documenting function and method return values, as  well as member variable types, to use the most general class/interface  possible. E.g., document the return value of db_select() to be a  SelectQueryInterface, not a particular class that implements  SelectQuery.
 
 ## Documenting Islandora interaction with Fedora
 
 Whenever we interact with Fedora in the comments using either:
 
-* @throws
-* @return
+* `@throws`
+* `@return`
 
 we need to document what is returned on error and what state the Fedora is left in, so that the error can be reported through Drupal instead of failing silently and whoever is calling the API can make a choice about what to do next.
 
@@ -350,3 +350,4 @@ to
     EXTRACT_ALL            = NO
 
 Then doxygen will only extract information from documented files, instead of trying to extract information from all files. 
+
