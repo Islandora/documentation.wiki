@@ -12,7 +12,7 @@ Much can be summed up about the benefits of coding for themers in the document [
 
 > A well-made Drupal module allows all elements of its presentation to be overridden by the theme of the site on which it is used. In order for this theme layer to be usable, a module must be written to take advantage of it.
 
-Guidelines to note:
+**Guidelines to note:**
 
 * Strongly avoid manually printing HTML tags and use drupal API calls as much as possible. This also helps avoid unnecessary container usage, and helps ensure your module's output fits with the enabled theme's look-and-feel.
 * When using module css files, name/structure them properly. see [CSS Cleanup](http://drupal.org/node/1089868) (this applies to core and contrib modules)
