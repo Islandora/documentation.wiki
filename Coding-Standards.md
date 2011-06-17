@@ -26,7 +26,7 @@ Guidelines to note:
 * always prefix your module class names that are specific to the module with modulename-, or module-submodulename-
 * utilize standard classes drupal uses, such as .odd, .even, .clearfix, .title, .element-invisible, .element-hidden, .tabs (see all of the system.*.css files in d7/modules/system/ for available class names)
 * class out fieldsets & fieldnames such as .islandora-mods-description
-* use multiple css selector classes in the same element, both generic and specific.. example panels/view output <div class="panel-pane pane-views pane-slideshow">...</div>
+* use multiple css selector classes in the same element, both generic and specific.. example panels/view output ``<div class="panel-pane pane-views pane-slideshow">...</div>``
 * where possible, give the ability to the user to add classes at the module admin level for things like form elements, etc.. Views3 does this well
 
 # Documentation
