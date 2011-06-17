@@ -19,8 +19,6 @@ Guidelines to note:
 
 ### CSS Best Practice
 
-When writing module css: 
-
 * Use tools such as CSSLint to check your css http://csslint.net/ (it will hurt your feelings, but help you code better)
 * avoid inline css at all costs
 * use the semantic approach to naming, like classes that illustrate a certain meaning of the element such as .main and .sidebar-one as opposed to presentational or structural naming methods like .right-bar .left-content
