@@ -27,7 +27,6 @@ Much can be summed up about the benefits of coding for themers in the document [
 * use the semantic approach to naming, like classes that illustrate a certain meaning of the element such as .main and .sidebar-one as opposed to presentational or structural naming methods like .right-bar .left-content
 * utilize standard classes drupal uses, such as .odd, .even, .clearfix, .title, .element-invisible, .element-hidden, .tabs (see all of the system.*.css files in d7/modules/system/ for available class names)
 * use multiple css selector classes in the same element, both generic and specific.. example panels/view output ``<div class="panel-pane pane-views pane-slideshow">...</div>``
-* where appropriate, give the ability to the user to add classes at the module admin level for things like form elements, etc.. Views3 does this well
 
 _Sources:_
 
