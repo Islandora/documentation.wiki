@@ -17,6 +17,20 @@ Guidelines to note:
 * Strongly avoid manually printing HTML tags and use drupal API calls as much as possible. This also helps avoid unnecessary container usage, and helps ensure your module's output fits with the enabled theme's look-and-feel.
 * When using module css files, name/structure them properly. see [CSS Cleanup](http://drupal.org/node/1089868) (this applies to core and contrib modules)
 
+## CSS Best Practice
+
+When writing module css: 
+
+* Use tools such as CSSLint to check your css http://csslint.net/ (it will hurt your feelings, but help you code better)
+* avoid inline css at all costs
+* use the semantic approach to naming, like classes that illustrate a certain meaning of the element such as .main and .sidebar-one as opposed to presentational or structural naming methods like .right-bar .left-content
+* use lowercase letters and dashes to seperate multiple word classes
+* always prefix your module class names that are specific to the module with modulename-, or module-submodulename-
+* utilize standard classes drupal uses, such as .odd, .even, .clearfix, .title, .element-invisible, .element-hidden, .tabs (see all of the system.*.css files in d7/modules/system/ for available class names)
+* class out fieldsets & fieldnames such as .islandora-mods-description
+* use multiple css selector classes in the same element, both generic and specific.. example panels/view output <div class="panel-pane pane-views pane-slideshow">...</div>
+* where possible, give the ability to the user to add classes at the module admin level for things like form elements, etc.. Views3 does this well
+
 # Documentation
 
 This page covers the standards for documentation in Islandora code. Most of this page is taken directly from the [Drupal Doxygen and comment formatting conventions](http://drupal.org/node/1354). There have been some modifications specifically for Islandora. Where there is question refer to the Drupal standards.
