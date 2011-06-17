@@ -17,7 +17,7 @@ Guidelines to note:
 * Strongly avoid manually printing HTML tags and use drupal API calls as much as possible. This also helps avoid unnecessary container usage, and helps ensure your module's output fits with the enabled theme's look-and-feel.
 * When using module css files, name/structure them properly. see [CSS Cleanup](http://drupal.org/node/1089868) (this applies to core and contrib modules)
 
-## CSS Best Practice
+### CSS Best Practice
 
 When writing module css: 
 
