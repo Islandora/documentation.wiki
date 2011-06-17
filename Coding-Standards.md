@@ -29,6 +29,11 @@ Much can be summed up about the benefits of coding for themers in the document [
 * use multiple css selector classes in the same element, both generic and specific.. example panels/view output ``<div class="panel-pane pane-views pane-slideshow">...</div>``
 * where appropriate, give the ability to the user to add classes at the module admin level for things like form elements, etc.. Views3 does this well
 
+_Sources:_
+Semantics, Structure and Presentation http://drupal.org/node/464802
+Class Naming - Semantic Approach http://jonrohan.me/guide/css/semantic-css-class-naming/
+Accessible CSS - http://webaim.org/techniques/css/advantage
+
 # Documentation
 
 This page covers the standards for documentation in Islandora code. Most of this page is taken directly from the [Drupal Doxygen and comment formatting conventions](http://drupal.org/node/1354). There have been some modifications specifically for Islandora. Where there is question refer to the Drupal standards.
