@@ -30,9 +30,10 @@ Much can be summed up about the benefits of coding for themers in the document [
 * where appropriate, give the ability to the user to add classes at the module admin level for things like form elements, etc.. Views3 does this well
 
 _Sources:_
-Semantics, Structure and Presentation http://drupal.org/node/464802
-Class Naming - Semantic Approach http://jonrohan.me/guide/css/semantic-css-class-naming/
-Accessible CSS - http://webaim.org/techniques/css/advantage
+
+* Semantics, Structure and Presentation http://drupal.org/node/464802
+* Class Naming - Semantic Approach http://jonrohan.me/guide/css/semantic-css-class-naming/
+* Accessible CSS - http://webaim.org/techniques/css/advantage
 
 # Documentation
 
