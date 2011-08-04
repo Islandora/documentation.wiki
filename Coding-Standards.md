@@ -6,6 +6,10 @@ Here are a couple ones:
 [Netbeans](http://drupal.org/node/1019816) - What most people use  
 [VIM](http://drupal.org/node/29325)
 
+## PHP Version
+
+Islandora developers should be using PHP 5.2.5, in order to ensure that our code will run on CentOS boxes and we follow along with the minimum version of PHP supported by Drupal. Everyone is encouraged to install this older version of PHP on development boxes as there are significant differences between PHP 5.2.x and PHP 5.3.x, and even differences in the 5.2.x line. TODO: Someone should put a guide up on how to install PHP 5.2.5 on Ubuntu and OSX. 
+
 ## Module Theming Guidelines
 
 Much can be summed up about the benefits of coding for themers in the document [Using the theme layer (Drupal 7.x)](http://drupal.org/node/933976) or [Using the theme layer (Drupal 6.x)](http://drupal.org/node/165706) on drupal.org. 
