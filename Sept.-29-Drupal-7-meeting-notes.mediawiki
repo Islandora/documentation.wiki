@@ -1,14 +1,14 @@
 h2. Api stuff
-* currently have a usable api 
+* we currently have a usable api that we can build from 
 **  may want one that sits on top of it for serialization etc.
 
 
 h2. Security
-* Do we useful Fesl?
+* Do we useful Fesl for Drupal 7 implementation of Islandora?
 ** yes (maybe issues with build of sun xacml engine)
-**  still issues with solr and resource indes
-*** need to index roles/users in policies
-*** xacml editor fesl based (maybe contact Steve Baylis)
+**  still issues with solr and resource indexes
+*** need to index roles/users allowed to view objects in solr
+*** xacml editor fesl based (maybe contact Steve Baylis), instead of original xacml based
 
 h2. Micro services
 * want to do more at microservices layer
