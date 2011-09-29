@@ -33,7 +33,7 @@ h2. Core Islandora (Based on menu callbacks and module invoke all) Ben may look 
 ** list of permissions
 ** function lists (menu and callbacks)
 
-h2. Query Stream
+h2. Query Stream (based on discussion with Adam)
 * make the query stream xml instead of plain text
 * include an attribute type could be sparql, itql or solr
 * thinking our defaults could/should be sparql instead of itql
