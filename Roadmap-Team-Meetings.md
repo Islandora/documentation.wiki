@@ -6,7 +6,7 @@
 
     1. 11.2 Release
 
-    No anticipated delays in 11.2 release, so will be released for October 18.
+    1. No anticipated delays in 11.2 release, so will be released for October 18.
 
     There are a number of bugs but those are being worked on.
 
