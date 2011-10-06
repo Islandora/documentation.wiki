@@ -24,6 +24,8 @@
 
 1. Misc
 
-    We need to document what constitutes Core 
+    We need to document what constitutes Core.
+
+    We also need to document the path for migrating from one release to another. We will use the IslandImagined and CAIRN sites as the test cases, so we need to make sure these requirements are documented.
 
 ## Roadmap Technical SubGroup
