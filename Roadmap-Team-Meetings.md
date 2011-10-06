@@ -2,30 +2,30 @@
 
 ## Roadmap Team
 
-1. October 6 2011
+### October 6 2011
 
     1. 11.2 Release
 
     1. No anticipated delays in 11.2 release, so will be released for October 18.
 
-    There are a number of bugs but those are being worked on.
+    1. There are a number of bugs but those are being worked on.
 
-    Need to make sure the Collection Manager is respecting XACML policies. Also needs to be pulled out into a separate module.
+    1. Need to make sure the Collection Manager is respecting XACML policies. Also needs to be pulled out into a separate module.
 
 1. 11.3
 
-    Basic work underway. The Tech Team met and determined where we need to be by December.
+    1. Basic work underway. The Tech Team met and determined where we need to be by December.
 
-    Ben has started porting the current codebase to Drupal 7 and then migrate to Jon's API.
+    1. Ben has started porting the current codebase to Drupal 7 and then migrate to Jon's API.
 
-    The Coder Module is being run against the code and we are now down to about 200 issues.
+    1. The Coder Module is being run against the code and we are now down to about 200 issues.
 
-    Ben will need some help determining what components to pull out, leave in, etc.
+    1. Ben will need some help determining what components to pull out, leave in, etc.
 
 1. Misc
 
-    We need to document what constitutes Core.
+    1. We need to document what constitutes Core.
 
-    We also need to document the path for migrating from one release to another. We will use the IslandImagined and CAIRN sites as the test cases, so we need to make sure these requirements are documented.
+    1. We also need to document the path for migrating from one release to another. We will use the IslandImagined and CAIRN sites as the test cases, so we need to make sure these requirements are documented.
 
 ## Roadmap Technical SubGroup
