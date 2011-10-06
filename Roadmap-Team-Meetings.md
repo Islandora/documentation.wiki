@@ -11,8 +11,9 @@
 - Basic work underway. The Tech Team met and determined where we need to be by December.
 - Ben has started porting the current codebase to Drupal 7 and then migrate to Jon's API.
 - The Coder Module is being run against the code and we are now down to about 200 issues.
+- Ben will need some help determining what components to pull out, leave in, etc.
 
-Misc
+2. Misc
 - We need to document what constitutes Core 
 
 ## Roadmap Technical SubGroup
