@@ -12,7 +12,7 @@
 
     1. Need to make sure the Collection Manager is respecting XACML policies. Also needs to be pulled out into a separate module.
 
-1. 11.3 Release
+1. 12.1 Release
 
     1. Basic work underway. The Tech Team met and determined where we need to be by December.
 
@@ -21,6 +21,8 @@
     1. The Coder Module is being run against the code and we are now down to about 200 issues.
 
     1. Ben will need some help determining what components to pull out, leave in, etc.
+
+    1. Ben will produce both 11.2 and 12.1 "New Release" documents and send them to the team for review. It will follow the model of the [New Release Document Model](http://code.google.com/apis/searchappliance/documentation/60/NewFeatures60.html) document.
 
 1. Misc
 
