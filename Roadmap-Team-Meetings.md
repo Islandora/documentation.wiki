@@ -4,7 +4,7 @@
 
 1. October 6 2011
 
-    11.2 Release
+    1. 11.2 Release
 
     No anticipated delays in 11.2 release, so will be released for October 18.
 
