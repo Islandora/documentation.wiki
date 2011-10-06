@@ -1,6 +1,19 @@
 # Notes for Roadmap Team and Roadmap Technical SubGroup
 
 ## Roadmap Team
+
 1. October 6 2011
+1.1 11.2 Release
+- No anticipated delays in 11.2 release, so will be released for October 18.
+- There are a number of bugs but those are being worked on.
+- Need to make sure the Collection Manager is respecting XACML policies. Also needs to be pulled out into a separate module.
+
+
+1.2 11.3
+- Basic work underway. The Tech Team met and determined where we need to be by December.
+- Ben has started porting the current codebase to Drupal 7 and then migrate to Jon's API.
+
+Misc
+- We need to document what constitutes Core 
 
 ## Roadmap Technical SubGroup
