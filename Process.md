@@ -1,0 +1,1 @@
+This document is a first attempt at describing the process by which code is created and modified in the islandora project.
