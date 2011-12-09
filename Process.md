@@ -5,4 +5,4 @@ This should encapsulate the diagram that kirsta drew in the islandora design doc
 Code enters the Islandora Project in one of three ways:
 
 1. Idea or Improvement
-1.1. Create a [JIRA Ticket](https://jira.duraspace.org/secure/Dashboard.jspa) outlining the 
+1. 1. Create a [JIRA Ticket](https://jira.duraspace.org/secure/Dashboard.jspa) outlining the 
