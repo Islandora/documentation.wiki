@@ -13,3 +13,7 @@ Code enters the Islandora Project in one of three ways:
 ## The new module is created in the developers own github
 ## Discussion continues as the project moves forward. 
 ## When the module is ready for its first release it is reviewed and forked into the Islandora Github. 
+# Bug
+## Bug report is submitted to JIRA
+## If necessary this is discussed in the committers meeting.
+## 
