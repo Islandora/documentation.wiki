@@ -67,10 +67,11 @@ These standards apply to both in-line and header comments:
 ## In-line comment standards
 
 Non-header or in-line comments are strongly encouraged. A general  rule of thumb is that if you look at a section of code and think "Wow, I  don't want to try and describe that", you need to comment it before you  forget how it works. Comments should be on a separate line immediately  before the code line or block they reference. For example:  
-'''php
-    // Unselect all other contact categories.
-    db_query('UPDATE {contact} SET selected = 0');
-'''
+```php
+<?php
+// Unselect all other contact categories.
+db_query('UPDATE {contact} SET selected = 0');
+```
 If each line of a list needs a separate comment, the comments may be  given on the same line and may be formatted to a uniform indent for  readability.
 
 C style comments `(/\* \*/)` and standard C+\+ comments `(//)` are both fine, though the former is discouraged within functions (even for multiple lines, repeat the // single-line comment). Use of Perl/shell style comments (#) is discouraged.
@@ -79,58 +80,65 @@ C style comments `(/\* \*/)` and standard C+\+ comments `(//)` are both fine, th
 
 To document a block of code, such as a file, function, class, method, constant, etc., the syntax we use is:
 
-    /**
-     * Documentation here.
-     */
-
+```php
+<?php
+/**
+ * Documentation here.
+ */
+```
 Doxygen will parse any comments located in such a block.
 
 ### Doxygen directives - general notes
-
-    /**
-     * Summary here; one sentence on one line (should not, but can exceed 80 chars).
-     *
-     * A more detailed description goes here.
-     *
-     * A blank line forms a paragraph. There should be no trailing white-space
-     * anywhere.
-     *
-     * @param $first
-     *   "@param" is a Doxygen directive to describe a function parameter. Like some
-     *   other directives, it takes a term/summary on the same line and a
-     *   description (this text) indented by 2 spaces on the next line. All
-     *   descriptive text should wrap at 80 chars, without going over.
-     *   Newlines are NOT supported within directives; if a newline would be before
-     *   this text, it would be appended to the general description above.
-     * @param $second
-     *   There should be no newline between multiple directives (of the same type).
-     * @param $third
-     *   (optional) TRUE if Third should be done. Defaults to FALSE.
-     *   Only optional parameters are explicitly stated as such. The description
-     *   should clarify the default value if omitted.
-     *
-     * @return *   "@return" is a different Doxygen directive to describe the return value of
-     *   a function, if there is any.
-     */
-    function mymodule_foo($first, $second, $third = FALSE) {
-    }
-
+```php
+<?php
+/**
+ * Summary here; one sentence on one line (should not, but can exceed 80 chars).
+ *
+ * A more detailed description goes here.
+ *
+ * A blank line forms a paragraph. There should be no trailing white-space
+ * anywhere.
+ *
+ * @param $first
+ *   "@param" is a Doxygen directive to describe a function parameter. Like some
+ *   other directives, it takes a term/summary on the same line and a
+ *   description (this text) indented by 2 spaces on the next line. All
+ *   descriptive text should wrap at 80 chars, without going over.
+ *   Newlines are NOT supported within directives; if a newline would be before
+ *   this text, it would be appended to the general description above.
+ * @param $second
+ *   There should be no newline between multiple directives (of the same type).
+ * @param $third
+ *   (optional) TRUE if Third should be done. Defaults to FALSE.
+ *   Only optional parameters are explicitly stated as such. The description
+ *   should clarify the default value if omitted.
+ *
+ * @return *   "@return" is a different Doxygen directive to describe the return value of
+ *   a function, if there is any.
+ */
+function mymodule_foo($first, $second, $third = FALSE) {
+}
+```
 ### Lists
+```php
+<?php
+/**
+ * @param $variables
+ *   An associative array containing:
+ *   - tags: An array of labels for the controls in the pager:
+ *     - first: A string to use for the first pager element.
+ *     - last: A string to use for the last pager element.
+ *   - element: (optional) Integer to distinguish between multiple pagers on one
+ *     page. Defaults to 0 (zero). *   - style: Integer for the style, one of the following constants:
+ *     - PAGER_FULL: (default) Full pager.
+ *     - PAGER_MINI: Mini pager.
+ *   Any further description - still belonging to the same param, but not part
+ *   of the list.
+ *
+ * This no longer belongs to the param.
+ */
 
-     * @param $variables
-     *   An associative array containing:
-     *   - tags: An array of labels for the controls in the pager:
-     *     - first: A string to use for the first pager element.
-     *     - last: A string to use for the last pager element.
-     *   - element: (optional) Integer to distinguish between multiple pagers on one
-     *     page. Defaults to 0 (zero). *   - style: Integer for the style, one of the following constants:
-     *     - PAGER_FULL: (default) Full pager.
-     *     - PAGER_MINI: Mini pager.
-     *   Any further description - still belonging to the same param, but not part
-     *   of the list.
-     *
-     * This no longer belongs to the param.
-
+```
 Lists can appear anywhere in Doxygen. The documentation parser requires  you to follow a strict syntax to make them appear correctly in the  parsed HTML output:
 
 * A hyphen is used to indicate the list bullet. The hyphen is aligned  with (uses the same indentation level as) the paragraph before it, with  no newline before or after the list.
