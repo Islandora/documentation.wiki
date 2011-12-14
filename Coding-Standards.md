@@ -304,81 +304,83 @@ Primitive data types, such as int or string, are not specified.  It is  recommen
 ## Documenting classes and interfaces
 
 Each class and interface should have a doxygen documentation block,  and each member variable, constant, and function/method within the class  or interface should also have its own documentation block. Example:
+```php
+<?php
+/**
+ * Represents a prepared statement.
+ */
+interfaceDatabaseStatementInterfaceextendsTraversable{
 
-    /**
-     * Represents a prepared statement.
-     */
-    interfaceDatabaseStatementInterfaceextendsTraversable{
+  /**
+   * Executes a prepared statement.
+   *
+   * @param array $args
+   *   Array of values to substitute into the query.
+   * @param array $options
+   *   Array of options for this query.
+   *
+   * @return
+   *   TRUE on success, FALSE on failure.
+   */
+  public functionexecute($args= array(),$options= array());
+}
 
-      /**
-       * Executes a prepared statement.
-       *
-       * @param array $args
-       *   Array of values to substitute into the query.
-       * @param array $options
-       *   Array of options for this query.
-       *
-       * @return
-       *   TRUE on success, FALSE on failure.
-       */
-      public functionexecute($args= array(),$options= array());
-    }
+/**
+ * Represents a prepared statement.
+ *
+ * Default implementation of DatabaseStatementInterface.
+ */
+classDatabaseStatementBaseextendsPDOStatementimplementsDatabaseStatementInterface{
 
-    /**
-     * Represents a prepared statement.
-     *
-     * Default implementation of DatabaseStatementInterface.
-     */
-    classDatabaseStatementBaseextendsPDOStatementimplementsDatabaseStatementInterface{
+  /**
+   * The database connection object for this statement DatabaseConnection.
+   *
+   * @var DatabaseConnection
+   */
+  public$dbh;
 
-      /**
-       * The database connection object for this statement DatabaseConnection.
-       *
-       * @var DatabaseConnection
-       */
-      public$dbh;
+  /**
+   * Constructs a DatabaseStatementBase object.
+   *
+   * @param DatabaseConnection $dbh
+   *   Database connection object.
+   */
+  protected function__construct($dbh) {
+   // Function body here.
+  }
 
-      /**
-       * Constructs a DatabaseStatementBase object.
-       *
-       * @param DatabaseConnection $dbh
-       *   Database connection object.
-       */
-      protected function__construct($dbh) {
-       // Function body here.
-      }
+  /**
+   * Implements DatabaseStatementInterface::execute().
+   *
+   * Optional explanation of the specifics of this implementation goes here.
+   */
+  public functionexecute($args= array(),$options= array()) {
+    // Function body here.
+  }
 
-      /**
-       * Implements DatabaseStatementInterface::execute().
-       *
-       * Optional explanation of the specifics of this implementation goes here.
-       */
-      public functionexecute($args= array(),$options= array()) {
-        // Function body here.
-      }
+  /**
+   * Returns the foo information.
+   *
+   * @return object
+   *   The foo information as an object.
+   *
+   * @throws MyFooUndefinedException
+   */
+  public functiongetFoo() {
+    // Function body here.
+  }
 
-      /**
-       * Returns the foo information.
-       *
-       * @return object
-       *   The foo information as an object.
-       *
-       * @throws MyFooUndefinedException
-       */
-      public functiongetFoo() {
-        // Function body here.
-      }
-
-      /**
-       * Overrides PDOStatement::fetchAssoc().
-       *
-       * Optional explanation of the specifics of this override goes here.
-       */
-      public functionfetchAssoc() {
-        // Call PDOStatement::fetch to fetch the row.
-        return$this->fetch(PDO::FETCH_ASSOC);
-      }
-    }
+  /**
+   * Overrides PDOStatement::fetchAssoc().
+   *
+   * Optional explanation of the specifics of this override goes here.
+   */
+  public functionfetchAssoc() {
+    // Call PDOStatement::fetch to fetch the row.
+    return$this->fetch(PDO::FETCH_ASSOC);
+  }
+}
+```
 
 Notes:
 
