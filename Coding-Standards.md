@@ -221,13 +221,16 @@ comment_delete($cid);
 
 Each file should start with a comment describing what the file does. For example:
 
-    /**
-     * @file
-     * The theme system, which controls the output of Drupal.
-     *
-     * The theme system allows for nearly all output of the Drupal system to be
-     * customized by user themes.
-     */
+```php
+<?php
+/**
+ * @file
+ * The theme system, which controls the output of Drupal.
+ *
+ * The theme system allows for nearly all output of the Drupal system to be
+ * customized by user themes.
+ */
+```
 
 The line immediately following the `@file` directive is a *summary* that will be shown in the list of all file in the generated documentation. If the line begins with a verb, that  verb should be in present tense, e.g., "Handles file uploads."  Further  description may follow after a blank line.
 
@@ -235,18 +238,22 @@ The line immediately following the `@file` directive is a *summary* that will be
 
 All functions and methods, whether meant to be private or public,  should be documented. A function documentation block should immediately  precede the declaration of the function itself. For example:
 
-    /**
-     * Verifies the syntax of the given e-mail address.
-     *
-     * Empty e-mail addresses are allowed. See RFC 2822 for details.
-     *
-     * @param $mail
-     *   A string containing an email address.
-     *
-     * @return
-     *   TRUE if the address is in a valid format, and FALSE if it isn't.
-     */
-    function valid_email_address($mail) {
+```php
+<?php
+/**
+ * Verifies the syntax of the given e-mail address.
+ *
+ * Empty e-mail addresses are allowed. See RFC 2822 for details.
+ *
+ * @param $mail
+ *   A string containing an email address.
+ *
+ * @return
+ *   TRUE if the address is in a valid format, and FALSE if it isn't.
+ */
+function valid_email_address($mail) {
+
+```
 
 After the long description, each parameter should be listed with a `@param` directive, with a description indented by two extra spaces on the  following line or lines. If there are no parameters, omit the `@param` section entirely. Do not include any blank lines in the `@param` section.
 
