@@ -67,10 +67,10 @@ These standards apply to both in-line and header comments:
 ## In-line comment standards
 
 Non-header or in-line comments are strongly encouraged. A general  rule of thumb is that if you look at a section of code and think "Wow, I  don't want to try and describe that", you need to comment it before you  forget how it works. Comments should be on a separate line immediately  before the code line or block they reference. For example:  
-
+'''php
     // Unselect all other contact categories.
     db_query('UPDATE {contact} SET selected = 0');
-
+'''
 If each line of a list needs a separate comment, the comments may be  given on the same line and may be formatted to a uniform indent for  readability.
 
 C style comments `(/\* \*/)` and standard C+\+ comments `(//)` are both fine, though the former is discouraged within functions (even for multiple lines, repeat the // single-line comment). Use of Perl/shell style comments (#) is discouraged.
