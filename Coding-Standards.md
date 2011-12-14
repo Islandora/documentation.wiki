@@ -153,26 +153,31 @@ Lists can appear anywhere in Doxygen. The documentation parser requires  you to 
 * Lists can appear within lists, and the same rules apply recursively.
 
 ### See Also sections
-
-    /**
-     * (rest of function/file/etc. header)
-     *
-     * @see foo_bar()
-     * @see ajax.inc
-     * @see MyModuleClass
-     * @see MyClass::myMethod()
-     * @see groupname
-     * @see http://drupal.org/node/1354
-     */
-
+```php
+<?php
+/**
+ * (rest of function/file/etc. header)
+ *
+ * @see foo_bar()
+ * @see ajax.inc
+ * @see MyModuleClass
+ * @see MyClass::myMethod()
+ * @see groupname
+ * @see http://drupal.org/node/1354
+ */
+```
 The `@see` directive may be used to link to (existing) functions, files,  classes, methods, constants, groups/topics, URLs, etc.  `@see` directives  should always be placed on their own line, and generally at the bottom  of the documentation header. Use the same format in `@see` that you would  for automatic links (see below).
 
 ### Automatic links
 
-     * This function invokes hook_foo() on all implementing modules.
-     * It calls MyClass::methodName(), which includes foo.module as
-     * a side effect.
-
+```php
+<?php
+/*
+ * This function invokes hook_foo() on all implementing modules.
+ * It calls MyClass::methodName(), which includes foo.module as
+ * a side effect.
+ */
+```
 Any function, file, constant, class, etc. in the documentation will  automatically be linked to the page where that item is documented  (assuming that item has a doxygen header). For functions and methods,  you must include () after the function/method name to get the link. For files, just put the file name in (not the path to the file).
 
 ### Code samples
