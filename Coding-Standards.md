@@ -196,7 +196,6 @@ Any function, file, constant, class, etc. in the documentation will  automatical
 Code examples can be embedded in the Doxygen documentation using `@code` and `@endcode` directives.  Any code in between will be output preformatted.
 
 ### Todos
-
 ```php
 <?php
 /**
@@ -206,6 +205,7 @@ Code examples can be embedded in the Doxygen documentation using `@code` and `@e
  *   diam voluptua.
  */
 ```
+
 To document known issues and development tasks in code, `@todo` statements  may be used.  Each `@todo` should form an atomic task.  They should wrap  at 80 chars, if required.  Additionally, any following lines should be indented by 2 spaces, to clarify where the `@todo` starts and ends.
 ```php
 <?php
