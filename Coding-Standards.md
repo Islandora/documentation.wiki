@@ -172,7 +172,7 @@ The `@see` directive may be used to link to (existing) functions, files,  classe
 
 ```php
 <?php
-/*
+/**
  * This function invokes hook_foo() on all implementing modules.
  * It calls MyClass::methodName(), which includes foo.module as
  * a side effect.
@@ -181,34 +181,40 @@ The `@see` directive may be used to link to (existing) functions, files,  classe
 Any function, file, constant, class, etc. in the documentation will  automatically be linked to the page where that item is documented  (assuming that item has a doxygen header). For functions and methods,  you must include () after the function/method name to get the link. For files, just put the file name in (not the path to the file).
 
 ### Code samples
-
-     * Example XML output usage:
-     * @code
-     *   <xml>
-     *     <tag> example fedora return data </tag>
-     *   </xml>
-     * @endcode
-     * Text to immediately follow the code block.
-
+```php
+<?php
+/**
+ * Example XML output usage:
+ * @code
+ *   <xml>
+ *     <tag> example fedora return data </tag>
+ *   </xml>
+ * @endcode
+ * Text to immediately follow the code block.
+ */
+```
 Code examples can be embedded in the Doxygen documentation using `@code` and `@endcode` directives.  Any code in between will be output preformatted.
 
 ### Todos
 
-    /**
-     * @todo Remove this in D8.
-     * @todo Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
-     *   nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed
-     *   diam voluptua.
-     */
-
+```php
+<?php
+/**
+ * @todo Remove this in D8.
+ * @todo Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
+ *   nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed
+ *   diam voluptua.
+ */
+```
 To document known issues and development tasks in code, `@todo` statements  may be used.  Each `@todo` should form an atomic task.  They should wrap  at 80 chars, if required.  Additionally, any following lines should be indented by 2 spaces, to clarify where the `@todo` starts and ends.
-
-    // @todo Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
-    //   nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat,
-    //   sed diam voluptua.
-    // We explicitly delete all comments.
-    comment_delete($cid);
-
+```php
+<?php
+// @todo Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
+//   nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat,
+//   sed diam voluptua.
+// We explicitly delete all comments.
+comment_delete($cid);
+```
 `@todo` statements in inline comments follow the same rules as above, especially regarding indentation of subsequent comments.
 
 ## Documenting files
