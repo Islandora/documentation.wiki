@@ -1,4 +1,6 @@
 Notes - Dec. 16th 
 
+* Need to clarify the batch ingest process in the documentation - what formats are supported? can we ingest metadata side-by-side? Which content models are they associated with? Can people add batch to their own content models? Time out information...
+* Separate chapter for each module that is part of the release package
 * David has applied versioning to Islandora documentation as of 11.3 (meaning that there are versions for 11.2 and 11.3)
 * Add readme to the documentation version in JIRA, release in Git, and released on the dev list. 
