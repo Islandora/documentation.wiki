@@ -19,3 +19,8 @@ Resolutions:
 * We will have an Islandora github repo that has distributed code (everything that is released or is under development to be released - XACML - for general use)
 * DiscoveryGarden repo used for its own purposes - creating client-specific repos...
 * Nothing will ever be deleted from the repo (always moved)
+* Continuous testing will be available as Drupal 7 is being developed 
+* There will be two stable releases of Islandora 6 in 2012
+* Drupal 7 development process:
+** January 6th - draft of process documentation shared with the group for discussion and finalized over the next week.
+** estimating a month for the technical documentation means first/second meeting in February is Drupal 7 presentation of design document 
