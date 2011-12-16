@@ -6,6 +6,7 @@ Notes - Dec. 16th
 * Add readme to the documentation version in JIRA, release in Git, and released on the dev list. 
 
 Action Items:
+
 * Kirsta to send out tech requirements template (proposal)
 * David to be contacted re: documentation changes
 * Jonathan to send out his process documentation before the next Roadmap meeting
