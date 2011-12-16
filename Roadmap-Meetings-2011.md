@@ -24,3 +24,4 @@ Resolutions:
 * Drupal 7 development process:
 ** January 6th - draft of process documentation shared with the group for discussion and finalized over the next week.
 ** estimating a month for the technical documentation means first/second meeting in February is Drupal 7 presentation of design document 
+* David's user testing documentation has been shared with the group. In the January meetings, we will finalize and publish this (likely to the Git Wiki). 
