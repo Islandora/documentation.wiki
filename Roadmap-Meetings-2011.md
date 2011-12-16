@@ -4,3 +4,9 @@ Notes - Dec. 16th
 * Separate chapter for each module that is part of the release package
 * David has applied versioning to Islandora documentation as of 11.3 (meaning that there are versions for 11.2 and 11.3)
 * Add readme to the documentation version in JIRA, release in Git, and released on the dev list. 
+
+Action Items:
+* Kirsta to send out tech requirements template (proposal)
+* David to be contacted re: documentation changes
+* Jonathan to send out his process documentation before the next Roadmap meeting
+* Islandora repositories need to be cleaned up
