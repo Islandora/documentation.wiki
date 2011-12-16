@@ -9,5 +9,11 @@ Action Items:
 
 * Kirsta to send out tech requirements template (proposal)
 * David to be contacted re: documentation changes
-* Jonathan to send out his process documentation before the next Roadmap meeting
-* Islandora repositories need to be cleaned up
+* Jonathan to send out his process documentation before the next Roadmap meeting (more detailed information about what developers should be doing to follow process)
+* Islandora repositories need to be cleaned up - extract modules that are not released
+
+Resolutions: 
+
+* We will have an Islandora github repo that has distributed code (everything that is released or is under development to be released - XACML - for general use)
+* DiscoveryGarden repo used for its own purposes - creating client-specific repos...
+* Nothing will ever be deleted from the repo (always moved)
