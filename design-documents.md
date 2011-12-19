@@ -29,14 +29,14 @@ As the project evolves so should the design document. When due to time restricti
 
 - Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down your ideas, a design document written in shorthand will not convey your thoughts and intentions to the readers. Instead, it will cause misconceptions and misinterpretations.
 
-Section 1 - Rehash of the project requirements.
+## Section 1 - Project requirements.
 Technical Requirements
 User requirements
 Lifecycle 
 - Developed by the project manager
 (Audience: Peer Developer, Manager)
 
-Section 2 – State the purpose of your project/sub-system
+## Section 2 – State the purpose of your project/sub-system
 (Audence: Peer Developer, Manager)
   * A few paragraphs
   * What problem is it trying to solve
@@ -44,10 +44,10 @@ Section 2 – State the purpose of your project/sub-system
   * Who will use it?
   * Thouroughly explain the design philosophy and intentions
 
-Section 3 - Define the high level entities in your design
+## Section 3 - Define the high level entities in your design
 (Audence: Peer Developer, Manager)
 
-Section 4 – For each entity, define the low level design: 
+## Section 4 – For each entity, define the low level design: 
 (Audence: Peer Developer)
   * Usage
   * Configuration
@@ -55,13 +55,16 @@ Section 4 – For each entity, define the low level design:
   * Interaction
   * Its fairly important this this section be clear, complete, and well defined.
 
-Section 5 - Benefits, Assumptions, Risks/Issues
+## Section 5 - Benefits, Assumptions, Risks/Issues
 (Audence: Peer Developer, Maanger)
   * 5-6 top benefits of the design
   * a list of ALL known risks/issues
   * list of ALL assumptions
 
-Section 6 - Testing Plan
+## Section 6 - Testing Plan
+  * How are we going to test this beast 
+  * Are unit tests appropriate
+  * Is user testing more appropriate
 
 References:
 http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/
