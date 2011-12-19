@@ -27,16 +27,15 @@ Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down
   * risks
     - risk midigation
 
-- Good place to start is the requirements
-
 - Create a common vocabulary
 
 - Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
 ## Section 1 - Project requirements.
-Technical Requirements
-User requirements
-Lifecycle 
+
+### Technical Requirements
+### User requirements
+### Lifecycle 
 - Developed by the project manager
 (Audience: Peer Developer, Manager)
 
