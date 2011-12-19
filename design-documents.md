@@ -1,6 +1,6 @@
 # Islandora Software Design Documents
 
-## Introduction and Notes
+## Introduction
 
 I would like to start by saying none of this is set in stone, the point of writing this document is to put some process down on (digital) paper, so that we can all collaborate on making it better. Every project and every design is different, so these are just guidelines, use your own best judgement.
 
@@ -14,6 +14,14 @@ Diagrams are important, they help the reader understand the interaction between 
 
 As the project evolves so should the design document. When due to time restrictions various features are being put on the chopping block, the design document should serve as the place to start these discussions, and be updated. This has the advantage of giving someone starting the phase ii development a design document with many issues already thought out.
 
+## Notes
+
+This section is contains some thoughts and ramblings about design documents, these are just notes that may or may not apply to your design document.
+
+Trivial, but often neglected: Use a consistent notation, a consistent terminology, different fonts for different purposes, white space between paragraphs and between sections, indentation. This is extremely important for the readability of technical documentation. I think we need a template in whatever system we decide should be holding technical documentation, which aids in creating a readable document by having predefined styles for the various technical information.
+
+Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down your ideas, a design document written in shorthand will not convey your thoughts and intentions to the readers. Instead, it will cause misconceptions and misinterpretations.
+
 - Convay design descisions
   * advantages 
   * risks
@@ -24,10 +32,6 @@ As the project evolves so should the design document. When due to time restricti
 - Create a common vocabulary
 
 - Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
-
-- Trivial, but often neglected: Use a consistent notation, a consistent terminology, different fonts for different purposes, white space between paragraphs and between sections, indentation. I find this extremely important for the readability of technical documentation. I think we need a template in whatever system we decide should be holding technical documentation, which aids in creating a readable document using styles.
-
-- Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down your ideas, a design document written in shorthand will not convey your thoughts and intentions to the readers. Instead, it will cause misconceptions and misinterpretations.
 
 ## Section 1 - Project requirements.
 Technical Requirements
