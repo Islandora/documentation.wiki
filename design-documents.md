@@ -69,22 +69,3 @@ http://www.bitformation.com/art/writing_design_docs.html
 
 Possible sample design document
 http://www.bitformation.com/art/sample_sw_design_doc.html
-
-
- *** Colorado Post-mordem / Company process in general ***
-
-
-Food for thought:
-http://www.joelonsoftware.com/articles/fog0000000043.html
-
-I believe that I should write a post mordem on colorado and submit it to John, Mark and Paul.
-
-Some elements of this would be fantastic to include:
-Do you fix bigs before writing new code? from the above article.
-
-- On the Excel team we had a rule that whoever broke the build, as their "punishment", was responsible for babysitting the builds until someone else broke it. This was a good incentive not to break the build, and a good way to rotate everyone through the build process so that everyone learned how it worked. I tend to like an approach like this rather then large blocks of metal :P
-
-{Why our approach to refactoring islandora may be incorrect}
-http://www.joelonsoftware.com/articles/fog0000000069.html
-http://www.joelonsoftware.com/items/2007/10/26.html
-
