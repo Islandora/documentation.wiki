@@ -6,7 +6,9 @@ I would like to start by saying none of this is set in stone, the point of writi
 
 Diagrams are important, they help the reader understand the interaction between the various components. You can however draw the diagrams in any tool you wish. No special tools are needed. If you want to use UML in your document that is fine, interaction and class diagrams are useful, but this document should capture the essence of your thoughts while developing this solution, and more important then UML diagrams. Overly complicated diagrams are often miss the forest for the trees. The biggest factor that determines if your design document is good is whether or not it clearly explains your intentions.
 
-This process (potentially should) be done in stages, corresponding to each section, possibly with feedback from the appropriate people between each stage. This will produce a more complete document. 
+This process should be done in stages, with a different person responsible for the content at each stage. Even though each sections content will be created by different people, one person needs to "own" the document, so that someone is responsible for making sure it is up to date, and all the appropriate sections get created. This will produce a more complete document. 
+
+A large portion of the work of a design document is the front loaded effort of processing the ideas and converting them into a design. This effort will include some prototyping and investigation. However this effort makes it much harder to overlook probelmatic issues. It also allows for some peer review before the development effort. Its much easier to move blocks in a diagram then refactor hundreds of lines of code.
 
 - Convay design descisions
   * advantages 
@@ -16,8 +18,6 @@ This process (potentially should) be done in stages, corresponding to each secti
 - Good place to start is the requirements
 
 - Create a common vocabulary
-
-- A large portion of the work of a design document is the front loaded effort of processing the ideas and converting them into a design. This effort will include some prototyping and investigation. However this effort makes it much harder to overlook probelmatic issues. It also allows for some peer review before the development effort. Its much easier to move blocks in a diagram then refactor hundreds of lines of code.
 
 - This is a quote from a page referenced below that I paricularly like:
   The hardest part of writing a design document has nothing to do with the writing. The difficult part is working through a logical design before you get to coding. Once you have a vision of how the objects and entities are arranged, writing the details is easy. In addition, it should not require anything more than a word processor and a simple shape painting program. The positive difference that spending a week on this task can make is unbelievably rewarding in the end. As the adage goes, “If you fail to plan, then you plan to fail.”
