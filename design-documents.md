@@ -20,15 +20,6 @@ Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down
 
 Finally throughout the document care should be taken to create and maintain a common vocabulary that can be used when discussing the project. If necessary new terms should be defined, so that everyone on the team can discuss the project without getting into semantic arguments about what things are called.
 
-- Convay design descisions
-  * advantages 
-  * risks
-    - risk midigation
-
-- Create a common vocabulary
-
-- Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
-
 ## Section 1 - Project requirements.
 
 This section descries the overall project. Giving the 
@@ -46,6 +37,15 @@ This section descries the overall project. Giving the
   * Why does it need to exist
   * Who will use it?
   * Thouroughly explain the design philosophy and intentions
+
+- Convay design descisions
+  * advantages 
+  * risks
+    - risk midigation
+
+- Create a common vocabulary
+
+- Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
 ## Section 3 - Define the high level entities in your design
 (Audence: Peer Developer, Manager)
