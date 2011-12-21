@@ -31,10 +31,10 @@ Finally throughout the document care should be taken to create and maintain a co
 
 ## Section 1 - Project requirements.
 
-This section descries
+This section descries the overall project. Giving the 
 
-### Technical Requirements
 ### User requirements
+### Technical Requirements
 ### Lifecycle 
 - Developed by the project manager
 (Audience: Peer Developer, Manager)
