@@ -24,6 +24,7 @@ Finally throughout the document care should be taken to create and maintain a co
 
 ## Section 1 – State the purpose of your project/sub-system. (Project requirements)
 _Audience: Peer Developer, Manager_
+
 _Written By: _
 
 * This helps define the requirements of the system
@@ -46,6 +47,7 @@ _Written By: _
 
 ## Section 2 - Define the high level entities in your design
 _Audience: Peer Developer, Manager_
+
 _Written By: _
 
 * Define the high level components of the design. 
