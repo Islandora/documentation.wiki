@@ -32,12 +32,12 @@ _(Audience: Peer Developer, Manager)_
 * Who will use it?
 * Thoroughly explain the design philosophy and intentions
 * Think about:
-** User Requirements
-** Technical Requirements
+  * User Requirements
+  * Technical Requirements
 * Convey design decisions
-** advantages 
-** risks
-*** risk mitigation
+  * advantages 
+  * risks
+    * risk mitigation
 * Create a common vocabulary
 * Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
