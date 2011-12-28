@@ -34,36 +34,39 @@ _(Audience: Peer Developer, Manager)_
 * Who will use it?
 * Thoroughly explain the design philosophy and intentions
 * Think about:
-  * User Requirements
-  * Technical Requirements
+    * User Requirements
+    * Technical Requirements
 * Convey design decisions
-  * advantages 
-  * risks
-    * risk mitigation
+    * advantages 
+    * risks
+        * risk mitigation
 * Create a common vocabulary
 * Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
-## Section 3 - Define the high level entities in your design
+## Section 2 - Define the high level entities in your design
+_(Audience: Peer Developer, Manager)_
+
+* Define the high level components of the design. 
+
+## Section 3 – For each entity, define the low level design: 
+_(Audience: Peer Developer)_
+
+* Usage
+* Configuration
+* Model
+* Interaction
+* Its fairly important this this section be clear, complete, and well defined.
+
+## Section 4 - Benefits, Assumptions, Risks/Issues
 (Audience: Peer Developer, Manager)
+* 5-6 top benefits of the design
+* a list of ALL known risks/issues
+* list of ALL assumptions
 
-## Section 4 – For each entity, define the low level design: 
-(Audience: Peer Developer)
-  * Usage
-  * Configuration
-  * Model
-  * Interaction
-  * Its fairly important this this section be clear, complete, and well defined.
-
-## Section 5 - Benefits, Assumptions, Risks/Issues
-(Audence: Peer Developer, Maanger)
-  * 5-6 top benefits of the design
-  * a list of ALL known risks/issues
-  * list of ALL assumptions
-
-## Section 6 - Testing Plan
-  * How are we going to test this beast 
-  * Are unit tests appropriate
-  * Is user testing more appropriate
+## Section 5 - Testing Plan
+* How are we going to test this beast 
+* Are unit tests appropriate
+* Is user testing more appropriate
 
 References:
 http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/
