@@ -80,6 +80,7 @@ _Written By:_
 * How are we going to test this beast 
 * Are unit tests appropriate
 * Is user testing more appropriate
+* Is this component testable? If not we will have to redesign it so that it can be tested.
 
 References:
 http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/
