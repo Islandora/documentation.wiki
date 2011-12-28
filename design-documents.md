@@ -23,7 +23,8 @@ Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down
 Finally throughout the document care should be taken to create and maintain a common vocabulary that can be used when discussing the project. If necessary new terms should be defined, so that everyone on the team can discuss the project without getting into semantic arguments about what things are called.
 
 ## Section 1 – State the purpose of your project/sub-system. (Project requirements)
-_(Audience: Peer Developer, Manager)_
+_Audience: Peer Developer, Manager_
+_Written By: _
 
 * This helps define the requirements of the system
 * It is sometimes helpful to state the anti-requirements as well. Things that will not be done in this
@@ -44,12 +45,14 @@ _(Audience: Peer Developer, Manager)_
 * Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
 ## Section 2 - Define the high level entities in your design
-_(Audience: Peer Developer, Manager)_
+_Audience: Peer Developer, Manager_
+_Written By: _
 
 * Define the high level components of the design. 
 
 ## Section 3 – For each entity, define the low level design: 
-_(Audience: Peer Developer)_
+_Audience: Peer Developer_
+_Written By: _
 
 * Usage
 * Configuration
@@ -58,12 +61,17 @@ _(Audience: Peer Developer)_
 * Its fairly important this this section be clear, complete, and well defined.
 
 ## Section 4 - Benefits, Assumptions, Risks/Issues
-(Audience: Peer Developer, Manager)
+_Audience: Peer Developer, Manager_
+_Written By:_
+
 * 5-6 top benefits of the design
 * a list of ALL known risks/issues
 * list of ALL assumptions
 
 ## Section 5 - Testing Plan
+_Audience: Peer Developer_
+_Written By: _
+
 * How are we going to test this beast 
 * Are unit tests appropriate
 * Is user testing more appropriate
