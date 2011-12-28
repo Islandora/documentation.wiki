@@ -25,7 +25,7 @@ Finally throughout the document care should be taken to create and maintain a co
 ## Section 1 – State the purpose of your project/sub-system. (Project requirements)
 _Audience: Peer Developer, Manager_
 
-_Written By: _
+_Written By:_
 
 * This helps define the requirements of the system
 * It is sometimes helpful to state the anti-requirements as well. Things that will not be done in this
@@ -48,13 +48,14 @@ _Written By: _
 ## Section 2 - Define the high level entities in your design
 _Audience: Peer Developer, Manager_
 
-_Written By: _
+_Written By:_
 
 * Define the high level components of the design. 
 
 ## Section 3 – For each entity, define the low level design: 
 _Audience: Peer Developer_
-_Written By: _
+
+_Written By:_
 
 * Usage
 * Configuration
@@ -64,6 +65,7 @@ _Written By: _
 
 ## Section 4 - Benefits, Assumptions, Risks/Issues
 _Audience: Peer Developer, Manager_
+
 _Written By:_
 
 * 5-6 top benefits of the design
@@ -72,7 +74,8 @@ _Written By:_
 
 ## Section 5 - Testing Plan
 _Audience: Peer Developer_
-_Written By: _
+
+_Written By:_
 
 * How are we going to test this beast 
 * Are unit tests appropriate
