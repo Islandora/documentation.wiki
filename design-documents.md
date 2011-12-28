@@ -22,6 +22,7 @@ Finally throughout the document care should be taken to create and maintain a co
 
 ## Section 1 – State the purpose of your project/sub-system. (Project requirements)
 _(Audience: Peer Developer, Manager)_
+
  * This helps define the requirements of the system
 * It is sometimes helpful to state the anti-requirements as well. Things that will not be done in this
  iteration of the software.
