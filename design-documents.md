@@ -82,8 +82,7 @@ _Written By:_
 * Is user testing more appropriate
 * Is this component testable? If not we will have to redesign it so that it can be tested.
 
-References:  
-
+# References
 http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/  
 http://www.bitformation.com/art/writing_design_docs.html  
 
