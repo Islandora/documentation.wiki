@@ -22,10 +22,10 @@ Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down
 
 Finally throughout the document care should be taken to create and maintain a common vocabulary that can be used when discussing the project. If necessary new terms should be defined, so that everyone on the team can discuss the project without getting into semantic arguments about what things are called. If the document is defining a lot of new vocabulary when it is often a good idea to also create a glossary section.
 
-## Section 1 – State the purpose of your project/sub-system. (Project requirements)
+## Section 1 – Requirements
 _Audience: Peer Developer, Manager_
 
-This section reiterates the design requirements of the software being developed. It is sometimes helpful to state the anti-requirements as well if there are things that will absolutely not included in the design during this development cycle.
+This section reiterates the design requirements of the software being developed. It is sometimes helpful to state the anti-requirements as well if there are things that will absolutely not included in the design during this development cycle. This section could also be called state the purpose of your project/sub-system.
 
 This section should only be a few paragraphs, if it is longer, then the problem you are trying to solve in this document may be too large to solve using a single piece of software, it may be best to use this to describe the higher level problem, and then break the problem down into several smaller design documents. 
 
