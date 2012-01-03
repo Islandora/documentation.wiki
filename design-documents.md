@@ -25,7 +25,8 @@ Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down
 Finally throughout the document care should be taken to create and maintain a common vocabulary that can be used when discussing the project. If necessary new terms should be defined, so that everyone on the team can discuss the project without getting into semantic arguments about what things are called. If the document is defining a lot of new vocabulary when it is often a good idea to also create a glossary section.
 
 It is often helpful to include notes in the document to the various people involved in the process. Using a different font, or style, so that they stand out can be helpful. Something like:  
-> **Implementation Note:** When implementing the sandwich routine make sure that the cheese gets melted. 
+
+> **Implementation Note:** We may be able to generate the RAW API PHP using the WDSL that is provided for the REST interface. 
 
 ## The Actual Document
 
