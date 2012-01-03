@@ -25,15 +25,13 @@ Finally throughout the document care should be taken to create and maintain a co
 ## Section 1 – State the purpose of your project/sub-system. (Project requirements)
 _Audience: Peer Developer, Manager_
 
-_Written By:_
+This section reiterates the design requirements of the software being developed. It is sometimes helpful to state the anti-requirements as well if there are things that will absolutely not included in the design during this development cycle.
 
-* This helps define the requirements of the system
-* It is sometimes helpful to state the anti-requirements as well. Things that will not be done in this
- iteration of the software.
-* A few paragraphs
-* What problem is it trying to solve
-* Why does it need to exist
-* Who will use it?
+This section should only be a few paragraphs, if it is longer, then the problem you are trying to solve in this document may be too large to solve using a single piece of software, it may be best to use this to describe the higher level problem, and then break the problem down into several smaller design documents. 
+
+It should describe the problem that this software is trying to solve, why it needs to exist and who will use it. Without a firm grasp on the problem that is trying to be solved there is bound to be miscommunications among the people working on this project. It provides everyone working on this project with an audience to, so they know who the work is aimed at.
+
+
 * Thoroughly explain the design philosophy and intentions
 * Think about:
     * User Requirements
