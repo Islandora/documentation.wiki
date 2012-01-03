@@ -26,16 +26,19 @@ Finally throughout the document care should be taken to create and maintain a co
 
 ## The Actual Document
 
-### Section 1 – Requirements
+### Section 1 – Requirements and Problem Description
 _Audience: Peer Developer, Manager_
 
-This section reiterates the design requirements of the software being developed. It is sometimes helpful to state the anti-requirements as well if there are things that will absolutely not included in the design during this development cycle. This section could also be called state the purpose of your project/sub-system.
+This section reiterates the design requirements of the software being developed. It is sometimes helpful to state the anti-requirements as well if there are things that will absolutely not included in the design during this development cycle. This section could also be called: state the purpose of your project/sub-system.
 
-This section should only be a few paragraphs, if it is longer, then the problem you are trying to solve in this document may be too large to solve using a single piece of software, it may be best to use this to describe the higher level problem, and then break the problem down into several smaller design documents. 
+This section should only be a few paragraphs, if it is longer, then the problem you are trying to solve in this document may be too large to solve using a single project, it may be best to use this to describe the higher level problem, and then break the problem down into several smaller design documents. 
 
 It should describe the problem that this software is trying to solve, why it needs to exist and who will use it. Without a firm grasp on the problem that is trying to be solved there is bound to be miscommunications among the people working on this project. It provides everyone working on this project with an audience to, so they know who the work is aimed at.
 
+### Section 2 - Define the high level entities in your design
+_Audience: Peer Developer, Manager_
 
+* Define the high level components of the design. 
 * Thoroughly explain the design philosophy and intentions
 * Think about:
     * User Requirements
@@ -46,13 +49,6 @@ It should describe the problem that this software is trying to solve, why it nee
         * risk mitigation
 * Create a common vocabulary
 * Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
-
-### Section 2 - Define the high level entities in your design
-_Audience: Peer Developer, Manager_
-
-_Written By:_
-
-* Define the high level components of the design. 
 
 ### Section 3 – For each entity, define the low level design: 
 _Audience: Peer Developer_
