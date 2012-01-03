@@ -24,7 +24,9 @@ Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down
 
 Finally throughout the document care should be taken to create and maintain a common vocabulary that can be used when discussing the project. If necessary new terms should be defined, so that everyone on the team can discuss the project without getting into semantic arguments about what things are called. If the document is defining a lot of new vocabulary when it is often a good idea to also create a glossary section.
 
-## Section 1 – Requirements
+## The Actual Document
+
+### Section 1 – Requirements
 _Audience: Peer Developer, Manager_
 
 This section reiterates the design requirements of the software being developed. It is sometimes helpful to state the anti-requirements as well if there are things that will absolutely not included in the design during this development cycle. This section could also be called state the purpose of your project/sub-system.
@@ -45,14 +47,14 @@ It should describe the problem that this software is trying to solve, why it nee
 * Create a common vocabulary
 * Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
-## Section 2 - Define the high level entities in your design
+### Section 2 - Define the high level entities in your design
 _Audience: Peer Developer, Manager_
 
 _Written By:_
 
 * Define the high level components of the design. 
 
-## Section 3 – For each entity, define the low level design: 
+### Section 3 – For each entity, define the low level design: 
 _Audience: Peer Developer_
 
 _Written By:_
@@ -63,7 +65,7 @@ _Written By:_
 * Interaction
 * Its fairly important this this section be clear, complete, and well defined.
 
-## Section 4 - Benefits, Assumptions, Risks/Issues
+### Section 4 - Benefits, Assumptions, Risks/Issues
 _Audience: Peer Developer, Manager_
 
 _Written By:_
@@ -72,7 +74,7 @@ _Written By:_
 * a list of ALL known risks/issues
 * list of ALL assumptions
 
-## Section 5 - Testing Plan
+### Section 5 - Testing Plan
 _Audience: Peer Developer_
 
 _Written By:_
@@ -81,6 +83,10 @@ _Written By:_
 * Are unit tests appropriate
 * Is user testing more appropriate
 * Is this component testable? If not we will have to redesign it so that it can be tested.
+
+## Example Design Documents
+
+Here we should list the design documents that have been created for the project. Seeing an actual document makes it much easier to understand then reading a document about writing them.
 
 # References
 http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/  
