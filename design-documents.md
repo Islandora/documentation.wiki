@@ -35,14 +35,14 @@ This section should only be a few paragraphs, if it is longer, then the problem 
 
 It should describe the problem that this software is trying to solve, why it needs to exist and who will use it. Without a firm grasp on the problem that is trying to be solved there is bound to be miscommunications among the people working on this project. It provides everyone working on this project with an audience to, so they know who the work is aimed at.
 
-### Section 2 - Define the high level entities in your design
+This section can be broken down into a user requirements section, and a technical requirements section, depending if that is needed for the project at hand.
+
+### Section 2 - Design Philosophy
 _Audience: Peer Developer, Manager_
 
-* Define the high level components of the design. 
-* Thoroughly explain the design philosophy and intentions
-* Think about:
-    * User Requirements
-    * Technical Requirements
+This section is probably the most important section in the whole document. It thoroughly explains the design philosophy and intentions. This section should talk about the technologies that are being used, and the perhaps introduce some of the high level components of the design. 
+
+
 * Convey design decisions
     * advantages 
     * risks
@@ -53,15 +53,13 @@ _Audience: Peer Developer, Manager_
 ### Section 3 – For each entity, define the low level design: 
 _Audience: Peer Developer_
 
-_Written By:_
-
 * Usage
 * Configuration
 * Model
 * Interaction
 * Its fairly important this this section be clear, complete, and well defined.
 
-### Section 4 - Benefits, Assumptions, Risks/Issues
+### Section 4 - Benefits, Assumptions, Technologies, Risks/Issues
 _Audience: Peer Developer, Manager_
 
 _Written By:_
