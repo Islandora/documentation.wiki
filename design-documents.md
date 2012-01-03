@@ -24,6 +24,9 @@ Avoid using lists of cryptic nouns. As tempting as it may be to quickly jot down
 
 Finally throughout the document care should be taken to create and maintain a common vocabulary that can be used when discussing the project. If necessary new terms should be defined, so that everyone on the team can discuss the project without getting into semantic arguments about what things are called. If the document is defining a lot of new vocabulary when it is often a good idea to also create a glossary section.
 
+It is often helpful to include notes in the document to the various people involved in the process. Using a different font, or style, so that they stand out can be helpful. Something like:  
+> **Implementation Note:** When implementing the sandwich routine make sure that the cheese gets melted. 
+
 ## The Actual Document
 
 ### Section 1 – Requirements and Problem Description
@@ -40,7 +43,9 @@ This section can be broken down into a user requirements section, and a technica
 ### Section 2 - Design Philosophy
 _Audience: Peer Developer, Manager_
 
-This section is probably the most important section in the whole document. It thoroughly explains the design philosophy and intentions. This section should talk about the technologies that are being used, and the perhaps introduce some of the high level components of the design. 
+This section is probably the most important section in the whole document. It thoroughly explains the design philosophy and intentions. Its very important to outline why things are being designed in the way that they are and the problems that they are trying to solve. 
+
+This section should talk about the technologies that are being used, and the perhaps introduce some of the high level components of the design. 
 
 
 * Convey design decisions
