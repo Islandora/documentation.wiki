@@ -62,7 +62,7 @@ For projects that are creating user facing designs, this is very important. Typi
 #### More 
 I'm sure there are more I am not thinking of here.
 
-### Section 3 – Entities
+### Entities
 _Audience: Peer Developer_
 
 Some things to possibly include:   
@@ -75,33 +75,26 @@ Some things to possibly include:
 
 Its fairly important this this section be clear, complete, and well defined.
 
-### Section 4 - Benefits, Assumptions, Technologies, Risks/Issues
+### Benefits, Assumptions, Technologies, Risks/Issues
 
-Convey design decisions and the advantages and risks. This may be simply reiterating something mentioned in other sections, but its nice to have all the advantages and risks enumerated in one place. Include what can be / is being done to mitigate the risks mentioned. 
+Convey design decisions and the advantages and risks. This may be simply reiterating something mentioned in other sections, but its nice to have all the advantages and risks enumerated in one place. Include what can be / is being done to mitigate the risks mentioned. List **ALL** of the known risks and assumptions.
 
-* Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
-
-_Audience: Peer Developer, Manager_
-
-_Written By:_
-
-* 5-6 top benefits of the design
-* a list of ALL known risks/issues
-* list of ALL assumptions
+Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
 ### Section 5 - Testing Plan
 _Audience: Peer Developer_
-
 _Written By:_
 
-* How are we going to test this beast 
-* Are unit tests appropriate
-* Is user testing more appropriate
-* Is this component testable? If not we will have to redesign it so that it can be tested.
+How are we going to test this beast? What is the most appropriate type of testing? Who is going to do the testing? Is this component even testable as designed? Ideally this is written by someone who hasn't written the other sections of the document.
 
 ## Example Design Documents
 
-Here we should list the design documents that have been created for the project. Seeing an actual document makes it much easier to understand then reading a document about writing them.
+Here we should list the design documents that have been created for the project. Seeing an actual document makes it much easier to understand then reading a document about writing them. These examples so far are just things I have written for the project:  
+
+* https://docs.google.com/document/d/15VreK-pKY_8foxTeAYqVbAyWP8GWoFMqk4ElHmX-xkI/edit
+* https://docs.google.com/document/d/1PA6JzjLFU3rx1aGJV9tZqLKxUfuoZCHUPlx2NN90hs0/edit
+* https://docs.google.com/document/d/1O_Ylh-uc6i7ea2T9nC6HvopehKCfHWvp2TIuq7bN9FE/edit
+
 
 # References
 http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/  
