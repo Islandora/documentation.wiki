@@ -60,14 +60,17 @@ For projects that are creating user facing designs, this is very important. Typi
 #### More 
 I'm sure there are more I am not thinking of here.
 
-### Section 3 – For each entity, define the low level design: 
+### Section 3 – Entities
 _Audience: Peer Developer_
 
-* Usage
-* Configuration
-* Model
-* Interaction
-* Its fairly important this this section be clear, complete, and well defined.
+Some things to possibly include:
+1. Class definitions for all the external facing entities. This takes some design work, but its good to put together before actually writing code, allowing feedback before the entities are implemented. Potentially using UML class diagrams.
+2. Example use cases. Show the intended uses of APIs. 
+3. Interaction. How does data move around in the design. 
+4. Model. What sort of a data model are we using.
+5. Configuration. 
+
+Its fairly important this this section be clear, complete, and well defined.
 
 ### Section 4 - Benefits, Assumptions, Technologies, Risks/Issues
 
