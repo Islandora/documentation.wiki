@@ -30,7 +30,7 @@ It is often helpful to include notes in the document to the various people invol
 
 ## The Actual Document
 
-### Section 1 – Requirements and Problem Description
+### Requirements and Problem Description
 _Audience: Peer Developer, Manager_
 
 This section reiterates the design requirements of the software being developed. It is sometimes helpful to state the anti-requirements as well if there are things that will absolutely not included in the design during this development cycle. State the purpose of your project/sub-system.
@@ -41,17 +41,24 @@ It should describe the problem that this software is trying to solve, why it nee
 
 This section can be broken down into a user requirements section, and a technical requirements section, depending if that is needed for the project at hand.
 
-### Section 2 - Design Philosophy
+### Design Philosophy
 _Audience: Peer Developer, Manager_
 
 This section is probably the most important section in the whole document. It thoroughly explains the design philosophy and intentions. Its very important to outline why things are designed the way that they are and the intentions on this design. This gives people insight in the future into the mindset when working with this project.
 
 This section should talk about the technologies that are being used, and the perhaps introduce some of the high level components of the design. 
 
+### Other Possible Sections
+Depending on the software you are writing, some of these sections may be applicable or not. They are just some suggestions.
 
+#### Glossary
+Create a common vocabulary for use in the project. If there are a lot of terms being defined, this section can be very helpful so everyone on the team can be on the same page.
 
-* Create a common vocabulary
-* Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
+#### Wireframes
+For projects that are creating user facing designs, this is very important. Typically people who write good code can't design UIs. Hell UI design is very hard, so the more eyes on the wireframes in this section the better. 
+
+#### More 
+I'm sure there are more I am not thinking of here.
 
 ### Section 3 – For each entity, define the low level design: 
 _Audience: Peer Developer_
@@ -68,6 +75,8 @@ _Audience: Peer Developer_
     * advantages 
     * risks
         * risk mitigation
+
+* Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
 _Audience: Peer Developer, Manager_
 
