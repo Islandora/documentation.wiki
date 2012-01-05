@@ -46,6 +46,8 @@ _Audience: Peer Developer, Manager_
 
 This section is probably the most important section in the whole document. It thoroughly explains the design philosophy and intentions. Its very important to outline why things are designed the way that they are and the intentions on this design. This gives people insight in the future into the mindset when working with this project.
 
+This section should also describe the technologies being used and explain why. We need to consider what technologies are currently being used, what the rest of the industry is using, and the training time to bring everyone up to speed on new technologies.
+
 This section should talk about the technologies that are being used, and the perhaps introduce some of the high level components of the design. 
 
 ### Other Possible Sections
@@ -75,10 +77,7 @@ Its fairly important this this section be clear, complete, and well defined.
 
 ### Section 4 - Benefits, Assumptions, Technologies, Risks/Issues
 
-* Convey design decisions
-    * advantages 
-    * risks
-        * risk mitigation
+Convey design decisions and the advantages and risks. This may be simply reiterating something mentioned in other sections, but its nice to have all the advantages and risks enumerated in one place. Include what can be / is being done to mitigate the risks mentioned. 
 
 * Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
