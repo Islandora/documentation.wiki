@@ -33,7 +33,7 @@ It is often helpful to include notes in the document to the various people invol
 ### Section 1 – Requirements and Problem Description
 _Audience: Peer Developer, Manager_
 
-This section reiterates the design requirements of the software being developed. It is sometimes helpful to state the anti-requirements as well if there are things that will absolutely not included in the design during this development cycle. This section could also be called: state the purpose of your project/sub-system.
+This section reiterates the design requirements of the software being developed. It is sometimes helpful to state the anti-requirements as well if there are things that will absolutely not included in the design during this development cycle. State the purpose of your project/sub-system.
 
 This section should only be a few paragraphs, if it is longer, then the problem you are trying to solve in this document may be too large to solve using a single project, it may be best to use this to describe the higher level problem, and then break the problem down into several smaller design documents. 
 
@@ -44,15 +44,12 @@ This section can be broken down into a user requirements section, and a technica
 ### Section 2 - Design Philosophy
 _Audience: Peer Developer, Manager_
 
-This section is probably the most important section in the whole document. It thoroughly explains the design philosophy and intentions. Its very important to outline why things are being designed in the way that they are and the problems that they are trying to solve. 
+This section is probably the most important section in the whole document. It thoroughly explains the design philosophy and intentions. Its very important to outline why things are designed the way that they are and the intentions on this design. This gives people insight in the future into the mindset when working with this project.
 
 This section should talk about the technologies that are being used, and the perhaps introduce some of the high level components of the design. 
 
 
-* Convey design decisions
-    * advantages 
-    * risks
-        * risk mitigation
+
 * Create a common vocabulary
 * Care needs to be taken to explain the use of technologies and the advantages, risks and alternatives. This needs to take into consideration technology which is already used in the project, and the cost of bringing the wider team up to speed on the new technologies.
 
@@ -66,6 +63,12 @@ _Audience: Peer Developer_
 * Its fairly important this this section be clear, complete, and well defined.
 
 ### Section 4 - Benefits, Assumptions, Technologies, Risks/Issues
+
+* Convey design decisions
+    * advantages 
+    * risks
+        * risk mitigation
+
 _Audience: Peer Developer, Manager_
 
 _Written By:_
