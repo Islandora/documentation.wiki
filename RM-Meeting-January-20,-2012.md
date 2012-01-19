@@ -1,6 +1,7 @@
 * Review action items from the last meeting
 * apologies: Kirsta
 * Initial wireframes with Jonathan (for collection views)
+* Ticket on continuous testing (http://support.vre.upei.ca/issues/6134) still not updated by Gervais, but Kirsta pinged him again on this Thursday aft. Maybe check and see if Gervais has another update during tomorrow's meeting...
 
 ## From Gervais & Richard re: supported OS
 *+History+*
