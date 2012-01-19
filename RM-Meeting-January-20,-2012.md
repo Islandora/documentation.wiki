@@ -1,4 +1,6 @@
 * Review action items from the last meeting
+* apologies: Kirsta
+* Initial wireframes with Jonathan (for collection views)
 
 ## From Gervais & Richard re: supported OS
 *+History+*
