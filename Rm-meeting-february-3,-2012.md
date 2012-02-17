@@ -9,7 +9,8 @@
 # Meeting Minutes
 This meeting got a bit off track because of the lack of attendees. 
 
-1. Discussed security. Didn't discuss Jonathans idea of Fedora behind a firewall, because everyone at the meeting had already talked about it. Discussed Ben's idea of using objects in Fedora to manage security. Each user created in Drupal would have an object in Fedora. Could possible hook the user creation system in Drupal. 
+* Discussed security. Didn't discuss Jonathans idea of Fedora behind a firewall, because everyone at the meeting had already talked about it. Discussed Ben's idea of using objects in Fedora to manage security. Each user created in Drupal would have an object in Fedora. Could possible hook the user creation system in Drupal. 
+
 > Hi Ben,
 > Sorry I had to leave our meeting early today.  I've been thinking a little about security and what you mentioned regarding the fedora objects.  I think it's an interesting concept and may also work with what we are calling our Authority module (which is really a bunch of objects in Fedora that represent authors or institutions, then when filling out forms this list could help populate dropdowns etc.).   Since we need to represent people in the repo anyway it may make sense to use the same or similar objects for authentication and authorization.  We would still need a servlet filter of some kind to query the Fedora objects and a way to sync the drupal users with the fedora objects etc.  Some of it we could do with hooks something like this:
 ```php
