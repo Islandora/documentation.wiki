@@ -14,7 +14,8 @@ This meeting got a bit off track because of the lack of attendees.
 
 > Hi Ben,
 > Sorry I had to leave our meeting early today.  I've been thinking a little about security and what you mentioned regarding the fedora objects.  I think it's an interesting concept and may also work with what we are calling our Authority module (which is really a bunch of objects in Fedora that represent authors or institutions, then when filling out forms this list could help populate dropdowns etc.).   Since we need to represent people in the repo anyway it may make sense to use the same or similar objects for authentication and authorization.  We would still need a servlet filter of some kind to query the Fedora objects and a way to sync the drupal users with the fedora objects etc.  Some of it we could do with hooks something like this:
-
+```php
+<?php
 /**
  * drupal hook_user
  * @param string $op
@@ -39,10 +40,10 @@ function sidora_islandora_user($op, &$edit, &$account, $category = NULL) {
      '#type' => 'user_profile_item');
  }
 }
+```
+> The function sidora_islandora_create_user_object($edit) would become a function in our user api etc.  This user api could be called by other frontends if required.
 
-The function sidora_islandora_create_user_object($edit) would become a function in our user api etc.  This user api could be called by other frontends if required.
-
-I do see some potential pitfalls as well but it might be the right way to move our security forward.  Can you spend sometime on this to see if you think it is feasible and document or code what we would have to store in Fedora etc.?
+>I do see some potential pitfalls as well but it might be the right way to move our security forward.  Can you spend sometime on this to see if you think it is feasible and document or code what we would have to store in Fedora etc.?
 
 # Attendees
 Jonathan, Paul, Ben
