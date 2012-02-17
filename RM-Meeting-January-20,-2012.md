@@ -1,21 +1,20 @@
 # Agenda
-* Discussion of documents from last meeting
-* Supported OS as per comments attached below
+1. Discussion of documents from last meeting
+2. Supported OS as per comments attached below
  * Should this be taken to to the list for discussion?
-* Wire frames sent out by Donald/Kirsta
-* Can anyone print these for the meeting, so we can take a look at them? The printer here won't work for me despite my pleas.
-* Continuous Testing Environment Update
-* Update from John on JIRA
-* Updates on Islandora 7 progress
-* Date/Time for next meeting.
+3. Wire frames sent out by Donald/Kirsta
+4. Can anyone print these for the meeting, so we can take a look at them? The printer here won't work for me despite my pleas.
+5. Continuous Testing Environment Update
+6. Update from John on JIRA
+7. Updates on Islandora 7 progress
+8. Date/Time for next meeting.
 
 # Minutes
-* Review action items from the last meeting
-* apologies: Kirsta
-* Initial wireframes with Jonathan (for collection views)
-* Ticket on continuous testing (http://support.vre.upei.ca/issues/6134) still not updated by Gervais, but Kirsta pinged him again on this Thursday aft. Maybe check and see if Gervais has another update during tomorrow's meeting...
+* Paul and group discussed child/parent rels-ext relationships. Discussion about what Hydra is doing (rels are in parent), but that they index the rels in solr and don't use the resource index (should confirm that)
+* General discussion ... Jon would like to see official support for both Ubuntu and CentOS. Devs use Ubuntu or macosx ... impacts on testing, services, documentation ... etc. Jon will send a message out to islandora google group.
+* 
 
-## From Gervais & Richard re: supported OS
+# From Gervais & Richard re: supported OS
 *+History+*
 The Dell hardware that we run requires that we run "Redhat" or Suse (I think)...
 Rather than buying a license for RHEL (Red Hat Enterprise Linux), we run CentOS which is essentially a rebranded version of RHEL
