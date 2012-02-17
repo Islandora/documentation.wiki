@@ -10,9 +10,15 @@
 8. Date/Time for next meeting.
 
 # Minutes
-* Paul and group discussed child/parent rels-ext relationships. Discussion about what Hydra is doing (rels are in parent), but that they index the rels in solr and don't use the resource index (should confirm that)
-* General discussion ... Jon would like to see official support for both Ubuntu and CentOS. Devs use Ubuntu or macosx ... impacts on testing, services, documentation ... etc. Jon will send a message out to islandora google group.
-* 
+1. Paul and group discussed child/parent rels-ext relationships. Discussion about what Hydra is doing (rels are in parent), but that they index the rels in solr and don't use the resource index (should confirm that)
+2. General discussion ... Jon would like to see official support for both Ubuntu and CentOS. Devs use Ubuntu or macosx ... impacts on testing, services, documentation ... etc. Jon will send a message out to islandora google group.
+3. General discussion of the wireframes. Should we be using views? How would views work? Are we going to lose functionality if we use views? Donald and Kirsta will investigate Solr views and report back.
+4. Donald printed the wireframes (thanks donald).
+5. Some discussion about how to accomplish this a more efficient manner? Can we avoid creating a brand new server? Snapshot of data directory and mysql db ... Still haven't decided who is hosting this, or what resources will be dedicated.
+6. No update.
+
+# Attendees
+Jonathan, Paul, Ben, Donald
 
 # From Gervais & Richard re: supported OS
 *+History+*
