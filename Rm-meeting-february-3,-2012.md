@@ -1,7 +1,6 @@
 # Agenda
 1. Security: I propose a potential change in the way we do Islandora security and would like to get some feedback: I would like to have Fedora live behind a firewall, so that we don't have to handle security at the Fedora level. The biggest thing that this allows us is that we can move away from the Fedora security model, where every object has a policy, to a model where we can inherit security from say parent collections. This would assume that only authorized applications have access to Fedora, it is not open to the public.
 2. Final Decision on Supported OSes: Ubuntu LTS and CentOS 5.7. Any objections?
-3. Review Merlin Sheet for Islandora2 development. (This will be sent out later this week)
 4. Update on Solr Views from Donald and Kirsta
   * Further discussion on how we should use Views.
 5. Progress update
