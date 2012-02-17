@@ -1,3 +1,15 @@
+# Agenda
+* Discussion of documents from last meeting
+* Supported OS as per comments attached below
+ * Should this be taken to to the list for discussion?
+* Wire frames sent out by Donald/Kirsta
+* Can anyone print these for the meeting, so we can take a look at them? The printer here won't work for me despite my pleas.
+* Continuous Testing Environment Update
+* Update from John on JIRA
+* Updates on Islandora 7 progress
+* Date/Time for next meeting.
+
+# Minutes
 * Review action items from the last meeting
 * apologies: Kirsta
 * Initial wireframes with Jonathan (for collection views)
