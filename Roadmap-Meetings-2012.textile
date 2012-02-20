@@ -1,3 +1,4 @@
 * "January 6":https://github.com/Islandora/islandora/wiki/RM-Meeting---January-6,-2012
 * "January 20":https://github.com/Islandora/islandora/wiki/RM-Meeting-January-20,-2012
 * "February 3rd":https://github.com/Islandora/islandora/wiki/RM-Meeting-February-3,-2012
+* "February 24th":https://github.com/Islandora/islandora/wiki/February-24th
