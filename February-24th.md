@@ -1,4 +1,9 @@
+# Time and Place
+
+DGI, 1:30 - 3:30 Friday February 24th
+
 # Agenda
+
 * Update from Jonathan
 * Islandora Data model
   * Content models and inheritance
