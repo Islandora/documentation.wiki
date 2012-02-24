@@ -20,4 +20,8 @@ DGI, 1:30 - 3:30 Friday February 24th
      * This is the decision (with he addition of FeSL) that we need to go with.
   * Audit stream
      * It is critical to keep this, so we need to have an approach that preserves this.
-* Update on drupal solr views
+* Using Drupal 7 Views
+  * Can Drupal 7 Views use Islandora's Solr fields?
+  * Can we use a well-created Formbuilder XML document to "create" a Drupal SQL table which can be exposed to Views.
+  * Sync the metadata from Fedora to Drupal.
+  * Have Drupal Entities recognize native Fedora data (metadata, objects).
