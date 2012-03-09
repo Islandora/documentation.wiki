@@ -19,5 +19,8 @@ https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012
 
 To see all of the current pages on this wiki its best to click the pages link above, as this page doesn't always get updated.
 
+How Islandora Code gets Made
+https://github.com/Islandora/islandora/wiki/How-Islandora-Code-gets-Made
+
 [[Coding Standards]]    
 [[Git guidelines and best practices]]
