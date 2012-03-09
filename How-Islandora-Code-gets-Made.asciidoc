@@ -1,6 +1,8 @@
-This document is a first attempt at describing the process by which code is created and modified in the islandora project.
+h2. Contributing to Islandora
 
-This should encapsulate the diagram that kirsta drew in the islandora design document.
+Islandora is committed to being a great open source project and to help improve that we are introducing new policies to improve our transparency. Communication is key to any successful project and we want to make sure the community is able to contribute in all discussions.
+
+All new features need to be discussed openly on the development forum giving the full community the opportunity to make recommendations and contribute to the development. The feature will then be broken down into tasks that will be managed by jira tickets. Bugs will simply be represented as a bug ticket in the jira system. 
 
 Code enters the Islandora Project in one of three ways:
 
