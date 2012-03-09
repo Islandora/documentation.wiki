@@ -1,4 +1,4 @@
-h2. Contributing to Islandora
+# Contributing to Islandora
 
 Islandora is committed to being a great open source project and to help improve that we are introducing new policies to improve our transparency. Communication is key to any successful project and we want to make sure the community is able to contribute in all discussions.
 
