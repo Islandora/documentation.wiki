@@ -4,6 +4,7 @@ Islandora is committed to being a great open source project and to help improve 
 
 All new features need to be discussed openly on the development forum giving the full community the opportunity to make recommendations and contribute to the development. The feature will then be broken down into tasks that will be managed by jira tickets. Bugs will simply be represented as a bug ticket in the jira system. 
 
+![Islandora Process Diagram](http://islandora.ca/sites/islandora.ca/files/process_diagram.png)
 Code enters the Islandora Project in one of three ways:
 
 # Idea for Plugin
