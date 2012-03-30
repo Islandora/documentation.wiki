@@ -16,3 +16,5 @@ Notes from Roadmap Meeting
   * Other ToDos
      * **Jonathan will talk to Alan to see if he can test the new API in a 6 solution pack.**
      * **Jonathan will talk to Mitch and Paul re trying it in a 7 context.**
+  * Preservation Discussion
+     * The key requirement here is to make a core set of "services" that 
