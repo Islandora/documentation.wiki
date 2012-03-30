@@ -17,4 +17,4 @@ Notes from Roadmap Meeting
      * **Jonathan will talk to Alan to see if he can test the new API in a 6 solution pack.**
      * **Jonathan will talk to Mitch and Paul re trying it in a 7 context.**
   * Preservation Discussion
-     * The key requirement here is to make a core set of "services" that 
+     * The key requirement here is to make a core set of "services" that ensure a complete representation of a complete PREMIS record: AUDIT trail; technical metadata; micro-services metadata; editorial workflow metadata; additional qualitative comments/notes from a staff member.
