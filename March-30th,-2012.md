@@ -23,5 +23,6 @@ Notes from Roadmap Meeting
      * Fedora allows a comment to be associated with every action via the API, which thus gets stored in the AUDIT DS. We may need to modify the API to allow the same comment to be added to the AUDIT DS when the Islandora API is used. 
      * Also need to decide which "actions" and agents are part of the PREMIS messaging is something that needs to be worked out. If we assume that these will be derived from information stored in Fedora then we should be able to craft a PREMIS solution.
      * Also need to resolve the question of whether we do this in Java or PHP. One issue here is how this would affect the question of Islandora sitting on top of Merrit. Need to resolve what would be the best approach here.
+     * **Paul will develop a proposal with Donald re the best approach to building the PREMIS component**.
    * Handle Discussion
      * Where to store the URI continues to be an issue, but Donald is working on a proposal for the "best-practice" approach.
