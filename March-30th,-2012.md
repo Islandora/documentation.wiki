@@ -17,4 +17,8 @@ Notes from Roadmap Meeting
      * **Jonathan will talk to Alan to see if he can test the new API in a 6 solution pack.**
      * **Jonathan will talk to Mitch and Paul re trying it in a 7 context.**
   * Preservation Discussion
-     * The key requirement here is to make a core set of "services" that ensure a complete representation of a complete PREMIS record: AUDIT trail; technical metadata; micro-services metadata; editorial workflow metadata; additional qualitative comments/notes from a staff member.
+     * The key requirement here is to make a core set of "services" that ensure a complete representation of a complete PREMIS record: AUDIT trail; descriptive metadata; rights metadata; technical metadata; micro-services metadata; editorial workflow metadata; additional qualitative comments/notes from a staff member.
+     * These PREMIS bits would be transformed "on the fly" to create a PREMIS record that could either be stored in a DS, or provided on request.
+     * The challenge is how to create a generic approach to where the information is derived/stored. The best approach may be to create a CM-based approach to building the actions needed to construct the PREMIS record.
+   * Handle Discussion
+     * Where to store the URI continues to be an issue, but Donald is working on a proposal for the "best-practice" approach.
