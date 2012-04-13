@@ -4,3 +4,4 @@
 * "February 24th":https://github.com/Islandora/islandora/wiki/February-24th
 * "March 2nd":https://github.com/Islandora/islandora/wiki/March-2nd,-2012
 * "March 30th":https://github.com/Islandora/islandora/wiki/March-30th,-2012
+* "April 13th":https://github.com/Islandora/islandora/wiki/April-13
