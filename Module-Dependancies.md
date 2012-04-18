@@ -9,4 +9,4 @@ http://drupal.org/node/348914
     drush mm-dot --verbose > ~/drupal.dot
     neato -T png -Goverlap=false -o drupal.png ~/drupal.dot
 
-![Drupal Dependancy Visualization](http://hudson.islandora.ca/files/drupal.png)
+[Drupal Dependancy Visualization](http://hudson.islandora.ca/files/drupal.png)
