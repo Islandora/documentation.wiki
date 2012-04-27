@@ -9,3 +9,5 @@
 
 ## Forms
 
+# Islandora Drupal 7
+* Status of the code. A Fedora API now exists (way to connect to Fedora via PhP). Drupal 7 Islandora code is being ported, and dead code is being pulled. That will call the new Fedora API. Jonathan would like somebody with Drupal theming/display layer. 
