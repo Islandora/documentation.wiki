@@ -10,4 +10,9 @@
 ## Forms
 
 # Islandora Drupal 7
-* Status of the code. A Fedora API now exists (way to connect to Fedora via PhP). Drupal 7 Islandora code is being ported, and dead code is being pulled. That will call the new Fedora API. Jonathan would like somebody with Drupal theming/display layer. 
+* Status of the code. A Fedora API now exists (way to connect to Fedora via PhP). Drupal 7 Islandora code is being ported, and dead code is being pulled. That will call the new Fedora API. Jonathan would like somebody with Drupal theming/display layer. Currently has about a day a week on Drupal 7. 
+* Ideally, Kris would write template files that are targeted at the ideal Islandora theming layer and then pass these to Jonathan. Jonathan will have to work with Kris on this. 
+* End of May code sprint? Would take some preparation to break things into manageable pieces. Jonathan will try to break the current tasks 
+
+
+* Testing and Documentation in 7
