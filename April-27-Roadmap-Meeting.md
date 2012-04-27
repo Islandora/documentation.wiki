@@ -7,3 +7,5 @@
 * New Collection Manager Module feature - selective deleting and migration. 
 * Harvester fixes. Better header label support. 
 
+## Forms
+
