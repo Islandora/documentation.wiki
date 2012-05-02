@@ -18,6 +18,8 @@ Paul's work
 * Links instead of tabs? - put out to google dev list (Alan)
 * Solr dependency for book solution pack (Committers Meeting - David and Alan)
 * Create the ability to change weights and labels for tabs in the interface in a configuration panel in book solution pack (Paul)
+* Make iiv page aware
+* Bring together script work for upgrade path
 
 Digital Humanities Module 
 * Regular tab labels and just define a new tab called critical editing. 
