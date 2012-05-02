@@ -3,9 +3,9 @@
 Paul's work
 * Paul has been working to keep things close together. Book solution pack is Alan's from his github, book viewer is a combination of everybody's work. Paul's been trying to add things - search, configuration for DSID, relationship to book object, and other stuff. Solr module is a dependency. Jason's changes have been merged. The only real difference between Jason's and ours is that we still do book metadata, not page metadata, but Paul things that he can make things work. 
 
-Global namespace suggestion of Jonathan's has been used. Page relationship <issequencenumber> has replaced <ispagenumber>. 
+* Global namespace suggestion of Jonathan's has been used. Page relationship <issequencenumber> has replaced <ispagenumber>. 
 
-* Upgrade path for all people using book solution pack. Jason has a script, and Alan has a module. Alan's module can be modified to provide an upgrade path. Script so that we don't have time out issues (not GUI based). 
+* Upgrade path for all people using book solution pack - Jason has a script, and Alan has a module. Alan's module can be modified to provide an upgrade path. Script so that we don't have time out issues (not GUI based). 
 
 ## Resolution 
 
@@ -14,7 +14,7 @@ Global namespace suggestion of Jonathan's has been used. Page relationship <isse
 * One book solution pack with two bookCModels and shared PageCModel - CModel chosen on ingest and defines the viewer that the book will show in (either IAViewer or iiv). Names will be IABookCmodel and BookCModel.
 
 
-### Action Items
+## Action Items
 * Links instead of tabs? - put out to google dev list (Alan)
 * Solr dependency for book solution pack (Committers Meeting - David and Alan)
 * Create the ability to change weights and labels for tabs in the interface in a configuration panel in book solution pack (Paul)
