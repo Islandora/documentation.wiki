@@ -21,7 +21,7 @@ Paul's work
 * Make iiv page aware
 * Bring together script work for upgrade path
 
-## Digital Humanities Module 
+## Digital Humanities Module (Advanced Book Solution Pack)
 * Regular tab labels and just define a new tab called critical editing. 
 * Relevant datastreams and functions
 * backward compatibility
