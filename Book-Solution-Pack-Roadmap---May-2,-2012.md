@@ -59,8 +59,8 @@ Image-based derivatives
 
 Text-based derivatives
 
-    OCR
-    ENCODED_OCR
+    OCR (TEXT)
+    ENCODED_OCR (HTML)
 
 ## Other
 
