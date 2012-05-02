@@ -54,8 +54,8 @@ Technical metadata derived from the archival binary
 Image-based derivatives
 
     TN
-    PagePDF
-    JP2
+    PAGE (type is PDF)
+    LOSSY_DERIVATIVE (type is JP2)
 
 Text-based derivatives
 
