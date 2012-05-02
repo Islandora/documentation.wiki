@@ -1,14 +1,16 @@
 ## Updates
-Paul has been working to keep things close together. Book solution pack is Alan's from his github, book viewer is a combination of everybody's work. Paul's been trying to add things - search, configuration for DSID, relationship to book object, and other stuff. Solr module is a dependency. Jason's changes have been merged. The only real difference between Jason's and ours is that we still do book metadata, not page metadata, but Paul things that he can make things work. 
+
+Paul's work
+* Paul has been working to keep things close together. Book solution pack is Alan's from his github, book viewer is a combination of everybody's work. Paul's been trying to add things - search, configuration for DSID, relationship to book object, and other stuff. Solr module is a dependency. Jason's changes have been merged. The only real difference between Jason's and ours is that we still do book metadata, not page metadata, but Paul things that he can make things work. 
 
 Global namespace suggestion of Jonathan's has been used. Page relationship <issequencenumber> has replaced <ispagenumber>. 
 
 * Upgrade path for all people using book solution pack. Jason has a script, and Alan has a module. Alan's module can be modified to provide an upgrade path. Script so that we don't have time out issues (not GUI based). 
 
-* All people who want to use the book solution pack from this point forward must upgrade to provide page numbers in relsext. Provide a default setting for the viewer, and make this configurable at the book level. 
+## Resolution 
 
-* Make iiv page aware, and provide configurable viewers
-* New Book Content model requires page numbers 
+* All people who want to use the book solution pack from this point forward must upgrade to provide page numbers in relsext.  
+* Make iiv page aware.
 * One book solution pack with two bookCModels and shared PageCModel - CModel chosen on ingest and defines the viewer that the book will show in (either IAViewer or iiv). Names will be IABookCmodel and BookCModel.
 
 
