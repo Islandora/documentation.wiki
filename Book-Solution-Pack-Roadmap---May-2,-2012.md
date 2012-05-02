@@ -30,10 +30,45 @@ Paul's work
 
 ## Datastreams
 
-**PageCModel**
-* OCR
-* HOCR - build crosswalk for AbbyyXML to HOCR
-* DC
+Hello:
+these are the datastreams that I'm proposing for the book page content model for the legislative assembly content. This is what will impact the reprocessing of the content with microservices. Feedback would be appreciated.
+Default datastreams
+
+    RELS-EXT
+    POLICY
+    DC
+
+Descriptive metadata
+
+    MODS
+
+Archival binary
+
+    TIFF
+
+Technical metadata derived from the archival binary
+
+    TECHMD
+
+Image-based derivatives
+
+    TN
+    PagePDF
+    JP2
+
+Text-based derivatives
+
+    OCR
+    ABBYY_XML
+    WORDSXY
+
+Thoughts?
+The derivatives may seem a little over the top ... but I'm thinking of the same set of streams for any 'paged' content we may have ... eg. newspapers.
+
+Paul has added some new XSLTs that will facilitate the indexing/display of the content. I am thinking that we can start the reprocessing through microservices and it will reindex the content at the same time as each object is updated with the extra datastreams.
+
+Donald
+
 
 
 ## Other
