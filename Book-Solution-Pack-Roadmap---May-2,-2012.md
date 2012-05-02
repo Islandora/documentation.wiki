@@ -3,7 +3,13 @@
 * Basic Book Solution Pack vs Advanced Book Solution Pack/Digital Humanities Modules
 ** Relevant datastreams and functions
 ** backward compatibility
-* JIRA ticket #577 
+
+Basic Solution Pack
+Users upload images that are OCRd by Tesseract and presented in the IA viewer. Internal services are turned off for miscroservices.
+Digital Humanities Module adds CWRC/Shared Canvas Integration to any image based solution pack (Books, Simple Image, Large Image)
+
+
+* JIRA ticket #577 (Abbyy datastreams. Datastream names)
 * namespace resolution for relationships
 * Internet Archives Viewer
 * Release schedule and tasks.
