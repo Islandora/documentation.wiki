@@ -59,9 +59,7 @@ Image-based derivatives
 Text-based derivatives
 
     OCR
-    ABBYY_XML
-    WORDSXY
-
+    ENCODED_OCR
 
 ## Other
 
