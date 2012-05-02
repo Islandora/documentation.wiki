@@ -12,4 +12,5 @@ Digital Humanities Module adds CWRC/Shared Canvas Integration to any image based
 * JIRA ticket #577 (Abbyy datastreams. Datastream names)
 * namespace resolution for relationships
 * Internet Archives Viewer
+* Page Management stuff that Alan's done 
 * Release schedule and tasks.
