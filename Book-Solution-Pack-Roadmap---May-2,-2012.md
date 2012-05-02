@@ -1,7 +1,15 @@
 ## Agenda
 
+Undecided
+* Links instead of tabs? - put out to google dev list. 
+
 Overall Solution Pack architecture change
-* Create the ability to change weights and labels for tabs in the interface. 
+* Create the ability to change weights and labels for tabs in the interface in a configuration panel.  
+
+Digital Humanities Module 
+* Regular tab labels and just define a new tab called critical editing. 
+
+
 * Basic Book Solution Pack vs Advanced Book Solution Pack/Digital Humanities Modules
 ** Relevant datastreams and functions
 ** backward compatibility
