@@ -2,6 +2,7 @@
 
 ### Action Items
 * Links instead of tabs? - put out to google dev list (Alan)
+* Solr dependency for book solution pack (Committers Meeting - David and Alan)
 
 Overall Solution Pack architecture change
 * Create the ability to change weights and labels for tabs in the interface in a configuration panel.  
