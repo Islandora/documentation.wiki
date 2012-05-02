@@ -9,7 +9,7 @@ Global namespace suggestion of Jonathan's has been used. Page relationship <isse
 
 ## Resolution 
 
-* All people who want to use the book solution pack from this point forward must upgrade to provide page numbers in relsext.  
+* All people who want to use the book solution pack from this point forward must upgrade to provide page numbers in relsext. Book Module will pack with an ingest script. 
 * Make iiv page aware.
 * One book solution pack with two bookCModels and shared PageCModel - CModel chosen on ingest and defines the viewer that the book will show in (either IAViewer or iiv). Names will be IABookCmodel and BookCModel.
 
