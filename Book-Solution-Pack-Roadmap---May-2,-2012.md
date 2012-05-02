@@ -21,13 +21,10 @@ Paul's work
 * Make iiv page aware
 * Bring together script work for upgrade path
 
-Digital Humanities Module 
+## Digital Humanities Module 
 * Regular tab labels and just define a new tab called critical editing. 
-
-
-* Basic Book Solution Pack vs Advanced Book Solution Pack/Digital Humanities Modules
-** Relevant datastreams and functions
-** backward compatibility
+* Relevant datastreams and functions
+* backward compatibility
 
 * Alan's work relies on the current release of the solution pack. Digital Humanities Module is currently two modules (cwrc and shared canvas) will be amalgamated. 
 
