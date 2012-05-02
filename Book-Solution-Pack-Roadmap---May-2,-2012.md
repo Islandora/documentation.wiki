@@ -45,7 +45,7 @@ Descriptive metadata
 
 Archival binary
 
-    TIFF
+    ARCHIVAL_BINARY
 
 Technical metadata derived from the archival binary
 
