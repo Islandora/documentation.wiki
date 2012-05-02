@@ -3,6 +3,15 @@ Paul has been working to keep things close together. Book solution pack is Alan'
 
 Global namespace suggestion of Jonathan's has been used. Page relationship <issequencenumber> has replaced <ispagenumber>. 
 
+* Upgrade path for all people using book solution pack. Jason has a script, and Alan has a module. Alan's module can be modified to provide an upgrade path. Script so that we don't have time out issues (not GUI based). 
+
+* All people who want to use the book solution pack from this point forward must upgrade to provide page numbers in relsext. Provide a default setting for the viewer, and make this configurable at the book level. 
+
+* Make iiv page aware, and provide configurable viewers
+* New Book Content model requires page numbers 
+* One book solution pack with two bookCModels and shared PageCModel - CModel chosen on ingest and defines the viewer that the book will show in (either IAViewer or iiv). Names will be IABookCmodel and BookCModel.
+
+
 ### Action Items
 * Links instead of tabs? - put out to google dev list (Alan)
 * Solr dependency for book solution pack (Committers Meeting - David and Alan)
