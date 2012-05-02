@@ -1,8 +1,12 @@
 ## Agenda
 
+Overall Solution Pack architecture change
+* Create the ability to change weights and labels for tabs in the interface. 
 * Basic Book Solution Pack vs Advanced Book Solution Pack/Digital Humanities Modules
 ** Relevant datastreams and functions
 ** backward compatibility
+
+* Alan's work relies on the current release of the solution pack. Digital Humanities Module is currently two modules (cwrc and shared canvas) will be amalgamated. 
 
 Basic Solution Pack
 Users upload images that are OCRd by Tesseract and presented in the IA viewer. Internal services are turned off for miscroservices.
