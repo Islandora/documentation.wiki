@@ -28,9 +28,13 @@ Paul's work
 
 * Alan's work relies on the current release of the solution pack. Digital Humanities Module is currently two modules (cwrc and shared canvas) will be amalgamated. 
 
-Basic Solution Pack
-Users upload images that are OCRd by Tesseract and presented in the IA viewer. Internal services are turned off for miscroservices.
-Digital Humanities Module adds CWRC/Shared Canvas Integration to any image based solution pack (Books, Simple Image, Large Image)
+## Datastreams
+
+**PageCModel**
+* OCR
+* HOCR - build crosswalk for AbbyyXML to HOCR
+* DC
+
 
 
 * JIRA ticket #577 (Abbyy datastreams. Datastream names)
