@@ -20,6 +20,7 @@ Paul's work
 * Create the ability to change weights and labels for tabs in the interface in a configuration panel in book solution pack (Paul)
 * Make iiv page aware
 * Bring together script work for upgrade path
+* Crosswalk from AbbyyXML to HOCR for storage in the ENCODED_OCR datastream. 
 
 ## Digital Humanities Module (Advanced Book Solution Pack)
 * Regular tab labels and just define a new tab called critical editing. 
