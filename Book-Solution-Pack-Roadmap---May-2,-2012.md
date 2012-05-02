@@ -36,6 +36,7 @@ Paul's work
 * DC
 
 
+## Other
 
 * JIRA ticket #577 (Abbyy datastreams. Datastream names)
 * namespace resolution for relationships - what relationships are we using? 
