@@ -62,11 +62,17 @@ Text-based derivatives
     OCR (TEXT)
     ENCODED_OCR (HTML)
 
+**BookCModel**
+
+Generate PDF on the fly
+Store MODS, DC, RELSEXT.
+
+**IABookCModel**
+
+Different RELSEXT.
+
 ## Other
 
 * JIRA ticket #577 (Abbyy datastreams. Datastream names)
 * http://support.vre.upei.ca/issues/6808
-* namespace resolution for relationships - what relationships are we using? 
-* Internet Archives Viewer
-* Page Management stuff that Alan's done 
 * Release schedule and tasks.
