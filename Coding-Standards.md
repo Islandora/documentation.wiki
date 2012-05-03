@@ -27,6 +27,7 @@ Much can be summed up about the benefits of coding for themers in the document [
 **Guidelines to note:**
 
 * Strongly avoid manually printing HTML tags and use drupal API calls as much as possible. This also helps avoid unnecessary container usage, and helps ensure your module's output fits with the enabled theme's look-and-feel.
+* Use theme_table and theme_list functions where they make sense such as admin tables, etc. Otherwise table/list markup in templates when there is a case for it, such as search output and collection display. It is much easier on the front-end to manipulate table/list markup already printed out in a template, then use preprocess functions to override it. Further reading: http://drupal.org/node/165706 (D6) & http://drupal.org/node/933976 (D7)
 * When using module css files, name/structure them properly. see [CSS Cleanup](http://drupal.org/node/1089868) (this applies to core and contrib modules)
 
 ### CSS Best Practice
