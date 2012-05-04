@@ -24,3 +24,4 @@ https://github.com/Islandora/islandora/wiki/How-Islandora-Code-gets-Made
 
 [[Coding Standards]]    
 [[Git guidelines and best practices]]
+[[Book Solution Pack]]
