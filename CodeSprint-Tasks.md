@@ -14,6 +14,9 @@ These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
 * Drupal 
     * create an islandora entities module
 * Islandora Core
+    * tabs? 
+    * detailed list of content
+    * make the management functions have their own page (possibly using drupal tabs)
     * port the existing code
     * add template files
     * Remove all the dead code 
@@ -33,3 +36,6 @@ These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
     * port code to d7
     * change the code to be compatible with the new form API
     * further improvements to metadata
+* solr module
+    * take existing port of the solr module and make sure its up to date
+    * add new template support
