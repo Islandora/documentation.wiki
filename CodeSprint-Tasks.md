@@ -23,3 +23,6 @@ These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
         * add datastream alter
         * purge
         * edit metadata
+    * change references in the code to fedora repository
+* make XML forms work with the new form api
+    * edit 
