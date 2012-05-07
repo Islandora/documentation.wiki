@@ -11,6 +11,8 @@ These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
     * This is an attempt to abstract the contents of an Object away from viewers. This layer would act as the "M" in a MVC architecture. Given an ID one could query the object for the interfaces it implements and then call concrete implementations of those functions. 
     * For example the thumbnail interface would have a function getThumbnail. This could be implemented any way, but it would allow us to get thumbnails for objects. 
     * An alternate implementation of this would use RDF for everything, so things are abstracted by RDF, where all the infrmation about hte object could be queried via RDF. These are not mutually exclusive, and the MVC object model will allow us to use RDF if we want to.
+* Drupal 
+    * create an islandora entities module
 * Islandora Core
     * port the existing code
     * add template files
@@ -28,4 +30,6 @@ These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
     * change references in the code to fedora repository
     * split much of the functionality into modules
 * xml forms
-    * edit 
+    * port code to d7
+    * change the code to be compatible with the new form API
+    * further improvements to metadata
