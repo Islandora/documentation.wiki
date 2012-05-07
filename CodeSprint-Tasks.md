@@ -44,3 +44,7 @@ These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
 * solr module
     * take existing port of the solr module and make sure its up to date
     * add new template support
+
+# User Stories
+ 
+* I would like an object to live in multiple collections so that the /Jonathan Green/ object can live in two collections: /AwesomePeople/ and /Developers/.
