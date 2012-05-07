@@ -19,4 +19,7 @@ These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
         * ingest page registration
         * ingest alter
         * purge
-        * 
+        * add datastream
+        * add datastream alter
+        * purge
+        * edit metadata
