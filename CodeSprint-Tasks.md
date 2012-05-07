@@ -47,4 +47,7 @@ These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
 
 # User Stories
  
-* I would like an object to live in multiple collections so that the /Jonathan Green/ object can live in two collections: /AwesomePeople/ and /Developers/.
+* An object can live in multiple collections so that the _Jonathan Green_ object can live in two collections: _AwesomePeople_ and _Developers_.
+* Objects need to have security so that only certain users and roles and access (and search for) objects and collections.
+* Security policies should be inherited, so that objects are given a reasonable policy when they are ingested.
+* I have a collection of objects that are all restricted so that only members of the institution can see them. The blackout date for this collection has expired so I need to make all the members visible to the world.
