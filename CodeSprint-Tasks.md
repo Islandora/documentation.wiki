@@ -1,8 +1,14 @@
 # Deliverable
 At the end of the code sprint we would like to have the following:
-* Re-architectured Core Islandora
+* Re-architectured Core Islandora Module
+    * Core Drupal Module
+    * Tuque Fedora API
+    * Fedora Abstraction Layer
 * XML Form Builder
+    * Updated for D7 Forms
 * Solr Module
+    * Updated for D7 
+    * Theming Features
 
 These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
 
