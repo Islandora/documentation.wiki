@@ -9,6 +9,9 @@ At the end of the code sprint we would like to have the following:
 * Solr Module
     * Updated for D7 
     * Theming Features
+* Porting Scripts 
+    * Script to migrate fedora objects from d6 to d7 (if necessary)
+    * This may not be able to be accomplished this iteration.
 
 These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
 
