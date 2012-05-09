@@ -11,21 +11,20 @@ At the end of the code sprint we would like to have the following:
     * Theming Features
 * Porting Scripts 
     * Script to migrate fedora objects from d6 to d7 (if necessary)
-    * This may not be able to be accomplished this iteration.
 
 These will be using Fedora 3.4.x and Fedora 3.5 on PHP 5.3.x.
 
 # Tasks
 * Create a Object Model for Islandora
-    * This is an attempt to abstract the contents of an Object away from viewers. This layer would act as the "M" in a MVC architecture. Given an ID one could query the object for the interfaces it implements and then call concrete implementations of those functions. 
-    * For example the thumbnail interface would have a function getThumbnail. This could be implemented any way, but it would allow us to get thumbnails for objects. 
-    * An alternate implementation of this would use RDF for everything, so things are abstracted by RDF, where all the infrmation about hte object could be queried via RDF. These are not mutually exclusive, and the MVC object model will allow us to use RDF if we want to.
+    * Define schemas for XML datastreams
     * make sure our xml datastream is versioned
+    * This will abstract the contents of an Object away from viewers. This layer would act as the "M" in a MVC architecture. Given an ID one could query the object for the interfaces it implements and then call concrete implementations of those functions.  
+    * For example the thumbnail interface would have a function getThumbnail. This could be implemented any way, but it would allow us to get thumbnails for objects. 
 * security
     * create security model for islandora
-    * this will be based on drupals security model
-    * we will use drupal to allow access to fedora items
-    * this can be accomplished using an xml datastream
+    * this needs to be based on XACML or on something in drupal like the http://drupal.org/project/content_access module
+    * I would prefer to take the drupal approach, but I'm still investigating the content_access module, so we may have to stick with XACML for now.
+    * Update to FEZL if we continue to use XACML
 * Drupal 
     * create an islandora entities module
 * Islandora Core
