@@ -9,7 +9,7 @@
 * Need bleeding edge Islandora and latest book viewer and solution pack so what we're going to do is:
 ** wait until Jonathan has time to package the next release candidate for 6. Sprint ends June 1st, ask Jonathan to package during that week. 
 
-h2. Action Items
+## Action Items
 
 * Talk to Jonathan to confirm release scheduling
 * Alan to work his fallback feature into Paul's repo, Alan's script is a non-destructive approach. Alan needs new Islandora calls to modify for distribution. Alan's update script needs warning about the length of time it takes for this process to run. 
