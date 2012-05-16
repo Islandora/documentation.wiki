@@ -12,5 +12,5 @@
 ## Action Items
 
 * Talk to Jonathan to confirm release scheduling
-* Alan to work his fallback feature into Paul's repo, Alan's script is a non-destructive approach. Alan needs new Islandora calls to modify for distribution. Alan's update script needs warning about the length of time it takes for this process to run. 
+* Alan to work his fallback feature into Paul's repo, Alan's rels-ext update script is a non-destructive approach. Alan needs new Islandora calls to modify for distribution. Alan's update script needs warning about the length of time it takes for this process to run. 
 * New Book solution pack will be tested and documented along with the next release candidate.
