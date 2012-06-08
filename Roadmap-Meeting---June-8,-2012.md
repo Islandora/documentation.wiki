@@ -23,8 +23,8 @@ Absent: Kirsta
 * to do: new feature - highlight the terms after search (Paul to investigate)
 
 * OAI module ... J will package for release
-** includes validation for OAI_DC
-** David to prepare documentation
+* includes validation for OAI_DC
+* *  David to prepare documentation
 
 Additional fixes to: 
 * Core, Batch, Collection, Harvester, Solr, Audio, Book, Basic Image, Large Image, PDF, Video, and Forms
