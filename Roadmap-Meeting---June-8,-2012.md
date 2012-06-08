@@ -12,8 +12,7 @@ Absent: Kirsta
 
 ### Contents of D6 release
 * Book SP
-** Everything appears to be working ... is a combination of the various booksp in dev's repos
-*** Paul needs to check it in to the D6x branch
+** Everything appears to be working and Paul needs to check it in to the D6x branch
 ** uses post release islandora
 ** integrates both IIV and IABook Viewer
 *** switchable with supports for both bookCModel and IAbookCModel
@@ -21,7 +20,7 @@ Absent: Kirsta
 ** uses new rels
 *** update script is required
 **** drush script and module is available (drush preferred as updates can be lengthy)
-** new feature - highlight the terms after search
+** to do: new feature - highlight the terms after search (Paul to investigate)
 
 * OAI module ... J will package for release
 ** includes validation for OAI_DC
