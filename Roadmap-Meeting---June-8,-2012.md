@@ -15,16 +15,16 @@ Absent: Kirsta
 * Everything appears to be working and Paul needs to check it in to the D6x branch
 * uses post release islandora
 * integrates both IIV and IABook Viewer
-* switchable with supports for both bookCModel and IAbookCModel
-* IIV war needs to be rebuilt and deployed
-* uses new rels
-* update script is required
-* drush script and module is available (drush preferred as updates can be lengthy)
-* to do: new feature - highlight the terms after search (Paul to investigate)
+ * switchable with supports for both bookCModel and IAbookCModel
+ * IIV war needs to be rebuilt and deployed
+ * uses new rels
+  * update script is required
+   * drush script and module is available (drush preferred as updates can be lengthy)
+ * to do: new feature - highlight the terms after search (Paul to investigate)
 
 * OAI module ... J will package for release
-* includes validation for OAI_DC
-* *  David to prepare documentation
+ * includes validation for OAI_DC
+ * David to prepare documentation
 
 Additional fixes to: 
 * Core, Batch, Collection, Harvester, Solr, Audio, Book, Basic Image, Large Image, PDF, Video, and Forms
@@ -33,8 +33,8 @@ Additional fixes to:
 
 ## Islandora Drupal 7 - beta release - Tuesday June 12th or 19th?
 * to do - update existing sandbox site to include d7
-** Paul to discuss approaches with Peter
-*** both d6 and d7 sandbox instances will point to the same Fedora.
+ * Paul to discuss approaches with Peter
+  * both d6 and d7 sandbox instances will point to the same Fedora.
 * known issue with COLLECTION_POLICY DS ... the collection_policy.xsd will need to be updated. (eg. remove <searchTerms>)
 * Modules getting released include: Core, Collection Mgr, Solr, Forms, Basic Image
 * a new theme (Kris)
@@ -43,9 +43,9 @@ Additional fixes to:
 
 ## General Discussion
 * PDF solution pack ... 
-** to do: create Flexpaper ticket in Jira and attach code (dm)
+ * to do: create Flexpaper ticket in Jira and attach code (dm)
 * Large Image Viewer ... what are the options - IIP, Diva-js, Seadragon, LoC, panojs
-** JP2000 issues ... dependencies, poor tools for manipulating JP2000, licensing, current sdep/sdef method for calling IIV is difficult to change/troubleshoot for the inexperienced.
+ * JP2000 issues ... dependencies, poor tools for manipulating JP2000, licensing, current sdep/sdef method for calling IIV is difficult to change/troubleshoot for the inexperienced.
 
 
 
