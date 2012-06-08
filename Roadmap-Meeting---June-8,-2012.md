@@ -12,15 +12,15 @@ Absent: Kirsta
 
 ### Contents of D6 release
 * Book SP
-** Everything appears to be working and Paul needs to check it in to the D6x branch
-** uses post release islandora
-** integrates both IIV and IABook Viewer
-*** switchable with supports for both bookCModel and IAbookCModel
-*** IIV war needs to be rebuilt and deployed
-** uses new rels
-*** update script is required
-**** drush script and module is available (drush preferred as updates can be lengthy)
-** to do: new feature - highlight the terms after search (Paul to investigate)
+* Everything appears to be working and Paul needs to check it in to the D6x branch
+* uses post release islandora
+* integrates both IIV and IABook Viewer
+* switchable with supports for both bookCModel and IAbookCModel
+* IIV war needs to be rebuilt and deployed
+* uses new rels
+* update script is required
+* drush script and module is available (drush preferred as updates can be lengthy)
+* to do: new feature - highlight the terms after search (Paul to investigate)
 
 * OAI module ... J will package for release
 ** includes validation for OAI_DC
