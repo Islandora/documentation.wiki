@@ -1,5 +1,5 @@
-* Release Management:
-** J.Green is focused on Drupal 7 module release (current sprint is focused on xml forms, pdf, simple image, and audio). Who will manage 6 releases going forward?
+### Release Management:
+* J.Green is focused on Drupal 7 module release (current sprint is focused on xml forms, pdf, simple image, and audio). Who will manage 6 releases going forward?
 
 * If we take on rolling releases of modules, how do we keep sandbox and the VM updated?
 
