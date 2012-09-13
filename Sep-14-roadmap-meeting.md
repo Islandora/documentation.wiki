@@ -4,11 +4,14 @@
 * If we take on rolling releases of modules, how do we keep sandbox and the VM updated?
 
 * What is the release schedule for Drupal 6 and 7 modules between now and Dec 2012?
-** Drupal 6:
-*** Core, XACML, Workflow, autocomplete, digital humanities solution pack, Solr
 
-** Drupal 7:
-*** Core, XML Forms, Basic Image, PDF, Audio
+### coming down the pike?
+
+* Drupal 6:
+* Core, XACML, Workflow, autocomplete, digital humanities solution pack, Solr
+
+* Drupal 7:
+* Core, XML Forms, Basic Image, PDF, Audio
 
 * Documentation plan for the next release?
 
