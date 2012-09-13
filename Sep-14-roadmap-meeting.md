@@ -5,7 +5,7 @@
 
 * What is the release schedule for Drupal 6 and 7 modules between now and Dec 2012?
 
-### coming down the pike?
+Upcoming modules to be released (?)
 
 * Drupal 6:
 * Core, XACML, Workflow, autocomplete, digital humanities solution pack, Solr
