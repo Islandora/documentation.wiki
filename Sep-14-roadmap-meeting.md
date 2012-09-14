@@ -56,3 +56,8 @@ David and Kirsta will have a short meeting (15 minutes) after each sprint is com
 
 * Bringing IslandScholar with the new IR module
 * Gervais and updating VM/Sandbox with rolling releases 
+
+### Action Items
+
+* Kirsta and David to meet after sprint
+* Kirsta to write ticket for Gervais soliciting feedback about VM and Sandbox under rolling releases. 
