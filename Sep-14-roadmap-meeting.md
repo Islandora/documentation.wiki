@@ -4,6 +4,10 @@
 
 Meeting began with a discussion of the status/difference in UPEI and DGI's Institutional Repository Code. Some areas may dovetail - A different Shibboleth approach: http://drupal.org/project/simplesamlphp_auth. Put on the schedule for the next meeting. 
 
+New "Generic Research Data" Solution Pack:
+
+https://docs.google.com/document/d/123bfC5tlkvL6BetcW0-Ky4GWdy_osIhIoGQ-FlYNvAQ/edit
+
 ### Release Management:
 
 * J.Green is focused on Drupal 7 module release (current sprint is focused on xml forms, pdf, simple image, and audio). Who will manage 6 releases going forward?
