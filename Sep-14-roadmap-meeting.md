@@ -27,9 +27,11 @@ Workflow: David to assign ticket to Kirsta when ready for documenting
 
 * J.Green is focused on Drupal 7 module release (current sprint is focused on xml forms, pdf, simple image, and audio). Who will manage 6 releases going forward?
 
-Paul has got full time work until December (two concurrent projects that need to be completed) so no availability for release management; same with Alan. 
+Paul has got full time work until December (two concurrent projects that need to be completed) so no availability for release management; same with Alan. The group agrees that 
 
 * If we take on rolling releases of modules, how do we keep sandbox and the VM updated?
+
+Invite Gervais to the next Roadmap meeting to formulate a plan. 
 
 * What is the release schedule for Drupal 6 and 7 modules between now and Dec 2012?
 
@@ -53,3 +55,4 @@ David and Kirsta will have a short meeting (15 minutes) after each sprint is com
 ### Items for next meeting
 
 * Bringing IslandScholar with the new IR module
+* Gervais and updating VM/Sandbox with rolling releases 
