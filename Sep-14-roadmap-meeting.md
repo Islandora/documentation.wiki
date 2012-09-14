@@ -8,6 +8,20 @@ New "Generic Research Data" Solution Pack:
 
 https://docs.google.com/document/d/123bfC5tlkvL6BetcW0-Ky4GWdy_osIhIoGQ-FlYNvAQ/edit
 
+## Possible sections for suggesting a new feature:
+* Problem
+* Solution Description
+* Use Cases
+* requirements
+* Dependencies
+* D6/D7 
+* Issues
+* Resource Needs
+* Initial Development
+* Timeline
+* Interested Parties
+
+
 Workflow: David to assign ticket to Kirsta when ready for documenting
 
 ### Release Management:
