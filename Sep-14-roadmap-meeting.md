@@ -4,11 +4,11 @@
 
 Meeting began with a discussion of the status/difference in UPEI and DGI's Institutional Repository Code. Some areas may dovetail - A different Shibboleth approach: http://drupal.org/project/simplesamlphp_auth. Put on the schedule for the next meeting. 
 
-New "Generic Research Data" Solution Pack:
+**New "Generic Research Data" Solution Pack**
 
 https://docs.google.com/document/d/123bfC5tlkvL6BetcW0-Ky4GWdy_osIhIoGQ-FlYNvAQ/edit
 
-## Possible sections for suggesting a new feature:
+**Possible sections for suggesting a new feature:**
 * Problem
 * Solution Description
 * Use Cases
@@ -20,7 +20,6 @@ https://docs.google.com/document/d/123bfC5tlkvL6BetcW0-Ky4GWdy_osIhIoGQ-FlYNvAQ/
 * Initial Development
 * Timeline
 * Interested Parties
-
 
 Workflow: David to assign ticket to Kirsta when ready for documenting
 
@@ -47,6 +46,7 @@ Upcoming modules to be released (?)
 * Documentation plan for the next release?
 
 * How does the Product Backlog fit into the roadmap, get reflected in JIRA, and get communicated to the wider community?
+* Sprints at DGI are in their infancy, so not a good time to discuss the translation into open source community. 
 
 ### Items for next meeting
 
