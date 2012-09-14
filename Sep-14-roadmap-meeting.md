@@ -2,6 +2,8 @@ Release Management:
 
 * J.Green is focused on Drupal 7 module release (current sprint is focused on xml forms, pdf, simple image, and audio). Who will manage 6 releases going forward?
 
+Paul has got full time work until December (two concurrent projects that need to be completed) so no availability for release management; same with Alan. 
+
 * If we take on rolling releases of modules, how do we keep sandbox and the VM updated?
 
 * What is the release schedule for Drupal 6 and 7 modules between now and Dec 2012?
@@ -18,3 +20,7 @@ Upcoming modules to be released (?)
 * Documentation plan for the next release?
 
 * How does the Product Backlog fit into the roadmap, get reflected in JIRA, and get communicated to the wider community?
+
+### Items for next meeting
+
+* Bringing IslandScholar with the new IR module
