@@ -13,6 +13,7 @@ Upcoming modules to be released (?)
 * Drupal 6:
 * Core, XACML, Workflow, autocomplete, digital humanities solution pack, Solr
 * Authorities 
+* IR Modules 
 
 * Drupal 7:
 * Core, XML Forms, Basic Image, PDF, Audio
