@@ -46,7 +46,9 @@ Upcoming modules to be released (?)
 * Documentation plan for the next release?
 
 * How does the Product Backlog fit into the roadmap, get reflected in JIRA, and get communicated to the wider community?
-* Sprints at DGI are in their infancy, so not a good time to discuss the translation into open source community. 
+* Sprints at DGI are in their infancy; DGI's focus has not been on community. We should talk about the best way of doing that. For now:
+
+David and Kirsta will have a short meeting (15 minutes) after each sprint is complete. Kirsta will draft a message/approach for communicating this to the community. She will circulate the first one to make sure that the Roadmap team is comfortable with the approach before implementing. 
 
 ### Items for next meeting
 
