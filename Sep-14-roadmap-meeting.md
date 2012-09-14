@@ -8,6 +8,8 @@ New "Generic Research Data" Solution Pack:
 
 https://docs.google.com/document/d/123bfC5tlkvL6BetcW0-Ky4GWdy_osIhIoGQ-FlYNvAQ/edit
 
+Workflow: David to assign ticket to Kirsta when ready for documenting
+
 ### Release Management:
 
 * J.Green is focused on Drupal 7 module release (current sprint is focused on xml forms, pdf, simple image, and audio). Who will manage 6 releases going forward?
