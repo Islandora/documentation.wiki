@@ -25,9 +25,13 @@ Workflow: David to assign ticket to Kirsta when ready for documenting
 
 ### Release Management:
 
-* J.Green is focused on Drupal 7 module release (current sprint is focused on xml forms, pdf, simple image, and audio). Who will manage 6 releases going forward?
+* J.Green is focused on Drupal 7 module release (current sprint is focused on xml forms, pdf, simple image, and audio). Who will manage 6 releases going forward? 
 
-Paul has got full time work until December (two concurrent projects that need to be completed) so no availability for release management; same with Alan. The group agrees that 
+Paul has got full time work until December (two concurrent projects that need to be completed) so no availability for release management; same with Alan. If we move to rolling releases, we will need a more intense testing process, bringing in Melissa Anez (and then modules will likely have to be released in batches).
+
+Process??
+
+Once testing and documentation has been completed by Melissa and Kirsta, a task goes into JIRA for packaging, and is dealt with in the weekly committer meeting, taken by any developer that can do it. 
 
 * If we take on rolling releases of modules, how do we keep sandbox and the VM updated?
 
