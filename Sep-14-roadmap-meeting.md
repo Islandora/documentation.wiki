@@ -1,3 +1,6 @@
+Attending: Jonathan Green, Kirsta Stapelfeldt, Donald Moses, David Wilcox, Paul Pound
+Apologies: Mark Leggott 
+
 Meeting began with a discussion of the status/difference in UPEI and DGI's Institutional Repository Code. Some areas may dovetail - A different Shibboleth approach: http://drupal.org/project/simplesamlphp_auth. Put on the schedule for the next meeting. 
 
 ### Release Management:
