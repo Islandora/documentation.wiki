@@ -27,7 +27,7 @@ Workflow: David to assign ticket to Kirsta when ready for documenting
 
 * J.Green is focused on Drupal 7 module release (current sprint is focused on xml forms, pdf, simple image, and audio). Who will manage 6 releases going forward? 
 
-Paul has got full time work until December (two concurrent projects that need to be completed) so no availability for release management; same with Alan. If we move to rolling releases, we will need a more intense testing process, bringing in Melissa Anez (and then modules will likely have to be released in batches).
+Paul has got full time work until December (two concurrent projects that need to be completed) so no availability for release management; same with Alan. If we move to rolling releases, we will need a more intense testing process, bringing in Melissa (and then modules will likely have to be released in batches).
 
 Process??
 
@@ -39,17 +39,19 @@ Invite Gervais to the next Roadmap meeting to formulate a plan.
 
 * What is the release schedule for Drupal 6 and 7 modules between now and Dec 2012?
 
+Not scheduled
+
 Upcoming modules to be released (?)
 
 * Drupal 6:
 * Core, XACML, Workflow, autocomplete, digital humanities solution pack, Solr
-* Authorities 
-* IR Modules 
+* Authorities - not a module yet. 
+* IR Modules - need more integration work between UPEI and DGI approach?
 
 * Drupal 7:
 * Core, XML Forms, Basic Image, PDF, Audio
 
-* Documentation plan for the next release?
+* Documentation plan for the next release? - Kirsta granted admin access by Chris W. 
 
 * How does the Product Backlog fit into the roadmap, get reflected in JIRA, and get communicated to the wider community?
 * Sprints at DGI are in their infancy; DGI's focus has not been on community. We should talk about the best way of doing that. For now:
@@ -59,9 +61,9 @@ David and Kirsta will have a short meeting (15 minutes) after each sprint is com
 ### Items for next meeting
 
 * Bringing IslandScholar with the new IR module
-* Gervais and updating VM/Sandbox with rolling releases 
+* Gervais and updating VM/Sandbox with rolling releases - invited Gervais to next meeting
 
 ### Action Items
 
-* Kirsta and David to meet after sprint
-* Kirsta to write ticket for Gervais soliciting feedback about VM and Sandbox under rolling releases. 
+* Kirsta and David to meet after sprint - will happen as part of Friday sprint meetings at DGI
+* Kirsta to write ticket for Gervais soliciting feedback about VM and Sandbox under rolling releases. (Update ticket written. Available at http://support.vre.upei.ca/issues/7351)
