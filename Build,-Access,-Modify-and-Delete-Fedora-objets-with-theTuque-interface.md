@@ -1,7 +1,9 @@
 Alan Stanley - Sept 25, 2012
 
 Using the Tuque API to build and manipulate Fedora Repository objects.
-To build a new object:
+
+### To build a new object:
+
 Create array of ContentModels for the object.  This will normally be a single element array:
 
 $content_models = array(array('pid' => 'islandora:collectionCModel'));
@@ -28,7 +30,7 @@ $new_datastream->label = 'TN';
 $new_datastream->mimetype = 'image/png';
 $new_datastream->setContentFromUrl(URL_TO_THUMBNAIL);
 
-Add datastream to object
+### Add datastream to object
 
 $fedora_object->ingestDatastream($new_datastream);
 
@@ -38,34 +40,33 @@ $fedora_object->relationships->remove(FEDORA_MODEL_URI, 'hasModel', 'islandora:c
 
 $fedora_object->relationships->add(FEDORA_MODEL_URI, 'hasModel', 'islandora:imageCModel');
 
-Ingest object into fedora repository
+### Ingest object into fedora repository
+
 $new_fedora_object = islandora_ingest_add_object($fedora_object);
 
-
-
-Obtaining reference to existing Fedora object.
+### Obtaining reference to existing Fedora object.
 
 $pid = “test:1”;
 $fedora_object = islandora_object_load($pid);
 
-Purge Object
+### Purge Object
 
 $fedora_object->repository->purgeObject($pid);
 
-Datastreams.
+## Datastreams.
 
-Get all datastreams as an array
+### Get all datastreams as an array
 $datastreams = $fedora_object->repository->api->a->listDatastreams($pid);
 
-Get individual datastream by DSID
+### Get individual datastream by DSID
 
 $datastream = $fedora_object['dsid'];
 
-Get properties of Datastream.
+### Get properties of Datastream.
 
 $pid = $datastream->id;
 
-All datastream properties. Not case sensitive.
+### All datastream properties. Not case sensitive.
   label
   controlGroup
   versionable
@@ -81,13 +82,13 @@ All datastream properties. Not case sensitive.
   location
   logMessage
 
-Iterate through datastreams in an object.
+### Iterate through datastreams in an object.
 
 foreach($fedora_object as $datastream){
   print $datastream->id . " " . $datastream->id . "\n";;
 }
 
-Properties can be accessed or mutated.
+### Properties can be accessed or mutated.
 
 $old_mime = $datastream->mimeType;
 $datastream->mimeType = “new/mimetype”;
