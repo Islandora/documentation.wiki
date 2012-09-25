@@ -1,21 +1,21 @@
 ### Agenda
 * Releases
-** Islandora 6
-*** Release Management
-** Islandora 7
-*** Sprint communication
-*** Timeline
-*** Drupal.org module
-** Solution Packs
-*** IR (intersection of UPEI and DGI efforts)
-*** Image
-*** PDF
-*** Collection
-** Modules
-*** Authority/solr_autocomplete
-*** Technical MD 
+    * Islandora 6
+        * Release Management
+    * Islandora 7
+        * Sprint communication
+        * Timeline
+        * Drupal.org module
+    * Solution Packs
+        * IR (intersection of UPEI and DGI efforts)
+        * Image
+        * PDF
+        * Collection
+    * Modules
+        * Authority/solr_autocomplete
+        * Technical MD 
 * Sandbox/VMs
-** Gervais and updating VM/Sandbox with rolling releases - Gervais invited to this meeting. His initial thoughts are available at http://support.vre.upei.ca/issues/7351. How are we managing VMs and sandbox with rolling releases?
+    * Gervais and updating VM/Sandbox with rolling releases - Gervais invited to this meeting. His initial thoughts are available at http://support.vre.upei.ca/issues/7351. How are we managing VMs and sandbox with rolling releases?
 * Roadmap/development Process
-** New feature/module documentation
+    * New feature/module documentation
 * CompSci 481 Proposals
