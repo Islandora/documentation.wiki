@@ -11,6 +11,7 @@
         * Image
         * PDF
         * Collection
+        * Generic Research Data
     * Modules
         * Authority/solr_autocomplete
         * Technical MD 
