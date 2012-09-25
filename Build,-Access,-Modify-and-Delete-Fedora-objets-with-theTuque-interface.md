@@ -1,12 +1,12 @@
-Alan Stanley - Sept 25, 2012
+By Alan Stanley - Sept 25, 2012
 
-Using the Tuque API to build and manipulate Fedora Repository objects.
+## Using the Tuque API to build and manipulate Fedora Repository objects.
 
 ### To build a new object:
 
 Create array of ContentModels for the object.  This will normally be a single element array:
 
-$content_models = array(array('pid' => 'islandora:collectionCModel'));
+'$content_models = array(array('pid' => 'islandora:collectionCModel'));
 
 Identify the namespace for the new pid, and identify the collection the object is to be a member of.
 
@@ -17,14 +17,16 @@ Create the object using the factory method from includes/islandora.ingest.inc
 
 $fedora_object = islandora_ingest_get_object($content_models, $collection_pid, 'isMemberOf', $namespace);
 
-Label the object -
+### Label the object 
+
 $fedora_object->label = “my new object”;
 
-Build  datastream
+### Build  datastream
+
 $datastream_id = “TN”;
 $new_datastream = $fedora_object->constructDatastream($datastream_id);
 
-Set label, mimetype, and content as a minimum. Content may come from url, string, or file
+### Set label, mimetype, and content as a minimum. Content may come from url, string, or file
 
 $new_datastream->label = 'TN';
 $new_datastream->mimetype = 'image/png';
@@ -34,7 +36,7 @@ $new_datastream->setContentFromUrl(URL_TO_THUMBNAIL);
 
 $fedora_object->ingestDatastream($new_datastream);
 
-Manipulate object's RELS-EXT
+### Manipulate object's RELS-EXT
 
 $fedora_object->relationships->remove(FEDORA_MODEL_URI, 'hasModel', 'islandora:collectionCModel');
 
