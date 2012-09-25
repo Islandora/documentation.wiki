@@ -1,3 +1,5 @@
+This will become the ongoing agenda for the Roadmap meetings, as I realize we will not get through all these items in 1 hour.
+
 ### Agenda
 * Releases
     * Islandora 6
@@ -14,6 +16,7 @@
         * Generic Research Data
     * Modules
         * Authority/solr_autocomplete
+        * Workflows
         * Technical MD 
 * Sandbox/VMs
     * Gervais and updating VM/Sandbox with rolling releases - Gervais invited to this meeting. His initial thoughts are available at http://support.vre.upei.ca/issues/7351. How are we managing VMs and sandbox with rolling releases?
