@@ -122,3 +122,4 @@ or
 
 == Access Resource Index
  $objects = $fedora_object->repository->ri->itqlQuery($query, 'unlimited', '0');
+ $objects = $fedora_object->repository->ri->sparqlQuery($query); // for SparQL queries
