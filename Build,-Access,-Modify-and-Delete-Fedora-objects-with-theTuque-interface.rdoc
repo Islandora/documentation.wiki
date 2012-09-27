@@ -59,7 +59,7 @@ or
  $fedora_object->delete
 
 == Accessing RELS_EXT
-=== Returns an array of associative arrays.
+=== Returns an array of associative arrays representing all relationships.
 
  $rels = $fedora_object->relationships->get()
 === Each array has two keys, each pointing to its own associative array of values. 
@@ -78,7 +78,10 @@ or
             [value] => islandora:collectionCModel
         )
    )
- 
+ [1] => Array......
+=== Returns array of relationships filtered by namespace and predicate
+ $rels = $fedora_object->relationships->get('info:fedora/fedora-system:def/model#', 'hasModel' );
+
 == Datastreams
 === Get all datastreams as an array
  $datastreams = $fedora_object->repository->api->a->listDatastreams($pid);
