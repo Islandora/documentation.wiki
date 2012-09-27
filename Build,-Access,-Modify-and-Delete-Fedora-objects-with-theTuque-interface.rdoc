@@ -55,8 +55,28 @@ or
 === Delete Object from repository
  $fedora_object->delete
 
+== Accessing RELS_EXT
+=== Returns an array of associative arrays.
+
+ $rels = $fedora_object->relationships->get()
+=== Each array shows values relevant to both the predicate and the object of that relationship
+ 
+    [predicate] => Array
+        (
+            [value] => hasModel
+            [alias] => fedora-model
+            [namespace] => info:fedora/fedora-system:def/model#
+        )
+
+    [object] => Array
+        (
+            [literal] => 
+            [value] => islandora:collectionCModel
+        )
+
+ 
 == Datastreams
- Get all datastreams as an array
+=== Get all datastreams as an array
  $datastreams = $fedora_object->repository->api->a->listDatastreams($pid);
 
 === Get individual datastream by DSID
