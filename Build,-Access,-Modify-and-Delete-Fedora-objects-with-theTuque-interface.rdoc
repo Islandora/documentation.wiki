@@ -1,4 +1,16 @@
 = Using the Tuque API to build and manipulate Fedora Repository objects.
+
+== Connecting to a Fedora Repository
+It is possible to connect directly to a Fedora Repository using the tuque library. For this, you need to assemble a few different objects:
+
+ $connection = new RepositoryConnection($fedoraUrl, $username, $password);
+ $connection->reuseConnection = TRUE;
+ $repository = new FedoraRepository(
+        new FedoraApi($connection),
+        new SimpleCache());
+
+All interaction with Fedora can now take place through the $repository object.
+
 == To build a new object:
 Create array of ContentModels for the object.  This will normally be a single element array:
 
@@ -14,8 +26,17 @@ Create array of ContentModels for the object.  This will normally be a single el
  module_load_include('inc', 'islandora', '/includes/islandora.ingest');
  $fedora_object = islandora_ingest_get_object($content_models, $collection_pid, 'isMemberOf', $namespace);
 
+=== Create the object directly with tuque.
+
+ $fedora_object = $repository->constructObject($namespace); // allow fedora to generate a PID
+or
+ $fedora_object = $repository->constructObject($pid); // create an object with the given PID
+ 
 === Label the object
  $fedora_object->label = “my new object”;
+
+=== Set the owner
+ $fedora_object->owner = $username;
 
 === Build  datastream
  $datastream_id = “TN”;
@@ -42,18 +63,24 @@ or
 
 === Ingest object into fedora repository. 
  $new_fedora_object = islandora_ingest_add_object($fedora_object);
+or
+ $repository->ingestObject($fedora_object);
 
 == Working with existing objects. 
 === Create object to access and manipulate existing Fedora object.
 
  $pid = “test:1”;
  $fedora_object = islandora_object_load($pid);
+or
+ $fedora_object = $repository->getObject($pid);
 
 ===Returns TRUE if PID is valid
  isset($fedora_object);
 
 === Purge Object from repository
  $fedora_object->repository->purgeObject($pid);
+or
+ $repository->purgeObject($pid);
 
 === Delete Object from repository
  $fedora_object->delete
