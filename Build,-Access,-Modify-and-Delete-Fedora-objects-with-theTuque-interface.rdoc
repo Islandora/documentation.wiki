@@ -59,8 +59,9 @@ or
 === Returns an array of associative arrays.
 
  $rels = $fedora_object->relationships->get()
-=== Each array shows values relevant to both the predicate and the object of that relationship
- 
+=== Each array has two keys, each pointing to its own associative array of values. 
+ [0] = Array
+   (
     [predicate] => Array
         (
             [value] => hasModel
@@ -73,7 +74,7 @@ or
             [literal] => 
             [value] => islandora:collectionCModel
         )
-
+   )
  
 == Datastreams
 === Get all datastreams as an array
