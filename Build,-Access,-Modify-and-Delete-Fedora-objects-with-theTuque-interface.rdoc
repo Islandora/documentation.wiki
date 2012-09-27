@@ -25,11 +25,9 @@ Create array of ContentModels for the object.  This will normally be a single el
 
  module_load_include('inc', 'islandora', '/includes/islandora.ingest');
  $fedora_object = islandora_ingest_get_object($content_models, $collection_pid, 'isMemberOf', $namespace);
-
-=== Create the object directly with tuque.
-
+or create the object directly with tuque:
  $fedora_object = $repository->constructObject($namespace); // allow fedora to generate a PID
-or
+or with a specified PID:
  $fedora_object = $repository->constructObject($pid); // create an object with the given PID
  
 === Label the object
