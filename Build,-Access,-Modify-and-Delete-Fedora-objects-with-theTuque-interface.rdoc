@@ -25,7 +25,6 @@ Create array of ContentModels for the object.  This will normally be a single el
 
  $new_datastream->label = 'MYDSID';
  $new_datastream->mimetype = 'something/something';
-
  $new_datastream->setContentFromUrl(URL_TO_CONTENT);
 or
  $new_datastream->setContentFromFile(PATH_TO_CONTENT);
@@ -45,7 +44,7 @@ or
  $new_fedora_object = islandora_ingest_add_object($fedora_object);
 
 == Working with existing objects. 
-Create object to access and manipulate existing Fedora object.
+=== Create object to access and manipulate existing Fedora object.
 
  $pid = “test:1”;
  $fedora_object = islandora_object_load($pid);
