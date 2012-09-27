@@ -49,6 +49,9 @@ or
  $pid = “test:1”;
  $fedora_object = islandora_object_load($pid);
 
+===Returns TRUE if PID is valid
+ isset($fedora_object);
+
 === Purge Object from repository
  $fedora_object->repository->purgeObject($pid);
 
