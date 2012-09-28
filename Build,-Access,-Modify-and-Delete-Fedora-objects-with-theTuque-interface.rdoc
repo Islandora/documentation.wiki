@@ -1,7 +1,7 @@
 = Using the Tuque API to build and manipulate Fedora Repository objects.
 
 == Connecting to a Fedora Repository
-===To connect directly to a Fedora Repository using the tuque library assemble these objects:
+===To connect directly to a Fedora Repository using the tuque library:
 
  $connection = new RepositoryConnection($fedoraUrl, $username, $password);
  $connection->reuseConnection = TRUE;
