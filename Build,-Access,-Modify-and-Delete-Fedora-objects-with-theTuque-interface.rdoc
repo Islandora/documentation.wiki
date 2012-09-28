@@ -1,13 +1,18 @@
 = Using the Tuque API to build and manipulate Fedora Repository objects.
 
 == Connecting to a Fedora Repository
-It is possible to connect directly to a Fedora Repository using the tuque library. For this, you need to assemble a few different objects:
+===To connect directly to a Fedora Repository using the tuque library assemble these objects:
 
  $connection = new RepositoryConnection($fedoraUrl, $username, $password);
  $connection->reuseConnection = TRUE;
  $repository = new FedoraRepository(
         new FedoraApi($connection),
         new SimpleCache());
+
+=== The IslandoraTuque class provides wrappers for convenience.
+
+ module_load_include('inc', 'islandora', 'includes/tuque');
+ $repository= new IslandoraTuque();
 
 All interaction with Fedora can now take place through the $repository object.
 
@@ -59,14 +64,13 @@ or
  $fedora_object->relationships->remove(FEDORA_MODEL_URI, 'hasModel', 'islandora:collectionCModel');
  $fedora_object->relationships->add(FEDORA_MODEL_URI, 'hasModel', 'islandora:imageCModel');
 
-=== Ingest object into fedora repository. 
+=== Ingest object into fedora repository 
  $new_fedora_object = islandora_ingest_add_object($fedora_object);
-or
+or ingest with existing repository object
  $repository->ingestObject($fedora_object);
 
 == Working with existing objects. 
 === Create object to access and manipulate existing Fedora object.
-
  $pid = “test:1”;
  $fedora_object = islandora_object_load($pid);
 or
@@ -146,5 +150,5 @@ or
  $datastream->content = file_get_contents('http://myexample.com/sample.jpg')); 
 
 == Access Resource Index
- $objects = $fedora_object->repository->ri->itqlQuery($query, 'unlimited', '0');
+ $objects = $fedora_object->repository->ri->itqlQuery($query, 'unlimited', '0'); // for itql
  $objects = $fedora_object->repository->ri->sparqlQuery($query); // for SparQL queries
