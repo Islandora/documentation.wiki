@@ -11,10 +11,10 @@ This will become the ongoing agenda for the Roadmap meetings, as I realize we wi
         * Sprint communication - outcome of last sprint 
 * The developers at DiscoveryGarden Inc. have just completed a Drupal 7 sprint that has moved forward Islandora 7 development. Here is a summary of some of the tasks they completed in the last two weeks:
 * Islandora 7 passes the Drupal coder module.
-* * *  Islandora Core
-* * *  Collection Solution Pack
-* * *  PDF Solution Pack
-* * *  Image Solution Pack
+* Islandora Core
+* Collection Solution Pack
+* PDF Solution Pack
+* Image Solution Pack
 * Solution pack installers are in place, including the framework and a more robust installer/configuration screen
 * PDF and image solution packs have been enhanced to take advantage of this framework
 * Audio solution pack development has begun. The player has been abstracted into another module called islandora_jwplayer. This is the beginning of a far more modular approach to viewers in Islandora. The current working code is in github, but should not be considered completed.
