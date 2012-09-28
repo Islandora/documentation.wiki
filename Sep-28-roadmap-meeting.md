@@ -23,3 +23,4 @@ This will become the ongoing agenda for the Roadmap meetings, as I realize we wi
 * Roadmap/development Process
     * New feature/module documentation
 * CompSci 481 Proposals
+    * https://docs.google.com/presentation/d/1bWcQ_j0g77CNaQ17hQaxt__ibNRc7e96W2R5BVtvlsA
