@@ -26,7 +26,8 @@ This will become the ongoing agenda for the Roadmap meetings, as I realize we wi
 * https://github.com/Islandora/islandora_solution_pack_audio/tree/7.x
 * https://github.com/Islandora/islandora_jwplayer
 
-* Timeline
+* Timeline - November for Islandora 6 and Islandora 7 releases. Basic Image, PDF and Audio. Book Solution pack needs to be finalized for Islandora 6 and then plan the sprint to push to Islandora 7. 
+
 * Drupal.org module
     * Solution Packs
         * IR (intersection of UPEI and DGI efforts)
