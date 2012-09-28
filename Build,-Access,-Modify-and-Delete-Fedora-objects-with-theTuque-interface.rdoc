@@ -9,7 +9,7 @@
         new FedoraApi($connection),
         new SimpleCache());
 
-=== The IslandoraTuque class provides wrappers for convenience.
+=== The IslandoraTuque class provides a simple constructor for Islandora users.
 
  module_load_include('inc', 'islandora', 'includes/tuque');
  $repository= new IslandoraTuque();
