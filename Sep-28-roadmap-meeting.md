@@ -1,7 +1,7 @@
 This will become the ongoing agenda for the Roadmap meetings, as I realize we will not get through all these items in 1 hour.
 
-Attending: Paul Pound, Donald Moses, Mark Leggott, Kirsta Stapelfeldt, Jonathan Green, David Wilcox
-Apologies: Gervais de Montbrun
+* Attending: Paul Pound, Donald Moses, Mark Leggott, Kirsta Stapelfeldt, Jonathan Green, David Wilcox
+* Apologies: Gervais de Montbrun
 
 ### Agenda
 * Releases
