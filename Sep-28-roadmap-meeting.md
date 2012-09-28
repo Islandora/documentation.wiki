@@ -19,13 +19,12 @@ This will become the ongoing agenda for the Roadmap meetings, as I realize we wi
 * PDF and image solution packs have been enhanced to take advantage of this framework
 * Audio solution pack development has begun. The player has been abstracted into another module called islandora_jwplayer. This is the beginning of a far more modular approach to viewers in Islandora. The current working code is in github, but should not be considered completed.
 * Github URLs:
-https://github.com/Islandora/islandora/tree/7.x
-https://github.com/Islandora/islandora_solution_pack_pdf/tree/7.x
-https://github.com/Islandora/islandora_solution_pack_image/tree/7.x
-https://github.com/Islandora/islandora_solution_pack_collection
-https://github.com/Islandora/islandora_solution_pack_audio/tree/7.x
-https://github.com/Islandora/islandora_jwplayer
-
+* https://github.com/Islandora/islandora/tree/7.x
+* https://github.com/Islandora/islandora_solution_pack_pdf/tree/7.x
+* https://github.com/Islandora/islandora_solution_pack_image/tree/7.x
+* https://github.com/Islandora/islandora_solution_pack_collection
+* https://github.com/Islandora/islandora_solution_pack_audio/tree/7.x
+* https://github.com/Islandora/islandora_jwplayer
         * Timeline
         * Drupal.org module
     * Solution Packs
