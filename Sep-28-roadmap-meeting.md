@@ -6,7 +6,7 @@ This will become the ongoing agenda for the Roadmap meetings, as I realize we wi
 ### Agenda
 * Releases
     * Islandora 6
-        * Release Management - meeting between Alan and Melissa as incoming Islandora 6 release management team. Melissa will do the testing in six, Alan will do the packaging. 
+        * Release Management - meeting between Alan and Melissa as incoming Islandora 6 release management team. Melissa will do the testing in six, Alan will do the packaging. Jonathan to grant merge permissions to Alan. Currently 40 tickets open in Islandora 6. Have scheduled a half day meeting with Alan, Melissa, and the Roadmap team on October 10th at UPEI so that we can prioritize current tickets and plan the next Islandora 6 release. Email has been sent to Alan and Melissa, and meeting scheduled.  
     * Islandora 7
         * Sprint communication
         * Timeline
