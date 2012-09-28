@@ -6,7 +6,7 @@ This will become the ongoing agenda for the Roadmap meetings, as I realize we wi
 ### Agenda
 * Releases
     * Islandora 6
-        * Release Management
+        * Release Management - meeting between Alan and Melissa as incoming Islandora 6 release management team. Melissa will do the testing in six, Alan will do the packaging. 
     * Islandora 7
         * Sprint communication
         * Timeline
