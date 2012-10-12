@@ -2,7 +2,7 @@ In Attendance: Donald Moses, Paul Pound, Jonathan Green, David Wilcox, Kirsta St
 Apologies: Mark Leggott
 
 * Newspaper Solution Pack Google Document: to be put in the readme for the relevant Github repo, posted to the list. Donald to paste link to document in here? 
-* Generic Research Solution Pack: 
+* Generic Research Solution Pack: Document is currently private. Need to ask Mark if it's ready to go. People can request access if they want to see - https://docs.google.com/document/d/123bfC5tlkvL6BetcW0-Ky4GWdy_osIhIoGQ-FlYNvAQ/edit
 * XML forms is almost fully functional in Drupal 7
 * Workflow is being tackled in sprint right now
 * Image viewer being researched
