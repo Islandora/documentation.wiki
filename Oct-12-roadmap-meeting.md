@@ -9,3 +9,6 @@ Apologies: Mark Leggott
 * XML forms is almost fully functional in Drupal 7
 * Workflow is being tackled in sprint right now
 * Image viewer being researched
+
+## Ticket Review Meeting
+* Tickets that remain are valid and set at the appropriate level (based on the sample reviewed in the half-day ticket review meeting, and David's ticket cull in the last year)
