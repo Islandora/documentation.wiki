@@ -8,3 +8,4 @@
 * "April 27th":https://github.com/Islandora/islandora/wiki/April-27-Roadmap-Meeting
 * "Sep 14th":https://github.com/Islandora/islandora/wiki/Sep-14-Roadmap-Meeting
 * "Sep 28th":https://github.com/Islandora/islandora/wiki/Sep-28-Roadmap-Meeting
+* "Oct 12":https://github.com/Islandora/islandora/wiki/Sep-28-Roadmap-Meeting
