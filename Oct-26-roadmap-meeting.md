@@ -10,16 +10,17 @@ Items from prior meetings that are not resolved?
 
 Drupal.org module
 
-    Solution Packs
-        IR (intersection of UPEI and DGI efforts)
-        Image
-        PDF
-        Collection
-        Generic Research Data
-    Modules
-        Authority/solr_autocomplete
-        Workflows
-        Technical MD
+### Solution Packs
+* IR (intersection of UPEI and DGI efforts)
+* Image
+* PDF
+* Collection
+* Generic Research Data
+
+### Modules
+* Authority/solr_autocomplete
+* Workflows
+* Technical MD
 
 ### Sandbox/VMs
 * Gervais and updating VM/Sandbox with rolling releases - Gervais invited to this meeting. His initial thoughts are available at http://support.vre.upei.ca/issues/7351. How are we managing VMs and sandbox with rolling releases?
