@@ -1,12 +1,10 @@
-Agenda:
+### Agenda:
 
 * Hamburg
 * Scrum Retrospective & Review Meetings
 * Release schedule/approach
 
-Items from prior meetings that are not resolved?
-
-
+_Items from prior meetings that are not resolved?_
 
 Drupal.org module
 
