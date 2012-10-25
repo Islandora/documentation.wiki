@@ -3,6 +3,8 @@
 * Hamburg
 * Scrum Retrospective & Review Meetings
 * Release schedule/approach
+* Release management (dm)
+     * instead of an individual being responsible for the entire code base is distributed release management an option? Eg. one person would be responsible for the core module, another would be responsible for the book sp, another for the solr module, etc. I think that would be more sustainable ?
 
 _Items from prior meetings that are not resolved?_
 
@@ -14,11 +16,14 @@ Drupal.org module
 * PDF
 * Collection
 * Generic Research Data
+* Image Annotation
+
 
 ### Modules
 * Authority/solr_autocomplete
 * Workflows
 * Technical MD
+* Taverna
 
 ### Sandbox/VMs
 * Gervais and updating VM/Sandbox with rolling releases - Gervais invited to this meeting. His initial thoughts are available at http://support.vre.upei.ca/issues/7351. How are we managing VMs and sandbox with rolling releases?
@@ -30,4 +35,5 @@ Drupal.org module
 ### CompSci 481 Proposals
 
 * https://docs.google.com/presentation/d/1bWcQ_j0g77CNaQ17hQaxt__ibNRc7e96W2R5BVtvlsA/edit
+     * Update ... students have taken on the Taverna integration.
 
