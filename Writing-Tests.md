@@ -6,13 +6,25 @@ All tests will be written using Drupal's [Simpletest](http://drupal.org/project/
 
 ### Drupal 6
 1. Download and install any external dependencies (most likely `php_curl`).
+1. Download, install, and enable the `devel` module for the `dd()` function.
 1. Download and install the [Simpletest module](http://drupal.org/project/simpletest).
 1. Install the Drupal patch that is supplied with the Simpletest module
 1. (Optional, but likely a good idea) Update each of your Islandora module/libraries
 1. Run update.php
 
 ### Drupal 7
-Simpletest is part of Drupal Core in Drupal 7, so you shouldn't have to do anything!
+Simpletest is part of Drupal Core in Drupal 7, so you shouldn't have to do anything other than download, install, and enable the `devel` module for debugging with the `dd()` function.
+
+### Testing with Fedora
+If you need to perform some Fedora functionality in your tests, which is most likely the case, you need to add a special user to your Fedora installation.  Add the following XML snippet to your `$FEDORA_HOME/server/config/fedora-users.xml` file:
+
+```
+<user name="simpletestuser" password="41fe63c9636c6649f0a4747400f0f95e">
+  <attribute name="fedoraRole">
+    <value>administrator</value>
+  </attribute>
+</user>
+```
 
 ## Anatomy of a test file
 
@@ -60,6 +72,8 @@ In order for tests to be used by Simpletest, four things must be done:
 The static `getInfo()` function is used by Simpletest's interface when choosing which tests to run.  It returns an associative array of the form:
 
 ```php
+<?php
+
 array( 
     'name' => 'Name of test case',
     'description' => 'Describes what gets tested',
@@ -92,12 +106,14 @@ If you're writing a DrupalWebTestCase, the `setUp()` method becomes much more im
 The name of every test method must begin with a lowercase 'test'.  In order to follow proper Drupal style guides, the method name must be in drinking camel case (e.g. `testSomeFunctionality()`).  All test methods will perform one or more assertions.  If any assertion fails, the test fails.  By extending DrupalUnitTestCase or DrupalWebTestCase, you automatically have access to a great many [assertions](http://drupal.org/node/265828).  Here's an example of a trivial test function
 
 ```php
+<?php
+
 public function testSomething() {
     $this->assertTrue(TRUE, "This test will always pass");
 }
 ```
 
-#### A complete example
+#### A complete unit test example
 Putting it all together, here's an example of a unit test file:
 
 ```php
@@ -109,37 +125,102 @@ class MyUnitTestCase extends DrupalUnitTestCase {
 
     public static function getInfo() {
         return array( 
-            'name' => 'Name of test case',
-            'description' => 'Describes what gets tested',
-            'group' => 'Group the test case belongs to',
+            'name' => 'My Unit Test Case',
+            'description' => 'Tests a test object',
+            'group' => 'Some Test Group',
         );
     }
 
     public function setUp() {
+        parent::setUp();
         $this->myTestObject = new TestObject();
     }
 
     public function testMyObject() {
-        $this->assertTrue($this->myTestObject->someMethod(), "This test will pass if someMethod() returns TRUE");
+        $this->assertNotNull($this->myTestObject, "This test should always pass because we create 'myTestObject' in the setUp() method.");
     }
 }
 ```
 
-## Unit Tests
+## IslandoraWebTestCase
 
-Unit tests do not require a running instance of Drupal.  Because of this, they are much faster than their web test counterparts and are preferred over web tests whenever possible.  In order to provide
+If you're writing web tests, a lot of the legwork is already done for you if you choose to extend IslandoraWebTestCase instead of DrupalWebTestCase.  It is located in the main Islandora repository in the file `islandora/fedora_repository.test.inc`.
 
+### Features
+IslandoraTestCase handles the Drupal bootstrapping process for you, as well as creating and logging in a test user with Fedora permissions.  The test user is available as the protected member variable `$privileged_user`.  There's even a utility function for invoking module hooks, convienently named `invoke()`.  
 
-## Writing Web Tests
+### Requirements
+All you have to do is provide an implementation for the abstract `getModuleName()` method that returns the name of the module you are testing as a string.  You can optionally override the `getUserPermissions()` function to provide extra permissions for the test user.
+
+If you choose to override the `setUp()` method, be sure to call `parent::setUp()`, or the Drupal bootstrapping process will not occur.
+
+### Example
+
+Assuming we have a module named 'example_module', here's an example IslandoraTestCase to test 'example_module'.
+
+```php
+<?php
+
+// For IslandoraTestCase
+module_load_include('inc', 'fedora_repository', 'fedora_repository.test');
+
+/**
+ *  An example illustrating the usage of IslandoraTestCase.  Performs tests on the imaginary 'example_module'
+ *  module.
+ */
+class ExampleIslandoraTestCase extends IslandoraTestCase {
+
+    // Needed for invoke() and setUp(), amongst other things.
+    protected function getModuleName() {
+        return "example_module";
+    }
+
+    // Here we're adding an extra permission on top of the standard Fedora permissions.
+    protected function getUserPermissions {
+        $out = parent::getUserPermissions();
+        $out[] = 'some new permission';
+        return $out;
+    }
+
+    // Here we perform any additional setup on top of bootstrapping Drupal and logging in a test user.
+    public function setUp() {
+        parent::setUp();
+
+        // Do your extra setup here!
+    }
+
+    // Example test function.
+    // Asserts the output of a hook is not null
+    public function testSomeHook() {
+        $results = $this->invoke('some_hook');
+        $this->assertNotNull($results, "The results of 'some_hook' are not NULL.");
+    }
+}
+```
+
+## Test Guidelines
 
 While developing new features or revisiting old code, it is the task of the developer to provide tests demonstrating that the basic functionality of the code is working as expected.  This can be a daunting task, especially when facing a large and established code base.  Although the exercise of creating tests ultimately results in a judgement call of some sort, here are a few basic guidelines to help get you started.
 
-## Test the interface, not the implementation.
+### Unit vs. Web
 
-This approach to testing is known as [Black Box Testing](http://en.wikipedia.org/wiki/Black-box_testing).  If you are testing a particular class or collection of functions, you should ensure the output received from all public functions is as expected given the input you have provided.
+If you don't need a full Drupal context in order to execute your tests, you should always use unit tests over web tests.  They are significantly faster without the required overhead of bootstrapping a Drupal instance.  Web test cases should only be used when a Drupal context is required.  
 
-## Sometimes you want to fail.
+### Debugging
 
-At times, code should be expected to fail gracefully when confronted with incomplete or missing parameters.  In situations like this, we often want to let it fail and negate that output in the assert statement. 
+Nobody's perfect.  Code normally doesn't magically work the first time every time, including test code.  Unfortunately, there's an extra hoop you'll have to jump through if you want to debug your test code.  Since web test cases run in their own Drupal context, which dissipates as soon as the test function has finished execution, normal Watchdog logging will not work.  You need to install and enable the `devel` module so that you can use `dd()` to log.  Output from `dd()` appears in `/tmp/drupal-debug.txt`, which you can `tail` as you execute your test suite.
 
+### Test the interface, not the implementation.
+
+This approach to testing is known as [Black Box Testing](http://en.wikipedia.org/wiki/Black-box_testing).  Black box testing performs tests on an interface, without needing to know the implementation details of the module being tested.  All public functions should have at least one test, and tests should verify that the function's output is appropriate given the input that you provide.  If you are testing a module, each of the module's hooks should have at least one associated test method.  
+
+The reason why we write black box tests is so that as developers, we encounter significantly reduced risk when refactoring code.  With a robust suite of tests in place for any given module, we can feel safe performing large refactors because we know that we will be alerted immediately if any new code interferes with the module's expected behavior.  
+
+### Sometimes you want to fail.
+
+At times, code should be expected to fail, especially if a function is provided faulty mangled data or incorrect arguments.  These situations should be tested using the `assertFalse()` and `assertNull()` assertions.
+
+### Keep it simple
+
+You want your test functions to be as small as possible.  When possible, you should only test one behavior or function per test method.  There's nothing worse than a complicated and messy test function, especially when the function or behavior you are testing is also complicated and messy.
  
