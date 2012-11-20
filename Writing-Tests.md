@@ -2,6 +2,27 @@ At Discovery Garden, we're implementing [Continuous Integration](http://en.wikip
 
 All tests will be written using Drupal's [Simpletest](http://drupal.org/project/simpletest) module, which has been integrated into the [Drupal Core](http://drupal.org/project/drupal) as of version 7.  The Simpletest module provides some conveniences for writing tests, and can be used to develop unit tests for verifying basic functionality outside of a fully bootstrapped Drupal context.  The Simpletest module also has the ability run what it calls "web" tests, providing a fully bootstrapped Drupal context for each test function.
 
+## Simpletest Installation
+
+### Drupal 6
+
+### Drupal 7
+
+## Anatomy of a test file
+
+All test files end in the extension _.test_, and should reside alongside the code whose functionality is being tested.  For example, if you have a module with a basic file structures such as
+* my_module
+* * my_module.module
+* * my_module.info
+* * my_module.install
+
+## Unit Tests
+
+Unit tests do not require a running instance of Drupal.  Because of this, they are much faster than their web test counterparts and are preferred over web tests whenever possible.  In order to provide
+
+
+## Writing Web Tests
+
 While developing new features or revisiting old code, it is the task of the developer to provide tests demonstrating that the basic functionality of the code is working as expected.  This can be a daunting task, especially when facing a large and established code base.  Although the exercise of creating tests ultimately results in a judgement call of some sort, here are a few basic guidelines to help get you started.
 
 ## Test the interface, not the implementation.
