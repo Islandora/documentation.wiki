@@ -13,13 +13,24 @@ All tests will be written using Drupal's [Simpletest](http://drupal.org/project/
 All test files end in the extension `.test`, and should reside alongside the code whose functionality is being tested.  For example, if you have a module with a basic file structure such as
 
 * `my_module`
-    * `my_module.module`
     * `my_module.info`
     * `my_module.install`
+    * `my_module.module`
 
-In Drupal 6, all you have to do is create a `my_module.test` file and place it in the `my_module` directory.  If you're in Drupal 7, and additional step of pushing the file name onto the files array in your `.info` file.  Simply add a line like this to your `.info` file:
+In Drupal 6, all you have to do is create a `my_module.test` file and place it in the `my_module` directory.  If you're in Drupal 7, there's the additional step of pushing the file name onto the files array in your `.info` file.  Simply add a line like this to your `.info` file:
 
 `files[] = my_module.test`
+
+You are not limited to a single test file per module, and can have any number of test files so long as they all end in the `.test` extension.  Let's say we've added an extra include file to`my_module`, and our directory structure looks like this:
+
+* `my_module`
+    * `my_module.info`
+    * `my_module.install`
+    * `my_module.module`
+    * `my_module.inc`    
+
+If we wanted to write web tests for the module (to test its hooks, for example) and unit tests for the functions in the include file, we can create `my_module.test` and `my_module.inc.test`, respectively.
+
 
 ## Unit Tests
 
