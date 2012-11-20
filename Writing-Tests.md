@@ -10,6 +10,8 @@ All tests will be written using Drupal's [Simpletest](http://drupal.org/project/
 
 ## Anatomy of a test file
 
+### File names and locations
+
 All test files end in the extension `.test`, and should reside alongside the code whose functionality is being tested.  For example, if you have a module with a basic file structure such as
 
 * `my_module`
@@ -29,9 +31,21 @@ You are not limited to a single test file per module, and can have any number of
     * `my_module.module`
     * `my_module.inc`    
 
-If we wanted to write web tests for the module (to test its hooks, for example) and unit tests for the functions in the include file, we can create `my_module.test` and `my_module.inc.test`, respectively.
+If we wanted to write web tests for the module (to test its hooks, for example) and unit tests for the functions in the include file, we can create `my_module.test` and `my_module.inc.test`, respectively, in the `my_module` folder.  If we're using Drupal 7, we'll also have to add the following two lines to `my_module.info`.
 
+`files[] = my_module.test`
+`files[] = my_module.inc.test`
 
+### File Contents
+
+All test files will contain a class definition for a class that ultimately extends either DrupalUnitTestCase or DrupalWebTestCase, but in either situation, the required boiler-plate code is essentially the same.
+
+In order for tests to be used by Simpletest, four things must be done:
+1. Extend either DrupalUnitTestCase or DrupalWebTestCase (or a class that extends either, like IslandoraWebTestCase - more on that later).
+2. Implement a static `getInfo()` function, which provides basic descriptive info for Simpletest's interface.
+3. Implement a `setUp()` method, which performs any neccessary initializations before running each test.
+4. Implement one or more methods beginning with 'test'.  All methods starting with 'test' in lower-case will be automatically invoked by Simpletest when the tests are run.
+ 
 ## Unit Tests
 
 Unit tests do not require a running instance of Drupal.  Because of this, they are much faster than their web test counterparts and are preferred over web tests whenever possible.  In order to provide
