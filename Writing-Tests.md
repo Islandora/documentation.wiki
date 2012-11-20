@@ -41,10 +41,11 @@ If we wanted to write web tests for the module (to test its hooks, for example) 
 All test files will contain a class definition for a class that ultimately extends either DrupalUnitTestCase or DrupalWebTestCase, but in either situation, the required boiler-plate code is essentially the same.
 
 In order for tests to be used by Simpletest, four things must be done:
+
 1. Extend either DrupalUnitTestCase or DrupalWebTestCase (or a class that extends either, like IslandoraWebTestCase - more on that later).
-2. Implement a static `getInfo()` function, which provides basic descriptive info for Simpletest's interface.
-3. Implement a `setUp()` method, which performs any neccessary initializations before running each test.
-4. Implement one or more methods beginning with 'test'.  All methods starting with 'test' in lower-case will be automatically invoked by Simpletest when the tests are run.
+1. Implement a static `getInfo()` function, which provides basic descriptive info for Simpletest's interface.
+1. Implement a `setUp()` method, which performs any neccessary initializations before running each test.
+1. Implement one or more methods beginning with 'test'.  All methods starting with 'test' in lower-case will be automatically invoked by Simpletest when the tests are run.
  
 ## Unit Tests
 
