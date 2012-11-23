@@ -1,6 +1,11 @@
 Releases
 * D7
+** DGI will take on the release mgt for the D7 version of Islandora. There'll be a schedule. Include that DGI is contrib. back to the community in release notes.
+** Dec 7 - release candidate packaged up by Jonathan.
+
 * D6
+** Alan will take on the release mgt for the D6 version. 
+** Dec 18th - release of lastest/stable version
 
 Documentation
 * Melissa A.
