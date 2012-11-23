@@ -27,7 +27,7 @@ Sprint Updates
 Islandora Architecture
 * RELS namespace
      * Issues encountered when deving the Annotation SP. Different ways of identifying page height/width. Different namespaces ... need a method to 'gate' the usage. 
-** the islandora ontology should go in a sub-directory in the module and update the README.
+     * the islandora ontology should go in a sub-directory in the module and update the README.
 
 Fedora Futures
 * top 2
@@ -35,4 +35,4 @@ Fedora Futures
      * commercial 
      * hybrid
 * High Level Use Cases
-     * performance/scalability
+     * performance/scalability - how can this be better described. improve the use case.
