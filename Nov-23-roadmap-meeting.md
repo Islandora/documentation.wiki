@@ -6,6 +6,7 @@ Releases
 * D6
      * Alan will take on the release mgt for the D6 version. 
      * Dec 18th - release of lastest/stable version
+     * Paul to update code comments. Nov 28-30th.
 
 Committers meeting
 * adobe connect ... who to contact to use this.
@@ -13,10 +14,15 @@ Committers meeting
 Documentation
 * Melissa A.
      * islandora ontology - namespaces/predicates for the RELS.
+     * working on Doxygen comments in the islandora code. Nelson is using a tool that he sent to Melissa.
 
 Sprint Updates
 * DGI
+     * almost all client focused
+     * multi-step ingest
+     * solr updates ... config page/role based searching
 * UPEI
+     * image annotation
 
 Islandora Architecture
 * RELS namespace
@@ -25,4 +31,8 @@ Islandora Architecture
 
 Fedora Futures
 * top 2
+     * 4 types.
+     * commercial 
+     * hybrid
 * High Level Use Cases
+     * performance/scalability
