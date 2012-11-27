@@ -45,6 +45,8 @@ or with a specified PID:
  $datastream_id = “TN”;
  $new_datastream = $fedora_object->constructDatastream($datastream_id);
 or
+ $datastream_id = "MODS";
+ $controlGroup = "X";
  $new_datastream = $fedora_object->constructDatastream($datastream_id, $controlGroup);
 
 === Set label, mimetype, and content as a minimum. Content may come from url, string, or file
