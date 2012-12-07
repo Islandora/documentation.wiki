@@ -6,5 +6,4 @@
 * Missing files and functions - is tuque ingest the only ingest now? In the includes folder there is a folder called ingest.inc that has a bunch of includes. Nigel and Adam have been doing a lot of ingest stuff. Ingest form and menu.inc were the only things in the file. DGI is suggesting an update given the significant refactoring of ingest framework recently. 
 * Settling on standards for naming is very important if code is to be developed against the evolving 7. Nigel suggests conventions be decided upon now. For now, for forms, he's moving them into their own file. File name should be the same form name, with the exception that the file name, instead of _form, it should be form.inc. (Nigel suggests we meet about this convention - perhaps add to a future committers meeting?)
 * Timeline for stability in Islandora 7 is not before Christmas.
-* Disappearing functions (outside of forms) 
-* 
+* Potential problems being caused by reorganization of code. 
