@@ -155,6 +155,22 @@ or
  $datastream->mimeType = “new/mimetype”;
  $datastream->content = file_get_contents('http://myexample.com/sample.jpg')); 
 
+=== Creating or updating a datastream that may or may not exist.
+
+  // Create DS or grab it.
+  if (!isset($fedora_object["JP2"])) {
+    $jp2_ds = $fedora_object->constructDatastream('JP2', 'M');
+  }
+  else {
+    $jp2_ds = $fedora_object["JP2"];
+  }
+  $jp2_ds->label = 'Derived display JP2.';
+  $jp2_ds->mimeType = 'image/jp2';
+  // Don't copy the file.
+  $jp2_ds->setContentFromFile($jp2_file, FALSE);
+  // May not need to be called if the DS already existed
+  $fedora_object->ingestDatastream($jp2_ds);
+
 == Access Resource Index
  $objects = $fedora_object->repository->ri->itqlQuery($query, 'unlimited', '0'); // for itql
  $objects = $fedora_object->repository->ri->sparqlQuery($query); // for SparQL queries
