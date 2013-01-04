@@ -17,6 +17,9 @@ Islandora6 Release
       * Mark needed here.
 * Charles Tassell will do the sandbox and VM for the release
 
+Communications
+* 
+
 Newspaper sprint?
 * 
 
