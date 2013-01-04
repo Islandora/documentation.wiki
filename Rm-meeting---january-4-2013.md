@@ -18,7 +18,9 @@ Islandora6 Release
 * Charles Tassell will do the sandbox and VM for the release
 
 Communications
-* 
+* Melissa has created a tweet plan to promote Islandora content to the community
+* chat with Kathleen
+* DGI - features re: code/sp
 
 Newspaper sprint?
 * 
