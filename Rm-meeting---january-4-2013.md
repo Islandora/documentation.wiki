@@ -23,7 +23,9 @@ Communications
 * DGI - features re: code/sp
 
 Newspaper sprint?
-* 
+* Danny working on it
+* that works like books, but uses the SeaDragon viewer ... inspired by the LoC viewer GUI
+* ingest method like books
 
 Archivematica and Islandora
 * 
