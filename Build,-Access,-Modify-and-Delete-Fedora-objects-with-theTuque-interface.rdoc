@@ -82,8 +82,10 @@ or ingest with existing repository object
 or
  $fedora_object = $repository->getObject($pid);
 
-===Returns TRUE if PID is valid
- isset($fedora_object);
+=== Object evaluates to FALSE if the Object doesn't exist.
+ if (!$fedora_object) {
+   drupal_set_message("Fedora Object isn't in the repo!");
+ }
 
 === Purge Object from repository
  $fedora_object->repository->purgeObject($pid);
