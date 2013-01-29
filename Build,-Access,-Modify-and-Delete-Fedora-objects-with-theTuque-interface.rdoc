@@ -95,6 +95,9 @@ or
 === Delete Object from repository
  $fedora_object->delete
 
+=== Get PID of object.
+ $pid = $fedoraObject->id;
+
 == Accessing RELS_EXT
 === Returns an array of associative arrays representing all relationships.
 
