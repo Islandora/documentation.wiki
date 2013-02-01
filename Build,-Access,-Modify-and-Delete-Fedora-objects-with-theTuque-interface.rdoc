@@ -130,7 +130,7 @@ or
  $datastream = $fedora_object['dsid'];
 
 === Get properties of Datastream.
- $pid = $datastream->id;
+ $dsid = $datastream->id;
 
 === All datastream properties. Not case sensitive.
   label
