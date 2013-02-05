@@ -70,6 +70,11 @@ or
  $fedora_object->relationships->remove(FEDORA_MODEL_URI, 'hasModel', 'islandora:collectionCModel');
  $fedora_object->relationships->add(FEDORA_MODEL_URI, 'hasModel', 'islandora:imageCModel');
 
+=== Manipulate object's RELS-INT
+
+ $fedora_object['your dsid']->relationships->remove(ISLANDORA_SCHOLAR_EMBARGO_RELS_URI, 'embargo-until');
+ $fedora_object['your dsid']->relationships->add(ISLANDORA_SCHOLAR_EMBARGO_RELS_URI, 'embargo-until', 'some date', TRUE);
+
 === Ingest object into fedora repository 
  $new_fedora_object = islandora_ingest_add_object($fedora_object);
 or ingest with existing repository object
