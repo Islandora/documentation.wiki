@@ -12,7 +12,7 @@
 === The IslandoraTuque class provides a simple constructor for Islandora users.
 
  D7 module_load_include('inc', 'islandora', 'includes/IslandoraTuque');
- D6 module_load_include('inc', 'islandora', 'includes/tuque');
+ D6 module_load_include('inc', 'fedora_repository', 'api/tuque');
  $repository= new IslandoraTuque();
 
 All interaction with Fedora can now take place through the $repository object.
