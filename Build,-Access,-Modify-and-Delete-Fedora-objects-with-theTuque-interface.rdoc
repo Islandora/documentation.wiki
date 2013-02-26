@@ -13,7 +13,8 @@
 
  D7 module_load_include('inc', 'islandora', 'includes/IslandoraTuque');
  D6 module_load_include('inc', 'fedora_repository', 'api/tuque');
- $repository= new IslandoraTuque();
+ $my_islandora_tuque = new IslandoraTuque();
+ $repository = $my_islandora_tuque->repository;
 
 All interaction with Fedora can now take place through the $repository object.
 D7 There are some wrapper functions that handle some errors and fire some hooks in islandora.module.
