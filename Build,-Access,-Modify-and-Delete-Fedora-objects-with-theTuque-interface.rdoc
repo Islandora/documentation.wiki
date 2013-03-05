@@ -32,7 +32,16 @@ Create array of ContentModels for the object.  This will normally be a single el
 === Create the object using the factory method.
 
  module_load_include('inc', 'islandora', '/includes/ingest.form');
- $fedora_object = islandora_ingest_form_get_object($content_models, $parent_pid, 'isMemberOf', $namespace);
+   $config = array(
+    'id' =>$pid,
+    'namespace' =>'unused_if_id_is_supplied',
+    'label' => 'my object label',
+    'collections' => array('islandora:mystuff', 'islandora:sharedStuff),
+    'models' => array('islandora:collectionCModel')
+  );
+  $fedora_object = islandora_ingest_form_prepare_new_object($config);
+
+
 or create the object directly with tuque:
  $fedora_object = $repository->constructObject($namespace); // allow fedora to generate a PID
 or with a specified PID:
