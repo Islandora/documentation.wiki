@@ -71,6 +71,9 @@ or
 or
  $new_datastream->setContentFromString(“content”);
 
+====For datastreams of the Redirect control group:
+  $new_datastream->url = 'some redirect URL';
+
 === Add datastream to object
 
  $fedora_object->ingestDatastream($new_datastream);
