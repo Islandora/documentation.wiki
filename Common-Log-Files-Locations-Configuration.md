@@ -21,16 +21,17 @@ The page appeared to work but something is missing or an action didn't take plac
 
 Sometimes when working on a problem its useful to export the logs into a shareable format so that others in the community can help troubleshoot the problem. There are several ways to do this. If you have Drush installed you can dump the table like so:
 
-drush sql-dump --tables-list="watchdog" > watchdog.sql
+`drush sql-dump --tables-list="watchdog" > watchdog.sql`
 
 Or you render the logs to a file:
  
-drush ws --count=1000 >watchdog.log
+`drush ws --count=1000 >watchdog.log`
+
 For more options to ws, use “drush help ws”. Since using “drush ws” doesn’t provide all the information in the watchdog its recommended that you use “drush sql-dump” for sharing.
 
 You can import a dump watchdog log like so:
 
-drush sql-query "TRUNCATE watchdog;"; drush sql-cli < watchdog.sql
+`drush sql-query "TRUNCATE watchdog;"; drush sql-cli < watchdog.sql`
 
 This will remove your local watchdog so be careful!
 
@@ -40,6 +41,7 @@ The location of the apache error log and what other logs (access, etc) are avail
 
 Here are some typical locations for the log files:
 
+```
 Ubuntu/Apache 2: 
   Error Log: /var/log/apache2/error.log
   Access Log: /var/log/apache2/access.log 
@@ -47,6 +49,7 @@ Ubuntu/Apache 2:
 CentOS/Apache 2:
   Error Log: /var/log/httpd/error_log
   Access Log: /var/log/httpd/access_log
+```
 
 Check when:
 The page white screens, check the Apache error log first, it most likely will be a PHP syntax error.
@@ -55,15 +58,15 @@ To customize the output of the apache logs (Set the log level, etc) follow the i
 
 Any changes to the configuration of Apache require that Apache be restarted.
 
-Ubuntu: _service apache2 restart_
+Ubuntu: `service apache2 restart`
 
-CentOS: _service https restart_
+CentOS: `service https restart`
 
 ## Fedora
 
-There are several log files kept by Fedora they are kept in several different directories. Information generated from the "$FEDORA_HOME/client/bin" scripts is logged to "$FEDORA_HOME/client/logs"; typically you won't need to review these logs. The bulk of interesting information is stored in "$FEDORA_HOME/server/logs". Here you will find fedora.log, fesl.log, and sometimes fedoragsearch.log, djatoka.log depending on how GSearch and Adore-Djatoka are configured.
+There are several log files kept by Fedora they are kept in several different directories. Information generated from the **"$FEDORA_HOME/client/bin"** scripts is logged to **"$FEDORA_HOME/client/logs"**; typically you won't need to review these logs. The bulk of interesting information is stored in **"$FEDORA_HOME/server/logs"**. Here you will find fedora.log, fesl.log, and sometimes fedoragsearch.log, djatoka.log depending on how GSearch and Adore-Djatoka are configured.
 
-You can configure the various logs in Fedora by modifying "$FEDORA_HOME/server/config/logback.xml". Typically there are two log files fedora.log, and fesl.log configured for the loggers "fcrepo", "jaas", "xacml". 
+You can configure the various logs in Fedora by modifying **"$FEDORA_HOME/server/config/logback.xml"**. Typically there are two log files fedora.log, and fesl.log configured for the loggers _fcrepo_, _jaas_, _xacml_. 
 
 You can set the log levels for any of the defined loggers by changing the @level attribute to either (**DEBUG, INFO, WARN, ERROR, FATAL**).
 
@@ -71,40 +74,48 @@ You can create separate log files for any of the defined loggers by defining a n
 
 Fedora uses SLF4J with Logback in more recent versions, prior to version 3.4 Fedora used Log4J, which is still used in GSearch. For a full list of configuration options refer to each of those projects documentation.
 
-fedoragsearch.log can be configured before building with ant, or via the configuration file "$CATALINA_HOME/webapps/fedoragsearch/WEB-INF/classes/log4j.xml" can be modified after GSearch has been configured.
+fedoragsearch.log can be configured before building with ant, or via the configuration file **"$CATALINA_HOME/webapps/fedoragsearch/WEB-INF/classes/log4j.xml"** can be modified after GSearch has been configured.
 
 Set the output of fedoragsearch for versions of gsearch prior to 2.3
-`<appender name="FILEOUT" class="org.apache.log4j.FileAppender">
+```
+<appender name="FILEOUT" class="org.apache.log4j.FileAppender">
  <param name="File" value="/usr/local/fedora/server/logs/fedoragsearch.log">
  …
-</appender>`
-
+</appender>
+```
 Set the output of fedoragsearch for versions of gsearch 2.3 or later
-`<appender name="FILEOUT" class="org.apache.log4j.DailyRollingFileAppender">
+```
+<appender name="FILEOUT" class="org.apache.log4j.DailyRollingFileAppender">
   <param name="File" value="/usr/local/fedora/server/logs/fedoragsearch.daily.log"/>
   …
-</appender>`
+</appender>
+```
 
 Set the level of output (DEBUG, INFO, WARN, ERROR, FATAL) for versions of gsearch prior to 2.3 append LEVELG to the selected level, for search 2.3 and later only use the level.
-`<logger name="dk.defxws.fedoragsearch" additivity="false">
+```
+<logger name="dk.defxws.fedoragsearch" additivity="false">
  <level value="DEBUGLEVELG" />
  <appender-ref ref="FILEOUT"/>
-</logger>`
+</logger>
+```
 
-Include SOLR logs in the fedoragsearch.log. Set the level of output (DEBUG, INFO, WARN, ERROR, FATAL) for versions of gsearch prior to 2.3 append LEVELS
-`<logger name="dk.defxws.fgssolr" additivity="false">
+Include SOLR logs in the fedoragsearch.log. Set the level of output (**DEBUG, INFO, WARN, ERROR, FATAL**) for versions of gsearch prior to 2.3 append LEVELS
+```
+<logger name="dk.defxws.fgssolr" additivity="false">
  <level value="DEBUGLEVELS" />
  <appender-ref ref="FILEOUT"/>
-</logger>`
+</logger>
+```
 
 You can define more than one appender to separate out the various logs in log4j.xml. Or you can modify the tomcat logs as is demonstrated below.
 
-djatoka.log can be configured in “$CATALINA_HOME/webapps/adore-djatoka/WEB-INF/classes/log4j.properties”. While djatoka still uses log4j, it has a properties file rather than an xml file, so configuring it is slightly different.
+djatoka.log can be configured in **“$CATALINA_HOME/webapps/adore-djatoka/WEB-INF/classes/log4j.properties”**. While djatoka still uses log4j, it has a properties file rather than an xml file, so configuring it is slightly different.
 
 Here is an example “log4j.properties” the directory and level information is bolded:
 
 **REPORTING LEVELS: OFF, DEBUG, INFO, WARN, ERROR and  FATAL**
-`log.dir=/usr/local/fedora/server/logs/
+```
+log.dir=/usr/local/fedora/server/logs/
 datestamp=yyyy-MM-dd/HH:mm:ss.SSS/zzz
 roll.pattern.hourly=.yyyy-MM-dd.HH
 roll.pattern.daily=.yyyy-MM-dd
@@ -115,11 +126,12 @@ log4j.appender.defaultLog=org.apache.log4j.DailyRollingFileAppender
 log4j.appender.defaultLog.DatePattern=${roll.pattern.daily}
 log4j.appender.defaultLog.File=${log.dir}/djatoka.log
 log4j.appender.defaultLog.layout=org.apache.log4j.PatternLayout
-log4j.appender.defaultLog.layout.ConversionPattern=%d{${datestamp}} [%t] %-5p %m%n`
+log4j.appender.defaultLog.layout.ConversionPattern=%d{${datestamp}} [%t] %-5p %m%n
+```
 
 ## Tomcat
 
-Tomcat logs are typically found in "$CATALINA_HOME/logs". Tomcat logs can be configured in "$CATALINA_HOME/conf/logging.properties", for in-depth information on configuring the logging done by Tomcat, and various webapps consult (http://tomcat.apache.org/tomcat-6.0-doc/logging.html).
+Tomcat logs are typically found in **"$CATALINA_HOME/logs"**. Tomcat logs can be configured in **"$CATALINA_HOME/conf/logging.properties"**, for in-depth information on configuring the logging done by Tomcat, and various webapps consult ([http://tomcat.apache.org/tomcat-6.0-doc/logging.html](http://tomcat.apache.org/tomcat-6.0-doc/logging.html)).
 
 Separate SOLR logs into a different file then fedoragsearch.log. Modify the handlers and add the information for the SOLR file handler.
 
