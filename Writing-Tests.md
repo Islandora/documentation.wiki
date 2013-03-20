@@ -208,7 +208,7 @@ If you don't need a full Drupal context in order to execute your tests, you shou
 
 ### Debugging
 
-Nobody's perfect.  Code normally doesn't magically work the first time every time, including test code.  Unfortunately, there's an extra hoop you'll have to jump through if you want to debug your test code.  Since web test cases run in their own Drupal context, which dissipates as soon as the test function has finished execution, normal Watchdog logging will not work.  You need to install and enable the `devel` module so that you can use `dd()` to log.  Output from `dd()` appears in `/tmp/drupal-debug.txt`, which you can `tail` as you execute your test suite.
+Nobody's perfect.  Code normally doesn't magically work the first time every time, including test code.  Unfortunately, there's an extra hoop you'll have to jump through if you want to debug your test code.  Since web test cases run in their own Drupal context, which dissipates as soon as the test function has finished execution, normal Watchdog logging will not work.  You need to install and enable the `devel` module so that you can use `dd()` to log.  Output from `dd()` appears in `/tmp/drupal-debug.txt`, which you can `tail` as you execute your test suite.  In D7 (maybe D6 too) the line number of exceptions will only be printed for web test cases and not unit test cases.  A quick and easy debug is to switch to web test case during the development of tests, but remember to switch back.
 
 ### Test the interface, not the implementation.
 
