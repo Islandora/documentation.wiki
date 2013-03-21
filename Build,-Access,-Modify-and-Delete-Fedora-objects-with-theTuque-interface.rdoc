@@ -111,7 +111,7 @@ or
  $repository->purgeObject($pid);
 
 === Delete Object from repository
- $fedora_object->delete
+ $fedora_object->delete()
 
 === Get PID of object.
  $pid = $fedoraObject->id;
