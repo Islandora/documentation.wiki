@@ -313,15 +313,17 @@ All tasks to be automated by Jenkins must be implemented in an Apache Ant build 
   </target>
 
   <target name="test">
-    <exec executable="drush">
-      <arg line="test-run --xml=${basedir}/build/test 'Islandora Solution Pack Image'" />
+    <exec executable="bash">
+        <arg line='-c "php ../../../../scripts/run-tests.sh --xml ${basedir}/build/test Islandora Solution Pack Image"' />
     </exec>
   </target>
 
 </project>
 ```
 
-In order to use this for one of your own modules, a few minor modifications will need to be made.  First, change the name attribute in the main project tag to reflect your own module's name.  Second, add the appropriate directories to ignore/exclude in the phploc, code_sniff, and phpcpd tasks.  Finally, change the name of the test suite to run in the 'test' task to be the test group of your own module.  A list of all available test suite names is available by issuing a `drush test-run` from the command line while within the Drupal directory tree.
+In order to use this for one of your own modules, a few minor modifications will need to be made.  First, change the name attribute in the main project tag to reflect your own module's name.  Second, add the appropriate directories to ignore/exclude in the phploc, code_sniff, and phpcpd tasks.  Finally, change the name of the test suite to run in the 'test' task to be the test group of your own module.  A list of all available test suite names is available by issuing a `drush test-run` from the command line while within the Drupal directory tree.  
+
+Make sure that the 'test' task execs bash to call php instead of using Drush.  Using `drush test-run` to execute tests will work 90% of the time, but we've had strange permission issues that happen on a few of the test suites when using drush.  If your tests run through simpletest's web interface but not through drush, chances are using `php scripts/run-tests.sh` will solve your problems.  
 
 ### Jenkins Project
 Lastly, you'll need to make a proper Jenkins project through its [web interface](http://jenkins.discoverygarden.ca).  If you don't have administrative privileges, contact your friendly neighborhood Jenkins admin and have him/her make one for you.  If you're lucky enough to have the proper privileges, it can very easily be done.  Click on the link to make a new job, name it, and select the "Copy existing job" option.  Pick any of the other jobs on the box (the text field will even autocomplete it for you), and put the appropriate information in the following fields:
