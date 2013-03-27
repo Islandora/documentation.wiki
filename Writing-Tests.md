@@ -223,4 +223,111 @@ At times, code should be expected to fail, especially if a function is provided 
 ### Keep it simple
 
 You want your test functions to be as small as possible.  When possible, you should only test one behavior or function per test method.  There's nothing worse than a complicated and messy test function, especially when the function or behavior you are testing is also complicated and messy.
- 
+
+## Jenkins Integration
+Tests, along with a variety of other useful tasks, are automatically executed by our [Jenkins server](http://jenkins.discoverygarden.ca) using [Apache Ant](http://ant.apache.org).  In order for build automation to occur, a few housekeeping tasks must be taken care of.  
+
+### Build Directory
+Add a build directory to the root folder of your module.  Your build directory will contain a single file, the Doxyfile.  The Doxyfile is used for API documentation generation, and can easily be copied over from another Islandora module that's already been automated with Jenkins.  Just be sure to change the 'PROJECT NAME' entry in the file to reflect your own module.
+
+### Ant file
+All tasks to be automated by Jenkins must be implemented in an Apache Ant build file.  Each entry in the build file represents a task to be executed by Jenkins.  The build file must be located in the root directory of your Islandora module and must be named 'build.xml'.  Here's an example buildfile from one of the solution packs:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project name="islandora_solution_pack_image" default="build">
+  <target name="build" depends="clean,prepare,lint,phploc,code_sniff,phpcpd,pdepend,doxygen,phpcb" />
+
+  <target name="clean" description="Cleanup build artifacts">
+      <delete dir="${basedir}/build/test" />
+      <delete dir="${basedir}/build/logs" />
+      <delete dir="${basedir}/build/pdepend" />
+      <delete dir="${basedir}/build/api" />
+      <delete dir="${basedir}/build/code-browser" />
+  </target>
+
+  <target name="prepare" description="Prepares workspace for artifacts" >
+    <mkdir dir="${basedir}/build/test" />
+    <mkdir dir="${basedir}/build/logs" />
+    <mkdir dir="${basedir}/build/pdepend" />
+    <mkdir dir="${basedir}/build/api" />
+    <mkdir dir="${basedir}/build/code-browser" />
+  </target>
+
+  <target name="lint" description="Perform syntax check of sourcecode files">
+    <apply executable="php" failonerror="true">
+      <arg value="-l" />
+
+      <fileset dir="${basedir}">
+        <include name="**/*.php" />
+        <include name="**/*.inc" />
+        <include name="**/*.module" />
+        <include name="**/*.install" />
+        <include name="**/*.test" />
+        <modified />
+      </fileset>
+    </apply>
+  </target>
+
+  <target name="phploc" description="Measure project size using PHPLOC">
+    <exec executable="phploc">
+        <arg line="--log-csv ${basedir}/build/logs/phploc.csv --exclude build --exclude css --exclude images --exclude xml --names *.php,*.module,*.inc,*.test,*.install ${basedir}" />
+    </exec>
+  </target>
+
+  <target name="code_sniff" description="Checks the code for Drupal coding standard violations" >
+    <exec executable="phpcs">
+        <arg line="--standard=Drupal --report=checkstyle --report-file=${basedir}/build/logs/checkstyle.xml --extensions=php,inc,test,module,install --ignore=build/,css/,images/,xml/ ${basedir}" />
+    </exec>
+  </target>
+
+  <target name="phpcpd" description="Copy/Paste code detection">
+    <exec executable="phpcpd">
+        <arg line="--log-pmd ${basedir}/build/logs/pmd-cpd.xml --exclude build --exclude css --exclude images --exclude xml --names *.php,*.module,*.inc,*.test,*.install ${basedir}" />
+    </exec>
+  </target>
+
+  <target name="pdepend" description="Calculate software metrics using PHP_Depend">
+    <exec executable="pdepend">
+      <arg line="--jdepend-xml=${basedir}/build/logs/jdepend.xml --jdepend-chart=${basedir}/build/pdepend/dependencies.svg --overview-pyramid=${basedir}/build/pdepend/overview-pyramid.svg ${basedir}"/>
+    </exec>
+  </target>
+
+  <target name="doxygen" description="Generate API documentation with doxygen" depends="prepare">
+    <exec executable="bash">
+        <arg line='-c "sed -i s/PROJECT_NUMBER\ \ \ \ \ \ \ \ \ =/PROJECT_NUMBER\ \ \ \ \ \ \ \ \ =\ `git log -1 --pretty=format:%h`/ build/Doxyfile"'/>
+    </exec>
+    <exec executable="doxygen">
+      <arg line="${basedir}/build/Doxyfile" />
+    </exec>
+    <exec executable="git">
+      <arg line="checkout ${basedir}/build/Doxyfile"/>
+    </exec>
+  </target>
+
+  <target name="phpcb" description="Aggregate tool output with PHP_CodeBrowser">
+    <exec executable="phpcb">
+        <arg line="--log ${basedir}/build/logs --source ${basedir} --output ${basedir}/build/code-browser"/>
+    </exec>
+  </target>
+
+  <target name="test">
+    <exec executable="drush">
+      <arg line="test-run --xml=${basedir}/build/test 'Islandora Solution Pack Image'" />
+    </exec>
+  </target>
+
+</project>
+```
+
+In order to use this for one of your own modules, a few minor modifications will need to be made.  First, change the name attribute in the main project tag to reflect your own module's name.  Second, add the appropriate directories to ignore/exclude in the phploc, code_sniff, and phpcpd tasks.  Finally, change the name of the test suite to run in the 'test' task to be the test group of your own module.  A list of all available test suite names is available by issuing a `drush test-run` from the command line while within the Drupal directory tree.
+
+### Jenkins Project
+Lastly, you'll need to make a proper Jenkins project through its [web interface](http://jenkins.discoverygarden.ca).  If you don't have administrative privileges, contact your friendly neighborhood Jenkins admin and have him/her make one for you.  If you're lucky enough to have the proper privileges, it can very easily be done.  Click on the link to make a new job, name it, and select the "Copy existing job" option.  Pick any of the other jobs on the box (the text field will even autocomplete it for you), and put the appropriate information in the following fields:
+
+  1. GitHub project (3rd text field)
+  2. Custom workspace and display name (under Advanced) - You'll need to have the module initially deployed on the server in order for this to work.  Again, if you don't have the creds, contact your friendly neighborhood administrator to help you out.
+  3. Git repository (under Source Code Management)
+
+In order for Jenkins to execute its tasks upon a Github push, you'll need to add http://jenkins.discoverygarden.ca:8080/github-webhook/ as a webhook url in the Service Hooks section of the repository settings. 
