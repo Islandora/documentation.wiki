@@ -29,7 +29,7 @@ A form must be associated with the content model being used to describe the beha
 This hook will run on module installation and can be run again by selecting Solution Packs, under Islandora in the Drupal admin panel.
 This form will now display as the first step of the ingest process for an object being described by the the islandora:exampleCModel content model.
 
-Most new Fedora objects will be built around an existing digital asset. The existing asset will be uploaded from a form supplied by the hook_islandora_ingest_steps() function. The following implementation displayes the islandora_example_upload_form, which can be found in the includes/upload_form.inc file of the islandora_example module.  In this case we are adding a single additonal form, which could have the abilty to add one ore more uploaded file, but any number of additional forms can be show to complete a custom ingest process.
+Most new Fedora objects will be built around an existing digital asset. The existing asset will be uploaded from a form supplied by the hook_islandora_ingest_steps() function. The following implementation displays the islandora_example_upload_form, which can be found in the includes/upload_form.inc file of the islandora_example module.  In this case we are adding a single additional form, which could have the ability to add one ore more uploaded file, but any number of additional forms can be shown to complete a custom ingest process.
 
   islandora_example_islandora_islandora_exampleCModel_islandora_ingest_steps() {
    return array(
@@ -43,9 +43,9 @@ Most new Fedora objects will be built around an existing digital asset. The exis
    );
  }
 
-Once the supplied data has been entered, either as uploaded files or manually entered data, it may be necessary to create derived datastreams.  Derivatives are datastreams created using the supplied datastreams as input.  A common examples would be Thumbnail images created from supplied image files.
+Once the supplied data has been entered, either as uploaded files or manually entered data, it may be necessary to create derived datastreams.  Derivatives are datastreams created using the supplied datastreams as input.  A common examples would be thumbnail images created from supplied image files.
 
-The hook_CMODEL_PID_islandora_object_ingested() function defines  derivative  creation.
+Derivative creation is defined by hook_CMODEL_PID_islandora_object_ingested()
 The function below takes the partially complete fedora object being constructed and passes it to a function called  islandora_example_create_all_derivatives().
 
  islandora_example_islandora_exampleCModel_islandora_object_ingested($object){
@@ -56,13 +56,13 @@ The function below takes the partially complete fedora object being constructed 
 It is the responsibility of the programmer to validate and persist the derived datastreams.
 
 == Display
-In the absence of any custom code to cause Islandora to behave otherwise objects are displayed by the islandora_view_object function.  This gives us very basic information about the object only.
+In the absence of any custom code to cause Islandora to behave otherwise, objects are displayed by the islandora_view_object function.  This gives us only very basic information about the object.
 
 To cause objects of a given Content model to be displayed in anything other than the default mode, code must be written to change Islandora's default behaviour.
 
-On the myModule.module page a hook_CMODEL_PID_islandora_view_object function must be written.  The code which invokes this hook will supply an IslandoraFedoraObject representing the object being displayed. 
+On the islandora_example.module page hook_CMODEL_PID_islandora_view_object must be implemented.  The code which invokes this hook will supply an IslandoraFedoraObject representing the object being displayed. 
 
-A theme function must be registered with hook_theme telling Drupal the name of the theme function, where it is located.  The theme function will create an array of variable to passed to a .tpl file which will then expose the object.
+A theme function must be registered with hook_theme telling Drupal the name of the theme function where it is located.  The theme function will create an array of variable to passed to a .tpl file which will then expose the object.
 
 Example:
 
@@ -84,7 +84,7 @@ hook_CMODEL_PID_islandora_view_object:
    return array('' => $output);
  }
 
-When a Fedora object is called for exposure, an IslandoraFedoraObject is passed to the view object hook.  The Content Model hook function then calls a theme function in the file identified hook_theme(theme/theme.inc in this example) and attempts to find a function matching the pattern identified as a parameter of hook_theme.  If theme.inc has a function called mymodule_preprocess_mymodule, that function will allow you to extract and interpolate object data to pass on to the .tpl file for display.  The preprocess hook is not an Islandora hook, it supplied by Drupal. 
+When a Fedora object is called for exposure, an IslandoraFedoraObject is passed to the view object hook.  The Content Model hook function then calls a theme function in the file identified hook_theme(theme/theme.inc in this example) and attempts to find a function matching the pattern identified as a parameter of hook_theme.  If theme.inc has a function called islandora_example_preprocess_mymodule, that function will allow you to extract and interpolate object data to pass on to the .tpl file for display.  The preprocess hook is not an Islandora hook, it supplied by Drupal. 
 
 == Organization
 
@@ -97,4 +97,5 @@ Fedora Objects may be members of one or more collections.  When an object is add
 Relationships associated with an object's datastreams are stored in RELS-INT.  This allows an object's internal datastreams to have their own URI's and to have relationships between them clearly expressed.  
 
 Both REL-EXT and RELS-INT are expressed in RDF, and both are searchable using either SPARQL or ITQL through the resource index.
+
 
