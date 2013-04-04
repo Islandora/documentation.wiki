@@ -10,7 +10,7 @@ In the simplest case a file is uploaded and stored as the primary datastream: at
 
 Ingestion can be made more complex in one of two ways – More than one digital asset can be ingested to form a single Fedora object, or more commonly, the uploaded digital asset may be used to generate derivative datastreams.
 
-A form must be associated with the content model being used to describe the behaviour of the object being created if the creation of metadata on ingestion is permitted.  This is done using the hook_islandora_content_model_forms_form_associations() function
+A form must be associated with the content model being used to describe the behaviour of the object being created to allow the creation of metadata on ingestion.  This is accomplished with  hook_islandora_content_model_forms_form_associations() 
 
 
  function islandora_example_content_model_forms_form_associations() {
