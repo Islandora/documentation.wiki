@@ -26,7 +26,7 @@ A form must be associated with the content model being used to describe the beha
   );
  }
  
-This hook will run on installation and can be run again by selecting Solution Packs, under Islandora in the Drupal admin panel.
+This hook will run on module installation and can be run again by selecting Solution Packs, under Islandora in the Drupal admin panel.
 This form will now display as the first step of the ingest process for an object being described by the the islandora:exampleCModel content model.
 
 Most new Fedora objects will be built around an existing digital asset. The existing asset will be uploaded from a form supplied by the hook_islandora_ingest_steps() function. The following implementation displayes the islandora_example_upload_form, which can be found in the includes/upload_form.inc file of the islandora_example module.  In this case we are adding a single additonal form, which could have the abilty to add one ore more uploaded file, but any number of additional forms can be show to complete a custom ingest process.
