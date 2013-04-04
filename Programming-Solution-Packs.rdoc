@@ -31,7 +31,7 @@ This form will now display as the first step of the ingest process for an object
 
 Most new Fedora objects will be built around an existing digital asset. The existing asset will be uploaded from a form supplied by the hook_islandora_ingest_steps() function. The following implementation displays the islandora_example_upload_form, which can be found in the includes/upload_form.inc file of the islandora_example module.  In this case we are adding a single additional form, which could have the ability to add one ore more uploaded file, but any number of additional forms can be shown to complete a custom ingest process.
 
-  islandora_example_islandora_islandora_exampleCModel_islandora_ingest_steps() {
+  islandora_example_islandora_exampleCModel_islandora_ingest_steps() {
    return array(
      'islandora_example' => array(
        'weight' => 10,
