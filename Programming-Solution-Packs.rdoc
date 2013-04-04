@@ -89,8 +89,8 @@ When a Fedora object is called for exposure, an IslandoraFedoraObject is passed 
 == Organization
 
 Fedora objects do not reside within a conventional file structure, although they may appear to.
-Each Fedora object has a RELS-INT datastream which expresses that object's external relationships.
-The REL-EXT will define, amongst other things, the object's Content Model, and the collections of which it is a member.
+Each Fedora object has a RELS-EXT datastream which expresses that object's external relationships.
+The REL-EXT will define, amongst other things, the object's Content Model and the collections of which it is a member.
 
 Fedora Objects may be members of one or more collections.  When an object is added to an additional collection the relationship with that collection is noted in the object's RELS-EXT stream but the base object is not duplicated.
 
