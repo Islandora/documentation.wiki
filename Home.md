@@ -15,7 +15,7 @@ Islandora User Documentation Wiki:
 https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ### Documentation for developers  
-[[Build, Access, Modify and Delete Fedora objects with theTuque interface]]  
+[[Build, Access, Modify and Delete Fedora objects with the Tuque interface]]  
 [[Programming Solution Packs]]  
 [[Coding Standards]]  
 [[Git guidelines and best practices]]
