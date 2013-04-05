@@ -14,10 +14,17 @@ http://islandora.ca
 Islandora User Documentation Wiki:
 https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
+### Documentation for developers  
+[[Build, Access, Modify and Delete Fedora objects with the Tuque interface]]  
+[[Programming Solution Packs]]  
+[[Coding Standards]]  
+[[Git guidelines and best practices]]
+
+
 Roadmap Meetings 2012
 https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012
 
-Roadmap Meetings 2013
+Meetings 2013
 https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013
 
 To see all of the current pages on this wiki its best to click the pages link above, as this page doesn't always get updated.
@@ -25,10 +32,6 @@ To see all of the current pages on this wiki its best to click the pages link ab
 How Islandora Code gets Made
 https://github.com/Islandora/islandora/wiki/How-Islandora-Code-gets-Made
 
-Documentation for developers  
-[[Build, Access, Modify and Delete Fedora objects with the Tuque interface]]  
-[[Programming Solution Packs]]  
-[[Coding Standards]]  
-[[Git guidelines and best practices]]
+
 
 [[Book Solution Pack]]
