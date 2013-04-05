@@ -6,7 +6,7 @@ http://groups.google.com/group/islandora
 Islandora Development Mailing List:  
 http://groups.google.com/group/islandora-dev  
 Islandora Homepage:  
-http://islandora.ca
+http://islandora.ca  
 Islandora User Documentation Wiki  
 https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
