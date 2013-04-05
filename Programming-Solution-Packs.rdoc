@@ -58,9 +58,13 @@ It is the responsibility of the programmer to validate and persist the derived d
 == Display
 In the absence of any custom code to cause Islandora to behave otherwise, objects are displayed by the islandora_view_object function.  This gives us only very basic information about the object.
 
-To cause objects of a given Content model to be displayed in anything other than the default mode, code must be written to change Islandora's default behaviour.
+To cause objects of a given Content model to be displayed in anything other than the default mode one of two things must happen.  Either an existing viewer from another module must be called, or code must be written to change Islandora's default behaviour.
 
-On the islandora_example.module page hook_CMODEL_PID_islandora_view_object must be implemented.  The code which invokes this hook will supply an IslandoraFedoraObject representing the object being displayed. 
+Properly configured existing viewers can be listed and configured within the admin section of your solution pack.  
+  module_load_include('inc', 'islandora', 'includes/solution_packs');
+  $form += islandora_viewers_form('islandora_example_viewers', 'some_mimetype');
+
+If a custom viewer is required the islandora_example.module page hook_CMODEL_PID_islandora_view_object must be implemented.  The code which invokes this hook will supply an IslandoraFedoraObject representing the object being displayed. 
 
 A theme function must be registered with hook_theme telling Drupal the name of the theme function where it is located.  The theme function will create an array of variable to passed to a .tpl file which will then expose the object.
 
