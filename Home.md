@@ -1,17 +1,14 @@
 Welcome to the islandora wiki!
 
-This is the place for general documentation about islandora development. 
-
+### This is the place for general documentation about islandora development.  
 Islandora Mailing List:
-http://groups.google.com/group/islandora 
-
+http://groups.google.com/group/islandora  
 Islandora Development Mailing List:
-http://groups.google.com/group/islandora-dev
-
+http://groups.google.com/group/islandora-dev  
 Islandora Homepage:
 http://islandora.ca
 
-Islandora User Documentation Wiki:
+### Islandora User Documentation Wiki  
 https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ### Documentation for developers  
