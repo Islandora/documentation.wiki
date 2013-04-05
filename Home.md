@@ -25,7 +25,10 @@ To see all of the current pages on this wiki its best to click the pages link ab
 How Islandora Code gets Made
 https://github.com/Islandora/islandora/wiki/How-Islandora-Code-gets-Made
 
-[[Coding Standards]]    
+Documentation for developers  
+[[Build, Access, Modify and Delete Fedora objects with the Tuque interface]]  
+[[Programming Solution Packs]]  
+[[Coding Standards]]  
 [[Git guidelines and best practices]]
 
 [[Book Solution Pack]]
