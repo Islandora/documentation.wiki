@@ -14,8 +14,8 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 [[Build, Access, Modify and Delete Fedora objects with the Tuque interface]]  
 [[Programming Solution Packs]]  
 [[Coding Standards]]  
-[[Git guidelines and best practices]]
-
+[[Git guidelines and best practices]]  
+[[How Islandora Code Gets Made]]
 ### Roadmap Meetings  
 Roadmap Meetings 2012
 https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012
@@ -25,8 +25,7 @@ https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013
 
 To see all of the current pages on this wiki its best to click the pages link above, as this page doesn't always get updated.
 
-How Islandora Code gets Made
-https://github.com/Islandora/islandora/wiki/How-Islandora-Code-gets-Made
+
 
 
 
