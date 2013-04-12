@@ -7,6 +7,7 @@ Islandora Camp Europe feedback
 * Another feedback point: Current versions of software being used? Melissa to double-check documentation to make sure we're communicating what we are currently supporting. The Islandora project aims to integrate newest versions of software packages where possible. The documentation will always describe the most recent tested version. Internally, we will also keep an eye out for contributors/implementers that are utilizing newer versions successfully. When these things come up we should find a way to update the docs and respond on the list. "It fails x, x, and x...if the community wants to do further fixing"...
 * Mark to compose a response to the stack exchange issue on the list. Melissa to tweet that it exists. Tweets could also highlight patches to software. Kirsta, Melissa, Mark to work on building knowledge base on islandora.ca. 
 * Admin Dashboard - tracking connections to contributed software, providing Fedora statistics. Drupal module based on itql. Parsing output from queries. 
+* Todo: Look at how we can create a central location for linking to experimental, unsubmitted code, or code that may not yet meet Islandora coding standards. 
 
 VMs 
 * creation process
