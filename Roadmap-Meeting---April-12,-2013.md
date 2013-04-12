@@ -29,14 +29,14 @@ Stream 2
 
 Developers
 
-Proposed schedule for Islandora Camp Day
+h.4 Proposed schedule for Islandora Camp Day
 
-8:30 - 9:30 introductory notes
-9:30 - 11:30 block 1
-11:30 - 12:30 lunch
-12:30 - 2:30 block 2
-2:30 - 3:00 break
-3:00 - 5:00 block 3
+* 8:30 - 9:30 introductory notes
+* 9:30 - 11:30 block 1
+* 11:30 - 12:30 lunch
+* 12:30 - 2:30 block 2
+* 2:30 - 3:00 break
+* 3:00 - 5:00 block 3
 
 
 VMs 
