@@ -16,13 +16,14 @@ Islandora Camp Europe feedback
 * Islandora Camp - would like more hands on work. Can prototype a tutorial approach for July. 
 Repo managers and librarians group and the back-end/developers group. 
 
-
+h4. Islandora 7 
 Topics for the day admin 
-* Create a collection, modify a collection, add/configure solution packs to collection "Collection Manager" batch ingest
-* Solr
-* contribution
+* What's drupal? Creating users and add roles? XACML/Security. How does a content model map to a preservation and access strategy? 
+* Content model 
+Create a collection, modify a collection, add/configure solution packs to collection "Collection Manager" batch ingest
+* Creating solr 
+* Contributing back and participating in the community.  
 * Show and tell
-
 * Modification of Forms/Xpath
 
 Topics for the day dev
@@ -32,18 +33,7 @@ Topics for the day dev
 * how to contribute to Islandora (coding standards)
 * Show and tell  
 * build a module 
-
-
-
-
-
-Block 2: 
-
-Stream 1
-
-Stream 2
-
-Developers
+* Using tuque 
 
 h.4 Proposed schedule for Islandora Camp Day (Tutorials)
 
