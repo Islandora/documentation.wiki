@@ -13,6 +13,30 @@ Islandora Camp Europe feedback
 * The next minor release will likely happen before OR, or will coincide with the event. 
 * Printed manuals to be set up in store. 
 * 35$ for book + shipping & handling
+* Islandora Camp - would like more hands on work. Can prototype a tutorial approach for July. 
+Repo managers and librarians group and the back-end/developers group. 
+
+Block 1:
+Stream 1 - Create a collection, modify a collection, add solution packs to collection "Collection Manager" repo managers stream for a.m. 
+
+Stream 2 - Modification of Forms/Xpath
+
+Block 2: 
+
+Stream 1
+
+Stream 2
+
+Developers
+
+Proposed schedule for Islandora Camp Day
+
+8:30 - 9:30 introductory notes
+9:30 - 11:30 block 1
+11:30 - 12:30 lunch
+12:30 - 2:30 block 2
+2:30 - 3:00 break
+3:00 - 5:00 block 3
 
 
 VMs 
