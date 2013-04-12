@@ -17,15 +17,18 @@ Islandora Camp Europe feedback
 Repo managers and librarians group and the back-end/developers group. 
 
 
-Stream 1 (admin)
-* Create a collection, modify a collection, add solution packs to collection "Collection Manager" 
+Topics for the day admin 
+* Create a collection, modify a collection, add/configure solution packs to collection "Collection Manager" batch ingest
 * Solr
-* 
+* contribution
+* Show and tell
 
-Stream 2 (dev)
+Topics for the day dev
 * setup configuration of Islandora
 * Modification of Forms/Xpath
 * Solr
+* contribution
+* Show and tell  
 
 
 
@@ -44,7 +47,8 @@ h.4 Proposed schedule for Islandora Camp Day (Tutorials)
 * 11:30 - 12:30 lunch
 * 12:30 - 2:30 block 2
 * 2:30 - 3:00 break
-* 3:00 - 5:00 block 3
+* 3:00 - 4:00 block 3
+* 4:00 - 5:00 group comes together; show and tell
 
 
 VMs 
