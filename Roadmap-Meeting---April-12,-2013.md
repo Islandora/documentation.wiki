@@ -2,6 +2,7 @@ Islandora Camp Europe feedback
 * previous VMs on islandora.ca
 * Tomcat 
 * Currency in the stack
+* Admin Dashboard
 
 VMs 
 * creation process
