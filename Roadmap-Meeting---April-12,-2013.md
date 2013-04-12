@@ -1,4 +1,3 @@
-
 Islandora Camp Europe feedback
 * previous VMs on islandora.ca
 * Tomcat 
@@ -10,6 +9,9 @@ VMs
 Other
 * Fedora Futures
 * Dev for OR2013
+
+Relationship (Islandora RELS-EXT, RELS-INT)
+* 
 
 SPs 
 * 
