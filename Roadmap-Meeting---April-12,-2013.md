@@ -23,12 +23,18 @@ Topics for the day admin
 * contribution
 * Show and tell
 
+* Modification of Forms/Xpath
+
 Topics for the day dev
 * setup configuration of Islandora
-* Modification of Forms/Xpath
 * Solr
 * contribution
 * Show and tell  
+
+alternative
+* how to set up a dev environment
+* how to contribute to Islandora (coding standards)
+* build a module 
 
 
 
