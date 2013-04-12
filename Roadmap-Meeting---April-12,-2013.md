@@ -14,19 +14,23 @@ Islandora Camp Europe feedback
 * Printed manuals to be set up in store. 
 * 35$ for book + shipping & handling
 * Islandora Camp - would like more hands on work. Can prototype a tutorial approach for July. 
+
+Requirements:
+* Laptop with recent VM installed
+
 Repo managers and librarians group and the back-end/developers group. 
 
 h4. Islandora 7 
-Topics for the day admin 
+h5. Topics for the day admin 
 * What's drupal? Creating users and add roles? XACML/Security. How does a content model map to a preservation and access strategy? 
 * Content model 
-Create a collection, modify a collection, add/configure solution packs to collection "Collection Manager" batch ingest
+* Create a collection, modify a collection, add/configure solution packs to collection "Collection Manager" batch ingest
 * Creating solr 
 * Contributing back and participating in the community.  
 * Show and tell
 * Modification of Forms/Xpath
 
-Topics for the day dev
+h5. Topics for the day dev
 * how to set up a dev environment
 * setup configuration of Islandora
 * Solr
@@ -45,6 +49,9 @@ h.4 Proposed schedule for Islandora Camp Day (Tutorials)
 * 3:00 - 4:00 block 3
 * 4:00 - 5:00 group comes together; show and tell
 
+h4. to do
+* touch base with dgi re mentor approach
+* develop 
 
 VMs 
 * creation process - to be outsourced to DGI in future as part of release of major versions. 
