@@ -10,6 +10,7 @@ VMs
 Other
 * Fedora Futures
 * Dev for OR2013
+* Taverna Update
 
 Relationship (Islandora RELS-EXT, RELS-INT)
 * 
