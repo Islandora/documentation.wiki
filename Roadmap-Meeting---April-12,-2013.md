@@ -13,8 +13,10 @@ Islandora Camp Europe feedback
 * Printed manuals to be set up in store. 
 * 35$ for book + shipping & handling
 
+
 VMs 
-* creation process
+* creation process - to be outsourced to DGI in future as part of release of major versions. 
+* Debian packages are being created by the DTU group for installations. 
 
 Other
 * Fedora Futures
