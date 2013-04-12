@@ -1,0 +1,15 @@
+
+Islandora Camp Europe feedback
+* previous VMs on islandora.ca
+* Tomcat 
+* Currency in the stack
+
+VMs 
+* creation process
+
+Other
+* Fedora Futures
+* Dev for OR2013
+
+SPs 
+* 
