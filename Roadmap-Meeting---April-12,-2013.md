@@ -8,6 +8,10 @@ Islandora Camp Europe feedback
 * Mark to compose a response to the stack exchange issue on the list. Melissa to tweet that it exists. Tweets could also highlight patches to software. Kirsta, Melissa, Mark to work on building knowledge base on islandora.ca. 
 * Admin Dashboard - tracking connections to contributed software, providing Fedora statistics. Drupal module based on itql. Parsing output from queries. 
 * Todo: Look at how we can create a central location for linking to experimental, unsubmitted code, or code that may not yet meet Islandora coding standards. 
+* Image annotation module: Danny had reviewed code prior to leaving and created a doc. DGI needs for a client project. Not being focused on as a stand alone module. Danny's notes can be shared with anybody at UPEI interested in working on the module as a stand alone module. Perhaps Image annotation module can be part of the next minor release. David has sent along notes. 
+* The next minor release will likely happen before OR, or will coincide with the event. 
+* Printed manuals to be set up in store. 
+* 35$ for book + shipping & handling
 
 VMs 
 * creation process
