@@ -16,10 +16,18 @@ Islandora Camp Europe feedback
 * Islandora Camp - would like more hands on work. Can prototype a tutorial approach for July. 
 Repo managers and librarians group and the back-end/developers group. 
 
-Block 1:
-Stream 1 - Create a collection, modify a collection, add solution packs to collection "Collection Manager" repo managers stream for a.m. 
 
-Stream 2 - Modification of Forms/Xpath
+Stream 1 (admin)
+* Create a collection, modify a collection, add solution packs to collection "Collection Manager" 
+* Solr
+* 
+
+Stream 2 (dev)
+* setup configuration of Islandora
+* Modification of Forms/Xpath
+* Solr
+
+
 
 Block 2: 
 
@@ -29,7 +37,7 @@ Stream 2
 
 Developers
 
-h.4 Proposed schedule for Islandora Camp Day
+h.4 Proposed schedule for Islandora Camp Day (Tutorials)
 
 * 8:30 - 9:30 introductory notes
 * 9:30 - 11:30 block 1
