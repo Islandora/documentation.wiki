@@ -6,9 +6,11 @@
 
 ## Islandora Camp Planning
 
-Repo managers and librarians group and the back-end/developers group.
+* Repo managers and librarians group and the back-end/developers group
+* status of poll
+* New website: http://peicamp13.islandora.ca/
 
-### Topics for the day admin
+### Topics for the day admin (from last meeting)
 
 * What's drupal? Creating users and add roles? XACML/Security. How does a content model map to a preservation and access strategy?
 * Content model
@@ -18,6 +20,14 @@ Repo managers and librarians group and the back-end/developers group.
 * Show and tell
 * Modification of Forms/Xpath
 
+### Topics for the day admin (from website)
+* For repository and collection managers, librarians, archivists, and anyone else who deals primarily with the front-end experience of Islandora and would like to learn how to get the most out of it, or developers who would like to learn more about the front-end experience.
+* Intro to Drupal
+* Setting Up Islandora
+* Collection Management
+* Solr
+
+
 ### Staffing
 * **Administrators Coordinator** - Melissa Anez
 * Dedicated Mentors - Donald, David, Daniel
@@ -26,7 +36,7 @@ Repo managers and librarians group and the back-end/developers group.
 * Dedicated Mentors - Alan Stanley, Danny C, Jordan
 * Roving Mentors - Paul Pound 
 
-### Topics for the day dev
+### Topics for the day dev (from last meeting)
 
 * how to set up a dev environment
 * setup configuration of Islandora
@@ -35,6 +45,13 @@ Repo managers and librarians group and the back-end/developers group.
 * Show and tell
 * build a module
 * Using tuque
+
+### Topics for the day dev (from website)
+* For developers, systems people, and anyone dealing with Islandora at the code-level, or any front-end Islandora users who are interested in learning more about the developer side.
+* Setting up a Dev Environment
+* Coding Standards
+* Building a Module
+* Solr
 
 ### Proposed schedule for Islandora Camp Day (Tutorials)
 
