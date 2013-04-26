@@ -11,17 +11,7 @@
 * New website: http://peicamp13.islandora.ca/
 * **@todo:** Finalize attending members, finalize curriculum, develop coursepacks? other?
 
-### Topics for the day admin (from last meeting)
-
-* What's drupal? Creating users and add roles? XACML/Security. How does a content model map to a preservation and access strategy?
-* Content model
-* Create a collection, modify a collection, add/configure solution packs to collection "Collection Manager" batch ingest
-* Creating solr
-* Contributing back and participating in the community.
-* Show and tell
-* Modification of Forms/Xpath
-
-### Topics for the day admin (from website)
+### Topics for the day admin (from website - curriculum)
 * For repository and collection managers, librarians, archivists, and anyone else who deals primarily with the front-end experience of Islandora and would like to learn how to get the most out of it, or developers who would like to learn more about the front-end experience.
 * Confirm we have really clear instructions - bring a laptop, or tell us if you can't so that we can get one for you. Send out advance email one week before camp and people need to bring VM installed (sandbox as fallback). Make sure VM is appropriate to use for this case. Specialty VM - Melissa to document what image should look like. 
 * Self Introductions
