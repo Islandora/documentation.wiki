@@ -16,9 +16,8 @@
 * Confirm we have really clear instructions - bring a laptop, or tell us if you can't so that we can get one for you. Send out advance email one week before camp and people need to bring VM installed (sandbox as fallback). Make sure VM is appropriate to use for this case. Specialty VM - Melissa to document what image should look like. 
 * Self Introductions
 * **Block One:** Intro to Drupal - build a front page, install a module, setup a menu, create own user & user role, permissions page (including Islandora permissions)
-* **Block Two:** Setting Up Islandora - adding solution packs, configuring Islandora, what are namespaces? Some modules not installed or configured so that users can be led through this process, perhaps an easy error. 
-* **Block Three:** Collection Management/Solr - set up a collection and search. 
-
+* **Block Two:** Setting Up Islandora - adding solution packs, configuring Islandora, what are namespaces? Some modules not installed or configured so that users can be led through this process, perhaps an easy error. Set up a collection (Collection Management); change label on a form. 
+* **Block Three:** Solr, set up search. Going through Solr admin screen. Looking at raw solr content. 
 
 ### Staffing
 * **Administrators Coordinator** - Melissa Anez
@@ -53,4 +52,4 @@
 * 12:30 - 2:30 block 2
 * 2:30 - 3:00 break
 * 3:00 - 4:00 block 3
-* 4:00 - 5:00 group comes together; show and tell
+* 4:00 - 5:00 group comes together
