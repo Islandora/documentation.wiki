@@ -48,11 +48,11 @@ Each step should consist of a unique name mapped to an array of properties which
 
 ### Callback properties
 * **do_function:** An associate array including:
-** **function:** The callback function to be called.
-** **args:** An array of arguments to pass to the callback function.
+ * **function:** The callback function to be called.
+ * **args:** An array of arguments to pass to the callback function.
 * **undo_function:** An associate array including:
-** **function:** The callback function to be called to reverse the executed action.
-** **args:** An array of arguments to pass to the callback function.
+ * **function:** The callback function to be called to reverse the executed action.
+ * **args:** An array of arguments to pass to the callback function.
 
 Forms do not need to describe their **undo** it's assume to take the form of.
 
