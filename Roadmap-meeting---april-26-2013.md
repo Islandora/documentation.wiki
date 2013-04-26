@@ -16,7 +16,7 @@
 * Confirm we have really clear instructions - bring a laptop, or tell us if you can't so that we can get one for you. Send out advance email one week before camp and people need to bring VM installed (sandbox as fallback). Make sure VM is appropriate to use for this case. Specialty VM - Melissa to document what image should look like. 
 * Self Introductions
 * **Block One:** Intro to Drupal - build a front page, install a module, setup a menu, create own user & user role, permissions page (including Islandora permissions)
-* **Block Two:** Setting Up Islandora - adding solution packs, configuring Islandora, what are namespaces? Most modules are off for the VM. 
+* **Block Two:** Setting Up Islandora - adding solution packs, configuring Islandora, what are namespaces? Some modules not installed or configured so that users can be led through this process, perhaps an easy error. 
 * Collection Management
 * Solr
 
