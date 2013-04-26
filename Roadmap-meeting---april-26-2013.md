@@ -33,6 +33,7 @@
 * Coding Standards
 * Building a Module
 * Solr
+* @todo - Alan to flesh out a proposed curriculum - create google doc and dump into shared folder (kirsta to create) and then we'll schedule another meeting. 
 
 ### Proposed schedule for Islandora Camp Day (Tutorials)
 
