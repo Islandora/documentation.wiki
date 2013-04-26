@@ -23,7 +23,7 @@ Repo managers and librarians group and the back-end/developers group.
 * Dedicated Mentors - Donald, David, Daniel
 * Roving Mentors - Kirsta 
 * **Developer Coordinator** - Jonathan Green
-* Dedicated Mentors - Alan Stanley
+* Dedicated Mentors - Alan Stanley, Danny C, Jordan
 * Roving Mentors - Paul Pound 
 
 ### Topics for the day dev
