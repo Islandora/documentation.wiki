@@ -17,7 +17,7 @@
 * Self Introductions
 * **Block One:** Intro to Drupal - build a front page, install a module, setup a menu, create own user & user role, permissions page (including Islandora permissions)
 * **Block Two:** Setting Up Islandora - adding solution packs, configuring Islandora, what are namespaces? Some modules not installed or configured so that users can be led through this process, perhaps an easy error. 
-* Collection Management
+* **Block Three:** Collection Management
 * Solr
 
 
