@@ -1,4 +1,3 @@
-
 ## Updates from last meeting
 * tomcat password
 * travis tweet
@@ -9,7 +8,7 @@
 
 Repo managers and librarians group and the back-end/developers group.
 
-## Topics for the day admin
+### Topics for the day admin
 
 * What's drupal? Creating users and add roles? XACML/Security. How does a content model map to a preservation and access strategy?
 * Content model
@@ -19,7 +18,16 @@ Repo managers and librarians group and the back-end/developers group.
 * Show and tell
 * Modification of Forms/Xpath
 
-## Topics for the day dev
+### Staffing
+Administrators Coordinator - Melissa Anez
+Dedicated Mentors - Donald, David, Daniel
+Roving Mentors - Kirsta 
+
+Developer Coordinator - Jonathan Green
+Dedicated Mentors - 
+Roving Mentors - Paul Pound 
+
+### Topics for the day dev
 
 * how to set up a dev environment
 * setup configuration of Islandora
@@ -29,7 +37,7 @@ Repo managers and librarians group and the back-end/developers group.
 * build a module
 * Using tuque
 
-## Proposed schedule for Islandora Camp Day (Tutorials)
+### Proposed schedule for Islandora Camp Day (Tutorials)
 
 * 8:30 - 9:30 introductory notes
 * 9:30 - 11:30 block 1
