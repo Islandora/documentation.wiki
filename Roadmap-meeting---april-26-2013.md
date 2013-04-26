@@ -19,13 +19,12 @@ Repo managers and librarians group and the back-end/developers group.
 * Modification of Forms/Xpath
 
 ### Staffing
-Administrators Coordinator - Melissa Anez
-Dedicated Mentors - Donald, David, Daniel
-Roving Mentors - Kirsta 
-
-Developer Coordinator - Jonathan Green
-Dedicated Mentors - 
-Roving Mentors - Paul Pound 
+* **Administrators Coordinator** - Melissa Anez
+* Dedicated Mentors - Donald, David, Daniel
+* Roving Mentors - Kirsta 
+* **Developer Coordinator** - Jonathan Green
+* Dedicated Mentors - Alan Stanley
+* Roving Mentors - Paul Pound 
 
 ### Topics for the day dev
 
