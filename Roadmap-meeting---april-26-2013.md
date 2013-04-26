@@ -27,7 +27,7 @@
 * Dedicated Mentors - Alan Stanley, Danny C, Jordan
 * Roving Mentors - Paul Pound 
 
-### Topics for the day dev (curriculum)
+### Topics for the day dev (from website - curriculum)
 * For developers, systems people, and anyone dealing with Islandora at the code-level, or any front-end Islandora users who are interested in learning more about the developer side.
 * Setting up a Dev Environment
 * Coding Standards
