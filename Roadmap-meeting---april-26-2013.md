@@ -27,17 +27,7 @@
 * Dedicated Mentors - Alan Stanley, Danny C, Jordan
 * Roving Mentors - Paul Pound 
 
-### Topics for the day dev (from last meeting)
-
-* how to set up a dev environment
-* setup configuration of Islandora
-* Solr
-* how to contribute to Islandora (coding standards)
-* Show and tell
-* build a module
-* Using tuque
-
-### Topics for the day dev (from website)
+### Topics for the day dev (curriculum)
 * For developers, systems people, and anyone dealing with Islandora at the code-level, or any front-end Islandora users who are interested in learning more about the developer side.
 * Setting up a Dev Environment
 * Coding Standards
