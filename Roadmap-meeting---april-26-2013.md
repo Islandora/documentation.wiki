@@ -9,6 +9,7 @@
 * Repo managers and librarians group and the back-end/developers group
 * status of poll
 * New website: http://peicamp13.islandora.ca/
+* **@todo:** Finalize attending members, finalize curriculum, develop coursepacks? other?
 
 ### Topics for the day admin (from last meeting)
 
