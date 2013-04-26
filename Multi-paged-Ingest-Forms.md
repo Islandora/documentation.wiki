@@ -31,7 +31,6 @@ hook_CMODEL_islandora_ingest_steps(array $form_state);
 
 Which can be implemented by modules to conditionally add new steps. These functions are expected to return an associative array containing the appropriate steps to apply given the current $form_state:
 
-
 Each step should consist of a unique name mapped to an array of properties which take different paramaters based upon type.
 
 Shared properties:
@@ -54,7 +53,7 @@ Callback properties:
     - 'args': An array of arguments to pass to the callback function.
 
 ## Example implementation
-
+```php
 /**
  * Implements hook_islandora_ingest_steps().
  */
@@ -69,16 +68,19 @@ function islandora_basic_image_islandora_sp_basic_image_islandora_ingest_steps()
     ),
   );
 }
+```
 
 # Altering Steps
 
 Sometimes you will want to conditionally include/remove steps based on other steps you can do this via the alter hook(s):
 
-hook_islandora_ingest_steps_alter(array &steps, array $form_state);
-hook_CMODEL_islandora_ingest_steps_alter(array &steps, array $form_state);
+```php
+function hook_islandora_ingest_steps_alter(array &steps, array $form_state);
+function hook_CMODEL_islandora_ingest_steps_alter(array &steps, array $form_state);
+```
 
 ## Example implementation
-
+```php
 /**
  * Implements hook_islandora_ingest_steps_alter().
  */
@@ -97,6 +99,7 @@ function islandora_marcxml_islandora_ingest_steps_alter(array &$steps, array &$f
     }
   }
 }
+```
 
 # Persisting information
 
@@ -104,16 +107,20 @@ As you seen in the previous step there are some functions (islandora_ingest_form
 
 There are two levels of storage, per step storage and shared storage. Shared storage is first populated with the configuration that was passed to islandora_ingest_form. Step storage will often contain custom data related to that particular step, and any submitted values for form steps. 
 
-&islandora_ingest_form_get_shared_storage(array &$form_state)
-&islandora_ingest_form_get_step_storage(array &$form_state, $step_id = NULL)
+```php
+function &islandora_ingest_form_get_shared_storage(array &$form_state);
+function &islandora_ingest_form_get_step_storage(array &$form_state, $step_id = NULL);
+```
 
 And two functions for grabbing the prepared objects, one for grabbing all the objects, and one for grabbing the current object.
 
-&islandora_ingest_form_get_objects(array &$form_state)
-&islandora_ingest_form_get_object(array &$form_state)
+```php
+function &islandora_ingest_form_get_objects(array &$form_state);
+function &islandora_ingest_form_get_object(array &$form_state);
+```
 
 ## Example implementation
-
+```php
 function xml_form_builder_islandora_ingest_steps(array &$form_state) {
   module_load_include('inc', 'xml_form_builder', 'includes/associations');
   $shared_storage = islandora_ingest_form_get_shared_storage($form_state);
@@ -144,3 +151,4 @@ function xml_form_builder_islandora_ingest_steps(array &$form_state) {
     'xml_form_builder_metadata_step' => $metadata_step,
   );
 }
+```
