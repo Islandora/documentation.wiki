@@ -24,4 +24,4 @@ https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012
 Meetings 2013
 https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013
 
-To see all of the current pages on this wiki its best to click the pages link above, as this page doesn't always get updated.
+To see all of the current pages on this wiki its best to click the pages link above, as this may not be current.
