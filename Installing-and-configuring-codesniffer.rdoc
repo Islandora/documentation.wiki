@@ -20,7 +20,7 @@ Then run
  pear config-get php_dir
 to see where your version of pear keeps the files it retrieves.  On a current MAMP setup this will be in /Applications/MAMP/bin/php/php5.4.10/share/pear
 
-Add this directory to the path in your php.ini file.
+Add the discovered directory to the path in your php.ini file.  e.g.
  include_path = ".:/Applications/MAMP/bin/php/php5.4.10/share/pear"
 
 CodeSniffer will be easier to use if you add a symlink for this executable as well.
