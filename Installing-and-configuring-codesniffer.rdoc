@@ -1,5 +1,5 @@
 = Installing codesniffer in a  development environment.
-Path examples here are given for a current MAMP installation.  Paths may vary on other installations, but the concepts remain valid.
+Path examples here are given for a current MAMP installation.  Paths may vary on other installations, but the concepts remain valid.  
 Ensure that PEAR is installed on your machine.  
 From the terminal running which pear will tell you where pear is installed on your machine.  On a current MAMP installation this will be in 
  /Applications/MAMP/bin/php/php5.4.10/bin/pear . 
