@@ -6,9 +6,9 @@ Here are a couple:
 [Netbeans](http://drupal.org/node/1019816) - What most people use  
 [VIM](http://drupal.org/node/29325)
 
-Some quick links to various Drupal coding standards:
-Javascript - http://drupal.org/node/172169
-PHP - http://drupal.org/coding-standards which is based on http://pear.php.net/manual/en/standards.php
+Some quick links to various Drupal coding standards:  
+Javascript - http://drupal.org/node/172169  
+PHP - http://drupal.org/coding-standards which is based on http://pear.php.net/manual/en/standards.php  
 
 Unfortunately to be consistent this also means using using US spelling (e.g., "color" not "colour"). 
 
