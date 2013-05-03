@@ -2,7 +2,9 @@
 Path examples here are given for a current MAMP installation.  Paths may vary on other installations, but the concepts remain valid.  
 
 Ensure that PEAR is installed on your machine.  
-From the terminal running which pear will tell you where pear is installed on your machine.  On a current MAMP installation this will be in 
+From the terminal running
+ which pear 
+will tell you where pear is installed on your machine.  On a current MAMP installation this will be in 
  /Applications/MAMP/bin/php/php5.4.10/bin/pear . 
 
 It will simplify things for you if you create a symlink to the executable using  
@@ -25,6 +27,6 @@ You can test your installation by typing
 
 Customizing for Drupal
 
-The final step is to make the Drupal standard available to codesniffer.  The standard can be downloaded here http://ftp.drupal.org/files/projects/drupalcs-7.x-1.x-dev.tar.gz .  Uncompress the folder and place it with the default standards supplied by CodeSniffer.  To find the directory navigate to the directory identified by running 'pear config-get php_dir', then navigate down to PHP/CodeSniffer/Standards.
+The final step is to make the Drupal standard available to codesniffer.  The Standard can be downloaded here http://ftp.drupal.org/files/projects/drupalcs-7.x-1.x-dev.tar.gz .  Uncompress the folder and place it with the default Standards supplied by CodeSniffer.  To find this directory navigate to the directory identified by running 'pear config-get php_dir', then navigate down to PHP/CodeSniffer/Standards.
 On the current MAMP setup this is /Applications/MAMP/bin/php/php5.4.10/share/pear/PHP/CodeSniffer/Standards
 
