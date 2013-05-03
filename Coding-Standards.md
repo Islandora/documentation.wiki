@@ -2,7 +2,7 @@
 
 The Islandora module follows the [Drupal coding standards](http://drupal.org/coding-standards). This will be tested at commit time by the [coder module](http://drupal.org/project/coder) . In order to make things easier try to test your code with the coder module before committing code to the Islandora GIT. There are also some great pages on the [Drupal wiki](http://drupal.org/node/147789) about how to setup your favorite IDE to use the Drupal standards.
 
-Here are a couple ones:  
+Here are a couple:  
 [Netbeans](http://drupal.org/node/1019816) - What most people use  
 [VIM](http://drupal.org/node/29325)
 
