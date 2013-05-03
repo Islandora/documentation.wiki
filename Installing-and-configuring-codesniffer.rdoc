@@ -13,8 +13,12 @@ It will simplify things for you if you create a symlink to the executable using
 Running pear config-show will show the full pear configuration on your screen.
 
 == Install CodeSniffer 
-Simply run pear 'install PHP_CodeSniffer' in a terminal window, and pear will install CodeSniffer on your machine.
-Run 'pear config-get php_dir' to see where your version of pear keeps the files it retrieves.  On a current MAMP setup this will be in /Applications/MAMP/bin/php/php5.4.10/share/pear
+Simply run pear
+ install PHP_CodeSniffer
+in a terminal window, and pear will install CodeSniffer on your machine.
+Then run 
+ pear config-get php_dir
+to see where your version of pear keeps the files it retrieves.  On a current MAMP setup this will be in /Applications/MAMP/bin/php/php5.4.10/share/pear
 
 Add this directory to the path in your php.ini file.
  include_path = ".:/Applications/MAMP/bin/php/php5.4.10/share/pear"
