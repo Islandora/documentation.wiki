@@ -33,7 +33,10 @@ Create array of ContentModels for the object.  This will normally be a single el
  $fedora_object = $repository->constructObject($namespace); // allow fedora to generate a PID
 or with a specified PID:
  $fedora_object = $repository->constructObject($pid); // create an object with the given PID
- 
+
+=== Set the content model
+ $fedora_object['models'] = array('islandora:collectionCModel'); 
+
 === Label the object
  $fedora_object->label = “my new object”;
 
@@ -91,6 +94,12 @@ or
  if (!$fedora_object) {
    drupal_set_message("Fedora Object isn't in the repo!");
  }
+
+=== Print the existing models
+ print_r($fedora_object['models']);
+
+=== Remove model
+ unset($fedora_object['models']['islandora:collectionCModel']);
 
 === Purge Object from repository
  $fedora_object->repository->purgeObject($pid);
