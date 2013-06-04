@@ -139,9 +139,6 @@ or
  $rels = $fedora_object->relationships->get('info:fedora/fedora-system:def/model#', 'hasModel' );
 
 == Datastreams
-=== Get all datastreams as an array
- $datastreams = $fedora_object->repository->api->a->listDatastreams($pid);
-
 === Get individual datastream by DSID
  $datastream = $fedora_object['dsid'];
 
