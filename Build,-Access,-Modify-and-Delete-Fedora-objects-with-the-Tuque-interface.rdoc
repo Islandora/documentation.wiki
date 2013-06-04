@@ -1,6 +1,6 @@
 = Using the Tuque API to build and manipulate Fedora Repository objects.
 
- It is inadvisable to rely on functionality available in lower level API objects due to the possibility of these interfaces not being present on all repository implementations in the future.
+It is inadvisable to rely on functionality available in lower level API objects due to the possibility of these interfaces not being present on all repository implementations in the future.
 
 == Connecting to a Fedora Repository
 ===To connect directly to a Fedora Repository using the tuque library:
