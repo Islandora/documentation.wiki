@@ -11,7 +11,8 @@ Code enters the Islandora Project in one of three ways:
 
 Github supports repositories for the Islandora and the DGI code repositories. Islandora is considered to be the master repository and is maintained by UPEI, and the DGI repository is a downstream repository that is maintained by DGI.
 
-For code to be accepted into the master Islandora repository, a developer must publish the code in a forked repository and make a pull request. After the code has been reviewed and signed off then the code will be merged into the project.
+For code to be accepted into the master Islandora repository, a developer must publish the code in a forked repository and make a pull request. After the code has been reviewed and signed off then the code will be merged into the project.  We are in the process of establishing some automated testing and style checking using Travis.  It is advisable to run the tests on a module that is being altered and to run the same style checks that Travis will run:
+ - drush coder-review --reviews=production,security,style,i18n,potx,sniffer module_name
 
 ![Github Workflow](http://islandora.ca/sites/islandora.ca/files/github_workflow.png)
 
