@@ -104,7 +104,7 @@ or
  unset($fedora_object['models']['islandora:collectionCModel']);
 
 === Check if an object has a model
- isset($fedora_object['models']['islandora:collectionCModel']);
+ in_array('islandora:collectionCModel', $fedora_object->models);
 
 === Purge Object from repository
  $fedora_object->repository->purgeObject($pid);
