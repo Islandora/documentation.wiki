@@ -30,7 +30,7 @@ The openid.server and openid.delegate URLs MUST be absolute URLs. Consumers MUST
 The openid.server and openid.delegate URLs MUST NOT include entities other than &, <, >, and ". Other characters that would not be valid in the HTML document or that cannot be represented in the document's character encoding MUST be escaped using the %xx mechanism as described in [RFC2396].
 
 This is the SQL statement I added to the Drupal Filter /usr/local/fedora/server/config/filter-drupal.xml file.
-
+```XML
 <connection server="localhost" port="3306" dbname="drupal_default" user="drupal" password="drupal">
     <sql>
       <!--Different sql statement for each connection.  This is for drupal
@@ -42,3 +42,4 @@ This is the SQL statement I added to the Drupal Filter /usr/local/fedora/server/
       LEFT JOIN role r ON r.rid=users_roles.rid;
     </sql>
   </connection>
+```
