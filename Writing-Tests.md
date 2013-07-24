@@ -16,7 +16,7 @@ All tests will be written using Drupal's [Simpletest](http://drupal.org/project/
 Simpletest is part of Drupal Core in Drupal 7, so you shouldn't have to do anything other than download, install, and enable the `devel` module for debugging with the `dd()` function.
 
 ### Testing with Fedora
-If you need to perform some Fedora functionality in your tests, which is most likely the case, you need to add a special user to your Fedora installation.  Add the following XML snippet to your `$FEDORA_HOME/server/config/fedora-users.xml` file:
+D6: If you need to perform some Fedora functionality in your tests, which is most likely the case, you need to add a special user to your Fedora installation.  Add the following XML snippet to your `$FEDORA_HOME/server/config/fedora-users.xml` file:
 
 ```
 <user name="simpletestuser" password="41fe63c9636c6649f0a4747400f0f95e">
@@ -25,6 +25,7 @@ If you need to perform some Fedora functionality in your tests, which is most li
   </attribute>
 </user>
 ```
+D7: See the readme in the test directory.
 
 ## Anatomy of a test file
 
