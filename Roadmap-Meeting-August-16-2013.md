@@ -8,4 +8,4 @@
 * Code Snippets repo
 * Forms repo - use sub-modules approach? [Listserv discussion](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/gRV_748AIwI) and [Git Repo](https://github.com/Islandora/islandora_ingest_forms)
 * Islandora Camp feedback/future approaches
-Old/abandoned Islandora projects in GitHub - cleanup/describe. Add "experimental code"?
+* Old/abandoned Islandora projects in GitHub - cleanup/describe. Add "experimental code"?
