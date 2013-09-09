@@ -8,6 +8,6 @@
 * Code Snippets repo
 * Forms repo - use sub-modules approach? [Listserv discussion](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/gRV_748AIwI) and [Git Repo](https://github.com/Islandora/islandora_ingest_forms)
 * Islandora Camp feedback/future approaches
-** Islandora Camp NY - Columbia University, Nov 18-20
+* Islandora Camp NY - Columbia University, Nov 18-20
 * Old/abandoned Islandora projects in GitHub - cleanup/describe. Add "experimental code"?
 * Islandora callback function - calling home when installed.
