@@ -10,12 +10,15 @@ Release was posted Sept 14.
 * VM is 32 bit. Any utility in releasing a 64 bit version? Since it is not meant for production, there's no need.
 
 ## Other Business
-### IdeaWall - Top Ideas: 
+### IdeaWall
+
+* Will stick with IdeaWall as a tool for now. Roadmap will review the ideas regularly and both prune old/no vote ideas and move popular ideas to Jira as Feature Requests/Improvements, using the IDeaWall tools/workflow to indicate when the status of an idea has changed. 
+
+Top Ideas: 
 * [Workflow for Islandora 7](http://ideas.theideawall.com/islandora/Forum/TopicDetails/dab63e7d-db2b-445d-b6c1-32a12172a908)
 * [Support for Docs](http://ideas.theideawall.com/islandora/Forum/TopicDetails/62bfba63-b294-4551-9de7-f044f87d8b73)
 * [Index context in Google Scholar](http://ideas.theideawall.com/islandora/Forum/TopicDetails/4f47ddfa-d100-4c01-a577-95ed0854a6b2)
 
-* Will stick with IdeaWall as a tool for now. Roadmap will review the ideas regularly and both prune old/no vote ideas and move popular ideas to Jira as Feature Requests/Improvements, using the IDeaWall tools/workflow to indicate when the status of an idea has changed.
 
 ### Nick Ruest suggestion to mimic Hydra for addition of community contributions to core/canon: https://wiki.duraspace.org/display/hydra/Licensed+software+acceptance+procedure
 * Code Snippets repo
