@@ -30,10 +30,11 @@ https://wiki.duraspace.org/display/hydra/Licensed+software+acceptance+procedure
 ### Forms repo - use sub-modules approach? [Listserv discussion](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/gRV_748AIwI) and [Git Repo](https://github.com/Islandora/islandora_ingest_forms)
 * Will use the forms repo, but also accept forms via email to make the process easier. Will communicate the process to the community. Give free t-shirts to the first three to put in forms.
 
-### Islandora Camp feedback/future approaches
 ### Islandora Camp NY - Columbia University, Nov 18-20
-### Old/abandoned Islandora projects in GitHub - cleanup/describe. Add "experimental code"?
+* Need four staff (2 admin, 2 dev). Possible: Melissa, Donald, Alan, Paul
 ### Islandora callback function - calling home when installed.
+* Discussed in Committer's Call - the idea is acceptable, perhaps not difficult to implement. Will put into a ticket for further development.
 
 ## For Next Time
 * Code Snippets repo
+* Old/abandoned Islandora projects in GitHub - cleanup/describe. Add "experimental code"?
