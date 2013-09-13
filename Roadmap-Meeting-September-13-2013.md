@@ -1,6 +1,11 @@
 # Agenda
 
 ## 7.x-1.2 Release
+Release was posted Sept 14.
+
+* Sandbox has been updated - using old 6.x sandbox for now. Should we provide a 6.x sandbox at all? The purpose is to test the software.
+
+* post notice that 6.x sandbox will be decommissioned in two weeks (Sept 27th), just use 7.x from here on out.
 
 ## Other Business
 * IdeaWall - Top Ideas: [Workflow for Islandora 7](http://ideas.theideawall.com/islandora/Forum/TopicDetails/dab63e7d-db2b-445d-b6c1-32a12172a908),[Support for Docs](http://ideas.theideawall.com/islandora/Forum/TopicDetails/62bfba63-b294-4551-9de7-f044f87d8b73) and [Index context in Google Scholar](http://ideas.theideawall.com/islandora/Forum/TopicDetails/4f47ddfa-d100-4c01-a577-95ed0854a6b2)
