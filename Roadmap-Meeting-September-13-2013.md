@@ -17,7 +17,7 @@ Release was posted Sept 14.
 * Implementation of ideas may take several forms: Kickstarter-type project to raise funding for implementation, community collaboration, members institutions adopting projects. 
 
 Top Ideas: 
-* [Workflow for Islandora 7](http://ideas.theideawall.com/islandora/Forum/TopicDetails/dab63e7d-db2b-445d-b6c1-32a12172a908) - Simple Workflow module exists for 7.x. Will look at available resources to port the 6.x module to 7x 
+* [Workflow for Islandora 7](http://ideas.theideawall.com/islandora/Forum/TopicDetails/dab63e7d-db2b-445d-b6c1-32a12172a908) - Simple Workflow module exists for 7.x. Will look at available resources to port the 6.x module to 7.x - possible candidate for institution adoption.
 * [Support for Docs](http://ideas.theideawall.com/islandora/Forum/TopicDetails/62bfba63-b294-4551-9de7-f044f87d8b73) - Possible pilot project. The code for this already exists in several different places. It needs to be brought together into a new module. Requirements Document to be developed.
 * [Index context in Google Scholar](http://ideas.theideawall.com/islandora/Forum/TopicDetails/4f47ddfa-d100-4c01-a577-95ed0854a6b2)
 
