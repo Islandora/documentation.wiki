@@ -14,7 +14,7 @@ Release was posted Sept 14.
 
 * Will stick with IdeaWall as a tool for now. Roadmap will review the ideas regularly (quarterly?) and both prune old/no-vote ideas and move popular ideas to Jira as Feature Requests/Improvements, using the IdeaWall tools/workflow to indicate when the status of an idea has changed. 
 
-* Implementation of ideas may take several forms: Kickstarter-type project to raise funding for implementation, community collaboration, commitment from Islandora teams to develop top ideas. 
+* Implementation of ideas may take several forms: Kickstarter-type project to raise funding for implementation, community collaboration, members institutions adopting projects. 
 
 Top Ideas: 
 * [Workflow for Islandora 7](http://ideas.theideawall.com/islandora/Forum/TopicDetails/dab63e7d-db2b-445d-b6c1-32a12172a908) - Simple Workflow module exists for 7.x. Will look at available resources to port the 6.x module to 7x 
