@@ -32,6 +32,7 @@ https://wiki.duraspace.org/display/hydra/Licensed+software+acceptance+procedure
 
 ### Islandora Camp NY - Columbia University, Nov 18-20
 * Need four staff (2 admin, 2 dev). Possible: Melissa, Donald, Alan, Paul
+
 ### Islandora callback function - calling home when installed.
 * Discussed in Committer's Call - the idea is acceptable, perhaps not difficult to implement. Will put into a ticket for further development.
 
