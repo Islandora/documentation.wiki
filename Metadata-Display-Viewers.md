@@ -1,5 +1,3 @@
-Metadata Display Viewers
-========================
 # About
 
 Islandora now has additional ways to hook, customize and override the default metadata displays that appear underneath an object in it's view. It's to be noted that as the framework has changed a bit, however legacy implementations will not be effected.
