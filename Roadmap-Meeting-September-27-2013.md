@@ -2,7 +2,9 @@
 
 ## Old Business
 
-* Code Snippets repo
+###Code Snippets repo
+* a number of pieces 
+
 * Old/abandoned Islandora projects in GitHub - cleanup/describe. Add "experimental code"?
 
 ## New Business
