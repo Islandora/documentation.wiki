@@ -23,6 +23,6 @@ Apologies: Donald Moses, Jonathan Green
 
 * IdeaWall progress: Workflow for Islandora 7, Support for Docs, Index content in Google Scholar - **These are the top ideas and need to find their way into JIRA as feature requests - Workflow is: Ideawall to JIRA. TODO: Determine communication and timing around the process of migration to JIRA and determining funding for top-voted ideas. Use google docs for developing requirements.** **TODO:** Update IdeaWall to say that UPEI has decided to talk on the challenge of indexing for google scholar. 
 
-* Islandora CLA (based off Apache [CLA](http://www.apache.org/licenses/icla.txt). See redlined Hydra [iCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Contributor+License+Agreement+for+Individuals+redline-v11-20120612.pdf?version=1&modificationDate=1339504116463) and [cCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Corporate+Contributor+License+Agreement_Redline-v11-20120612.pdf?version=1&modificationDate=1339504190839))
-* Islandora Futures: Drupal 8 and Fedora 4
+* Islandora CLA (based off Apache [CLA](http://www.apache.org/licenses/icla.txt). See redlined Hydra [iCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Contributor+License+Agreement+for+Individuals+redline-v11-20120612.pdf?version=1&modificationDate=1339504116463) and [cCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Corporate+Contributor+License+Agreement_Redline-v11-20120612.pdf?version=1&modificationDate=1339504190839))- push to next meeting?
+* Islandora Futures: Drupal 8 and Fedora 4 - push to next meeting?
 * Islandora/AIF reports from Kirsta - push to Oct 25th meeting?
