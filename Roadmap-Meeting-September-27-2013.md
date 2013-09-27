@@ -17,7 +17,7 @@ Apologies: Donald Moses, Jonathan Green
 ## New Business
 * Discussion about how to manage the role of the Roadmap group in relation to the Board of the nascent Islandora Foundation. No firm decisions, but the commitment to an organic and transparent process. Need to begin planning for the next release - considering March 2014. Need to look at funding pieces and how to manage future resources.
 * Identify community contributions and determine how to put them through the release process: Image Annotation, (Taverna/Vault?), WARC, Forms? Sync module? David needs to look through dgi repository to see what he might include. 
-* Crowdscource Q&A? - maybe additional promotion will encourage greater participation. The VM did not increase participation from the community in the future.  
+* Crowdscource Q&A? - maybe additional promotion will encourage greater participation. The VM did not increase participation from the community in the future. "Islandora Detectives": page on the site to describe what it is, an application form 
  
 * Islandora Camp NY updates
 * IdeaWall progress: Workflow for Islandora 7, Support for Docs, Index content in Google Scholar
