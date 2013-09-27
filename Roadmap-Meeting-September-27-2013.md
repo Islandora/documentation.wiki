@@ -4,7 +4,9 @@
 
 ###Code Snippets repo
 * Forms are a current community topic. Paul suggests we look at the CSL style model, and focus on directories per schema. 
+**MelissaTOD**: Create a page on islandora.ca called "Snippet Repo" or "Code repo" - something that points to the form repository on git and the core repositories. Separate bibliography and resources pages. Set up repositories Forms, high-level "Scripts" directory
 * Old/abandoned Islandora projects in GitHub - cleanup/describe. Add "experimental code"?
+
 
 ## New Business
 * Discussion about how to manage the role of the Roadmap group in relation to the Board of the nascent Islandora Foundation. No firm decisions, but the commitment to an organic and transparent process. Need to begin planning for the next release - considering March 2014. Need to look at funding pieces and how to manage future resources.
