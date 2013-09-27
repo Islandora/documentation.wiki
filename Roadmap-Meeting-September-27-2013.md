@@ -1,5 +1,8 @@
 # Agenda
 
+Attending: Melissa Anez, Mark leggott, Paul Pound, Kirsta Stapelfeldt
+Apologies: Donald Moses, Jonathan Green
+
 ## Old Business
 
 ###Code Snippets repo
