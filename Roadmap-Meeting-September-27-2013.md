@@ -4,7 +4,8 @@
 
 ###Code Snippets repo
 * Forms are a current community topic. Paul suggests we look at the CSL style model, and focus on directories per schema. 
-**MelissaTOD**: Create a page on islandora.ca called "Snippet Repo" or "Code repo" - something that points to the form repository on git and the core repositories. Separate bibliography and resources pages. Set up repositories Forms, high-level "Scripts" directory
+**MelissaTOD**: Create a page on islandora.ca called "Snippet Repo" or "Code repo" - something that points to the form repository on git and the core repositories. Separate bibliography and resources pages. Set up repositories "Forms," "Tools (scripts is a subcategory)," "Learning Resources," "Sites," "Installation tools" "Logos and images," - gathering what is out there and describing it, in this way, on islandora.ca. 
+
 * Old/abandoned Islandora projects in GitHub - cleanup/describe. Add "experimental code"?
 
 
