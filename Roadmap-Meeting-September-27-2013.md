@@ -19,9 +19,9 @@ Apologies: Donald Moses, Jonathan Green
 * Crowdscource Q&A? - maybe additional promotion will encourage greater participation. The VM did not increase participation from the community in the future. **TODO:** "Islandora Detectives": page on the site to describe what it is, an application form. List Roadmap group on site as well (under governance). 
  
 ### Islandora Camp NY updates
-* First day is mapped out. Third day is almost done. Planning is underway and working well. Registrations are trickling in. 
+* First day is mapped out. Third day is almost done. Planning is underway and working well. Registrations are trickling in. Details in planning documents. 
 
-* IdeaWall progress: Workflow for Islandora 7, Support for Docs, Index content in Google Scholar
+* IdeaWall progress: Workflow for Islandora 7, Support for Docs, Index content in Google Scholar - **These are the top ideas and need to find their way into JIRA as feature requests - Workflow is: Ideawall to JIRA**
 * Islandora CLA (based off Apache [CLA](http://www.apache.org/licenses/icla.txt). See redlined Hydra [iCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Contributor+License+Agreement+for+Individuals+redline-v11-20120612.pdf?version=1&modificationDate=1339504116463) and [cCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Corporate+Contributor+License+Agreement_Redline-v11-20120612.pdf?version=1&modificationDate=1339504190839))
 * Islandora Futures: Drupal 8 and Fedora 4
 * Islandora/AIF reports from Kirsta
