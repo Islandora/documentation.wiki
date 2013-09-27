@@ -3,8 +3,7 @@
 ## Old Business
 
 ###Code Snippets repo
-* a number of pieces 
-
+* Forms are a current community topic. Paul suggests we look at the CSL style model, and focus on directories per schema. 
 * Old/abandoned Islandora projects in GitHub - cleanup/describe. Add "experimental code"?
 
 ## New Business
