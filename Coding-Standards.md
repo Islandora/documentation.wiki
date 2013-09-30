@@ -18,10 +18,6 @@ Islandora developers should be using PHP 5.2.5, in order to ensure that our code
 
 Code that doesn't meet this guideline will not be accepted into an islandora release. 
 
-## Module File Structure and Naming
-
-[[Islandora Module File Structure and Naming]]
-
 ## Module Theming Guidelines
 
 Much can be summed up about the benefits of coding for themers in the document [Using the theme layer (Drupal 7.x)](http://drupal.org/node/933976) or [Using the theme layer (Drupal 6.x)](http://drupal.org/node/165706) on drupal.org. 
