@@ -9,3 +9,4 @@
 
 * Islandora Camp NY updates
 * Islandora Camp CA? Ideas for where to host, call for hosts?
+* Roadmap meeting schedule - new time to accommodate non-AST members?
