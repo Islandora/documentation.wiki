@@ -34,6 +34,8 @@ The API keeps changing, which makes it hard to write for right now. Things keep 
 
 It would be great to have more people working on this area. UPEI may be able to lend time from the new Climate Project developer towards this project.
 
+Fedora 4 development is looking at Fedora 3 style object classes, content models
+
 * IdeaWall Updates
 
 UPEI is working on the Google Scholar indexing task and has made good progress. Paul is working with the sitemap module from Drupal 6 and will port it to 7 for IslandScholar. Google Scholar likes sitemaps and GoogleScholar folks are very responsive and helpful. Paul may be able to demo on the next Committer's Call. 
@@ -46,3 +48,4 @@ UPEI is working on the Google Scholar indexing task and has made good progress. 
 * Islandora Camp NY updates
 * Islandora Camp CA? Ideas for where to host, call for hosts?
 * Roadmap meeting schedule - new time to accommodate non-AST members?
+Could look at late afternoon. After 2pm works okay for DGI team. @TODO send out a Moodle to see about going to the afternoon next time.
