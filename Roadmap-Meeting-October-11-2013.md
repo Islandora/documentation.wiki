@@ -25,7 +25,7 @@ Do we need an official "Release Manager" to take responsibility for these tasks?
 @TODO: Draft proposal for benefits of volunteering and send out a call for volunteers
 
 * Islandora Futures: Drupal 8 and Fedora 4
-Drupal 8 - Jonathan has been playing with betas and went to Drupalcon. It's interesting, but it has major structural changes. Only %20 code overlap between 7 and 8. Using Symphony. No hooks. Registries and plugins. It's going to be very different and potential not "done." It no longer looks like it will be out in Feb as promised at Drupalcon. Code is frozen, but with many critical issues. 7.x was delayed as well, so this is not unfamiliar territory. Since modules will lag behind, we're not going to want to move for a while.
+Drupal 8 - Jonathan has been playing with betas and went to Drupalcon. It's interesting, but it has major structural changes. Only 20% code overlap between 7 and 8. Using Symphony. No hooks. Registries and plugins. It's going to be very different and potential not "done." It no longer looks like it will be out in Feb as promised at Drupalcon. Code is frozen, but with many critical issues. 7.x was delayed as well, so this is not unfamiliar territory. Since modules will lag behind, we're not going to want to move for a while.
 
 It may be ready-ish in a year, 6 months later dgi would start work on an 8.x Islandora and maybe 6 months later we might have an Islandora 8 beta.
 
