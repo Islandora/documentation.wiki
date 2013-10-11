@@ -19,6 +19,8 @@ Where do we carve off time from qualified people to do code review? Pull request
 
 Do we need an official "Release Manager" to take responsibility for these tasks? This could be a volunteer position, future employee of the IF. What about a staggered Release Manager, with an experienced head and components assigned out to teams or individuals to divide up the work. We could call for committers from the community. 
 
+@TODO: Draft proposal for benefits of volunteering and send out a call for volunteers
+
 * Islandora Futures: Drupal 8 and Fedora 4
 * Code Snippets Repo - review draft page
 
