@@ -7,6 +7,9 @@ Apologies: Paul Pound
 
 Nick raised the concern that some institutions may want partial ownership of code. We should have both individual and corporate CLAs to cover both instances.
 
+@TODO - update drafts based on comments, send around for approval
+@TODO - set up a checklist for Committers to make it clear what steps are required, add to http://islandora.ca/developers
+@TODO - Update graphics on http://islandora.ca/developers to reflect how the process works now
 * [Software Acceptance Procedure] (https://docs.google.com/document/d/1YpimqZeiwvIx94dgmJRBKRmF2gVqt5Jh3dVnJt9uyoE)
 
 Need to clarify review and coding standards. Should software have to meet Drupal coding standards as a minimum? We have testing parameters in place with Travis, etc. Code needs to pass those tests.
@@ -40,12 +43,14 @@ Fedora 4 development is looking at Fedora 3 style object classes, content models
 
 UPEI is working on the Google Scholar indexing task and has made good progress. Paul is working with the sitemap module from Drupal 6 and will port it to 7 for IslandScholar. Google Scholar likes sitemaps and GoogleScholar folks are very responsive and helpful. Paul may be able to demo on the next Committer's Call. 
 
-* Code Snippets Repo - review draft page
+* Code Snippets Repo - Not ready for review yet. Pushing to next meeting. @TODO make Google Doc for ideas.
 
 ## New Business
 
-* Newspapers - UPEi is working on getting a landing page for each newspaper issue with a summary of metadata for each high-level newspaper object. Donald will demo at next Committer's Call.
+* Newspapers - UPEI is working on getting a landing page for each newspaper issue with a summary of metadata for each high-level newspaper object. Donald will demo at next Committer's Call.
 * Islandora Camp NY updates
+Call for Proposals had good responses, registrations are good The self-supporting Camp model looks like a win. With a growing group of Islandora people in the GTA, we may want to look at Islandora Camp GTA for the future.
 * Islandora Camp CA? Ideas for where to host, call for hosts?
+Aiming to run this near IDCC in San Francisco
 * Roadmap meeting schedule - new time to accommodate non-AST members?
 Could look at late afternoon. After 2pm works okay for DGI team. @TODO send out a Moodle to see about going to the afternoon next time.
