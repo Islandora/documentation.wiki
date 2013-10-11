@@ -1,7 +1,13 @@
 ## Old Business
 
 * Islandora [CLA](https://docs.google.com/document/d/1mJj1ex67pkbwwlpS4LwPvHCRQ6UkgEW_b1-zTYVH0-Y) (based off Apache [CLA](http://www.apache.org/licenses/icla.txt). See redlined Hydra [iCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Contributor+License+Agreement+for+Individuals+redline-v11-20120612.pdf?version=1&modificationDate=1339504116463) and [cCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Corporate+Contributor+License+Agreement_Redline-v11-20120612.pdf?version=1&modificationDate=1339504190839))
+
+Nick raised the concern that some institutions may want partial ownership of code. We should have both individual and corporate CLAs to cover both instances.
 * [Software Acceptance Procedure] (https://docs.google.com/document/d/1YpimqZeiwvIx94dgmJRBKRmF2gVqt5Jh3dVnJt9uyoE)
+
+Need to clarify review and coding standards. Should software have to meet Drupal coding standards as a minimum? We have testing parameters in place with Travis, etc. Code needs to pass those tests.
+
+Needs a provision to make sure code is compliant, but specific standards don't need to be outlined.
 * Islandora Futures: Drupal 8 and Fedora 4
 * Code Snippets Repo - review draft page
 
