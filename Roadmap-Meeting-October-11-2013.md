@@ -1,7 +1,6 @@
 Attending: Melissa Anez, Mark Leggott, Kirsta Stapelfeldt, Nick Ruest, David Wilcox 
 Apologies: Paul Pound
 
-
 ## Old Business
 
 * Islandora [CLA](https://docs.google.com/document/d/1mJj1ex67pkbwwlpS4LwPvHCRQ6UkgEW_b1-zTYVH0-Y) (based off Apache [CLA](http://www.apache.org/licenses/icla.txt). See redlined Hydra [iCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Contributor+License+Agreement+for+Individuals+redline-v11-20120612.pdf?version=1&modificationDate=1339504116463) and [cCLA](https://wiki.duraspace.org/download/attachments/31662457/Hydra+Project+Corporate+Contributor+License+Agreement_Redline-v11-20120612.pdf?version=1&modificationDate=1339504190839))
@@ -29,16 +28,21 @@ It may be ready-ish in a year, 6 months later dgi would start work on an 8.x Isl
 
 DGI is not developing for Drupal 8 right now. UPEI has CS student projects each year and porting Drupal 7 to 8 alpha is a potential project for the future. This year another project was chosen instead.
 
+Fedora 4 - dgi is putting Nigel half time on Fedora 4 development. Every second sprint. A big refactor of Tuque and Islandora core is coming up to make everything work with Fedora 4. Tuque was always intended to hook into different Fedora versions, but this is the first real test of that functionality. There were a few unexpected conflicts, like name spaces issues, etc. Moving to "get Tuque" to pass in what kind of Tuque you want to get.
+
+The API keeps changing, which makes it hard to write for right now. Things keep breaking. Could wait for the beta and try to work Islandora against it; could pick and alpha and stick to it. Either way, big changes coming in.
+
+It would be great to have more people working on this area. UPEI may be able to lend time from the new Climate Project developer towards this project.
+
 * IdeaWall Updates
 
-UPEI is working on the Google Scholar indexing task and has made good progress. Paul is working with the sitemap module from Drupal 6 and will port it to 7 for IslandScholar. Google Scholar likes sitemaps. Paul may be able to demo on the next Committer's Call.
-
-Fedora 4 - 
+UPEI is working on the Google Scholar indexing task and has made good progress. Paul is working with the sitemap module from Drupal 6 and will port it to 7 for IslandScholar. Google Scholar likes sitemaps and GoogleScholar folks are very responsive and helpful. Paul may be able to demo on the next Committer's Call. 
 
 * Code Snippets Repo - review draft page
 
 ## New Business
 
+* Newspapers - UPEi is working on getting a landing page for each newspaper issue with a summary of metadata for each high-level newspaper object. Donald will demo at next Committer's Call.
 * Islandora Camp NY updates
 * Islandora Camp CA? Ideas for where to host, call for hosts?
 * Roadmap meeting schedule - new time to accommodate non-AST members?
