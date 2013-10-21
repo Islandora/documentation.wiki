@@ -49,8 +49,8 @@ UPEI is working on the Google Scholar indexing task and has made good progress. 
 
 * Newspapers - UPEI is working on getting a landing page for each newspaper issue with a summary of metadata for each high-level newspaper object. Donald will demo at next Committer's Call.
 * Islandora Camp NY updates
-Call for Proposals had good responses, registrations are good The self-supporting Camp model looks like a win. With a growing group of Islandora people in the GTA, we may want to look at Islandora Camp GTA for the future.
+Call for Proposals had good responses, registrations are good. The self-supporting Camp model looks like a win. With a growing group of Islandora people in the GTA, we may want to look at Islandora Camp GTA for the future.
 * Islandora Camp CA? Ideas for where to host, call for hosts?
 Aiming to run this near IDCC in San Francisco
 * Roadmap meeting schedule - new time to accommodate non-AST members?
-Could look at late afternoon. After 2pm works okay for DGI team. @TODO send out a Moodle to see about going to the afternoon next time.
+Could look at late afternoon. After 2pm works okay for DGI team. @TODO send out a Doodle to see about going to the afternoon next time.
