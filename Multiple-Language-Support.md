@@ -1,6 +1,6 @@
 First enable the "Locale" Module.
 
-Then download https://drupal.org/project/i18n, it requires https://drupal.org/project/variable so you must download and that module as well. These modules will allow you to provide translations for various parts of your site aside from "Locale" supports by default. You can enable them as per your translation requirements.
+Then download https://drupal.org/project/i18n, it requires https://drupal.org/project/variable so you must download and enable that module as well. These modules will allow you to provide translations for various parts of your site aside from "Locale" supports by default. You can enable them as per your translation requirements.
 
 At the very least you will need to enable "String translation" to have support for translating SOLR Fields and Object Display Metadata.
 
