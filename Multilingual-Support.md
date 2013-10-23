@@ -32,3 +32,15 @@ Select **_Import_** and import the Drupal Core Site translation files (*.po file
 Make sure it's for your current version of Drupal, you may need to update your Drupal site to the latest version.
 
 ![translate-import](images/translate-import.png)
+
+You can now provide translations for the various strings provided by
+**Islandora** and **Islandora Solr**
+
+You can see what languages you have installed and which have translations
+provided by the given strings. Languages that do not have translations have
+a strike-though.
+
+Try limiting your searches to "Islandora" and "Islandora Solr" to avoid access
+noise.
+
+![translate-import](images/translate.png)
