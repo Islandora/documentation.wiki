@@ -33,6 +33,13 @@ Make sure it's for your current version of Drupal, you may need to update your D
 
 ![translate-import](images/translate-import.png)
 
+
+You man have to refresh the string table for islandora, navigate to http://yoursite.com/admin/config/regional/translate
+
+and select **_Strings_**. Select "Islandora" and "Islandora Solr" if displayed and submit the form.
+
+![translate-strings](images/translate-strings.png)
+
 You can now provide translations for the various strings provided by
 **Islandora** and **Islandora Solr**
 
