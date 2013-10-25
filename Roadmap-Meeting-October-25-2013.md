@@ -14,7 +14,9 @@ Apologies: Donald Moses, Mark Leggott
 ### Review draft Resources Page/document: http://islandora.ca/resources (unpublished) and https://docs.google.com/document/d/17oRgOku0Zg81GD-bBA4n0YJd8TEC4tiQo0eD7Z-CsWs
 * Reviewed document as a group and identified missing items, suggestions for category descriptions
 
-* Islandora Camp NY updates
+### Islandora Camp NY updates
+* Camp is in the black. Model looks like it will be operational. VMs to be based on latest release. Future camps: Still looking for somewhere in California to go. GTA Islandora Camp next summer - Kirsta and Nick to tag team on-site arrangements? 
+
 * Fedora 4 and Drupal 8 - questions: Do we plan on having a Drupal 8 fcrepo3 release or jump to Drupal 8 and fcrepo4? Will we have a Drupal7 fcrepo4 release? Does anyone have resources that we can put on this in the future (timeframe? mostly thinking of Drupal 8 here as DGI already has Nigel on fcrepo4)
 
 # New Business
