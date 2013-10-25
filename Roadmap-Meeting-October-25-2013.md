@@ -25,6 +25,8 @@
 
 ### Committers' checklist - what needs to be done before third-party code can be accepted? Draft: https://docs.google.com/document/d/1urs9DzASpHBNhFuQP79Bb8IaVRQ7nLh3ePb2ehdvTYc
 
-* Needs to be part of the release schedule/software acceptance procedures - Nick again to review with Hydra folks to see if there is something to crib from. Nick: We should consolidate the things we have on islandora.ca under developer resources. Should be an evolving document. Does DGI have anything? Nick suggests an audit of who is in Islandora Foundation organization on Github. Managing GitHub teams - need to gather all committers and ensure they are in the right place. **TODO: Carry to next Roadmap meeting and possibly to committers. **
+* Needs to be part of the release schedule/software acceptance procedures - Nick again to review with Hydra folks to see if there is something to crib from. Nick: We should consolidate the things we have on islandora.ca under developer resources. Should be an evolving document. Does DGI have anything? Nick suggests an audit of who is in Islandora Foundation organization on Github. Managing GitHub teams - need to gather all committers and ensure they are in the right place. 
+
+**TODO: Carry to next Roadmap meeting and possibly to committers.**
 
 ### Future Islandora Camps: California, London, GTA, Midwest?
