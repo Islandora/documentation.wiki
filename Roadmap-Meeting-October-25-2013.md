@@ -22,6 +22,6 @@ Apologies: Donald Moses, Mark Leggott
 
 # New Business
 
-### Committer's checklist - what needs to be done before third-party code can be accepted? Draft: https://docs.google.com/document/d/1urs9DzASpHBNhFuQP79Bb8IaVRQ7nLh3ePb2ehdvTYc
+### Committers' checklist - what needs to be done before third-party code can be accepted? Draft: https://docs.google.com/document/d/1urs9DzASpHBNhFuQP79Bb8IaVRQ7nLh3ePb2ehdvTYc
 
 ### Future Islandora Camps: California, London, GTA, Midwest?
