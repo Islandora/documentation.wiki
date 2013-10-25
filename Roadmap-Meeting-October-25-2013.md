@@ -9,9 +9,11 @@ Apologies: Donald Moses, Mark Leggott
 * Nick to begin dialog with Hydra to determine how release management duties are shared in that group for Hydra releases. Nick provides link to component release procedure: https://github.com/projecthydra/active_fedora/wiki/Release-management-process - Skype call with Jonathan and Nick. Document to be added to and then revisited in a future meeting. 
 
 ### Islandora/AIF reports from Kirsta
-* soft-funded Project is ostensibly over (no more expenditures until March). Recognized as successful by funding bodies. 
+* soft-funded Project is basically over (no more expenditures until March). Recognized as successful by funding bodies. 
 
 ### Review draft Resources Page/document: http://islandora.ca/resources (unpublished) and https://docs.google.com/document/d/17oRgOku0Zg81GD-bBA4n0YJd8TEC4tiQo0eD7Z-CsWs
+* Reviewed document as a group and identified missing items, suggestions for category descriptions
+
 * Islandora Camp NY updates
 * Fedora 4 and Drupal 8 - questions: Do we plan on having a Drupal 8 fcrepo3 release or jump to Drupal 8 and fcrepo4? Will we have a Drupal7 fcrepo4 release? Does anyone have resources that we can put on this in the future (timeframe? mostly thinking of Drupal 8 here as DGI already has Nigel on fcrepo4)
 
