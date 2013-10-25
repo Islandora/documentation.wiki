@@ -17,7 +17,8 @@ Apologies: Donald Moses, Mark Leggott
 ### Islandora Camp NY updates
 * Camp is in the black. Model looks like it will be operational. VMs to be based on latest release. Future camps: Still looking for somewhere in California to go. GTA Islandora Camp next summer - Kirsta and Nick to tag team on-site arrangements? 
 
-* Fedora 4 and Drupal 8 - questions: Do we plan on having a Drupal 8 fcrepo3 release or jump to Drupal 8 and fcrepo4? Will we have a Drupal7 fcrepo4 release? Does anyone have resources that we can put on this in the future (timeframe? mostly thinking of Drupal 8 here as DGI already has Nigel on fcrepo4)
+### Fedora 4 and Drupal 8 - questions: Do we plan on having a Drupal 8 fcrepo3 release or jump to Drupal 8 and fcrepo4? Will we have a Drupal7 fcrepo4 release? Does anyone have resources that we can put on this in the future (timeframe? mostly thinking of Drupal 8 here as DGI already has Nigel on fcrepo4)
+* Donald and Paul have presentation about future Islandora. Questions will emerge about future supported versions. What versions should be cross supported?. Drupal 8 is likely on a two year timeline. Drupal 7/FCrepo4? is this a possibility? Jonathan says timeline is Drupal 7/FCrepo4 will happen before Drupal 8. Nigel patching Tuque for compatibility with Alpha 2 release of Fedora 4. 
 
 # New Business
 
