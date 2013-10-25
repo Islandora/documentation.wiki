@@ -1,5 +1,6 @@
-Attending: Melissa Anez, Paul Pound, David Wilcox, Jonathan Green, Nick Ruest, Kirsta Stapelfeldt
-Apologies: Donald Moses, Mark Leggott
+* Attending: Melissa Anez, Paul Pound, David Wilcox, Jonathan Green, Nick Ruest, Kirsta Stapelfeldt
+* Apologies: Donald Moses, Mark Leggott
+
 # Old Business
 
 ### Vote on [CLA](https://docs.google.com/document/d/1mJj1ex67pkbwwlpS4LwPvHCRQ6UkgEW_b1-zTYVH0-Y) and [Software Acceptance Procedure](https://docs.google.com/document/d/1YpimqZeiwvIx94dgmJRBKRmF2gVqt5Jh3dVnJt9uyoE)
