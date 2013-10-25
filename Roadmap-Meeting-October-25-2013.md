@@ -3,7 +3,7 @@ Apologies: Donald Moses, Mark Leggott
 # Old Business
 
 ### Vote on [CLA](https://docs.google.com/document/d/1mJj1ex67pkbwwlpS4LwPvHCRQ6UkgEW_b1-zTYVH0-Y) and [Software Acceptance Procedure](https://docs.google.com/document/d/1YpimqZeiwvIx94dgmJRBKRmF2gVqt5Jh3dVnJt9uyoE)
-* CLA is ready to go. Waiting on Software Acceptance Procedure 
+* Vote held. CLA passes with minor amendment 7/7. Software Acceptance Procedure 6/7 one vote withheld. 
 
 * Review draft call for volunteers: https://docs.google.com/document/d/1JFNpCXENVwOsJjf8uX8-txyGFfTP4lftGzHiwn1lTqo
 * Islandora/AIF reports from Kirsta
