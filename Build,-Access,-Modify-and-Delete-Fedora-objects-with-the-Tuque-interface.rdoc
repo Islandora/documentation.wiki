@@ -37,7 +37,7 @@ or with a specified PID:
  $fedora_object = $repository->constructObject($pid); // create an object with the given PID
 
 === Set the content model
- $fedora_object['models'] = array('islandora:collectionCModel'); 
+ $fedora_object->models = array('islandora:collectionCModel'); 
 
 === Label the object
  $fedora_object->label = “my new object”;
