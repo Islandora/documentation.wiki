@@ -13,8 +13,11 @@ It is inadvisable to rely on functionality available in lower level API objects 
 
 === The IslandoraTuque class provides a simple constructor for Islandora users.
 
- D7 module_load_include('inc', 'islandora', 'includes/IslandoraTuque');
  D6 module_load_include('inc', 'fedora_repository', 'api/tuque');
+
+ No module_load_include is required for Drupal 7 installations.
+ The IslandoraTuque class is found in includes/tuque.inc and is automatically loaded by the islandora.info file
+
  $my_islandora_tuque = new IslandoraTuque();
  $repository = $my_islandora_tuque->repository;
 
