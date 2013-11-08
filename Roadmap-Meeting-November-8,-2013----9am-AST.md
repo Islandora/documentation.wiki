@@ -58,8 +58,14 @@ Hamilton has been doing some work with Popcorn Player - perhaps relevant to this
 @TODO: UPEI will check JWPlayer behaviour to see how challenging it may be to fix the immediate problem 
 @TODO: Nick will work on VideoJS with aid from others to add options
 
-* UPEI Code updates
+### UPEI Code updates
+
     * port of islandora_xmlsitemap to D7
         * https://github.com/roblib/islandora_xmlsitemap
+
+Paul has ported the Sitemap module to work in D7. It's ready for review by a third party to check it over.
+
+Mark wondered how these pieces fit into the SAP and CLA process that we have just defined. Paul thinks since they are completely new functional modules they should go through the process. With Camp coming this may get delayed a little. Nick will test out the code on the Free Dale Askey site. 
+
     * addition of Refworks import for Scholar D7
         * https://github.com/roblib/islandora_refworksxml_importer
