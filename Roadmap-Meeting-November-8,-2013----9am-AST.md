@@ -69,3 +69,11 @@ Mark wondered how these pieces fit into the SAP and CLA process that we have jus
 
     * addition of Refworks import for Scholar D7
         * https://github.com/roblib/islandora_refworksxml_importer
+
+### Meeting time
+
+Since the 9:00 -10:30 AST meeting time always cuts off dgi members, we will move to a permanent Friday 2pm AST meeting time, starting in two weeks.
+
+### Who is "Islandora"?
+
+Nick raised the question of who is the canonical owner of the Islandora github org. The Islandora Foundation is now the "owner" of the github org and code, managing on behalf of the community.
