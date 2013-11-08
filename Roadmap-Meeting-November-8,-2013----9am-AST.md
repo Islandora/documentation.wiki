@@ -16,6 +16,9 @@ New York is sold out and turning a small profit for the Foundation. Last plannin
 
 * Review on [CLA](https://docs.google.com/document/d/1mJj1ex67pkbwwlpS4LwPvHCRQ6UkgEW_b1-zTYVH0-Y) and [Software Acceptance Procedure](https://docs.google.com/document/d/1YpimqZeiwvIx94dgmJRBKRmF2gVqt5Jh3dVnJt9uyoE) - minor changes
 
+Reviewed the changes. Removed field on CLA that we will not use, made minor sentence structure changes to SAP.
+@TODO: put together corporate CLA for next meeting. 
+
 * Review draft Resources Page/document: http://islandora.ca/resources (unpublished) and https://docs.google.com/document/d/17oRgOku0Zg81GD-bBA4n0YJd8TEC4tiQo0eD7Z-CsWs
 
 # New Business
