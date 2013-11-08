@@ -20,7 +20,12 @@ Reviewed the changes. Removed field on CLA that we will not use, made minor sent
 @TODO: put together corporate CLA for next meeting. 
 @TODO: turn CLA into PDF for Nick to sign as our first CLA signatory 
 @TODO: After signing the CLA, Nick will follow the SAP and offer the WARC or Checksum as the first piece to go through the process.
-* Review draft Resources Page/document: http://islandora.ca/resources (unpublished) and https://docs.google.com/document/d/17oRgOku0Zg81GD-bBA4n0YJd8TEC4tiQo0eD7Z-CsWs
+
+### Review draft Resources Page/document: http://islandora.ca/resources (unpublished) and https://docs.google.com/document/d/17oRgOku0Zg81GD-bBA4n0YJd8TEC4tiQo0eD7Z-CsWs
+
+Reviewed existing suggestions, not much to add at this point. We will continue to built out this list as we think of things.
+
+@TODO take suggestions from draft page and put into a formal page on the site with annotations.
 
 # New Business
 
