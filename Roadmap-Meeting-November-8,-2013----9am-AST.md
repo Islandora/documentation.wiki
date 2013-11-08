@@ -30,7 +30,7 @@ Reviewed existing suggestions, not much to add at this point. We will continue t
 # New Business
 
 * Review Islandora Committers in GitHub
-* Community Concern (Michael Kutscher <m.kutscher@bundesarchiv.de>) re: JWPlayer
+### Community Concern (Michael Kutscher <m.kutscher@bundesarchiv.de>) re: JWPlayer
 
 > But actually we worry about the audio-/video solution pack! Martin
  Henneka checked the traffic outcome and noticed that jwplayer connects
@@ -46,6 +46,12 @@ Reviewed existing suggestions, not much to add at this point. We will continue t
 
 > Do you already know about this behaviour of jwplayer and what do you
  think about that?
+
+Donald explained the background for this issue, which is a concern to EU users. No suggestion for a solution from the user side.
+
+Need to look at the code to see if this is something we can configure. It would be custom work to change this behaviour, but would it be more or less work than developing and alternative?
+
+We could document the behaviour of JWPlayer and give an optional alternative player. Nick has been doing work with Videojs player (os HTML5 player) which could serve as a replacement - but it still has some licensing complications. Hamilton has been doing some work with Popcorn Player - perhaps relevant to this issue?
 
 * UPEI Code updates
     * port of islandora_xmlsitemap to D7
