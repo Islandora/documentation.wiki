@@ -4,9 +4,15 @@
 
 # Old business
 
-* Update on call for volunteers: https://docs.google.com/document/d/1JFNpCXENVwOsJjf8uX8-txyGFfTP4lftGzHiwn1lTqo - Further steps with Hydra?
+### Update on call for volunteers: https://docs.google.com/document/d/1JFNpCXENVwOsJjf8uX8-txyGFfTP4lftGzHiwn1lTqo - Further steps with Hydra?
+
+Hydra guys will review and comment, but it hasn't happened just yet. We will table this for next meeting.
 
 * Islandora Camp updates
+
+Berkeley has confirmed they want to host and have appropriate facilities. Camp will be Wed - Fri, January 15 - 17. Nina Lucido at Berkeley is our point person and is gathering more info on accommodations. Registration will open today. Camp Staff to be confirmed. Melissa will attend, plus three additional.
+
+New York is sold out and turning a small profit for the Foundation. Last planning meeting will be next Tuesday. Attendees are mostly from the eastern US. No Canadians institutions, one from Europe. 40 attendees, 35 paying, 5 comped.
 
 * Review on [CLA](https://docs.google.com/document/d/1mJj1ex67pkbwwlpS4LwPvHCRQ6UkgEW_b1-zTYVH0-Y) and [Software Acceptance Procedure](https://docs.google.com/document/d/1YpimqZeiwvIx94dgmJRBKRmF2gVqt5Jh3dVnJt9uyoE) - minor changes
 
