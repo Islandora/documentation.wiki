@@ -76,4 +76,8 @@ Since the 9:00 -10:30 AST meeting time always cuts off dgi members, we will move
 
 ### Who is "Islandora"?
 
-Nick raised the question of who is the canonical owner of the Islandora github org. The Islandora Foundation is now the "owner" of the github org and code, managing on behalf of the community.
+Nick raised the question of who is the canonical owner of the Islandora github org. The Islandora Foundation is now the "owner" of the github org and code, managing on behalf of the community. Next hire for the IF may be a developer role who can serve as Release Manager on a more permanent basis. 
+
+There's a need to clarify the Foundation role for the community.
+
+@TODO: Mark & Melissa will get a blog entry out describing the philosophy and function of the foundation.
