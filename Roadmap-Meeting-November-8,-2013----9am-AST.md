@@ -1,6 +1,6 @@
 * Attending: Melissa Anez, Paul Pound, Nick Ruest, Kirsta Stapelfeldt, Donald Moses, Mark Leggott
 
-* Apologies: Greg Colati, David Wilcox, Jonathan Green
+* Apologies: Greg Colati, Jonathan Green
 
 # Old business
 
@@ -51,7 +51,12 @@ Donald explained the background for this issue, which is a concern to EU users. 
 
 Need to look at the code to see if this is something we can configure. It would be custom work to change this behaviour, but would it be more or less work than developing and alternative?
 
-We could document the behaviour of JWPlayer and give an optional alternative player. Nick has been doing work with Videojs player (os HTML5 player) which could serve as a replacement - but it still has some licensing complications. Hamilton has been doing some work with Popcorn Player - perhaps relevant to this issue?
+We could document the behaviour of JWPlayer and give an optional alternative player. Nick has been doing work with VideoJS player (os HTML5 player) which could serve as a replacement - but it still has some licensing complications. It can support Flash, which is handy for a fallback with older browsers.
+
+Hamilton has been doing some work with Popcorn Player - perhaps relevant to this issue?
+
+@TODO: UPEI will check JWPlayer behaviour to see how challenging it may be to fix the immediate problem 
+@TODO: Nick will work on VideoJS with aid from others to add options
 
 * UPEI Code updates
     * port of islandora_xmlsitemap to D7
