@@ -8,17 +8,18 @@
 
 Hydra guys will review and comment, but it hasn't happened just yet. We will table this for next meeting.
 
-* Islandora Camp updates
+### Islandora Camp updates
 
 Berkeley has confirmed they want to host and have appropriate facilities. Camp will be Wed - Fri, January 15 - 17. Nina Lucido at Berkeley is our point person and is gathering more info on accommodations. Registration will open today. Camp Staff to be confirmed. Melissa will attend, plus three additional.
 
 New York is sold out and turning a small profit for the Foundation. Last planning meeting will be next Tuesday. Attendees are mostly from the eastern US. No Canadians institutions, one from Europe. 40 attendees, 35 paying, 5 comped.
 
-* Review on [CLA](https://docs.google.com/document/d/1mJj1ex67pkbwwlpS4LwPvHCRQ6UkgEW_b1-zTYVH0-Y) and [Software Acceptance Procedure](https://docs.google.com/document/d/1YpimqZeiwvIx94dgmJRBKRmF2gVqt5Jh3dVnJt9uyoE) - minor changes
+### Review on [CLA](https://docs.google.com/document/d/1mJj1ex67pkbwwlpS4LwPvHCRQ6UkgEW_b1-zTYVH0-Y) and [Software Acceptance Procedure](https://docs.google.com/document/d/1YpimqZeiwvIx94dgmJRBKRmF2gVqt5Jh3dVnJt9uyoE) - minor changes
 
 Reviewed the changes. Removed field on CLA that we will not use, made minor sentence structure changes to SAP.
 @TODO: put together corporate CLA for next meeting. 
-
+@TODO: turn CLA into PDF for Nick to sign as our first CLA signatory 
+@TODO: After signing the CLA, Nick will follow the SAP and offer the WARC or Checksum as the first piece to go through the process.
 * Review draft Resources Page/document: http://islandora.ca/resources (unpublished) and https://docs.google.com/document/d/17oRgOku0Zg81GD-bBA4n0YJd8TEC4tiQo0eD7Z-CsWs
 
 # New Business
