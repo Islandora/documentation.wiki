@@ -198,15 +198,12 @@ or
 == Exporting an object's FOXML
 See https://wiki.duraspace.org/display/FEDORA35/REST+API#RESTAPI-export for possible values of the 'format', context', and 'encoding' parameters in the call to the Tuque API's 'export' method.
 
-  global $user;
-  $fedora_url = variable_get('islandora_base_url', 'http://localhost:8080/fedora');
-  $connection = islandora_get_tuque_connection($user, $fedora_url);
   // $foxml is a string containing the requested XML.
-  $foxml = $connection->api->m->export($islandora_object->id,
-    array('format' => 'info:fedora/fedora-system:FOXML-1.1',
-      'context' => 'migrate',
-      'encoding' => 'UTF-8')
-    );
+  $foxml = $repository->api->m->export($pid,
+  array('format' => 'info:fedora/fedora-system:FOXML-1.1',
+    'context' => 'migrate',
+    'encoding' => 'UTF-8')
+  );
 
 == Access Resource Index
  $objects = $fedora_object->repository->ri->itqlQuery($query, 'unlimited'); // for itql
