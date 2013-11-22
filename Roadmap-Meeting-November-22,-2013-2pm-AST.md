@@ -31,3 +31,10 @@
 # New Business
 
 * W3C Standards and Islandora - possible integration and support
+     * Martin Dowe - London
+          * W3C standards for video in repo software.
+     * Video SP discussion
+          * JG suggesting ngix for a video server backend ?
+          * Look at rearchitecting the Video SP
+* Scholar Module
+     * discussion re: profiles … DM and DW to share docs and discuss
