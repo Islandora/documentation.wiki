@@ -35,6 +35,6 @@
           * W3C standards for video in repo software.
      * Video SP discussion
           * JG suggesting ngix for a video server backend ?
-          * Look at rearchitecting the Video SP
+          * Look at rearchitecting the Video SP (eg. externally referenced DS, push derivative into Youtube, etc.)
 * Scholar Module
      * discussion re: profiles … DM and DW to share docs and discuss
