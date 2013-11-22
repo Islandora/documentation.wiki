@@ -1,3 +1,7 @@
+* Attending: Melissa Anez, Donald Moses, David Wilcox, Jonathan Green
+
+* Apologies: Greg Colati, Paul Pound, Nick Ruest, Kirsta Stapelfeldt, Mark Leggott
+
 # Old Business
 
 * Islandora Camp updates - how was NYC?
