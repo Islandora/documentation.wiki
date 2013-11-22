@@ -1,10 +1,6 @@
 # Old Business
 
 * Islandora Camp updates - how was NYC?
-* Islandora Camp future - CA, London, GTA (dates?)
-* Update on call for volunteers: https://docs.google.com/document/d/1JFNpCXENVwOsJjf8uX8-txyGFfTP4lftGzHiwn1lTqo - review Hydra comments
-
-* Islandora Camp updates - how was NYC?
      * a good group of participants
      * Thanks to Columbia
      * Use of piratebox
@@ -21,6 +17,12 @@
      * GTA (Toronto)
           * hosts - Kirsta and/or Nick ?
           * host institution ?
+
+* Update on call for volunteers: https://docs.google.com/document/d/1JFNpCXENVwOsJjf8uX8-txyGFfTP4lftGzHiwn1lTqo - review Hydra comments
+     * Questions
+          * Release cycle is for a point release or major release? 
+          * How often does the Foundation release?
+
 
 # New Business
 
