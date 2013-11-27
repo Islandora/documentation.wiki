@@ -19,3 +19,4 @@
      * Timeline for Releases:
           * Islandora 7.x-1.3
           * Islandora/Fedora 4 Alpha
+* Internet Archive books and the book solution pack
