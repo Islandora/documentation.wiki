@@ -7,6 +7,10 @@
 
 * W3C Standards and Islandora - possible integration and support
 
+* CLAs
+     * Review Islandora Foundation cCLA: https://docs.google.com/document/d/1E0lWterqhTUtn_8kXmt4MXJ9tpyuhdTYsG8vSDE9Qzc
+     * Nick's progress through the ASLP
+
 # New Business
 
 * Requests from the Board:
