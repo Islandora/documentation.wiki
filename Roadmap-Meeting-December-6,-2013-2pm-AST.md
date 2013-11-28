@@ -11,6 +11,9 @@
      * Review Islandora Foundation cCLA: https://docs.google.com/document/d/1E0lWterqhTUtn_8kXmt4MXJ9tpyuhdTYsG8vSDE9Qzc
      * Nick's progress through the ASLP
 
+* Resources page
+     * Published on the website: http://islandora.ca/resources
+
 # New Business
 
 * Requests from the Board:
