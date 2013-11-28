@@ -23,3 +23,5 @@
           * Islandora 7.x-1.3
           * Islandora/Fedora 4 Alpha
 * Internet Archive books and the book solution pack
+* Ongoing issues with LOC xsl not handling dates properly.
+     * There are fixes - roll them in and be forked from LOC, or stick with LOC? LOC has not been responsive about fixing things on their end.
