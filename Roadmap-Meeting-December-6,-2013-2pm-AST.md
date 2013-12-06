@@ -1,5 +1,6 @@
 # Old Business
 Attendees Mark L, Donald M., Paul P., Melissa A., Jonathan G., David W., Nick Ruest
+
 Missing Greg C., and Kirsta S.
 
 * Islandora Camp Updates:
