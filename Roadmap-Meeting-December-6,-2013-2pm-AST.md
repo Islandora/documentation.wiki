@@ -64,3 +64,6 @@ Missing Greg C., and Kirsta S.
  * Peter M. has done pull request regarding some of this.  Was discussed in committers call (support for other file types)
 * Ongoing issues with LOC xsl not handling dates properly.
      * There are fixes - roll them in and be forked from LOC, or stick with LOC? LOC has not been responsive about fixing things on their end.
+      * Donald received a message from LOC saying they would look into it, LOC Dev said if we had certain attributes it would work.  
+      * Nick knows a guy who knows a guy and maybe able to get the LOC xslt patched.
+      * We could include an alternate version of the stylesheet as an option with documentation on how to use it and why you would want to use it.
