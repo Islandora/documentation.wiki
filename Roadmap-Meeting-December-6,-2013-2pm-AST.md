@@ -53,8 +53,9 @@ Missing Greg C., and Kirsta S.
      * How to determine Chair?
       * Rotating chair and note takers.
      * Timeline for Releases:
-       * two a year may not be enough if we continue to have the same pace of development
+       * two a year possibly Feb. Or March then another 6 months later
           * Islandora 7.x-1.3
+           * will try for Feb. release (possibly code freeze in Jan.)
           * Islandora/Fedora 4 Alpha
 * Internet Archive books and the book solution pack
 * Ongoing issues with LOC xsl not handling dates properly.
