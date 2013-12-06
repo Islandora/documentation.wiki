@@ -60,6 +60,6 @@ Missing Greg C., and Kirsta S.
            * will try for Feb. release (possibly code freeze in Jan.)
           * Islandora/Fedora 4 Alpha
 * Internet Archive books and the book solution pack
- * Peter M. has done pull request regarding some of this.  Was discussed in committers call
+ * Peter M. has done pull request regarding some of this.  Was discussed in committers call (support for other file types)
 * Ongoing issues with LOC xsl not handling dates properly.
      * There are fixes - roll them in and be forked from LOC, or stick with LOC? LOC has not been responsive about fixing things on their end.
