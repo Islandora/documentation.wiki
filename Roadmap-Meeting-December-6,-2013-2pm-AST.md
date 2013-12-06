@@ -1,5 +1,6 @@
 # Old Business
 Attendees Mark L, Donald M., Paul P., Melissa A., Jonathan G., David W., Nick Ruest
+Missing Greg C., and Kirsta S.
 
 * Islandora Camp Updates:
      * CA Camp
@@ -26,10 +27,15 @@ Attendees Mark L, Donald M., Paul P., Melissa A., Jonathan G., David W., Nick Ru
 
 * CLAs
      * Review Islandora Foundation cCLA: https://docs.google.com/document/d/1E0lWterqhTUtn_8kXmt4MXJ9tpyuhdTYsG8vSDE9Qzc
-       * Nick, Mark, Melissa, Donald, Paul, Jonathan and David +1
-       * will send message to missing users for their vote. 
+       * Nick, Mark, Melissa, Donald, Paul, Jonathan and David all +1
+       * Melissa will send message to missing users for their vote.  If anyone is -1 we will update this page. 
      * Nick's progress through the ASLP
+       * Nick, Mark, Melissa, Donald, Paul, Jonathan and David all +1
+       * Melissa will send message to missing users for their vote.  If anyone is -1 we will update this page. 
+       * Upon acceptance code will be forked into the Islandora organization's repo. 
+        * Jonathan will be the one to fork the code.
      * Other things that should be brought through? XML_Sitemaps, contributions from Mark Jordan, others?
+     * How do we add committers to Islandora (is there a formal process) will discuss at next committers
 
 * Resources page
      * Published on the website: http://islandora.ca/resources
