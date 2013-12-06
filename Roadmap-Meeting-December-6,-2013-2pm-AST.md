@@ -46,8 +46,12 @@ Missing Greg C., and Kirsta S.
 
 * Requests from the Board:
      * What's a good maximum membership for the Roadmap Committee?
+      * for further discussion, initial thoughts are we don't want too large of a group
+     * Is membership limited to a certain amount of time?
      * How do we determine membership?
+      * needs more discussion   
      * How to determine Chair?
+      Rotating chair and note takers.
      * Timeline for Releases:
           * Islandora 7.x-1.3
           * Islandora/Fedora 4 Alpha
