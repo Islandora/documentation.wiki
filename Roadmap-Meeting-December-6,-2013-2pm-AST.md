@@ -3,10 +3,9 @@ Attendees Mark L, Donald M., Paul P., Melissa A., Jonathan G., David W., Nick Ru
 
 * Islandora Camp Updates:
      * CA Camp
-** David, Melissa Admin
-** Nigel and Mark Jordan developer
-** 10 Registered right now
-
+       * David, Melissa Admin
+       *  Nigel and Mark Jordan developer
+       *  10 Registered right now
      * UK Camp
      * GTA Camp
 
