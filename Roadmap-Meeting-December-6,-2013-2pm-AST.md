@@ -19,7 +19,7 @@ Missing Greg C., and Kirsta S.
        * Kirsta, Nick and Melissa to meet to discuss further
 
      * Possibly a camp in Colorado in the Fall (Oct. 2014)
-     * Possibly one Boston winter 2014
+     * Possibly one in Boston winter 2014
 
 * W3C Standards and Islandora - possible integration and support
  * started as email discussion between Mark L. and Martin Dow (Media Mixer)
