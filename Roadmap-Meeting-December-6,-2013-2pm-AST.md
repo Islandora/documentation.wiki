@@ -51,8 +51,9 @@ Missing Greg C., and Kirsta S.
      * How do we determine membership?
       * needs more discussion   
      * How to determine Chair?
-      Rotating chair and note takers.
+      * Rotating chair and note takers.
      * Timeline for Releases:
+       * two a year may not be enough if we continue to have the same pace of development
           * Islandora 7.x-1.3
           * Islandora/Fedora 4 Alpha
 * Internet Archive books and the book solution pack
