@@ -35,6 +35,8 @@ Missing Greg C., and Kirsta S.
        * Upon acceptance code will be forked into the Islandora organization's repo. 
         * Jonathan will be the one to fork the code.
      * Other things that should be brought through? XML_Sitemaps, contributions from Mark Jordan, others?
+       * Nick has some work regarding checksums to go through process.
+       * Mark Jordan has a baggit module that we could also put through the process.  Before submission Mark J. will solicit feedback from the community, if feature list grows may look at crowd funding.
      * How do we add committers to Islandora (is there a formal process) will discuss at next committers
 
 * Resources page
