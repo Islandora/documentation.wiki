@@ -7,14 +7,17 @@ Attendees Mark L, Donald M., Paul P., Melissa A., Jonathan G., David W., Nick Ru
        * Nigel and Mark Jordan - developer track
        * 10 Registered right now
        * no tshirt design yet
-     * UK Camp
+     * UK Camp April 2014
        * looking at April for camp in London (Kings College)
        * Admin track - Nick Ruest (could be dev as well), Donald Moses? 
        * Dev track - Alan Stanley, ?
        * Melissa can't go to London
-     * GTA Camp
+     * GTA Camp July 2014
        * July at UofT Scarbough
        * Kirsta, Nick and Melissa to meet to discuss further
+
+     * Possibly a camp in Colorado in the Fall (Oct. 2014)
+     * Possibly one Boston winter 2014
 
 * W3C Standards and Islandora - possible integration and support
 
