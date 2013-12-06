@@ -41,6 +41,8 @@ Missing Greg C., and Kirsta S.
 
 * Resources page
      * Published on the website: http://islandora.ca/resources
+      * Not publicized yet.  Melissa is looking for review and feedback before we publicize it.
+     * Will add existing devs to solution packs as component managers where it makes sense
 
 # New Business
 
@@ -58,5 +60,6 @@ Missing Greg C., and Kirsta S.
            * will try for Feb. release (possibly code freeze in Jan.)
           * Islandora/Fedora 4 Alpha
 * Internet Archive books and the book solution pack
+ * Peter M. has done pull request regarding some of this.  Was discussed in committers call
 * Ongoing issues with LOC xsl not handling dates properly.
      * There are fixes - roll them in and be forked from LOC, or stick with LOC? LOC has not been responsive about fixing things on their end.
