@@ -60,6 +60,8 @@ Missing Greg C., and Kirsta S.
           * Islandora 7.x-1.3
            * will try for Feb. release (possibly code freeze in Jan.)
           * Islandora/Fedora 4 Alpha
+           * Nigel has done some documentation regarding content modules.  
+           * Nigel also has some patches to allow Islandora to work with Fedora 4 or Fedora 3.  This currently mostly works.
 * Internet Archive books and the book solution pack
  * Peter M. has done pull request regarding some of this.  Was discussed in committers call (support for other file types)
 * Ongoing issues with LOC xsl not handling dates properly.
