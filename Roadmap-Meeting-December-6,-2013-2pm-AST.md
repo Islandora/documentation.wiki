@@ -20,6 +20,9 @@ Attendees Mark L, Donald M., Paul P., Melissa A., Jonathan G., David W., Nick Ru
      * Possibly one Boston winter 2014
 
 * W3C Standards and Islandora - possible integration and support
+ * started as email discussion between Mark L. and Martin Dow (Media Mixer)
+ * Standards for video
+   * including chunking and annotation
 
 * CLAs
      * Review Islandora Foundation cCLA: https://docs.google.com/document/d/1E0lWterqhTUtn_8kXmt4MXJ9tpyuhdTYsG8vSDE9Qzc
