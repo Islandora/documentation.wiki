@@ -36,8 +36,8 @@ Missing Greg C., and Kirsta S.
         * Jonathan will be the one to fork the code.
      * Other things that should be brought through? XML_Sitemaps, contributions from Mark Jordan, others?
        * Nick has some work regarding checksums to go through process.
-       * Mark Jordan has a baggit module that we could also put through the process.  Before submission Mark J. will solicit feedback from the community, if feature list grows may look at crowd funding.
-     * How do we add committers to Islandora (is there a formal process) will discuss at next committers
+       * Mark Jordan has a baggit module (export only right now) that we could also put through the process.  Before submission Mark J. will solicit feedback from the community (for features like ingest), if feature list grows may look at crowd funding.
+     * How do we add committers to Islandora? (is there a formal process) will discuss at next committers call
 
 * Resources page
      * Published on the website: http://islandora.ca/resources
@@ -46,6 +46,7 @@ Missing Greg C., and Kirsta S.
 
 * Requests from the Board:
      * What's a good maximum membership for the Roadmap Committee?
+     * How do we determine membership?
      * How to determine Chair?
      * Timeline for Releases:
           * Islandora 7.x-1.3
