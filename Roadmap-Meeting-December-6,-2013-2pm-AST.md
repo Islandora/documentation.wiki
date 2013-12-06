@@ -3,11 +3,18 @@ Attendees Mark L, Donald M., Paul P., Melissa A., Jonathan G., David W., Nick Ru
 
 * Islandora Camp Updates:
      * CA Camp
-       * David, Melissa Admin
-       *  Nigel and Mark Jordan developer
-       *  10 Registered right now
+       * David, Melissa - Admin track
+       * Nigel and Mark Jordan - developer track
+       * 10 Registered right now
+       * no tshirt design yet
      * UK Camp
+       * looking at April for camp in London (Kings College)
+       * Admin track - Nick Ruest (could be dev as well), Donald Moses? 
+       * Dev track - Alan Stanley, ?
+       * Melissa can't go to London
      * GTA Camp
+       * July at UofT Scarbough
+       * Kirsta, Nick and Melissa to meet to discuss further
 
 * W3C Standards and Islandora - possible integration and support
 
