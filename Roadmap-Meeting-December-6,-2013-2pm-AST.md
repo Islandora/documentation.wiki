@@ -26,6 +26,8 @@ Attendees Mark L, Donald M., Paul P., Melissa A., Jonathan G., David W., Nick Ru
 
 * CLAs
      * Review Islandora Foundation cCLA: https://docs.google.com/document/d/1E0lWterqhTUtn_8kXmt4MXJ9tpyuhdTYsG8vSDE9Qzc
+       * Nick, Mark, Melissa, Donald, Paul, Jonathan and David +1
+       * will send message to missing users for their vote. 
      * Nick's progress through the ASLP
      * Other things that should be brought through? XML_Sitemaps, contributions from Mark Jordan, others?
 
