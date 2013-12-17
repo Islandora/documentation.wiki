@@ -6,6 +6,11 @@
      * New CLA from Peter Murray
 * Call for Volunteers - User testing?
      * Old JIRA ticket on this: https://jira.duraspace.org/browse/ISLANDORA-446
+* Islandora RFC Process
+     * I've been reading about PHPs open source development process and maybe its worth looking at how they add features. 
+     * They use a RFC process, here are some good links. Its not too far from the apache process, but I do appreciate that they require some documentation before something can officially be submitted. 
+         * https://wiki.php.net/rfc/howto
+         * https://blogs.oracle.com/opal/entry/the_mysterious_php_rfc_process
 
 #Old Business
 
