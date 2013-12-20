@@ -1,3 +1,10 @@
+Chair: Mark Leggott
+Notes: Melissa Anez
+
+* Attending: Melissa Anez, Donald Moses, David Wilcox, Jonathan Green, Paul Pound, Nick Ruest, Kirsta Stapelfeldt, Mark Leggott
+
+* Apologies: Greg Colati
+
 # New Business
 
 * Chair and note-taker rotation: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM
@@ -14,11 +21,19 @@
           * XML Sitemap - need cCLA from UPEI and dgi. 
 * Call for Volunteers - User testing?
      * Old JIRA ticket on this: https://jira.duraspace.org/browse/ISLANDORA-446
+          * @TODO David will check with Garth for some items we may be able to crib from.
+          * Kirsta suggests a shared doc with categories and tests to run.
+          * City of Hope testing document might make a good template to build from as well.
+          * Maybe build forms for the website to track the testing process?
 * Islandora RFC Process
      * I've been reading about PHPs open source development process and maybe its worth looking at how they add features. 
      * They use a RFC process, here are some good links. Its not too far from the apache process, but I do appreciate that they require some documentation before something can officially be submitted. 
          * https://wiki.php.net/rfc/howto
          * https://blogs.oracle.com/opal/entry/the_mysterious_php_rfc_process
+
+Might fit in with/replace the IdeaWall tool, and/or supplement the Feature and Improvement request process through JIRA.
+
+@TODO Melissa will draft a proposal to work this in with JIRA.
 
 #Old Business
 
