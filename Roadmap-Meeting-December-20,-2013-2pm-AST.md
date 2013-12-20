@@ -40,8 +40,11 @@ Might fit in with/replace the IdeaWall tool, and/or supplement the Feature and I
 * LOC and MODS-to-DC crosswalk issue now resolved?
      * LOC has merged in the updated crosswalk, so the source is now good and we no longer have to decide between forking and fixing or documenting a known issue.
 * Committers Group configuration- feedback from Committers Call
-      * Will use groups from the Call for Volunteers to make new Git Groups to give permissions and recognition to people. Release Manager and Component Manager to have pull/push access, Code Reviewers and Testers will have pull access.
+     * Will use groups from the Call for Volunteers to make new Git Groups to give permissions and recognition to people. Release Manager and Component Manager to have pull/push access, Code Reviewers and Testers will have pull access.
+     * Need to make a video to show people how to fork, edit, push - especially for forms repo, which is a good place to get "Tester" to contribute. Or use these: http://training.github.com/resources/videos/
 * Islandora Camp updates
      * CA
+          * 15 attendees so far. Need six more to break even. Looking good.
      * UK
+          * May move this to the end of April or early May - need to keep talking to hosts to get the budget right.
      * GTA
