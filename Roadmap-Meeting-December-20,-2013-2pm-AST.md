@@ -6,7 +6,12 @@
      * Next Committers Call will be January 16th, (during iCampCA) chaired by Nick Ruest 
 * CLA and LSAP
      * Nick's WARC submission - voting complete. Time to fork!
+          * The software is accepted, Jonathan forked to Islandora's GitHub, Melissa will store the relevant documents and publish to the site.
+          * Next up is Nick's Checksum - awaiting a cCLA from dgi to cover Adam's commits to the module.
      * New CLA from Peter Murray
+          * Covers contributions for JP2 support. Also need to contact Randy Fisher to get one for his work on the same pieces.
+          * Also looking at John Yobb's mapping module - would be great if it lived in its own repo so it can be developed.
+          * XML Sitemap - need cCLA from UPEI and dgi. 
 * Call for Volunteers - User testing?
      * Old JIRA ticket on this: https://jira.duraspace.org/browse/ISLANDORA-446
 * Islandora RFC Process
