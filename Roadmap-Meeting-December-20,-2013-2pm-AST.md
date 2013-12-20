@@ -37,8 +37,10 @@ Might fit in with/replace the IdeaWall tool, and/or supplement the Feature and I
 
 #Old Business
 
-* LOC and MODS-to_DC crosswalk issue now resolved?
+* LOC and MODS-to-DC crosswalk issue now resolved?
+     * LOC has merged in the updated crosswalk, so the source is now good and we no longer have to decide between forking and fixing or documenting a known issue.
 * Committers Group configuration- feedback from Committers Call
+      * Will use groups from the Call for Volunteers to make new Git Groups to give permissions and recognition to people. Release Manager and Component Manager to have pull/push access, Code Reviewers and Testers will have pull access.
 * Islandora Camp updates
      * CA
      * UK
