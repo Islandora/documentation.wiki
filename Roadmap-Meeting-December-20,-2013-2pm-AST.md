@@ -1,6 +1,9 @@
 # New Business
 
 * Chair and note-taker rotation: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM
+     * Will use lists to determine who will chair & notetake
+     * Roadmap committee schedule to bump ahead a week (so next one is January 10th), Committers Call to do the same so that they don't end up happening in the same week. 
+     * Next Committers Call will be January 16th, (during iCampCA) chaired by Nick Ruest 
 * CLA and LSAP
      * Nick's WARC submission - voting complete. Time to fork!
      * New CLA from Peter Murray
