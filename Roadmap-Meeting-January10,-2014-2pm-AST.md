@@ -4,7 +4,7 @@
 
 Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
 * Attending: David Wilcox, Melissa Anez, Greg Colati, Donald Moses, Nick Ruest, Kirsta Stapelfeldt, Peter Murray
-* Apologies: Jonathan Green, Nigel Banks, Mark Leggott
+* Apologies: Jonathan Green, Nigel Banks, Mark Leggott, Paul Pound
 
 # New Business
 
