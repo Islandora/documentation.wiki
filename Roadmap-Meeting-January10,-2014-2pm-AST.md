@@ -12,7 +12,7 @@ Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
      * New CLAs
           * dgi cCLA
      * New Software
-          * Nick's Checksum submission: https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/8oTFjUF4SqA
+          * Nick's [Checksum](https://github.com/ruebot/islandora_checksum) submission: https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/8oTFjUF4SqA
 
 * Islandora Camp Updates
      * CA
