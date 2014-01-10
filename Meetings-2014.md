@@ -1,1 +1,0 @@
-[January 10](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-January10,-2014-2pm-AST)
