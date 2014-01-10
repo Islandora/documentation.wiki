@@ -3,10 +3,12 @@
 
 
 Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
-* Attending:
-* Apologies
+* Attending: David Wilcox, Melissa Anez, Greg Colati, Donald Moses, Nick Ruest, Kirsta Stapelfeldt, Peter Murray
+* Apologies: Jonathan Green, Nigel Banks, Mark Leggott
 
 # New Business
+
+* LYRASIS joined the Islandora Foundation
 
 * CLA and LSAP
      * New CLAs
@@ -22,3 +24,5 @@ Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
 * New release planning - when and how to do 7.x-1.3
 
 * Issue with no account on Duraspace (for wiki and JIRA)
+
+* PREMIS module
