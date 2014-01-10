@@ -44,8 +44,15 @@ Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
     * Reach out to the community for volunteers for release management.
     * dgi to identify release management requirements.
     * Maybe offer perks to people who contribute time?
-    * Kirsta and Nick to draft a document with release requirements for a call for volunteers.
+    * Kirsta and Nick to draft a [document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing) with release requirements for a call for volunteers.
 
 * Issue with no account on Duraspace (for wiki and JIRA)
+    * Duraspace does not allow new users accounts to be created on the wiki.
+    * Migrate the docs to GitHub? Hydra did this last year.
+    * Can we have separate docs for each release? Can we generate a print version?
+    * Documentation could live with individual modules.
+    * Use GitHub for issue queues as well. Easier to report bugs.
+    * Would be good to keep a consolidated version of the docs along with docs for individual repos.
+    * Maybe use [Read the Docs](https://readthedocs.org/) as a doc generation service.
 
 * [PREMIS module](https://github.com/ruebot/islandora_premis)
