@@ -21,6 +21,6 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 ### Roadmap Meetings
 * [2012 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012)
 * [2013 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013)
-* [2014 Meetings](https://github.com/Islandora/islandora/wiki/Meetings-2014)
+* [2014 Meetings](https://github.com/Islandora/islandora/wiki/2014-Meetings)
 
 To see all of the current pages on this wiki its best to click the pages link above, as this may not be current.
