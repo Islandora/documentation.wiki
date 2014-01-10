@@ -34,9 +34,18 @@ Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
          * Late April date likely.
          * Donald, Kirsta, Nick, and Alan attending.
      * GTA
+         * Hosted at UTSC.
+         * Lots of excitement; should be a good showing from UofT staff.
+         * Good attendance from York as well.
+         * Reach out to library schools at Western and UofT. Student registrations?
 
 * New release planning - when and how to do 7.x-1.3
+    * Aiming for April for the release candidate.
+    * Reach out to the community for volunteers for release management.
+    * dgi to identify release management requirements.
+    * Maybe offer perks to people who contribute time?
+    * Kirsta and Nick to draft a document with release requirements for a call for volunteers.
 
 * Issue with no account on Duraspace (for wiki and JIRA)
 
-* PREMIS module
+* [PREMIS module](https://github.com/ruebot/islandora_premis)
