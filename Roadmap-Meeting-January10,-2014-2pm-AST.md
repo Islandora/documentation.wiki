@@ -56,3 +56,11 @@ Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
     * Maybe use [Read the Docs](https://readthedocs.org/) as a doc generation service.
 
 * [PREMIS module](https://github.com/ruebot/islandora_premis)
+    * Created by Nick Ruest, Donald Moses, and Mark Jordan.
+    * Produces a PREMIS datastream for each object in a repository. Generated on the fly.
+    * Creating [digital preservation docs](https://github.com/dmoses/preservation_documentation) for Islandora.
+    * Part of a suite of tools including Checksum and BagIt.
+    * Should the preservation docs live in the main Islandora repo? Shows we are thinking about preservation.
+    * Docs would be created as Drupal nodes in an Islandora installation. Maybe use Features?
+    * [York University docs](https://github.com/yorkulibraries/preservation_documentation)
+    * 
