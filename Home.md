@@ -18,10 +18,8 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 [[How Islandora Code Gets Made]]  
 [[Installing and configuring codesniffer]]
 ### Roadmap Meetings  
-Roadmap Meetings 2012
-https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012
-
-Meetings 2013
-https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013
+[Meetings 2012](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012)
+[Meetings 2013](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013)
+[Meetings 2014]
 
 To see all of the current pages on this wiki its best to click the pages link above, as this may not be current.
