@@ -18,3 +18,5 @@ Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
      * GTA
 
 * New release planning - when and how to do 7.x-1.3
+
+* Issue with no account on Duraspace (for wiki and JIRA)
