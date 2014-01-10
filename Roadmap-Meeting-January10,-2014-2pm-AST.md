@@ -63,4 +63,4 @@ Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
     * Should the preservation docs live in the main Islandora repo? Shows we are thinking about preservation.
     * Docs would be created as Drupal nodes in an Islandora installation. Maybe use Features?
     * [York University docs](https://github.com/yorkulibraries/preservation_documentation)
-    * 
+    * Ask for feedback on the list.
