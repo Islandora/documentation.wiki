@@ -2,7 +2,7 @@
 * Notetaking: David Wilcox
 
 
-Per: http://www.lbl.gov/Workplace/Facilities/Support/Busses/all_routes.html
+Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
 * Attending: David Wilcox, Melissa Anez, Greg Colati, Donald Moses, Nick Ruest, Kirsta Stapelfeldt, Peter Murray
 * Apologies: Jonathan Green, Nigel Banks, Mark Leggott, Paul Pound
 
