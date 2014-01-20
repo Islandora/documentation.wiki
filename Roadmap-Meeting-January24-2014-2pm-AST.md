@@ -13,6 +13,8 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 * 7.x-1.3 release
      * List of requirements from dgi?
      * Draft document: https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0
+     * Sorting out component/release managers per [Call for Volunteers](http://islandora.ca/resources/contributors)
+
 
 * Duraspace accounts issue
      * It's an anti-spambot measure. New accounts can be requested.
