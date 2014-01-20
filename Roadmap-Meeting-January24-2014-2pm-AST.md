@@ -8,7 +8,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
 # Old Business
 
-* New software: Nick's Checksum (passed LASP. Time to fork?)
+* New software: Nick's Checksum (passed LSAP. Time to fork?)
 
 * 7.x-1.3 release
      * List of requirements from dgi?
