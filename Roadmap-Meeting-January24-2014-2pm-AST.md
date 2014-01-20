@@ -1,0 +1,34 @@
+* Chair: Paul Pound
+* Notetaking: Nick Ruest
+
+Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
+
+* Attending: 
+* Apologies: 
+
+# Old Business
+
+* New software: Nick's Checksum (passed LASP. Time to fork?)
+
+* 7.x-1.3 release
+     * List of requirements from dgi?
+     * Draft document: https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0
+
+* Duraspace accounts issue
+     * It's an anti-spambot measure. New accounts can be requested. 
+
+# New Business
+
+* New CLAs
+     * Mark Jordan (BagIt, PREMIS, Checksum Checker)
+     * cCLA from LRYASIS
+
+* Islandora Camp Updates
+     * CA
+     * UK
+     * GTA
+     * CO
+
+
+
+
