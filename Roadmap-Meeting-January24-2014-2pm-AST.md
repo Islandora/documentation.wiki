@@ -15,13 +15,15 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
      * Draft document: https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0
 
 * Duraspace accounts issue
-     * It's an anti-spambot measure. New accounts can be requested. 
+     * It's an anti-spambot measure. New accounts can be requested.
 
 # New Business
 
 * New CLAs
      * Mark Jordan (BagIt, PREMIS, Checksum Checker)
      * cCLA from LRYASIS
+
+* Drupal 6 Islandora - End of life?
 
 * Islandora Camp Updates
      * CA
