@@ -23,7 +23,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
 * New CLAs
      * Mark Jordan (BagIt, PREMIS, Checksum Checker)
-     * cCLA from LRYASIS
+     * cCLA from LYRASIS
 
 * Drupal 6 Islandora - End of life?
 
