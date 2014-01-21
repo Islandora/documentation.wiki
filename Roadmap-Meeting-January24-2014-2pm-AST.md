@@ -27,6 +27,8 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
 * Drupal 6 Islandora - End of life?
 
+* Windows support
+
 * Islandora Camp Updates
      * CA
      * UK
