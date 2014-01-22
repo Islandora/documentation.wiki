@@ -25,7 +25,9 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
      * Mark Jordan (BagIt, PREMIS, Checksum Checker)
      * cCLA from LYRASIS
 
-* New software offer: Mark Jordan's Checksum Checker: https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/csxSAxniExk
+* New software offers: 
+     * Mark Jordan's Checksum Checker: https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/csxSAxniExk
+     * Islandora PREMIS (Mark Jordan, Nick Ruest, Donald MOses): https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/fhvP7t4HjHE
 
 * Drupal 6 Islandora - End of life?
 
