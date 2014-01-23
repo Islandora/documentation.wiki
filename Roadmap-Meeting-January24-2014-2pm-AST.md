@@ -33,6 +33,8 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
 * Windows support
 
+* Community input/reporting w/r/t to this group
+
 * Islandora Camp Updates
      * CA
      * UK
