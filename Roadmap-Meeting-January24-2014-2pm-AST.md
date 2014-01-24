@@ -13,16 +13,11 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
 * 7.x-1.3 release
      * List of requirements from dgi?
-**Action**: David will provide by the next Roadmap call
-
+       * **Action**: David will provide by the next Roadmap call
      * [Draft responsibilities document]( https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0)
-
-**Action**: Melissa Anez to create that will document that will propose what should be in the 7.x-1.3 release by the next roadmap meeting: https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4
-
+       * **Action**: Melissa Anez to create that will document that will propose what should be in the 7.x-1.3 release by the next roadmap meeting: https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4
      * Sorting out component/release managers per [Call for Volunteers](http://islandora.ca/resources/contributors)
-
-**Action**: Melissa Anez to draft a message to send to the community calling for volunteers for the .x-1.3 release by the next roadmap meeting.
-
+       * **Action**: Melissa Anez to draft a message to send to the community calling for volunteers for the .x-1.3 release by the next roadmap meeting.
 
 * Duraspace accounts issue
      * It's an anti-spambot measure. New accounts can be requested.
