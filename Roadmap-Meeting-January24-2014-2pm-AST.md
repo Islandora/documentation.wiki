@@ -17,7 +17,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
      * [Draft responsibilities document]( https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0)
 
-**Action**: Melissa Anez to create that will document that will propose what should be in the 7.x-1.3 release by the next roadmap meeting.
+**Action**: Melissa Anez to create that will document that will propose what should be in the 7.x-1.3 release by the next roadmap meeting: https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4
 
      * Sorting out component/release managers per [Call for Volunteers](http://islandora.ca/resources/contributors)
 
