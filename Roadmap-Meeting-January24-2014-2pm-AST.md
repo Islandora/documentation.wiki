@@ -35,6 +35,7 @@ Melissa Anez provided an update. Confluence/Jira accounts are disabled until Dur
 * New software offers: 
      * Mark Jordan's Checksum Checker: https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/csxSAxniExk
         * Vote: Paul Pound +1, David Wilcox +1, Mark Leggot +1, Melisa Anex +1, Donald Moses +1, Greg Colati +1
+        * _[Added post-meeting] Peter Murray +1_
         * **Action**: Nick Ruest to review for Drupal Coding Standards
 
      * Islandora PREMIS (Mark Jordan, Nick Ruest, Donald Moses): https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/fhvP7t4HjHE
