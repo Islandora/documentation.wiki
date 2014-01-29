@@ -16,7 +16,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 [[Coding Standards]]  
 [[Git guidelines and best practices]]  
 [[How Islandora Code Gets Made]]  
-[[Installing and configuring codesniffer]]
+[[Installing and configuring codesniffer]]  
 [[Windows support]]
 
 ### Roadmap Meetings
