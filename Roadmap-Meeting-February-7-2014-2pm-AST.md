@@ -13,6 +13,8 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
      * [Draft responsibilities document]( https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0)
      * Draft list of modules https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4
      * Feedback from Committers
+     * README normalization
+     * License audit
 
 * New software offers: 
      * Mark Jordan's Checksum Checker: https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/csxSAxniExk
