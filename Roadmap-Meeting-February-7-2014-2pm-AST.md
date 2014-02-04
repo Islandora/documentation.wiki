@@ -15,6 +15,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
      * Feedback from Committers
      * README normalization
      * License audit
+     * Volunteers
 
 * New software offers: 
      * Mark Jordan's Checksum Checker: https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/csxSAxniExk
