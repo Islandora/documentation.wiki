@@ -2,7 +2,7 @@ Status: **Draft**
 
 _To the Islandora Community,_
 
-_As of (date?), the Islandora Foundation will no longer be officially supporting Islandora 6.x. It is nearly a year since the last full release of Islandora for Drupal 6.x, and primary development has long since moved on to Islandora 7.x. The Islandora 6.x sandbox was retired in fall, 2013. _
+_As of (date?), the Islandora Foundation will no longer be officially supporting Islandora 6.x. It is nearly a year since the last full release of Islandora for Drupal 6.x, and primary development has long since moved on to Islandora 7.x. The Islandora 6.x sandbox was retired in fall, 2013._
 
 _We will still continue to provide access to documentation for previous version of Islandora in our documentation Wiki (https://wiki.duraspace.org/display/ISLANDORA/Islandora) and we will maintain archival copies of Islandora VMs for older versions on our Downloads page (http://islandora.ca/downloads), but no further development is anticipated for Islandora 6.x._
 
