@@ -24,7 +24,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
           * Paul was to review code (LSAP step 3)
 
 * Drupal 6 Islandora - End of life
-     * Draft statement to review:
+     * Draft statement to review: https://github.com/Islandora/islandora/wiki/Islandora-6.x-End-of-Life-Announcement
 
 * Windows support
      * Message given to the community. Feedback?
