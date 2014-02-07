@@ -40,3 +40,4 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 # New Business
 
 * New modules to solicit for LSAP?
+* Review and update [Design](https://github.com/Islandora/islandora/wiki/Design-Philosophy) and [Development](https://github.com/Islandora/islandora/wiki/Development-Philosophy) Philosophy docs
