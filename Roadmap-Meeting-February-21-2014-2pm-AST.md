@@ -1,0 +1,33 @@
+* Chair: David Wilcox
+* Note taking: Kirsta Stapelfeldt
+
+Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
+
+* Attending: 
+* Apologies:
+
+# Old Business
+
+* 7.x-1.3 Release
+
+* [Draft responsibilities document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0)
+                * David to review Draft Responsibilities Document as it relates to DGI's experience with past releases
+
+     * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
+        * Islandora Sync: noted that there is not broad use/testing in the community, missing tests, not in Travis; to be included marked as "Beta"
+        * Metadata Module
+        * WARC
+        * BagIt (Nick to shepherd)
+        * XML Sitemap (Donald to shepherd)
+        * Islandora Scholar (David to shepherd)
+
+     * README normalization
+     * License audit
+     * Volunteers - clarification of funding situation posted to list
+
+* Drupal 6 Islandora - End of life
+
+# New Business
+
+* Review and update [Design](https://github.com/Islandora/islandora/wiki/Design-Philosophy) and [Development](https://github.com/Islandora/islandora/wiki/Development-Philosophy) Philosophy docs
+        
