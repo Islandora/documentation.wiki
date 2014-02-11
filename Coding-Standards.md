@@ -434,7 +434,7 @@ Modules meant for public distribution are generally expected to include a README
 
 ## README file conventions
 
-Due to our heavy use of Github we use README.md files to take advantage of their markdown parsing on repository landing pages. The README files follow very similar conventions to the Drupal README.txt conventions found [here](http://api.drupal.org/api/drupal/README.txt/7).
+Due to our heavy use of Github we use README.md files to take advantage of their markdown parsing on repository landing pages. The README files follow very similar conventions to the Drupal README.txt conventions found [here](https://drupal.org/node/2181737).
 
 README.md files should use this basic structure:
 
