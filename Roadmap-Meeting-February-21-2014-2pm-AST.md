@@ -14,7 +14,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
                 * David to review Draft Responsibilities Document as it relates to DGI's experience with past releases
 
      * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
-        * Islandora Sync: noted that there is not broad use/testing in the community, missing tests, not in Travis; to be included marked as "Beta"
+        * Islandora Sync
         * Metadata Module
         * WARC
         * BagIt (Nick to shepherd)
