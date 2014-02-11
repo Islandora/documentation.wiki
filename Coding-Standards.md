@@ -430,64 +430,8 @@ Consistent file naming augments the ability of developers to quickly identify th
 
 ## Modules Conventions
 
-Modules meant for public distribution are generally expected to include a README.txt and LICENCE.txt (GPLv3) file.
 
-## README file conventions
-
-Due to our heavy use of Github we use README.md files to take advantage of their markdown parsing on repository landing pages. The README files follow very similar conventions to the Drupal README.txt conventions found [here](https://drupal.org/node/2181737).
-
-README.md files should use this basic structure:
-
-```markdown
-# Islandora Example Module
-
-## Build Status
-
-[![Build Status](https://travis-ci.org/Islandora/islandora_example_module.png?branch=7.x)](https://travis-ci.org/Islandora/islandora_example_module)
-
-## Introduction
-
-A brief introduction and summary of the module.
-
-## Requirements
-
-This module requires the following modules/libraries:
-
-* [Islandora](https://github.com/islandora/islandora)
-* [Tuque](https://github.com/islandora/tuque)
-* Any
-* Additional
-* Requirements
-
-## Installation
-
-Install as usual, see [this](https://drupal.org/documentation/install/modules-themes/modules-7) for further information.
-
-## Configuration
-
-Set the paths for `example` and `module` in Administration » Islandora » MODULE (admin/islandora/module).
-
-Include a screenshot of configuration page.
-
-## Troubleshooting
-
-Having problems or solved a problem? Check out the Islandora google groups for a solution.
-
-* [Islandora Group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/islandora)
-* [Islandora Dev Group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/islandora-dev)
-
-## FAQ
-
-Any frequently asked questions.
-
-## Maintainers
-
-[Maintainer Name](https://github.com/maintainer_github)
-
-## License
-
-[GPLv3](http://www.gnu.org/licenses/gpl-3.0.txt)
-```
+Modules meant for public distribution are generally expected to include a README.txt and LICENCE.txt file. README.txt files should follow the Drupal README.txt conventions found here (https://drupal.org/node/2181737). Due to our heavy use of github we will be using README.md files to take advantage of their markdown parsing on repository landing pages.
 
 ## Conventions for PHP files
 
