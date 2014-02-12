@@ -23,7 +23,9 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
      * README normalization
      * License audit
-     * Volunteers - clarification of funding situation posted to list
+     * Volunteers - clarification of funding situation posted to list.
+      * Can we do an RC VM for Lab Rats?
+     * [New documentation](https://wiki.duraspace.org/display/ISLANDORA713/Islandora)
 
 * Drupal 6 Islandora - End of life
 
