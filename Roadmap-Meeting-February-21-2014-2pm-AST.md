@@ -9,28 +9,23 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 # Old Business
 
 * 7.x-1.3 Release
-
-* [Draft responsibilities document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0)
-                * David to review Draft Responsibilities Document as it relates to DGI's experience with past releases
-
-     * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
-        * Islandora Sync
-        * Metadata Module
-        * WARC
-        * BagIt (Nick to shepherd)
-        * XML Sitemap (Donald to shepherd)
-        * Islandora Scholar (David to shepherd)
-
-     * README normalization
-     * License audit
-     * Volunteers - clarification of funding situation posted to list.
-      * Can we do an RC VM for Lab Rats?
-     * [New documentation](https://wiki.duraspace.org/display/ISLANDORA713/Islandora)
-      * Dev review of installation docs?
-
+  * [Draft responsibilities document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0)
+    * David to review Draft Responsibilities Document as it relates to DGI's experience with past releases
+  * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
+    * Islandora Sync
+    * Metadata Module
+    * WARC
+    * BagIt (Nick to shepherd)
+    * XML Sitemap (Donald to shepherd)
+    * Islandora Scholar (David to shepherd)
+  * README normalization
+  * License audit
+  * Volunteers - clarification of funding situation posted to list.
+    * Can we do an RC VM for Lab Rats?
+  * [New documentation](https://wiki.duraspace.org/display/ISLANDORA713/Islandora)
+    * Dev review of installation docs?
 * Drupal 6 Islandora - End of life
 
 # New Business
 
 * Review and update [Design](https://github.com/Islandora/islandora/wiki/Design-Philosophy) and [Development](https://github.com/Islandora/islandora/wiki/Development-Philosophy) Philosophy docs
-        
