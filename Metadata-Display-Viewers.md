@@ -151,5 +151,5 @@ These functions just pass along the `'dc_array'` to the templates for rendering.
 The two template files [islandora-dublin-core-display.tpl.php](https://github.com/Islandora/islandora/blob/7.x/theme/islandora-dublin-core-display.tpl.php) and [islandora-dublin-core-description.tpl.php](https://github.com/Islandora/islandora/blob/7.x/theme/islandora-dublin-core-description.tpl.php) handle the actual markup representation of the variables we pass through. These are easily overwritable to conform to different looks and won't be looked at in depth in this document.
 
 #Example module
-An example module can be viewed [here](https://github.com/jordandukart/unicorns_are_awesome/blob/7.x) for an example implementation of using the new functionality.
+An example module can be viewed [here](https://github.com/jordandukart/unicorns_are_awesome/) for an example implementation of using the new functionality.
 
