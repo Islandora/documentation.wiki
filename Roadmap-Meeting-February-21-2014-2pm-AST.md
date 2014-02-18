@@ -19,7 +19,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
     * XML Sitemap (Donald to shepherd)
     * Islandora Scholar (David to shepherd)
   * README normalization
-  * License audit
+  * [License audit](https://docs.google.com/spreadsheet/ccc?key=0AiI9it1LL-lNdC1HR2h3b1ZDWDFyc2JFLW02dlFGckE&usp=drive_web#gid=0)
   * Volunteers - clarification of funding situation posted to list.
     * Can we do an RC VM for Lab Rats?
   * [New documentation](https://wiki.duraspace.org/display/ISLANDORA713/Islandora)
