@@ -25,6 +25,8 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
   * [New documentation](https://wiki.duraspace.org/display/ISLANDORA713/Islandora)
     * Dev review of installation docs?
 * Drupal 6 Islandora - End of life
+* New software offer:
+  * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)
 
 # New Business
 
