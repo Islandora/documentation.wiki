@@ -14,14 +14,14 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
   * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
     * There have been no comments. 
-    * Islandora Sync - Christian says he will put in some work to make this ready for release. 
+    * Islandora Sync - Christian says he will put in some work to make this ready for release. cCLA required?
     * Metadata Module
     * WARC
     * BagIt (Nick to shepherd)
     * XML Sitemap (Donald to shepherd) - needs to be submitted to Islandora
     * Islandora Scholar (David to shepherd)
   * Image Annotation could come out of Beta, according to Morgan. Unsure whether or not it works on anything outside of jpeg.
-  * Listeners have never been a part of the formal release. Php Listeners for Taverna have been developed by Roadmap. Php would be better than Python. Should we release this cycle? They are well documented. Step one is to accept the module into the organization, then possibly release in Beta. Noted that it needs some work to be brought up to coding standards before it can be part of a release. 
+  * Listeners have never been a part of the formal release. Php Listeners for Taverna have been developed by Roadmap. Php would be better than Python. Should we release this cycle? They are well documented. Step one is to accept the module into the organization, then possibly release in Beta. Noted that it needs some work to be brought up to coding standards before it can be part of a release. One other group should install and use the PHP listener framework before it is released. 
   * README normalization
   * No issue in inviting people to speak during roadmap, invited to speak on particular agenda items. 
   * [License audit](https://docs.google.com/spreadsheet/ccc?key=0AiI9it1LL-lNdC1HR2h3b1ZDWDFyc2JFLW02dlFGckE&usp=drive_web#gid=0)
