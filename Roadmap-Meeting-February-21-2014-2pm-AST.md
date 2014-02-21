@@ -52,7 +52,7 @@ Islandora Scholar has travis integration. Has been reviewed and is in production
 # New Business
 
 * Review and update [Design](https://github.com/Islandora/islandora/wiki/Design-Philosophy) and [Development](https://github.com/Islandora/islandora/wiki/Development-Philosophy) Philosophy docs. Needs substantial update. Melissa to delete from Wiki.  
-* Fedora 4 integration (raised by David) - Hydra and Islandora make different uses of Fedora. Prototype needs to be built for Islandora and Fedora 4. 
+* Fedora 4 integration (raised by David) - Hydra and Islandora make different uses of Fedora. Prototype needs to be built for Islandora and Fedora 4. What does integration mean? 
      * What does Islandora need from Fedora 4?
      * What is the timeline for integration? Who can commit resources?
 
