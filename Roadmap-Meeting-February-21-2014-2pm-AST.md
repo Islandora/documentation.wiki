@@ -34,7 +34,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 * **Melissa to provide login credentials and wiki permissions. Peter to assign task. **
 * Drupal 6 Islandora - End of life - announcement has been made. One response indicated that this was a push to update. Not too many issues with having a six installation. 
 * New software offer:
-  * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)**sync needs review. no travis in there (no tests). Melissa to see if Giancarlo Birello is interested. ** Image Annotation also needs tests. We should codify testing in lsap.
+  * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)**sync needs review. no travis in there (no tests). Melissa to see if Giancarlo Birello is interested. ** Image Annotation also needs tests. We should codify testing in lsap - should follow islandora best practices.Nigel to take on tests. Islandora Scholar has travis integration.
     * [Islandora Sync](https://github.com/discoverygarden/islandora_sync)
     * [Islandora Image Annotation](https://github.com/discoverygarden/islandora_image_annotation)
     * [Islandora Scholar](https://github.com/discoverygarden/islandora_scholar)
