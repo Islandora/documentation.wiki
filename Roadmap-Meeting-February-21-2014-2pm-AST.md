@@ -56,4 +56,6 @@ Islandora Scholar has travis integration. Has been reviewed and is in production
      * What does Islandora need from Fedora 4?
      * What is the timeline for integration? Who can commit resources?
 
+## Links
 http://www.unesco.org/new/fileadmin/MULTIMEDIA/HQ/CI/CI/pdf/news/institutional_repository_software.pdf 
+* Mark and Melissa to review and consider response.
