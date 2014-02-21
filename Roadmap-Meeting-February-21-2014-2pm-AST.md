@@ -58,7 +58,7 @@ Islandora Scholar has travis integration. Has been reviewed and is in production
 * Fedora 4 integration (raised by David) - Hydra and Islandora make different uses of Fedora. Prototype needs to be built for Islandora and Fedora 4. What does integration mean? There is a Friday meeting re: Fedora 4 & Islandora. Discussion of how to align updates in Islandora and Fedora. The Islandora community needs to develop a position and write a document outlining our approach and commitment; however, it is difficult to determine what integration will be prior to initial Fedora 4 release. 
 **Mark and Melissa will work on this document.**
      * What does Islandora need from Fedora 4? - content modelling/working triple store. Content model requirements need to be articulated more precisely? 
-**David to have discussion with development group at Duraspace to explore how to move forward. **
+**David to have discussion with development group at Duraspace to explore how to move forward.**
 
 ## Links
 http://www.unesco.org/new/fileadmin/MULTIMEDIA/HQ/CI/CI/pdf/news/institutional_repository_software.pdf 
