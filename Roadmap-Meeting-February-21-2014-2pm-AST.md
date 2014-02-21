@@ -26,7 +26,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
   * README normalization - pushed to next meeting. 
   * No issue in inviting people to speak during roadmap, invited to speak on particular agenda items. 
   * [License audit](https://docs.google.com/spreadsheet/ccc?key=0AiI9it1LL-lNdC1HR2h3b1ZDWDFyc2JFLW02dlFGckE&usp=drive_web#gid=0) - pushed to next meeting.
-  * Volunteers - clarification of funding situation posted to list. Melissa had some positive response to list post. 
+  * Volunteers - clarification of funding situation posted to list. Melissa had some positive response to post and got some volunteers right away. Not a lot of work to update an existing VM. Can we include a script that will pull down the latest code. Alan may have written this code. 
     * Can we do an RC VM for Lab Rats? This is possible, but takes time to produce. 
   * [New documentation](https://wiki.duraspace.org/display/ISLANDORA713/Islandora)
     * Dev review of installation docs?
