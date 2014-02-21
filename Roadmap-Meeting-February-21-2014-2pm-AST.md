@@ -40,7 +40,9 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
     * [Islandora Image Annotation](https://github.com/discoverygarden/islandora_image_annotation)
 **Image Annotation also needs tests. We should codify testing in lsap - should follow islandora best practices. Nigel to take on tests. Melissa to modify lsap.** 
     * [Islandora Scholar](https://github.com/discoverygarden/islandora_scholar)
-Islandora Scholar has travis integration. Has been reviewed and is in production in many locations. Question of third party tools - need to check licences. **Melissa to email Kevin re: his contributions to cleanup in the code. **Melissa, Kirsta, Donald, David, Nigel, Peter, Paul, Mark all +1 Melissa to write Greg and Nick.**
+Islandora Scholar has travis integration. Has been reviewed and is in production in many locations. Question of third party tools - need to check licences. 
+**Melissa to email Kevin re: his contributions to cleanup in the code. **
+**Melissa, Kirsta, Donald, David, Nigel, Peter, Paul, Mark all +1 Melissa to write Greg and Nick.**
   * [Metadata Module](https://groups.google.com/d/msg/islandora/0u5hPF1dPf0/7bi71IYXfvEJ) - Jordan Dukart
     * [Islandora Solr Metadata](https://github.com/discoverygarden/islandora_solr_metadata)
 **Melissa, Kirsta, Donald, David, Nigel, Peter, Mark all +1 Paul 0 Melissa to write Greg and Nick.**
