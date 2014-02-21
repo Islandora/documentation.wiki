@@ -18,20 +18,20 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
     * Metadata Module
     * WARC
     * BagIt (Nick to shepherd)
-    * XML Sitemap (Donald to shepherd) - needs to be submitted to Islandora
+    * XML Sitemap (Donald to shepherd) - **needs to be submitted to Islandora**
     * Islandora Scholar (David to shepherd)
-    * Islandora Batch needs to be added to release page.
-  * Image Annotation could come out of Beta, according to Morgan. Unsure whether or not it works on anything outside of jpeg.
-  * Listeners have never been a part of the formal release. Php Listeners for Taverna have been developed by Roadmap. Php would be better than Python. Should we release this cycle? They are well documented. Step one is to accept the module into the organization, then possibly release in Beta. Noted that it needs some work to be brought up to coding standards before it can be part of a release. One other group should install and use the PHP listener framework before it is released. 
+    * **Islandora Batch needs to be added to release page.**
+  * **Image Annotation could come out of Beta**, according to Morgan. Unsure whether or not it works on anything outside of jpeg.
+  * Listeners have never been a part of the formal release. Php Listeners for Taverna have been developed by Roadmap. Php would be better than Python. Should we release this cycle? They are well documented. **Step one is to accept the module into the organization, then possibly release in Beta.** Noted that it needs some work to be brought up to coding standards before it can be part of a release. One other group should install and use the PHP listener framework before it is released. 
   * README normalization - pushed to next meeting. 
   * No issue in inviting people to speak during roadmap, invited to speak on particular agenda items. 
   * [License audit](https://docs.google.com/spreadsheet/ccc?key=0AiI9it1LL-lNdC1HR2h3b1ZDWDFyc2JFLW02dlFGckE&usp=drive_web#gid=0) - pushed to next meeting.
   * Volunteers - clarification of funding situation posted to list. Melissa had some positive response to post and got some volunteers right away.  
     * Can we do an RC VM for Lab Rats? This is possible, but takes time to produce. Not a lot of work to update an existing VM. Can we include a script that will pull down the latest code. Alan may have written this code. 
-*  Melissa will take some time and look at the VM to see how difficult it would be to produce a new one based on the old one.
+*  **Melissa will take some time and look at the VM to see how difficult it would be to produce a new one based on the old one.**
   * [New documentation](https://wiki.duraspace.org/display/ISLANDORA713/Islandora)
     * Dev review of installation docs? Need a developer's eye. Member of Peter's team will take a look. 
-* Melissa to provide login credentials and wiki permissions. Peter to assign task. 
+* **Melissa to provide login credentials and wiki permissions. Peter to assign task. **
 * Drupal 6 Islandora - End of life - announcement has been made. One response indicated that this was a push to update. Not too many issues with having a six installation. 
 * New software offer:
   * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)
