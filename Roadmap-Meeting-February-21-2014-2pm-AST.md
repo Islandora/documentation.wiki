@@ -3,7 +3,7 @@
 
 Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
 
-* Attending: 
+* Attending: Melissa, Kirsta, Donald, David, Greg, Nigel, Peter, Paul, Mark
 * Apologies:
 
 # Old Business
@@ -13,13 +13,15 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
     * David reviewed Draft Responsibilities Document as it relates to DGI's experience with past releases, and confirms that it is in keeping with past processes. Nigel confirms. Melissa notes that this is what we will use for the next release. No immediate next step. We may need to modify based on our experience of the next release. 
 
   * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
-    * Islandora Sync
+    * There have been no comments. 
+    * Islandora Sync - Christian says he will put in some work to make this ready for release. 
     * Metadata Module
     * WARC
     * BagIt (Nick to shepherd)
     * XML Sitemap (Donald to shepherd)
     * Islandora Scholar (David to shepherd)
   * README normalization
+  * No issue in inviting people to speak during roadmap, invited to speak on particular agenda items. 
   * [License audit](https://docs.google.com/spreadsheet/ccc?key=0AiI9it1LL-lNdC1HR2h3b1ZDWDFyc2JFLW02dlFGckE&usp=drive_web#gid=0)
   * Volunteers - clarification of funding situation posted to list.
     * Can we do an RC VM for Lab Rats?
