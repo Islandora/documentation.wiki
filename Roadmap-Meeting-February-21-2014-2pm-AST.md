@@ -23,7 +23,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
     * Islandora Batch needs to be added to release page.
   * Image Annotation could come out of Beta, according to Morgan. Unsure whether or not it works on anything outside of jpeg.
   * Listeners have never been a part of the formal release. Php Listeners for Taverna have been developed by Roadmap. Php would be better than Python. Should we release this cycle? They are well documented. Step one is to accept the module into the organization, then possibly release in Beta. Noted that it needs some work to be brought up to coding standards before it can be part of a release. One other group should install and use the PHP listener framework before it is released. 
-  * README normalization
+  * README normalization - for Nick to talk about next meeting. 
   * No issue in inviting people to speak during roadmap, invited to speak on particular agenda items. 
   * [License audit](https://docs.google.com/spreadsheet/ccc?key=0AiI9it1LL-lNdC1HR2h3b1ZDWDFyc2JFLW02dlFGckE&usp=drive_web#gid=0)
   * Volunteers - clarification of funding situation posted to list.
