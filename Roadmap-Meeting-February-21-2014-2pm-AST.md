@@ -46,12 +46,12 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 ** Melissa, Kirsta, Donald, David, Nigel, Peter, Mark all +1 Paul 0 **Melissa to write Greg and Nick. **
   * [BagIt Module](https://groups.google.com/d/msg/islandora/G40A3I5ix7M/d9cmVjoSlzwJ) - Mark Jordan
     * [Islandora BagIt](https://github.com/mjordan/islandora_bagit)
-Review next meeting 
+**Review next meeting **
 
 
 # New Business
 
-* Review and update [Design](https://github.com/Islandora/islandora/wiki/Design-Philosophy) and [Development](https://github.com/Islandora/islandora/wiki/Development-Philosophy) Philosophy docs
+* Review and update [Design](https://github.com/Islandora/islandora/wiki/Design-Philosophy) and [Development](https://github.com/Islandora/islandora/wiki/Development-Philosophy) Philosophy docs. Needs substantial update. Should be deleted or 
 * Fedora 4 integration
      * What does Islandora need from Fedora 4?
      * What is the timeline for integration? Who can commit resources?
