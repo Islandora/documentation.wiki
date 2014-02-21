@@ -61,4 +61,4 @@ Islandora Scholar has travis integration. Has been reviewed and is in production
 
 ## Links
 http://www.unesco.org/new/fileadmin/MULTIMEDIA/HQ/CI/CI/pdf/news/institutional_repository_software.pdf 
-* Mark and Melissa to review and consider response.
+* Of interest
