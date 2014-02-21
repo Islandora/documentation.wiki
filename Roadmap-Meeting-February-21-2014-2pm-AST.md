@@ -3,7 +3,7 @@
 
 Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
 
-* Attending: Melissa, Kirsta, Donald, David, Greg, Nigel, Peter, Paul, Mark
+* Attending: Melissa, Kirsta, Donald, David, Nigel, Peter, Paul, Mark
 * Apologies: Nick
 
 # Old Business
@@ -29,7 +29,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
   * Volunteers - clarification of funding situation posted to list. Melissa had some positive response to post and got some volunteers right away.  
     * Can we do an RC VM for Lab Rats? This is possible, but takes time to produce. Not a lot of work to update an existing VM. Can we include a script that will pull down the latest code. Alan may have written this code. Melissa will take some time and look at the VM to see how difficult it would be to produce a new one based on the old one.
   * [New documentation](https://wiki.duraspace.org/display/ISLANDORA713/Islandora)
-    * Dev review of installation docs?
+    * Dev review of installation docs? Need a developer's eye. Member of Peter's team will take a look. Melissa to provide login credentials and wiki permissions. 
 * Drupal 6 Islandora - End of life
 * New software offer:
   * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)
