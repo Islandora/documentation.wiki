@@ -10,7 +10,8 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
 * 7.x-1.3 Release
   * [Draft responsibilities document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0)
-    * David to review Draft Responsibilities Document as it relates to DGI's experience with past releases
+    * David reviewed Draft Responsibilities Document as it relates to DGI's experience with past releases, and confirms that it is in keeping with past processes. Nigel confirms. Melissa notes that this is what we will use for the next release. No immediate next step. We may need to modify based on our experience of the next release. 
+
   * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
     * Islandora Sync
     * Metadata Module
