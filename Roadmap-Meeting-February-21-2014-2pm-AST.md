@@ -34,16 +34,19 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 * **Melissa to provide login credentials and wiki permissions. Peter to assign task. **
 * Drupal 6 Islandora - End of life - announcement has been made. One response indicated that this was a push to update. Not too many issues with having a six installation. 
 * New software offer:
-  * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)**sync needs review. no travis in there (no tests). Melissa to see if Giancarlo Birello is interested. ** Image Annotation also needs tests. We should codify testing in lsap - should follow islandora best practices. **Nigel to take on tests.** Islandora Scholar has travis integration. Has been reviewed and is in production in many locations. Question of third party tools - need to check licences. **Melissa to email Kevin re: his contributions to cleanup in the code. ** Melissa, Kirsta, Donald, David, Nigel, Peter, Paul, Mark all +1 Melissa to write Greg and Nick. 
-
-
+  * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)
     * [Islandora Sync](https://github.com/discoverygarden/islandora_sync)
+**sync needs review. no travis in there (no tests). Melissa to see if Giancarlo Birello is interested.
     * [Islandora Image Annotation](https://github.com/discoverygarden/islandora_image_annotation)
+ ** Image Annotation also needs tests. We should codify testing in lsap - should follow islandora best practices. **Nigel to take on tests.**
     * [Islandora Scholar](https://github.com/discoverygarden/islandora_scholar)
+ Islandora Scholar has travis integration. Has been reviewed and is in production in many locations. Question of third party tools - need to check licences. **Melissa to email Kevin re: his contributions to cleanup in the code. ** Melissa, Kirsta, Donald, David, Nigel, Peter, Paul, Mark all +1 **Melissa to write Greg and Nick. **
   * [Metadata Module](https://groups.google.com/d/msg/islandora/0u5hPF1dPf0/7bi71IYXfvEJ) - Jordan Dukart
     * [Islandora Solr Metadata](https://github.com/discoverygarden/islandora_solr_metadata)
+** Melissa, Kirsta, Donald, David, Nigel, Peter, Paul, Mark all +1 **Melissa to write Greg and Nick. **
   * [BagIt Module](https://groups.google.com/d/msg/islandora/G40A3I5ix7M/d9cmVjoSlzwJ) - Mark Jordan
     * [Islandora BagIt](https://github.com/mjordan/islandora_bagit)
+Nick offered to Shepherd for next release. Worked for Donald as a release. Need to send note to Nick to see if it needs to be reviewed further. ** Melissa, Kirsta, Donald, David, Nigel, Peter, Paul, Mark all +1 **Melissa to write Greg and Nick. **
 
 # New Business
 
