@@ -4,7 +4,7 @@
 Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
 
 * Attending: Melissa, Kirsta, Donald, David, Nigel, Peter, Paul, Mark
-* Apologies: Nick
+* Apologies: Nick. Greg
 
 # Old Business
 
