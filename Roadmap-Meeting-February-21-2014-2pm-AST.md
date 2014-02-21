@@ -55,7 +55,8 @@ Islandora Scholar has travis integration. Has been reviewed and is in production
 # New Business
 
 * Review and update [Design](https://github.com/Islandora/islandora/wiki/Design-Philosophy) and [Development](https://github.com/Islandora/islandora/wiki/Development-Philosophy) Philosophy docs. Needs substantial update. **Melissa to delete from Wiki pending a rewrite.**
-* Fedora 4 integration (raised by David) - Hydra and Islandora make different uses of Fedora. Prototype needs to be built for Islandora and Fedora 4. What does integration mean? There is a Friday meeting re: Fedora 4 & Islandora. Discussion of how to align updates in Islandora and Fedora. The Islandora community needs to develop a position and write a document outlining our approach and commitment; however, it is difficult to determine what integration will be prior to initial Fedora 4 release. **Mark and Melissa will work on this document. **
+* Fedora 4 integration (raised by David) - Hydra and Islandora make different uses of Fedora. Prototype needs to be built for Islandora and Fedora 4. What does integration mean? There is a Friday meeting re: Fedora 4 & Islandora. Discussion of how to align updates in Islandora and Fedora. The Islandora community needs to develop a position and write a document outlining our approach and commitment; however, it is difficult to determine what integration will be prior to initial Fedora 4 release. 
+**Mark and Melissa will work on this document.**
      * What does Islandora need from Fedora 4? - content modelling/working triple store. Content model requirements need to be articulated more precisely? David to have discussion with development group at Duraspace to explore how to move forward. 
 
 ## Links
