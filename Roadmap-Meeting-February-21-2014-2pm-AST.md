@@ -20,6 +20,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
     * BagIt (Nick to shepherd)
     * XML Sitemap (Donald to shepherd) - needs to be submitted to Islandora
     * Islandora Scholar (David to shepherd)
+    * Islandora Batch needs to be added to release page.
   * Image Annotation could come out of Beta, according to Morgan. Unsure whether or not it works on anything outside of jpeg.
   * Listeners have never been a part of the formal release. Php Listeners for Taverna have been developed by Roadmap. Php would be better than Python. Should we release this cycle? They are well documented. Step one is to accept the module into the organization, then possibly release in Beta. Noted that it needs some work to be brought up to coding standards before it can be part of a release. One other group should install and use the PHP listener framework before it is released. 
   * README normalization
