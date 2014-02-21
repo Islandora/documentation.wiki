@@ -35,6 +35,8 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 * Drupal 6 Islandora - End of life - announcement has been made. One response indicated that this was a push to update. Not too many issues with having a six installation. 
 * New software offer:
   * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)**sync needs review. no travis in there (no tests). Melissa to see if Giancarlo Birello is interested. ** Image Annotation also needs tests. We should codify testing in lsap - should follow islandora best practices. **Nigel to take on tests.** Islandora Scholar has travis integration. Has been reviewed and is in production in many locations. Question of third party tools - need to check licences. **Melissa to email Kevin re: his contributions to cleanup in the code. ** Melissa, Kirsta, Donald, David, Nigel, Peter, Paul, Mark all +1 Melissa to write Greg and Nick. 
+
+
     * [Islandora Sync](https://github.com/discoverygarden/islandora_sync)
     * [Islandora Image Annotation](https://github.com/discoverygarden/islandora_image_annotation)
     * [Islandora Scholar](https://github.com/discoverygarden/islandora_scholar)
@@ -49,3 +51,5 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 * Fedora 4 integration
      * What does Islandora need from Fedora 4?
      * What is the timeline for integration? Who can commit resources?
+
+http://www.unesco.org/new/fileadmin/MULTIMEDIA/HQ/CI/CI/pdf/news/institutional_repository_software.pdf 
