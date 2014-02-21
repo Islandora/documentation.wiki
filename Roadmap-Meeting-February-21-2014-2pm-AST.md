@@ -51,7 +51,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
 # New Business
 
-* Review and update [Design](https://github.com/Islandora/islandora/wiki/Design-Philosophy) and [Development](https://github.com/Islandora/islandora/wiki/Development-Philosophy) Philosophy docs. Needs substantial update. Should be deleted or 
+* Review and update [Design](https://github.com/Islandora/islandora/wiki/Design-Philosophy) and [Development](https://github.com/Islandora/islandora/wiki/Development-Philosophy) Philosophy docs. Needs substantial update. Melissa to delete from Wiki.  
 * Fedora 4 integration
      * What does Islandora need from Fedora 4?
      * What is the timeline for integration? Who can commit resources?
