@@ -29,3 +29,5 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 
 * Committers Calls - coverage during Melissa's leave
 
+* Islandora 7/Fedora 4 Alpha Project
+
