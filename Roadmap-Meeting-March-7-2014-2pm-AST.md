@@ -20,7 +20,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
        * Testers have signed up from Worthington Libraries (slanger)
        * Kristian Allen has put together [install & setup docs](https://github.com/UCLALibrary/islandora_sync/wiki/Islandora-Sync-Tutorial) (need to be tested too)
      * [Islandora Image Annotation](https://github.com/discoverygarden/islandora_image_annotation)
-     * [Islandora Scholar](https://github.com/discoverygarden/islandora_scholar)
+     * [Islandora Scholar](https://github.com/discoverygarden/islandora_scholar) - Accepted and forked.
   * [Metadata Module](https://groups.google.com/d/msg/islandora/0u5hPF1dPf0/7bi71IYXfvEJ) - Jordan Dukart
      * [Islandora Solr Metadata](https://github.com/discoverygarden/islandora_solr_metadata) - Accepted and forked.
   * [BagIt Module](https://groups.google.com/d/msg/islandora/G40A3I5ix7M/d9cmVjoSlzwJ) - Mark Jordan
