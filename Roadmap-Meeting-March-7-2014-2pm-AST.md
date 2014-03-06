@@ -12,6 +12,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
   * [Draft responsibilities document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0)
   * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
   * Concern from Committers about how to frame Islandora Sync - it is very different from other Islandora modules.
+  * First Release Team planning meeting was March 6th - tentative timeline in place.
 
 * New software offer:
   * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)
@@ -24,6 +25,8 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
      * [Islandora Solr Metadata](https://github.com/discoverygarden/islandora_solr_metadata) - Accepted and forked.
   * [BagIt Module](https://groups.google.com/d/msg/islandora/G40A3I5ix7M/d9cmVjoSlzwJ) - Mark Jordan
      * [Islandora BagIt](https://github.com/mjordan/islandora_bagit)
+  * [Sitemaps](https://groups.google.com/d/msg/islandora/-1uVpXNqj8Q/8VwDSx1k1MwJ) - UPEI
+     * [Islandora XML Sitemap](https://github.com/roblib/islandora_xmlsitemap)
 
 # New Business
 
