@@ -12,6 +12,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
   * [Draft responsibilities document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0) - updated to show status in release. Nick has added a column tracking release branches. Still a few modules to go through LSAP. MJ Suhonos will work with Nick to update his Islandora Chef scripts to create a release VM/RC VMs for testing (yay!).
   * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
   * Concern from Committers about how to frame Islandora Sync - it is very different from other Islandora modules.
+      * Should be handled via documentation and communication to make sure that users know how it varies from the standard behaviour of Islandora modules. Blog update from Kristian may also help to communicate 
   * First Release Team planning meeting was March 6th - tentative timeline in place: code freeze March 17th; release for April 24th. 
 
 * New software offer:
