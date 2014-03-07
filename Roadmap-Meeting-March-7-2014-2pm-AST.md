@@ -3,16 +3,16 @@
 
 Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
 
-* Attending: 
-* Apologies: 
+* Attending: Donald Moses, Melissa Anez, Paul Pound, Greg Colati, Peter Murray, Nigel Banks, Nick Ruest, Kirsta Stapelfeldt, David Wilcox
+* Apologies: Mark Leggott
 
 # Old Business
 
-* 7.x-1.3 Release
-  * [Draft responsibilities document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0)
+* 7.x-1.3 Release - 
+  * [Draft responsibilities document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0) - updated to show status in release. Nick has added a column tracking release branches. Still a few modules to go through LSAP. MJ Suhonos will work with Nick to update his Islandora Chef scripts to create a release VM/RC VMs for testing (yay!).
   * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
   * Concern from Committers about how to frame Islandora Sync - it is very different from other Islandora modules.
-  * First Release Team planning meeting was March 6th - tentative timeline in place.
+  * First Release Team planning meeting was March 6th - tentative timeline in place: code freeze March 17th; release for April 24th. 
 
 * New software offer:
   * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)
