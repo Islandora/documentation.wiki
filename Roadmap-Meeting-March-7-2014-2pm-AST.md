@@ -12,22 +12,22 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
   * [Draft responsibilities document](https://docs.google.com/spreadsheet/ccc?key=0Arti1FvBo-C7dFY4TE1pZjZPZXRhZjNMU09JWjFQeFE&usp=sharing#gid=0) - updated to show status in release. Nick has added a column tracking release branches. Still a few modules to go through LSAP. MJ Suhonos will work with Nick to update his Islandora Chef scripts to create a release VM/RC VMs for testing (yay!).
   * [Draft list of modules](https://docs.google.com/document/d/1gnPxXcuDBeqOVK5zxWCmesaO8NzLbnFjN241UwpICH4)
   * Concern from Committers about how to frame Islandora Sync - it is very different from other Islandora modules.
-      * Should be handled via documentation and communication to make sure that users know how it varies from the standard behaviour of Islandora modules. Blog update from Kristian may also help to communicate 
+      * Should be handled via documentation and communication to make sure that users know how it varies from the standard behaviour of Islandora modules. Blog update from Kristian may also help to communicate what Sync is and is not.
   * First Release Team planning meeting was March 6th - tentative timeline in place: code freeze March 17th; release for April 24th. 
 
 * New software offer:
   * [dgi Modules](https://groups.google.com/d/msg/islandora/05lsJxaVJ7A/p2mOMTYAJlMJ)
-     * [Islandora Sync](https://github.com/discoverygarden/islandora_sync)
+     * [Islandora Sync](https://github.com/discoverygarden/islandora_sync) - Decided that the code is vetted enough to pass step 3. Votes: +1 from all but Nigel (0) 
        * Testers have signed up from Worthington Libraries (slanger)
        * Kristian Allen has put together [install & setup docs](https://github.com/UCLALibrary/islandora_sync/wiki/Islandora-Sync-Tutorial) (need to be tested too)
-     * [Islandora Image Annotation](https://github.com/discoverygarden/islandora_image_annotation)
+     * [Islandora Image Annotation](https://github.com/discoverygarden/islandora_image_annotation) - Votes: +1 from all but Nigel (0) 
      * [Islandora Scholar](https://github.com/discoverygarden/islandora_scholar) - Accepted and forked.
   * [Metadata Module](https://groups.google.com/d/msg/islandora/0u5hPF1dPf0/7bi71IYXfvEJ) - Jordan Dukart
      * [Islandora Solr Metadata](https://github.com/discoverygarden/islandora_solr_metadata) - Accepted and forked.
   * [BagIt Module](https://groups.google.com/d/msg/islandora/G40A3I5ix7M/d9cmVjoSlzwJ) - Mark Jordan
-     * [Islandora BagIt](https://github.com/mjordan/islandora_bagit)
+     * [Islandora BagIt](https://github.com/mjordan/islandora_bagit) - Votes: +1 from all present
   * [Sitemaps](https://groups.google.com/d/msg/islandora/-1uVpXNqj8Q/8VwDSx1k1MwJ) - UPEI
-     * [Islandora XML Sitemap](https://github.com/roblib/islandora_xmlsitemap)
+     * [Islandora XML Sitemap](https://github.com/roblib/islandora_xmlsitemap) - Votes: Votes: +1 from all but Paul (0)
 
 # New Business
 
