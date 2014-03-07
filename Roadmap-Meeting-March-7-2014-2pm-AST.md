@@ -52,7 +52,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
       * Easier for people to edit, brings more people into GitHub
       * Faster
     * Cons:
-      * Need a way to generate printable pdf for books - may be doable with scripts
+      * Need a way to generate printable pdf for books - may be doable with scripts. Nigel found: http://stackoverflow.com/questions/18759738/effortless-export-from-github-wiki
       * Versioning - confluence holds different versions easily. Can git?
       * Ease of use for new users - can be solved by curating via islandora.ca
     * **Melissa will put the idea to the community for discussion.**
@@ -63,7 +63,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
     * Pros
        * If we move docs from Git, we're severing the link between confluence and JIRA (accounts are shared, automated release notes)
     * Cons
-       * Issues are split across many repos. How to bring them together?
+       * Issues are split across many repos. How to bring them together? Kirsta found https://huboard.com/
 
 * Discussion: [Islandora Interest Groups Proposal](https://docs.google.com/document/d/1GUrHTbSSFnzsYLMwYU8R_aSP6-W5vve6zuEE1uoi1OY/edit?usp=sharing) - To be discussed in more depth next time.
 
