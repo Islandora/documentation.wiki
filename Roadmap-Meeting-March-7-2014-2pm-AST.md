@@ -39,7 +39,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
      * Kirsta, Peter, Nick, Donald, Paul, and Nigel are willing to rotate the duty between them.
 
 * Islandora/Fedora 4 Alpha Project
-   * UPEI/dgi/IF groups met last Friday to discuss Islandora's future with Fedora 4. We're looking to develop Islandora 7 on 4 as an alpha/POC, with Islandora 8/Fedora 4 as the long term goal.
+   * UPEI/dgi/IF groups met last Friday to discuss Islandora's future with Fedora 4. 
    * Upgrade paths are a major question - how to move from 3 to 4? Migration tool is not slated for 4.0 release; projection/federation is the method for 4.0, which is aimed at greenfield repos, not upgrades.
    * Fedora 4 beta before OR2014; 4.0 in time for OR2014
    * For this group, upgrade is more relevant. May be available in 4.1 release.
