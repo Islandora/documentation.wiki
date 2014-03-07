@@ -39,15 +39,30 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
      * Kirsta, Peter, Nick, Donald, Paul, and Nigel are willing to rotate the duty between them.
 
 * Islandora/Fedora 4 Alpha Project
-   * UPEI/dgi/IF groups met last Friday to discuss Islandora's future with Fedora 4. We're looking to develop Islandora 7 on 4 as an alpha, with Islandora 8/Fedora 4 as the long term goal.
+   * UPEI/dgi/IF groups met last Friday to discuss Islandora's future with Fedora 4. We're looking to develop Islandora 7 on 4 as an alpha/POC, with Islandora 8/Fedora 4 as the long term goal.
    * Upgrade paths are a major question - how to move from 3 to 4? Migration tool is not slated for 4.0 release; projection/federation is the method for 4.0, which is aimed at greenfield repos, not upgrades.
    * Fedora 4 beta before OR2014; 4.0 in time for OR2014
    * For this group, upgrade is more relevant. May be available in 4.1 release.
-   * For Islandora: upgrade Tuque (new project called "Trilby) which will allow Islandora 7 to sit on Fedora 4. May only be useable on a few solution packs as a demo, but intended as POC for OR2014.
+   * Possible approach for Islandora: upgrade Tuque (new project called "Trilby), which will allow Islandora 7 to sit on Fedora 4. May only be useable on a few solution packs as a demo, but intended as POC for OR2014.
+   * Write up a blog/communication to explain our position/challenges/caveats regarding Fedora 4. **Kirsta will start up a stub document to share with Roadmap**
 
 * Discussion: Documentation to Github
+   * Nick proposes moving docs to GitHub. Documentation is difficult to follow and becoming contentious on the lists. It was good for 7.x release, but it's falling behind. Islandora wiki already has a bunch of docs - big overarching confluence content could be moved there. 
+    * Pros:
+      * Easier for people to edit, brings more people into GitHub
+      * Faster
+    * Cons:
+      * Need a way to generate printable pdf for books - may be doable with scripts
+      * Versioning - confluence holds different versions easily. Can git?
+    * Melissa will put the idea to the community for discussion.
 
 * Discussion: Tickets/Issues to Github
+  * Should consider our approach to how to encourage people to make tickets. Maybe a FAQ for new users? 
+  * Similar issues to the documentation move re ease of account creation, etc.
+    * Pros
+       * If we move docs from Git, we're severing the link between confluence and JIRA (accounts are shared, automated release notes)
+    * Cons
+       * Issues are split across many repos. How to bring them together?
 
 * Discussion: [Islandora Interest Groups Proposal](https://docs.google.com/document/d/1GUrHTbSSFnzsYLMwYU8R_aSP6-W5vve6zuEE1uoi1OY/edit?usp=sharing)
 
