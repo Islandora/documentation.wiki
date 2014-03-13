@@ -21,3 +21,9 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
 # New Business
 
 * Welcome to new member Gabriela Mircea (McMaster University)
+* Islandora Themes (Donald)
+    * Wanted to highlight the opportunity of theme contribution to the IF and how that might happen. 
+        * [Apollo](https://github.com/roblib/apollo)
+        * [Mona](https://github.com/rosiel/mona)
+        * [FLVC](https://github.com/FLVC/islandoratheme)
+ 
