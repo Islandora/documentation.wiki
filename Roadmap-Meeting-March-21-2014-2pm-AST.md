@@ -27,5 +27,5 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
         * [Mona](https://github.com/rosiel/mona)
         * [FLVC](https://github.com/FLVC/islandoratheme)
 * FAQ or "Dos and Don'ts" for Listservs - review (Melissa)
-   * Draft [here](https://docs.google.com/document/d/1ONwDC9ooOjw7Y9Tk45mpl_UlANMLJZiVQqli2rvg0PI/edit?usp=sharing) (accessible to Roadmap Committee only for now)
+   * Draft "welcome to the listserv" tips [here](https://docs.google.com/document/d/1ONwDC9ooOjw7Y9Tk45mpl_UlANMLJZiVQqli2rvg0PI/edit?usp=sharing) (accessible to Roadmap Committee only for now)
  
