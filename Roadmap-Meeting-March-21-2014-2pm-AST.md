@@ -33,7 +33,8 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
     * https://wiki.duraspace.org/display/FF/2014-03-20+-+Special+Topic+-+Content+Model+Validation
     * Content Models in F4. Art Institute had a number of specific use cases.
     * Typical content model use case is already supported using 'mix-ins' and testing this is needed.
-
+    * JCR provides enforcement of cmodels.
+    * SP Architecture can leverage mix-ins.
 
 
 # New Business
