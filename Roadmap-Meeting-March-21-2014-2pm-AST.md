@@ -52,5 +52,5 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
    * stub of a [FAQ](https://docs.google.com/document/d/12zzkC3zmbcLldF-mphN47TtewXLPl_7Uc4idl6OI_mM/edit?usp=sharing) - please add more!
         * General discussion about other frequently asked questions. MA will post FAQ when ready.
 * Release team t-shirts (Melissa)
-     * 
+     * https://docs.google.com/a/upei.ca/document/d/11ATDxb0Z89fHcBJCn1ApXafks8mhZtM8P1dhN0w2q3Q/edit
  
