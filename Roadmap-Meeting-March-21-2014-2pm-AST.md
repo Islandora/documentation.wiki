@@ -3,7 +3,7 @@
 
 Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
 
-* Attending: Nick Ruest, Paul Pound, Melissa Anez, David Wilcox, Peter Murray, Nigel Banks
+* Attending: Nick Ruest, Paul Pound, Melissa Anez, David Wilcox, Peter Murray, Nigel Banks, Gabriella ... 
 * Apologies: Kirsta Stapelfeldt, Greg Colati, Mark Leggott
 
 # Old Business
