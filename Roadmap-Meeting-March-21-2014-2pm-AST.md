@@ -17,9 +17,14 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
      * Discussion about Chef scripts and Islandora Foundation
 
 * Discussion: [Islandora Interest Groups Proposal](https://docs.google.com/document/d/1GUrHTbSSFnzsYLMwYU8R_aSP6-W5vve6zuEE1uoi1OY/edit?usp=sharing)  (Donald)
-     *
+     * General discussion about the Islandora Interest Group.
+     * Vote: +1 votes for all attending the meeting. Donald didn't vote.
+     * MA will post the Islandora Interest Group Guidelines to website
+     * MA will update wording on Islandora
+     * DM will confirm Preservation Interest Group membership and will post PIIG and invitation to join.
 * Discussion: Documentation to Github
-   * Feedback from community. [Google groups discussion](https://groups.google.com/d/msg/islandora/kXMfJOBwKR0/2Y-Hc6RhRQkJ)
+    * Feedback from community. [Google groups discussion](https://groups.google.com/d/msg/islandora/kXMfJOBwKR0/2Y-Hc6RhRQkJ)
+     * Versioning of documentation is the issue.
 
 * Islandora/Fedora 4 Alpha Project
     * Draft document explaining position/challenges/caveats
