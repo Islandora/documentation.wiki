@@ -3,14 +3,15 @@
 
 Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
 
-* Attending: Nick, Paul, Melissa.\
-* Apologies: Kirsta Stapelfeldt, Greg Colati
+* Attending: Nick Ruest, Paul Pound, Melissa Anez, David Wilcox, Peter Murray, Nigel Banks
+* Apologies: Kirsta Stapelfeldt, Greg Colati, Mark Leggott
 
 # Old Business
 
 * Islandora 7.x-1.3 release updates (Nick & Melissa)
      * Release Candidate pushed out on Monday.
      * DGI folks have been cleaning up major bugs.
+     * Paul applied fixes to newspaper sp
      * Nick merging to 7.x-1.3 branch and pushing to Melissa for testing
      * MJ and Nick have mostly completed the Chef VM. A couple of issues to resolve. Melissa testing Chef/VM installs and will provide feedback to the list.
      * Discussion about Chef scripts and Islandora Foundation
