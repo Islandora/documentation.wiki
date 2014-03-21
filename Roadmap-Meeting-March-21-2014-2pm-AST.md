@@ -1,15 +1,19 @@
 * Chair: Nick Ruest
-* Note taking: Mark Leggot
+* Note taking: Donald Moses
 
 Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
 
-* Attending: 
+* Attending: Nick, Paul, Melissa.\
 * Apologies: Kirsta Stapelfeldt, Greg Colati
 
 # Old Business
 
 * Islandora 7.x-1.3 release updates (Nick & Melissa)
-
+     * Release Candidate pushed out on Monday.
+     * DGI folks have been cleaning up major bugs.
+     * Nick merging to 7.x-1.3 branch and pushing to Melissa for testing
+     * MJ and Nick have mostly completed the Chef VM. A couple of issues to resolve. Melissa testing Chef/VM installs and will provide feedback to the list.
+     * Discussion about Chef scripts and Islandora Foundation
 * Discussion: [Islandora Interest Groups Proposal](https://docs.google.com/document/d/1GUrHTbSSFnzsYLMwYU8R_aSP6-W5vve6zuEE1uoi1OY/edit?usp=sharing)  (Donald)
 
 * Discussion: Documentation to Github
