@@ -48,6 +48,9 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
         * [FLVC](https://github.com/FLVC/islandoratheme)
 * FAQ or "Dos and Don'ts" for Listservs - review (Melissa)
    * Draft "welcome to the listserv" tips [here](https://docs.google.com/document/d/1ONwDC9ooOjw7Y9Tk45mpl_UlANMLJZiVQqli2rvg0PI/edit?usp=sharing) (accessible to Roadmap Committee only for now)
+        * MA will add notes to the header and will post the notice as needed.
    * stub of a [FAQ](https://docs.google.com/document/d/12zzkC3zmbcLldF-mphN47TtewXLPl_7Uc4idl6OI_mM/edit?usp=sharing) - please add more!
+        * General discussion about other frequently asked questions. MA will post FAQ when ready.
 * Release team t-shirts (Melissa)
+     * 
  
