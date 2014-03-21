@@ -35,6 +35,7 @@ Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZh
     * Typical content model use case is already supported using 'mix-ins' and testing this is needed.
     * JCR provides enforcement of cmodels.
     * SP Architecture can leverage mix-ins.
+    * DW shared a F4 features document - https://wiki.duraspace.org/display/FF/Fedora+4.0+Feature+Set
 
 
 # New Business
