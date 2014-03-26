@@ -53,3 +53,17 @@ $ git push --tags
 ```
 
 After the release candidate is shared with the community, the focus will turn toward bug and issues fixes. Bug and issues fixes will need to go into both the development branch and release branch. To make things simple with our 40 or so modules, we will require pull requests for both the development branch, and the release branch. An example of this in action can be viewed [here](https://jira.duraspace.org/browse/ISLANDORA-943). In addition, with the establishment of Component Managers for releases, Component Managers should merge into release branches.
+
+The pull request process will roughly look like this:
+
+The process should be:
+
+1. fork from Islandora repo if that has not already been done
+2. `git remote add islandora git@github.com:Islandora/islandora_checksum.git`
+3. `git pull islandora 7.x`
+4. Make changes, commit
+5. `git push origin 7.x` and issue a pull request on 7.x
+6. `git fetch islandora`
+7. `git checkout 7.x-1.3` if that does not work, `git checkout islandora/7.x-1.3` then `git checkout -b 7.x-1.3`
+8. Make changes/cherry pick/copy changes from earlier, commit
+9. `git push origin 7.x-1.3` and issue a pull request on 7.x-1.3
