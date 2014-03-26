@@ -1,67 +1,64 @@
-Place the text in a file named README.txt in the root of your module.
-Try to document the module as detailed as possible.
-The titles are only suggestions, so remove any you don't use.
+Due to our heavy use of Github we use README.md files to take advantage of their markdown parsing on repository landing pages. The README files follow very similar conventions to the Drupal README.txt conventions found here.
 
+README.md files should use this basic structure:
 
+# Islandora Example Module [![Build Status](https://travis-ci.org/Islandora/islandora_example_module.png?branch=7.x)](https://travis-ci.org/Islandora/islandora_example_module)
 
-	CONTENTS OF THIS FILE
-	---------------------
+## Introduction
 
-	 * summary
-	 * requirements
-	 * installation
-	 * configuration
-	 * customization
-	 * troubleshooting
-	 * faq
-	 * contact
-	 * sponsors
+A brief introduction and summary of the module.
 
+## Requirements
 
-	SUMMARY
-	-------
+This module requires the following modules/libraries:
 
-	Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec pulvinar volutpat
-	mi, in vestibulum lorem posuere vitae. Donec a feugiat elit. Cras faucibus
-	volutpat quam non ornare. Ut ultrices, nisl eget tincidunt iaculis, orci nisi
-	sagittis nisi, vitae ullamcorper justo eros sed felis. Etiam et dui in risus
-	placerat eleifend at sit amet orci. In pellentesque nisi vel sem volutpat vitae
-	euismod purus tincidunt. Cras auctor gravida est, laoreet ultricies cursus id.
+* [Islandora](https://github.com/islandora/islandora)
+* [Tuque](https://github.com/islandora/tuque)
+* Any
+* Additional
+* Requirements
 
-	List example:
-	 * Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-	   Donec pulvinar volutpat mi, in vestibulum lorem posuere vitae.
-	 * Donec a feugiat elit.
-	   Cras faucibus volutpat quam non ornare.
+## Installation
 
+Install as usual, see [this](https://drupal.org/documentation/install/modules-themes/modules-7) for further information.
 
-	REQUIREMENTS
-	------------
+## Configuration
 
+Set the paths for `example` and `module` in Administration » Islandora » MODULE (admin/islandora/module).
 
-	INSTALLATION
-	------------
+Include a screenshot of configuration page.
 
+## Troubleshooting/Issues
 
-	CONFIGURATION
-	-------------
+Having problems or solved a problem? Check out the Islandora google groups for a solution.
 
+* [Islandora Group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/islandora)
+* [Islandora Dev Group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/islandora-dev)
 
-	CUSTOMIZATION
-	-------------
+## FAQ
 
+Q. Is this normal?
 
-	TROUBLESHOOTING
-	---------------
+A. Yes. This is normal. Why ...
 
+## Maintainers/Sponsors
 
-	F.A.Q.
-	------
+Current maintainers:
 
+* [Maintainer Name](https://github.com/maintainer_github)
+* [Another Maintainer](https://github.com/maintainer_github)
 
-	CONTACT
-	-------
+This project has been sponsored by:
 
+* Some really awesome sponsor
+A description of this really awesome sponsor
 
-	SPONSORS
-	--------
+## Development
+
+If you would like to contribute to this module, please check out our helpful [Documentation for Developers](https://github.com/Islandora/islandora/wiki#wiki-documentation-for-developers) info, as well as our [Developers](http://islandora.ca/developers) section on the Islandora.ca site.
+
+Also include any Travis gotcha's here. 
+
+## License
+
+[GPLv3](http://www.gnu.org/licenses/gpl-3.0.txt)
