@@ -2,6 +2,7 @@ Due to our heavy use of Github we use README.md files to take advantage of their
 
 README.md files should use this basic structure:
 
+```markdown
 # Islandora Example Module [![Build Status](https://travis-ci.org/Islandora/islandora_example_module.png?branch=7.x)](https://travis-ci.org/Islandora/islandora_example_module)
 
 ## Introduction
@@ -62,3 +63,4 @@ Also include any Travis gotcha's here.
 ## License
 
 [GPLv3](http://www.gnu.org/licenses/gpl-3.0.txt)
+```
