@@ -1,4 +1,4 @@
-Due to our heavy use of Github we use README.md files to take advantage of their markdown parsing on repository landing pages. The README files follow very similar conventions to the Drupal README.txt conventions found here.
+Due to our heavy use of Github we use README.md files to take advantage of their markdown parsing on repository landing pages. The README files follow very similar conventions to the Drupal [README.txt](https://drupal.org/node/2181737) conventions.
 
 README.md files should use this basic structure:
 
