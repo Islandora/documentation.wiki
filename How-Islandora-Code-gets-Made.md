@@ -14,3 +14,42 @@ For code to be accepted into the master Islandora repository, a developer must p
 Currently users with permissions may commit to repos dev branches as required, but only [Component Managers](https://docs.google.com/spreadsheet/ccc?key=0AiI9it1LL-lNdF82Wmxoa005ckhSVnpfU2xNRi1md0E&usp=drive_web#gid=0) should merge into release branches.
 
 Questions about participating in the Islandora project can be directed to islandora-dev@googlegroups.com.
+
+## Releases
+
+The release manager will set a code freeze date and time. **No** new features will go into the release. The only new code will be bug and issues fixes.
+
+Prior to the code freeze, the release manager can create a release branch, or this can wait until the freeze. 
+
+At the point of the freeze the release manger will:
+
+* Create and push a release branch
+```
+$ git pull 7.x
+$ git checkout -b 7.x-1.3
+$ git push origin 7.x-1.3
+```
+* If a release branch was created prior, then the development branch will need to be merged
+```
+$ git pull origin 7.x
+$ git checkout 7.x-1.3
+$ git merge 7.x
+```
+* `*.info` files will need to be updated to the current version
+```diff
+-version = 7.x-dev
++version = 7.x-1.3
+```
+This can be done with a find and replace via grep, but be very careful! `grep -rl "version = 7.x-dev" | sed -i 's#version = 7.x-dev#version = 7.x-1.3#g'`
+* Commit and push to release branch
+```
+$ git commit -m "Version bump for 7.x-1.3" *.info
+$ git push origin 7.x-1.3
+```
+* Create a release candidate
+```
+$ git tag -a 7.x-1.3-RC1 -m 'Islandora 7.x-1.3-RC1' 
+$ git push --tags
+```
+
+After the release candidate is shared with the community, the focus will turn toward bug and issues fixes. Bug and issues fixes will need to go into both the development branch and release branch. To make things simple with our 40 or so modules, we will require pull requests for both the development branch, and the release branch. An example of this in action can be viewed [here](https://jira.duraspace.org/browse/ISLANDORA-943). In addition, with the establishment of Component Managers for releases, Component Managers should merge into release branches.
