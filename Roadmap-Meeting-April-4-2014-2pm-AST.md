@@ -1,7 +1,7 @@
-* Chair: 
-* Note taking: 
+* Chair: Kirsta Stapelfeldt
+* Note taking: Mark Leggott
 
-Per: https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv
+Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv)
 
 * Attending:  
 * Apologies: 
