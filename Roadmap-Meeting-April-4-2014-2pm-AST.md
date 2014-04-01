@@ -18,3 +18,5 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 # New Business
 
 * COUNTER Code of Practice for Articles - something to add to Scholar? (Mark or Donald)
+
+* Crowdfunding possibilities - modules and tools to develop? (Mark, Kirsta, Melissa)
