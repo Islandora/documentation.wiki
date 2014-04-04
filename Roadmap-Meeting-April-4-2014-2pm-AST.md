@@ -12,8 +12,13 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 ** needs assistance with getting pull requests processed
 ** Nick to work with MJ re: applying fixes to Virtual Machine with the hope of releasing a RC2 for next week.
 ** Planning for committers' call
+** Rolling releases discussion ... have users on HEAD
+** Decision re: when to roll out releases.
+*** timing ... 2 releases / year.
+*** next release planned for Oct 31, 2014.
 
 * Report on progress: [Islandora Interest Groups Proposal](https://docs.google.com/document/d/1GUrHTbSSFnzsYLMwYU8R_aSP6-W5vve6zuEE1uoi1OY/edit?usp=sharing) (Donald)
+** https://groups.google.com/forum/#!topic/islandora/cTvXGQ2wCeM
 
 * Islandora/Fedora 4 Alpha Project
    * Review draft document
