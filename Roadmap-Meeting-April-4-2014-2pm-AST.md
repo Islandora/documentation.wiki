@@ -19,6 +19,9 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 
 * Report on progress: [Islandora Interest Groups Proposal](https://docs.google.com/document/d/1GUrHTbSSFnzsYLMwYU8R_aSP6-W5vve6zuEE1uoi1OY/edit?usp=sharing) (Donald)
      * https://groups.google.com/forum/#!topic/islandora/cTvXGQ2wCeM
+* Discussion about forming a Documentation Interest Group.
+     * Gabriela and Kirsta to work together on a terms of reference for the group.
+
 
 * Islandora/Fedora 4 Alpha Project
    * Review draft document
