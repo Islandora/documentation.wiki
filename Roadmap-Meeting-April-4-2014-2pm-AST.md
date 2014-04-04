@@ -19,12 +19,17 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 
 * Report on progress: [Islandora Interest Groups Proposal](https://docs.google.com/document/d/1GUrHTbSSFnzsYLMwYU8R_aSP6-W5vve6zuEE1uoi1OY/edit?usp=sharing) (Donald)
      * https://groups.google.com/forum/#!topic/islandora/cTvXGQ2wCeM
+     * Discussion about creating a Github repo to house the business of the interest group
 * Discussion about forming a Documentation Interest Group.
      * Gabriela and Kirsta to work together on a terms of reference for the group.
 
 
 * Islandora/Fedora 4 Alpha Project
    * Review draft document
+   * Mark provided a backgrounder related to the messaging.
+   * Establish a Fedora 4 / Islandora Interest Group
+       * 4.1 is the target for a F3 > F4 migration tool (estimate of next year)
+       * David could put some communication out to the list about Fedora 4 on the Islandora groups and will help form the F4/Islandora interest group.
 
 # New Business
 
