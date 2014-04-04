@@ -42,6 +42,8 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
      * an un-RFP process / approach.
      * discussion generally about the process.
 
-* Name of the Committee
+* Purpose of the Committee
+     * Roadmap Committee is more like a Steering Committee.
 
 * Roadmap dev
+     * We need to develop a technical roadmap.
