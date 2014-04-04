@@ -37,8 +37,10 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
      * Kirsta would be interested in contributing to that effort. Kirsta will pull together a discussion document.
 
 * Crowdfunding possibilities - modules and tools to develop? (Mark, Kirsta, Melissa)
+     * Melissa to install commerce modules on islandora.ca
      * Looking at creating a crowdfunding opportunities for Islandora.
-     * an un-RFP process / approach
+     * an un-RFP process / approach.
+     * discussion generally about the process.
 
 * Name of the Committee
 
