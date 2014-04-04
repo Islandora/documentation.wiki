@@ -3,8 +3,8 @@
 
 Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv)
 
-* Attending:  
-* Apologies: 
+* Attending:  Kirsta [Chair], Peter, Greg, Paul, Nick, Gabriela, David, Nigel
+* Apologies: Melissa, 
 
 # Old Business
 
@@ -20,3 +20,7 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 * COUNTER Code of Practice for Articles - something to add to Scholar? (Mark or Donald)
 
 * Crowdfunding possibilities - modules and tools to develop? (Mark, Kirsta, Melissa)
+
+* Name of the Committee
+
+* Roadmap dev
