@@ -22,7 +22,7 @@ It is inadvisable to rely on functionality available in lower level API objects 
  $repository = $my_islandora_tuque->repository;
 
 All interaction with Fedora can now take place through the $repository object.
-D7 There are some wrapper functions that handle some errors and fire some hooks in islandora.module.
+D7 There is a wrapper object that handles some errors and fires some hooks in includes/tuque_wrapper.inc.
 
 == To build a new object:
 Create array of ContentModels for the object.  This will normally be a single element array:
