@@ -46,7 +46,7 @@ Most new Fedora objects will be built around an existing digital asset. The exis
 Once the supplied data has been entered, either as uploaded files or manually entered data, it may be necessary to create derived datastreams.  Derivatives are datastreams created using the supplied datastreams as input.  A common examples would be thumbnail images created from supplied image files.
 
 Derivative creation is defined by hook_CMODEL_PID_islandora_object_ingested()
-The function below takes the partially complete fedora object being constructed and passes it to a function called  islandora_example_create_all_derivatives().
+The function below takes the partially complete fedora object being constructed and passes it to a function called  islandora_example_create_all_derivatives().  We are in the process of adopting a new derivative framework.  See the api.php.
 
  islandora_example_islandora_exampleCModel_islandora_object_ingested($object){
    module_load_include('inc', 'islandora_example', 'includes/derivatives');
