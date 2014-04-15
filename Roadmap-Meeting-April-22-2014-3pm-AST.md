@@ -1,10 +1,10 @@
 * Chair: Melissa Anez
-* Note taking: Mark Leggott
+* Note taking: Paul Pound
 
 Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv)
 
-* Attending:  Kirsta [Chair], Peter, Greg, Paul, Nick, Gabriela, David, Nigel
-* Apologies: Melissa, 
+* Attending:  
+* Apologies: 
 
 # Old Business
 
