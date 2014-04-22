@@ -9,18 +9,18 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 # Old Business
 
 ###  Islandora 7.x-1.3 release updates (Nick & Melissa)
-  * Deadline is April 24 (Thurs.).  
+  * Deadline was April 24 (Thurs.).  
   * Things are pretty close to ready, Nick and Melissa did a documentation sprint.  
   * Nick updated gsearch documentation. 
   * Release notes https://wiki.duraspace.org/display/ISLANDORA713/Release+Notes+and+Downloads
   * Two major bugs yet to be resolved
      * https://jira.duraspace.org/browse/ISLANDORA-963?jql=project%20%3D%20ISLANDORA%20AND%20fixVersion%20%3D%20%227.x-1.3%22%20AND%20resolution%20%3D%20Unresolved%20ORDER%20BY%20due%20ASC%2C%20priority%20DESC%2C%20created%20ASC
-  * will delay release until Friday May 2nd, Nick has to take a flight on Thurs.
+  * will delay release until Friday May 2nd.
   * Melissa will schedule a release conference call on Monday April 28th  
   * VM seems pretty good.
     * Put demo content in Sandbox and VM will have no demo data.  
     * Turn off some blocks (ie islandora sync).  
-    * Some content types, taxonomies maybe should be deleted. 
+    * Some content types and taxonomies should be deleted. 
   * Islandora Sync 
     * Kristian created a tutorial
     * Code has not been updated since March 15th
