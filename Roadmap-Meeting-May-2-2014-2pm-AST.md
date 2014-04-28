@@ -8,10 +8,9 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 
 # Old Business
 
-### Islandora 7.x-1.3 release updates (Nick & Melissa)
+* Islandora 7.x-1.3 release updates (Nick & Melissa)
+  * Today is release day!
  
-### Report on progress 
-
 * Islandora Interest Groups:
    
    * [Preservation Interest Group](https://docs.google.com/document/d/1o6GeNbFQsR5L_4BBe1UtwbORcRnW0ii0SXoGdEDfR98) (Donald)
