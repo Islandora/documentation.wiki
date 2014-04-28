@@ -1,0 +1,32 @@
+* Chair: Mark Leggott
+* Note taking: Kirsta Stapelfeldt
+
+Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv)
+
+* Attending: 
+* Apologies:
+
+# Old Business
+
+### Islandora 7.x-1.3 release updates (Nick & Melissa)
+ 
+### Report on progress 
+
+* Islandora Interest Groups:
+   
+   * [Preservation Interest Group](https://docs.google.com/document/d/1o6GeNbFQsR5L_4BBe1UtwbORcRnW0ii0SXoGdEDfR98) (Donald)
+   * [Documentation Interest Group](https://docs.google.com/document/d/1e29e2gTxbC9xrN1vC1jH65xhg6vxFX5SZcIj0x8E6pg/edit?usp=sharing) (Kirsta and Gabriela)
+   * [Fedora 4 Interest Group](https://docs.google.com/document/d/1pW02M-ogSEOG-K0fFXJuS33Otvu2MQJG5tScFjwWvro) (David)
+
+* Islandora/Fedora 4 Alpha Project
+   * should be synced with announcement of Fedora 4 Interest group - week of May 5?
+
+* Crowdfunding possibilities  - [brainstorming document](https://docs.google.com/document/d/1W366jzGsH_td-rWRe0RlaEGaWfnADxAH84n2eZtkyfw)
+
+# New Business
+
+* Islandora Camp Updates
+   * iCampUK
+   * iCampGTA
+   * iCampCO
+   * Possibility of Florida camp in early 2015
