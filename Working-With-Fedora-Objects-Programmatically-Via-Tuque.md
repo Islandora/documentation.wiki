@@ -6,6 +6,58 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 
 ***
 
+# Table of Contents
+
+> [Variables repeated often in this guide](#variables-repeated-often-in-this-guide)
+>
+> [Accessing the Fedora Repository](#accessing-the-fedora-repository)
+>
+>> [Connecting to Fedora](#connecting-to-fedora)
+>>
+>> [Accessing the repository](#accessing-the-repository)
+>
+> [Working with existing objects](#working-with-existing-objects)
+>
+>> [Loading an object](#loading-an-object)
+>>
+>> [Properties](#properties)
+>>
+>> [Methods](#methods)
+>>
+>> [Purging an object](#purging-an-object)
+>
+> [Working with datastreams](#working-with-datastreams)
+>
+>> [Properties](#properties-1)
+>>
+>> [Methods](#methods-1)
+>>
+>> [Iterating over all of an object's datastreams](#iterating-over-all-of-an-objects-datastreams)
+>
+> [Creating new objects and datastreams](#creating-new-objects-and-datastreams)
+>
+>> [Constructing and ingesting an object](#constructing-and-ingesting-an-object)
+>>
+>> [Constructing and ingesting a datastream](#constructing-and-ingesting-a-datastream)
+>
+> [Accessing an object's relationships](#accessing-an-objects-relationships)
+>
+>> [Properties](#properties-2)
+>>
+>> [Methods](#methods-2)
+>>
+>> [Example of a retrieved relationship array](#example-of-a-retrieved-relationship-array)
+>
+> [Using the Fedora A and M APIs](#using-the-fedora-a-and-m-apis)
+>
+>> [FedoraApiA](#fedoraapia)
+>>
+>> [FedoraApiM](#fedoraapim)
+>
+> [Using the Resource Index](#using-the-resource-index)
+>
+>> [Methods](#methods-3)
+
 # Variables repeated often in this guide
 
 From here on out, we're going to be repeating the use of a few specific PHP variables after the guide demonstrates how they are instantiated or constructed:
