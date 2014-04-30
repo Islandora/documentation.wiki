@@ -10,6 +10,7 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 
 * Islandora 7.x-1.3 release updates (Nick & Melissa)
   * Today is release day!
+* Islandora Sandbox (Donald & Paul)
  
 * Islandora Interest Groups:
    
@@ -29,3 +30,8 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
    * iCampGTA
    * iCampCO
    * Possibility of Florida camp in early 2015
+
+* Framework questions
+     * FFMPEG dependency ... should we investigate http://libav.org/about.html as an alternative/replacement ?
+     * Video/Audio player... should we focus on providing an alternative player for the Audio/Video SP ?
+          * 
