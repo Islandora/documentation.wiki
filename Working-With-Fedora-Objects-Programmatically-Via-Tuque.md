@@ -33,6 +33,8 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 >> [Methods](#methods-1)
 >>
 >> [Iterating over all of an object's datastreams](#iterating-over-all-of-an-objects-datastreams)
+>>
+>> [Example of creating or updating a datastream](#example-of-creating-or-updating-a-datastream)
 >
 > [Creating new objects and datastreams](#creating-new-objects-and-datastreams)
 >
@@ -45,6 +47,8 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 >> [Properties](#properties-2)
 >>
 >> [Methods](#methods-2)
+>>
+>> [Example of retrieving a filtered relationship](#example-of-retrieving-a-filtered-relationship)
 >>
 >> [Example of a retrieved relationship array](#example-of-a-retrieved-relationship-array)
 >
@@ -209,6 +213,23 @@ foreach ($object as $datastream) {
 
 ***
 
+#### Example of creating or updating a datastream
+
+```php
+$dsid = 'DSID';
+// Before we do anything, check if the datastream exists. If it does, load it; otherwise construct it.
+$datastream = isset($object[$dsid]) ? $object[$dsid] : $object->constructDatastream($dsid);
+$datastream->label = 'Datastream Label';
+$datastream->mimeType = 'datastream/mimetype';
+$datastream->setContentFromFile('path/to/file');
+// There's no harm in doing this if the datastream is already ingested or if the object is only constructed.
+$object->ingestDatastream($datastream);
+// If the object IS only constructed, ingesting it here also ingests the datastream.
+$repository->ingestObject($object);
+```
+
+***
+
 # Creating new objects and datastreams
 
 When using Tuque, Fedora objects and datastreams must first be constructed as PHP objects before being ingested into Fedora. Un-ingested, PHP-constructed Fedora objects and datastreams function nearly identically to their ingested counterparts, as far as Tuque is concerned, with only a few exceptions noted in the properties and methods tables below.
@@ -263,9 +284,19 @@ Name|Description|Parameters|Return Value
 `add($predicate_uri, $predicate, $object, $type)`|Adds a relationship to the object.|`$predicate_uri` - the namespace of the relationship predicate (if this is to be added via XML, use the `registerNamespace()` function described below first); `$predicate` - the predicate tag to be added; `$object` - the object to add the relationship to (not required if this is called using `$object->relationships->add()`); `$type` - the type of the attribute to add (defaults to `RELS_TYPE_URI`).|None
 `changeObjectID($id)`|Changes the ID referenced in the `rdf:about` attribute.|`$id` - the new ID to use.|None
 `commitRelationships($set_auto_commit)`|Forces the committal of any relationships cached while the `autoCommit` property was set to `FALSE` (or for whatever other reason).|`$set_auto_commit` - determines the state of `autoCommit` after this method is run (defaults to `TRUE`).|None
-`get($predicate_uri, $predicate, $object, $type)`|Queries an object's relationships based on the parameters given.|`$predicate_uri` - the URI to use as the namespace predicate, or `NULL` for any predicate (defaults to `NULL`); `$predicate` - the predicate tag to filter by, or 'NULL' for any tag (defaults to `NULL`); `$object` - the object to filter the relationship by (not required if this is called using `$object->relationships->get()`); `$type` - what type `RELS_TYPE_XXX` attribute the retrieved should be (defaults to `RELS_TYPE_URI`).|The relationships as an `array`. See the note below for an example.
+`get($predicate_uri, $predicate, $object, $type)`|Queries an object's relationships based on the parameters given. See below for an example of filtering relationships using parameters.|`$predicate_uri` - the URI to use as the namespace predicate, or `NULL` for any predicate (defaults to `NULL`); `$predicate` - the predicate tag to filter by, or 'NULL' for any tag (defaults to `NULL`); `$object` - the object to filter the relationship by (not required if this is called using `$object->relationships->get()`); `$type` - what type `RELS_TYPE_XXX` attribute the retrieved should be (defaults to `RELS_TYPE_URI`).|The relationships as an `array`. See the note below for an example.
 `registerNamespace($alias, $uri)`|Registers a namespace to be used by predicate URIs.|`$alias` - the namespace alias; `$uri` - the URI to associate with that alias.|None
 `remove($predicate_uri, $predicate, $object, $type)`|Removes a relationship from the object.|`$predicate_uri` - the namespace of the relationship predicate to be removed, or `NULL` to ignore (defaults to `NULL`); `$predicate` - the predicate tag to filter removed results by. or `NULL` to remove all (defaults to `NULL`); `$object` - the object to add the relationship to (not required if this is called using `$object->relationships->remove()`); `$type` - what type `RELS_TYPE_XXX` attribute the removed should be (defaults to `RELS_TYPE_URI`).|None
+
+***
+
+#### Example of retrieving a filtered relationship
+
+```php
+$object_content_models = $object->relationships->get('info:fedora/fedora-system:def/model#', 'hasModel');
+```
+
+This would return an array containing only the object's `hasModel` relationships.
 
 ***
 
