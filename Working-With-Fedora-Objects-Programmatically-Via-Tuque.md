@@ -179,7 +179,7 @@ Name|Type|Description
 `repository`|`FedoraRepository`|The `FedoraRepository` object this particular datastream was loaded from. This functions precisely the same as the `$repository` created in the "Accessing the repository" section above.
 `size`|`int`|The size of the datastream, in bytes. This is only available to ingested datastreams, not ones that have been constructed as objects but are yet to be ingested.
 `state`|`string`|The state of the datastream (A/I/D).
-`url`|`string`|The URL of the datastream, if it is a **R**edirected or **E**xternally-referrenced datastream.
+`url`|`string`|The URL of the datastream, if it is a (R)edirected or (E)xternally-referrenced datastream.
 `versionable`|`bool`|Whether or not the datastream is versionable.
 
 #### Methods
@@ -211,7 +211,7 @@ foreach ($object as $datastream) {
 
 # Creating new objects and datastreams
 
-When using Tuque, Fedora objects and datastreams must first be constructed as PHP objects before being ingested into Fedora. Uningested, PHP-constructed Fedora objects and datastreams function nearly identically to their ingested counterparts, as far as Tuque is concerned, with only a few exceptions.
+When using Tuque, Fedora objects and datastreams must first be constructed as PHP objects before being ingested into Fedora. Un-ingested, PHP-constructed Fedora objects and datastreams function nearly identically to their ingested counterparts, as far as Tuque is concerned, with only a few exceptions noted in the properties and methods tables below.
 
 ***
 
@@ -241,7 +241,7 @@ $object->ingestDatastream($dsid, $object);
 
 # Accessing an object's relationships
 
-Once an object is loaded, its relationships can be accessed via the object's `relationships`	 property:
+Once an object is loaded, its relationships can be accessed via the object's `relationships` property:
 
 ```php
 $relationships = $object->relationships;
@@ -310,9 +310,9 @@ Array
 
 # Using the Fedora A and M APIs
 
-Tuque can work with the Fedora repository's "Access" and "Manage" API services in much the same way one would using standard Fedora API requests. This functionality is mimiced using an instantiated `$repository`'s `api` property.
+Tuque can work with the Fedora repository's "Access" and "Manage" API services in much the same way one would using standard Fedora API requests. This functionality is mimicked using an instantiated `$repository`'s `api` property.
 
-Note that the methods above provide a much more PHP-friendly way of performing many of the tasks provided by API-A and API-M. They are nonetheless listed in full below for documentation purposes.
+Note that the methods above provide a much more PHP-friendly way of performing many of the tasks provided by API-A and API-M. They are nonetheless listed in full below for documentation purposes. When a method in this section and a method above share functionality (e.g. `listDatastreams()` or `addRelationship()`, it is **always** recommended to use the method above, as we cannot predict the composition of the Fedora APIs in the future; if any Fedora functionality changes or is removed, your code may also lose functionality.
 
 Documentation for the current version of each API can be found at:
 
@@ -396,5 +396,5 @@ $sparql_query_results = $ri->sparqlQuery($query, $limit); // For a SparQL query.
 
 |Method|Description|Parameters|Return Value|
 |------|-----------|----------|------------|
-|`itqlQuery($query, $limit)`|Executes an iTQL query to the resource index.|`$query` - a `string` containing the query parameters; `$limit` - an `int` representing the number of limits to return (defaults to -1 for unlimited).|An array containing query results.|
-|`sparqlQuery($query, $limit)`|Executes a SparQL query to the resource index.|`$query` - a `string` containing the query parameters; `$limit` - an `int` representing the number of limits to return (defaults to -1 for unlimited).|An array containing query results.|
+|`itqlQuery($query, $limit)`|Executes an iTQL query to the resource index.|`$query` - a `string` containing the query parameters; `$limit` - an `int` representing the number of hits to return (defaults to -1 for unlimited).|An array containing query results.|
+|`sparqlQuery($query, $limit)`|Executes a SparQL query to the resource index.|`$query` - a `string` containing the query parameters; `$limit` - an `int` representing the number of hits to return (defaults to -1 for unlimited).|An array containing query results.|
