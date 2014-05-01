@@ -168,7 +168,7 @@ Name|Type|Description
 ----|----|-----------
 `checksum`|`string`|The datastream's base64-encoded checksum.
 `checksumType`|`string`|The type of checksum for this datastream, either DISABLED, MD5, SHA-1, SHA-256, SHA-384, SHA-512. Defaults to DISABLED.
-`content`|`string`|The binary content of the datastream, as a string.
+`content`|`string`|The binary content of the datastream, as a string. Can be used to set the content directly if it is an (I)nternal or (M)anaged datastream.
 `controlGroup`|`string`|The control group for this datastream , whether Inline (X)ML, (M)anaged Content, (R)edirect, or (E)xternal Referenced..
 `createdDate`|`FedoraDate`|The date the datastream was created.
 `forceUpdate`|`bool`|Whether or not Tuque should respect Fedora object locking on this datastream (`FALSE` to uphold locking). Defaults to `FALSE`.
