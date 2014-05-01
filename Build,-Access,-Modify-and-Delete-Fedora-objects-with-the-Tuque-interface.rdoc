@@ -1,3 +1,5 @@
+This document is being deprecated in favor of [[Working With Fedora Objects Programmatically Via Tuque]]
+
 = Using the Tuque API to build and manipulate Fedora Repository objects.
 
 It is inadvisable to rely on functionality available in lower level API objects due to the possibility of these interfaces not being present on all repository implementations in the future.
