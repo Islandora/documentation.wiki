@@ -218,6 +218,8 @@ foreach ($object as $datastream) {
 ```php
 $dsid = 'DSID';
 // Before we do anything, check if the datastream exists. If it does, load it; otherwise construct it.
+// The easiest way to do this, as opposed to a string of cases or if/then/elses, is the ternery operator, e.g.
+// $variable = isThisTrueOrFalse($thing) ? setToThisIfTrue() : setToThisIfFalse();
 $datastream = isset($object[$dsid]) ? $object[$dsid] : $object->constructDatastream($dsid);
 $datastream->label = 'Datastream Label';
 $datastream->mimeType = 'datastream/mimetype';
