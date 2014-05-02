@@ -12,46 +12,51 @@ Ingestion can be made more complex in one of two ways – More than one digital 
 
 A form must be associated with the content model being used to describe the behaviour of the object being created to allow the creation of metadata on ingestion.  This is accomplished with  hook_islandora_content_model_forms_form_associations() 
 
-
- function islandora_example_content_model_forms_form_associations() {
-  return array(
-    'islandora_example_mods_form' => array(
-      'content_model' => 'islandora:exampleCModel',
-      'form_name' => 'Example MODS form',
-      'dsid' => 'MODS',
-      'title_field' => array('titleInfo', 'title'),
-      'transform' => 'mods_to_dc.xsl',
-      'template' => FALSE,
-    ),
-  );
- }
+```php
+function islandora_example_content_model_forms_form_associations() {
+ return array(
+   'islandora_example_mods_form' => array(
+     'content_model' => 'islandora:exampleCModel',
+     'form_name' => 'Example MODS form',
+     'dsid' => 'MODS',
+     'title_field' => array('titleInfo', 'title'),
+     'transform' => 'mods_to_dc.xsl',
+     'template' => FALSE,
+   ),
+ );
+}
+```
  
 This hook will run on module installation and can be run again by selecting Solution Packs, under Islandora in the Drupal admin panel.
 This form will now display as the first step of the ingest process for an object being described by the the islandora:exampleCModel content model.
 
 Most new Fedora objects will be built around an existing digital asset. The existing asset will be uploaded from a form supplied by the hook_islandora_ingest_steps() function. The following implementation displays the islandora_example_upload_form, which can be found in the includes/upload_form.inc file of the islandora_example module.  In this case we are adding a single additional form, which could have the ability to add one or more uploaded file, but any number of additional forms can be shown to complete a custom ingest process.
 
-  islandora_example_islandora_exampleCModel_islandora_ingest_steps() {
-   return array(
-     'islandora_example' => array(
-       'weight' => 10,
-       'type' => 'form',
-       'form_id' => 'islandora_example_upload_form',
-       'module' => 'islandora_example',
-       'file' => 'includes/upload.form.inc',
-     ),
-   );
- }
+```php
+ islandora_example_islandora_exampleCModel_islandora_ingest_steps() {
+  return array(
+    'islandora_example' => array(
+      'weight' => 10,
+      'type' => 'form',
+      'form_id' => 'islandora_example_upload_form',
+      'module' => 'islandora_example',
+      'file' => 'includes/upload.form.inc',
+    ),
+  );
+}
+```
 
 Once the supplied data has been entered, either as uploaded files or manually entered data, it may be necessary to create derived datastreams.  Derivatives are datastreams created using the supplied datastreams as input.  A common examples would be thumbnail images created from supplied image files.
 
 Derivative creation is defined by hook_CMODEL_PID_islandora_object_ingested()
 The function below takes the partially complete fedora object being constructed and passes it to a function called  islandora_example_create_all_derivatives().  We are in the process of adopting a new derivative framework.  See the api.php.
 
- islandora_example_islandora_exampleCModel_islandora_object_ingested($object){
-   module_load_include('inc', 'islandora_example', 'includes/derivatives');
-   islandora_example_create_all_derivatives($object);
- }
+```php
+islandora_example_islandora_exampleCModel_islandora_object_ingested($object){
+  module_load_include('inc', 'islandora_example', 'includes/derivatives');
+  islandora_example_create_all_derivatives($object);
+}
+```
 
 It is the responsibility of the programmer to validate and persist the derived datastreams.
 
@@ -60,9 +65,12 @@ In the absence of any custom code to cause Islandora to behave otherwise, object
 
 To cause objects of a given Content model to be displayed in anything other than the default mode one of two things must happen.  Either an existing viewer from another module must be called, or code must be written to change Islandora's default behaviour.
 
-Properly configured existing viewers can be listed and configured within the admin section of your solution pack.  
-  module_load_include('inc', 'islandora', 'includes/solution_packs');
-  $form += islandora_viewers_form('islandora_example_viewers', 'some_mimetype');
+Properly configured existing viewers can be listed and configured within the admin section of your solution pack.
+
+```php  
+module_load_include('inc', 'islandora', 'includes/solution_packs');
+$form += islandora_viewers_form('islandora_example_viewers', 'some_mimetype');
+```
 
 If a custom viewer is required the islandora_example.module page hook_CMODEL_PID_islandora_view_object must be implemented.  The code which invokes this hook will supply an IslandoraFedoraObject representing the object being displayed. 
 
@@ -71,22 +79,26 @@ A theme function must be registered with hook_theme telling Drupal the name of t
 Example:
 
 hook_theme:
- function my_example_theme($existing, $type, $theme, $path) {
-   return array(
-     'mymodule' => array(
-       'file' => 'theme/theme.inc',
-       'template' => 'theme/myexample-show',
-       'pattern' => 'mymodule__',
-       'variables' => array('islandora_object' => NULL),
-     )
-   );
- }
+```php
+function my_example_theme($existing, $type, $theme, $path) {
+  return array(
+    'mymodule' => array(
+      'file' => 'theme/theme.inc',
+      'template' => 'theme/myexample-show',
+      'pattern' => 'mymodule__',
+      'variables' => array('islandora_object' => NULL),
+    )
+  );
+}
+```
 
 hook_CMODEL_PID_islandora_view_object:
- islandora_example_islandora_exampleCModel_islandora_view_object($object, $page_number, $page_size) {
-   $output = theme('mymodule', array('islandora_object' => $object));
-   return array('' => $output);
- }
+```php
+islandora_example_islandora_exampleCModel_islandora_view_object($object, $page_number, $page_size) {
+  $output = theme('mymodule', array('islandora_object' => $object));
+  return array('' => $output);
+}
+```
 
 When a Fedora object is called for exposure, an IslandoraFedoraObject is passed to the view object hook.  The Content Model hook function then calls a theme function in the file identified hook_theme(theme/theme.inc in this example) and attempts to find a function matching the pattern identified as a parameter of hook_theme.  If theme.inc has a function called islandora_example_preprocess_mymodule, that function will allow you to extract and interpolate object data to pass on to the .tpl file for display.  The preprocess hook is not an Islandora hook, it supplied by Drupal. 
 
@@ -101,5 +113,3 @@ Fedora Objects may be members of one or more collections.  When an object is add
 Relationships associated with an object's datastreams are stored in RELS-INT.  This allows an object's internal datastreams to have their own URI's and to have relationships between them clearly expressed.  
 
 Both REL-EXT and RELS-INT are expressed in RDF, and both are searchable using either SPARQL or ITQL through the resource index.
-
-
