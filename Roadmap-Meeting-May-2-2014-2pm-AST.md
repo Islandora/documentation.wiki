@@ -18,7 +18,7 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
      * **Documentation** Document Interest Group should take a role and approach to release documentation (updating and publication around a release)
      * **JIRA Tickets** for improvement - Nick to return to at the end of the meeting
 * Nick has volunteered for the next release
-* Travis server keeps going down, and is taking a long time to fix. So we need a new CI approach that includes shared responsibility. 
+* Travis server keeps going down, and is taking a long time to fix. So we need a new CI approach that includes shared responsibility. DGI has been spending more and more time maintaining and hosting the public CI server. Requires a team of two to go back and make a recommendation re: approach (next step for an institution to host CI)
  
 * Islandora Interest Groups:
    
