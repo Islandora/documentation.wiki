@@ -67,7 +67,7 @@ To cause objects of a given Content model to be displayed in anything other than
 
 Properly configured existing viewers can be listed and configured within the admin section of your solution pack.
 
-```php  
+```php
 module_load_include('inc', 'islandora', 'includes/solution_packs');
 $form += islandora_viewers_form('islandora_example_viewers', 'some_mimetype');
 ```
