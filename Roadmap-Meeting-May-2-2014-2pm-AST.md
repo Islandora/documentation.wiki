@@ -50,3 +50,4 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 
 https://github.com/ksclarke/freelib-djatoka
 http://mediaelementjs.com/
+https://github.com/MorganDawe/islandora_wellcome
