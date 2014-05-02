@@ -1,4 +1,4 @@
-Islandora introduces support for Fedora objects to be manipulated using the Tuque PHP library. This library can be accessed using functions included with Islandora, available inside a properly-bootstrapped Drupal environment. It can also be accessed directly outside of an Islandora environment.
+Islandora introduces support for a Fedora repository to be connected to and manipulated using the Tuque PHP library. This library can be accessed using functions included with Islandora, available inside a properly-bootstrapped Drupal environment. It can also be accessed directly outside of an Islandora environment.
 
 Tuque is an API, written and accessible via PHP, that connects with a Fedora repository and mirrors its functionality. Tuque can be used to work with objects inside a Fedora repository, accessing their properties, manipulating them, and working with datastreams.
 
@@ -132,7 +132,7 @@ Name|Description|Parameters|Return Value
 `constructDatastream($id, $control_group)`|Constructs an empty datastream. Note that this does not ingest a datastream into the object, but merely instantiates one as an `AbstractDatastream` object. Ingesting is done via `ingestDatastream()`, described below.|`$id` - the PID of the object; `$control_group` - the Fedora control group the datastream will belong to, whether Inline (X)ML, (M)anaged Content, (R)edirect, or (E)xternal Referenced. Defaults to 'M'.|An empty `AbstractDatastream` object from the given information.
 `count()`|The number of datastreams this object contains.|None|The number of datastreams, as an `int`.
 `delete()`|Sets the object's state to 'D' (deleted).|None|None
-`getDatastream($dsid)`|Gets a datastream from the object based on its DSID.|`$dsid` - the datastream identifier for the datastream to be loaded.|An `AbstractDatastream` objeect representing the datastream that was gotten, or `FALSE` on failure.
+`getDatastream($dsid)`|Gets a datastream from the object based on its DSID. `$object->getDatastream($dsid)` works effectively the same as `$object[$dsid]`.|`$dsid` - the datastream identifier for the datastream to be loaded.|An `AbstractDatastream` objeect representing the datastream that was gotten, or `FALSE` on failure.
 `getParents()`|Gets the IDs of the object's parents using its `isMemberOfCollection` and `isMemberOf` relationships.|None|An array of PIDs of parent objects.
 `ingestDatastream(&$abstract_datastream)`|Takes a constructed datastream, with the properties you've given it, and ingests it into the object. This should be the last thing you do when creating a new datastream.|Technically takes `$abstract_datastream` as a parameter, but this should be passed to it by reference after constructing a datastream with `constructDatastream()`.|A `FedoraDatastream` object representing the object that was just ingested.
 `purgeDatastream($dsid)`|Purges the datastream identified by the given DSID.|`$dsid` - The datastream identifier of the object.|`TRUE` on success, `FALSE` on failure.
@@ -218,8 +218,8 @@ foreach ($object as $datastream) {
 ```php
 $dsid = 'DSID';
 // Before we do anything, check if the datastream exists. If it does, load it; otherwise construct it.
-// The easiest way to do this, as opposed to a string of cases or if/then/elses, is the ternery operator, e.g.
-// $variable = isThisTrueOrFalse($thing) ? setToThisIfTrue() : setToThisIfFalse();
+// The easiest way to do this, as opposed to a string of cases or if/then/elses, is the ternary operator, e.g.
+// $variable = isThisThingTrueOrFalse($thing) ? setToThisIfTrue() : setToThisIfFalse();
 $datastream = isset($object[$dsid]) ? $object[$dsid] : $object->constructDatastream($dsid);
 $datastream->label = 'Datastream Label';
 $datastream->mimeType = 'datastream/mimetype';
@@ -345,7 +345,7 @@ Array
 
 Tuque can work with the Fedora repository's "Access" and "Manage" API services in much the same way one would using standard Fedora API requests. This functionality is mimicked using an instantiated `$repository`'s `api` property.
 
-Note that the methods above provide a much more PHP-friendly way of performing many of the tasks provided by API-A and API-M. They are nonetheless listed in full below for documentation purposes. When a method in this section and a method above share functionality (e.g. `listDatastreams()` or `addRelationship()`, it is **always** recommended to use the method above, as we cannot predict the composition of the Fedora APIs in the future; if any Fedora functionality changes or is removed, your code may also lose functionality.
+Note that the methods above provide a much more PHP-friendly way of performing many of the tasks provided by API-A and API-M. They are nonetheless listed in full below for documentation purposes. When a method in this section and a method above share functionality (e.g. `addRelationship()` here versus `$repository->relationships->add()` above, or `listDatastreams()` here versus `foreach ($object as $datastream) { print_r($datastream); }` above), it is **always** recommended to use the method above, as we cannot predict the composition of the Fedora APIs in the future; if any Fedora functionality changes or is removed, your code may also lose functionality.
 
 Documentation for the current version of each API can be found at:
 
