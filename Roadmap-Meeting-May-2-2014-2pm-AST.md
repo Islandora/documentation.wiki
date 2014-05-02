@@ -3,14 +3,15 @@
 
 Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv)
 
-* Attending: Samantha Fritz (Covered Melissa's Maternity Leave), David, Peter, Nick, Gabriela, Greg, Nigel
+* Attending: Samantha Fritz (Covered Melissa's Maternity Leave), David, Peter, Nick, Gabriela, Greg, Nigel, Mark, Kirsta
 * Apologies:
 
 # Old Business
 
 * Islandora 7.x-1.3 release updates (Nick & Melissa)
-  * Today is release day!
+  * Today is release day! - Release email has been sent. Remaining tasks are documentation updating. 
 * Islandora Sandbox (Donald & Paul)
+  * Sandbox is almost ready, except for one residual issue with searching inside book viewer. Nick linked to repo with extra config files for Solr https://github.com/yorkulibraries/basic-solr-config/commits/modular
  
 * Islandora Interest Groups:
    
