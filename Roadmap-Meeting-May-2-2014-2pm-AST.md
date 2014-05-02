@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.g1pxhux2j7cv)
 
-* Attending: Samantha Fritz (Covered Melissa's Maternity Leave), David, Peter, Nick, Gabriela, Greg, Nigel, Mark, Kirsta
+* Attending: Samantha Fritz (Covering Melissa's Maternity Leave), David, Peter, Nick, Gabriela, Greg, Nigel, Mark, Kirsta
 * Apologies:
 
 # Old Business
@@ -40,3 +40,4 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
      * PDF viewer 
           * Is this something we should request from Nelson ? https://github.com/nhart/islandora_pdfjs_reader  
      * New CI server 
+     * Future Releases
