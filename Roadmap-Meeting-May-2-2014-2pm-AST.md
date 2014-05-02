@@ -16,6 +16,9 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
      * **More component managers** - Nick had a large volume of components to manage in addition to the release. Need to pursue acquisition of managers more actively. 
      * **Communication** was not very effective on the list, because many people are not reading everything on the list. May need a new communication practice for release components. For the next release TODO: Create release mailing list. 
      * **Documentation** Document Interest Group should take a role and approach to release documentation (updating and publication around a release)
+     * **JIRA Tickets** for improvement - Nick to return to at the end of the meeting
+* Nick has volunteered for the next release
+* Travis server keeps going down, and is taking a long time to fix. So we need a new CI approach that includes shared responsibility. 
  
 * Islandora Interest Groups:
    
