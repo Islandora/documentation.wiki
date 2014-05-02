@@ -47,3 +47,6 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
           * Audio option - SoundCloud player? https://github.com/soundcloud/soundcloud-custom-player
      * PDF viewer 
           * Is this something we should request from Nelson ? https://github.com/nhart/islandora_pdfjs_reader  
+
+https://github.com/ksclarke/freelib-djatoka
+http://mediaelementjs.com/
