@@ -30,15 +30,15 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 * Islandora/Fedora 4 Alpha Project
    * should be synced with announcement of Fedora 4 Interest group - week of May 5? Intent behind interest group. TODO: Sam and Mark - Draft press release about Fedora 4 should go out next week. 
 
-* Crowdfunding possibilities  - [brainstorming document](https://docs.google.com/document/d/1W366jzGsH_td-rWRe0RlaEGaWfnADxAH84n2eZtkyfw) - picking a project that would lend itself to a crowdsource funding approach. This is a list of potential projects. Meeting members spent time working on this document. 
+* Crowdfunding possibilities  - [brainstorming document](https://docs.google.com/document/d/1W366jzGsH_td-rWRe0RlaEGaWfnADxAH84n2eZtkyfw) - picking a project that would lend itself to a crowdsource funding approach. This is a list of potential projects. Meeting members spent time working on this document. TODO: Give some additional thought to projects on page and see about fleshing out ideas in this document. 
 
 # New Business
 
 * Islandora Camp Updates
-   * iCampUK
-   * iCampGTA
-   * iCampCO
-   * Possibility of Florida camp in early 2015
+   * iCampUK - looking at getting additional sticks
+   * iCampGTA - GTA camp needs a separate meeting
+   * iCampCO - Robin has been contacted. Details are being fleshed out. 
+   * Possibility of Florida camp in early 2015 - Melissa at University of Florida. Sam to follow up in a couple of week. 
 
 * Framework questions
      * FFMPEG dependency ... should we investigate http://libav.org/about.html as an alternative/replacement ?
