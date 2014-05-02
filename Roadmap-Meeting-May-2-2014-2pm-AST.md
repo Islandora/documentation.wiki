@@ -29,7 +29,7 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
 * Islandora/Fedora 4 Alpha Project
    * should be synced with announcement of Fedora 4 Interest group - week of May 5? Intent behind interest group. TODO: Sam and Mark - Draft press release about Fedora 4 should go out next week. 
 
-* Crowdfunding possibilities  - [brainstorming document](https://docs.google.com/document/d/1W366jzGsH_td-rWRe0RlaEGaWfnADxAH84n2eZtkyfw) - picking a project that would lend itself to a crowdsource funding approach. This is a list of potential projects. We need to update text in https://github.com/Islandora/islandora/wiki/How-Islandora-Code-gets-Made#contributing-to-islandora and look an evolution of the approach taken to ticketing for improvements. 
+* Crowdfunding possibilities  - [brainstorming document](https://docs.google.com/document/d/1W366jzGsH_td-rWRe0RlaEGaWfnADxAH84n2eZtkyfw) - picking a project that would lend itself to a crowdsource funding approach. This is a list of potential projects. We need to update text in https://github.com/Islandora/islandora/wiki/How-Islandora-Code-gets-Made#contributing-to-islandora and look an evolution of the approach taken to ticketing for improvements. Should ticket for new modules. The latest release only shows two improvements, when there are a large number of new modules released. 
 
 # New Business
 
