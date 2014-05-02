@@ -27,7 +27,7 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
    * [Fedora 4 Interest Group](https://docs.google.com/document/d/1pW02M-ogSEOG-K0fFXJuS33Otvu2MQJG5tScFjwWvro) (David)
 
 * Islandora/Fedora 4 Alpha Project
-   * should be synced with announcement of Fedora 4 Interest group - week of May 5? Intent behind interest group. TODO: Draft press release about Fedora 4 should go out next week. 
+   * should be synced with announcement of Fedora 4 Interest group - week of May 5? Intent behind interest group. TODO: Sam and Mark - Draft press release about Fedora 4 should go out next week. 
 
 * Crowdfunding possibilities  - [brainstorming document](https://docs.google.com/document/d/1W366jzGsH_td-rWRe0RlaEGaWfnADxAH84n2eZtkyfw)
 
