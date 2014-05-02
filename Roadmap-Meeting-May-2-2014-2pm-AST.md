@@ -41,10 +41,9 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
    * Possibility of Florida camp in early 2015 - Melissa at University of Florida. Sam to follow up in a couple of week. 
 
 * Framework questions
-     * FFMPEG dependency ... should we investigate http://libav.org/about.html as an alternative/replacement ?
+     * FFMPEG dependency ... should we investigate http://libav.org/about.html as an alternative/replacement ? - probably keep for now 
      * Video/Audio player... should we focus on providing an alternative player for the Audio/Video SP ?
           * https://github.com/ruebot/islandora_videojs (Nick - I'll send a foundation offer after the release)
           * Audio option - SoundCloud player? https://github.com/soundcloud/soundcloud-custom-player
      * PDF viewer 
           * Is this something we should request from Nelson ? https://github.com/nhart/islandora_pdfjs_reader  
-     * New CI server 
