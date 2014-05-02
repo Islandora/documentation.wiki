@@ -22,8 +22,8 @@ Per: [Schedule](https://docs.google.com/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-
  
 * Islandora Interest Groups:
    
-   * [Preservation Interest Group](https://docs.google.com/document/d/1o6GeNbFQsR5L_4BBe1UtwbORcRnW0ii0SXoGdEDfR98) (Donald)
-   * [Documentation Interest Group](https://docs.google.com/document/d/1e29e2gTxbC9xrN1vC1jH65xhg6vxFX5SZcIj0x8E6pg/edit?usp=sharing) (Kirsta and Gabriela)
+   * [Preservation Interest Group](https://docs.google.com/document/d/1o6GeNbFQsR5L_4BBe1UtwbORcRnW0ii0SXoGdEDfR98) (Donald) - Nothing to report
+   * [Documentation Interest Group](https://docs.google.com/document/d/1e29e2gTxbC9xrN1vC1jH65xhg6vxFX5SZcIj0x8E6pg/edit?usp=sharing) (Kirsta and Gabriela) - Nothing to report
    * [Fedora 4 Interest Group](https://docs.google.com/document/d/1pW02M-ogSEOG-K0fFXJuS33Otvu2MQJG5tScFjwWvro) (David)
 
 * Islandora/Fedora 4 Alpha Project
