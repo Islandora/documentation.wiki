@@ -85,9 +85,25 @@ Tuque or Islandora|Islandora Only
 
 #### Accessing the repository
 
-Tuque or Islandora|Islandora Only
-------------------|--------------
-`$repository = new FedoraRepository(new FedoraApi($connection), new SimpleCache());`|`$repository = $connection->repository` (when `$connection` has been created via `islandora_get_tuque_connection()`.
+**Tuque or Islandora**:
+
+```php
+/**
+ * Assuming our $connection has been instantiated as a new RepositoryConnection object.
+ */
+$api = new FedoraApi($connection);
+$cache = new simpleCache();
+$repository = new FedoraRepository($api, $cache);
+```
+
+**Islandora only**:
+
+```php
+/**
+ * Assuming $connection has been created via islandora_get_tuque_connection().
+ */
+$repository = $connection->repository;
+```
 
 ***
 
