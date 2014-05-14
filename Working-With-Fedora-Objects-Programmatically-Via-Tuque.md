@@ -79,7 +79,7 @@ Variable|PHP Class|Description
 
 Tuque or Islandora|Islandora Only
 ------------------|--------------
-`$connection = new RepositoryConnection($fedora_url, $username, $password)`|`$connection = islandora_get_tuque_connection()`
+`$connection = new RepositoryConnection($fedora_url, $username, $password)`|`$connection = islandora_get_tuque_connection($user)`
 
 ***
 
@@ -103,6 +103,20 @@ $repository = new FedoraRepository($api, $cache);
  * Assuming $connection has been created via islandora_get_tuque_connection().
  */
 $repository = $connection->repository;
+```
+
+**Islandora only, using the IslandoraFedoraObject wrapper**:
+
+```php
+/**
+ * This method tends to be the most reliable when working with a single object,
+ * since it builds on the success of the attempt to load that object.
+ */
+$pid = 'object:pid';
+$object = islandora_object_load($pid);
+if ($object) {
+  $repository = $object->repository;
+}
 ```
 
 ***
