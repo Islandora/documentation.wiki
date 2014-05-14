@@ -432,11 +432,11 @@ The resource index can be queried from the repository using:
 $ri = $repository->ri;
 ```
 
-From there, queries can be made to the resource index. It is generally best to use iTQL or SparQL queries:
+From there, queries can be made to the resource index. It is generally best to use SPARQL queries for forwards compatibility:
 
 ```php
 $itql_query_results = $ri->itqlQuery($query, $limit);     // For an iTQL query.
-$sparql_query_results = $ri->sparqlQuery($query, $limit); // For a SparQL query.
+$sparql_query_results = $ri->sparqlQuery($query, $limit); // For a SPARQL query.
 ```
 
 ***
