@@ -1,9 +1,9 @@
-Chair: Donald Moses</br>
-</br>Note taking: David Wilcox 
-</br>Per: Schedule
+* Chair: Donald Moses
+* Note taking: David Wilcox 
+* Per: Schedule
 
-Attending: 
-Apologies:
+* Attending: 
+* Apologies:
 
 # **Old Business**
 
@@ -13,6 +13,9 @@ Islandora Interest Groups:
 * Documentation Interest Group (Kirsta and Gabriela) 
 * Fedora 4 Interest Group (David)
 * Islandora/Fedora 4 Alpha Project
+
+Crowdsourcing:
+* Kickstarter (contribution from Alex Kent)
 
 Islandora Camp Updates:
 
