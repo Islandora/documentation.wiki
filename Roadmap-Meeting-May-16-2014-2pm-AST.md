@@ -27,3 +27,7 @@ Islandora Camp Updates:
 * Possibility of Florida camp in early 2015 
 
 # **New Business**
+
+* Software offers (LSAP)
+  * [fcrepo (Python Fedora3 wrapper)](https://github.com/discoverygarden/fcrepo) DGI  [(offer)](https://groups.google.com/d/msg/islandora/eEDPfDZVR50/a3Zvn_N0TzYJ)
+  * [Islandora Video.js](https://github.com/ruebot/islandora_videojs) Nick Ruest/Nelson Hart [(offer)](https://groups.google.com/d/msg/islandora/3p8v0Xgf1sg/VcNf3PauqFoJ)
