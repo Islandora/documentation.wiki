@@ -13,9 +13,11 @@ Islandora Interest Groups:
 * Preservation Interest Group (Donald) 
 * Documentation Interest Group (Kirsta and Gabriela) 
 * Fedora 4 Interest Group (David)
-* Islandora/Fedora 4 Alpha Project
+* Islandora/Fedora 4 Alpha Project (Sam) re: 
+
 
 Crowdsourcing:
+
 * Kickstarter (contribution from Alex Kent)
 
 Islandora Camp Updates:
