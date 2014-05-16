@@ -13,7 +13,7 @@ Islandora Interest Groups:
 * Preservation Interest Group (Donald) 
 * Documentation Interest Group (Kirsta and Gabriela) 
 * Fedora 4 Interest Group (David)
-* Islandora/Fedora 4 Alpha Project (Sam) re: 
+* Islandora/Fedora 4 Alpha Project (Sam) re: [Message to the community](https://docs.google.com/a/islandora.ca/document/d/1PuFiXcTYQDiBG8g7SalPWwmiAR5xyisiRpsqAiNuZ6g/edit#)
 
 
 Crowdsourcing:
