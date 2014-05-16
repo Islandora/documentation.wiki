@@ -26,7 +26,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
          * Nick will connect with them next week
          * Expand to GLAM?
          * How do you model archival content in Islandora
-         * Integration with ArchiveSpace, other archival software
+         * Integration with AtoM, ArchiveSpace, or other archival software
    * Crowdsourcing:
       * Kickstarter (contribution from Alex Kent)
          * Need to crowdsource ideas first
