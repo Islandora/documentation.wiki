@@ -49,7 +49,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
          * Sam will be following up this week
       * Possibility of Florida camp in early 2015
          * Sam will confirm their interest in holding a camp
-   * Software offers (LSAP)
+
+# **New Business**
+
+* Software offers (LSAP)
       * fcrepo (Python Fedora3 wrapper) DGI (offer)
          * dgi has maintained a fork for a long time
          * Sharing with the community to fix some issues with microservices
