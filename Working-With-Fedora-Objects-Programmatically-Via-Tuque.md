@@ -145,7 +145,7 @@ As of Islandora 7.x, there is a wrapper object, `IslandoraFedoraObject`, that ha
 Method|Code|On Success|On Fail
 ------|----|----------|-------
 Tuque or Islandora, from a `FedoraRepository`|`$object = $this->repository->getObject($pid);`|Returns a `FedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException`.
-Islandora only, from an `IslandoraFedoraRepository`|`$object = $this->repository->getObject($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException.
+Islandora only, from an `IslandoraFedoraRepository`|`$object = $this->repository->getObject($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException`.
 Islandora only, using the module itself|`$object = islandora_object_load($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Returns `FALSE`
 
 Because the third method returns FALSE on failure, you can check if the object loaded correctly using `!$object`, e.g.:
