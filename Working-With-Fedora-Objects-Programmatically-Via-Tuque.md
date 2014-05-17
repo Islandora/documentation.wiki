@@ -77,8 +77,8 @@ Variable|PHP Class|Description
 
 #### Connecting to Fedora
 
-Tuque or Islandora|Islandora Only
-------------------|--------------
+Tuque or Islandora|Islandora Only (via module)
+------------------|--------------|--------------
 `$connection = new RepositoryConnection($fedora_url, $username, $password)`|`$connection = islandora_get_tuque_connection($user)`
 
 ***
@@ -92,11 +92,22 @@ Tuque or Islandora|Islandora Only
  * Assuming our $connection has been instantiated as a new RepositoryConnection object.
  */
 $api = new FedoraApi($connection);
-$cache = new simpleCache();
-$repository = new FedoraRepository($api, $cache);
+$repository = new FedoraRepository($api, new simpleCache(););
 ```
 
-**Islandora only**:
+**Islandora only, manually, using the Islandora Tuque wrapper**:
+
+```php
+/**
+ * Assuming our $connection has been instantiated as a new RepositoryConnection object.
+ */
+module_load_include('inc', 'islandora', 'includes/tuque');
+module_load_include('inc', 'islandora', 'includes/tuque_wrapper');
+$api = new IslandoraFedoraApi($connection);
+$repository = new IslandoraFedoraRepository($api, new SimpleCache());
+```
+
+**Islandora only, automatically, using the Islandora module**:
 
 ```php
 /**
@@ -131,11 +142,42 @@ As of Islandora 7.x, there is a wrapper object, `IslandoraFedoraObject`, that ha
 
 #### Loading an object
 
-Tuque or Islandora|Islandora Only
-------------------|--------------
-`$object = $repository->getObject($pid)`|`$object = islandora_object_load($pid)`
+Method|Code|On Success|On Fail
+------|----|----------|-------
+Tuque or Islandora, from a `FedoraRepository`|`$object = $this->repository->getObject($pid);`|Returns a `FedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException`.
+Islandora only, from an `IslandoraFedoraRepository`|`$object = $this->repository->getObject($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException.
+Islandora only, using the module itself|`$object = islandora_object_load($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Returns `FALSE`
 
-If either of these fail, the object will equate to `FALSE`. You can check if an object failed to load correctly using `!$object`.
+Because the third method returns FALSE on failure, you can check if the object loaded correctly using `!$object`, e.g.:
+
+```php
+$object = islandora_object_load($pid);
+if (!$object) {
+  /**
+   * Logic for object load failure would go here.
+   */
+  return;
+}
+/**
+ * Logic for object load success would continue through the rest of the method here.
+ */
+```
+
+In the case of the other two methods, `try` to load the object and `catch` the load failure exception, e.g.:
+
+```php
+try {
+  $object = $this->repository->getObject($pid);
+}
+catch (Exception $e) {
+  /**
+   * Logic for object load failure would go here.
+   */
+}
+/**
+ * Logic for object load success would continue through the rest of the method here.
+ */
+```
 
 Objects loaded via Tuque (either through Islandora or directly) have the following properties and can be manipulated using the following methods:
 
