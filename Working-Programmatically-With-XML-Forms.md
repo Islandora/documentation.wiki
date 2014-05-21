@@ -1,6 +1,6 @@
-The Islandora XML Forms module marries the functionality of the Drupal Form API with a custom-built XML Form Builder to generate Drupal forms that can be used to save XML metadata as a datastream appended to an object. Most functionality provided by the XML Form Builder is available through APIs, hooks, and defined XML structure that allows XML forms to be generated and integrated into Islandora solution packs programmatically.
+The Islandora XML Forms module marries the functionality of the Drupal Form API with a custom-built XML Form Builder to generate Drupal forms that can be used to save XML metadata as a datastream appended to an object. Most functionality provided by the XML Form Builder is available through APIs, hooks, and a defined XML structure that allows XML forms to be generated and integrated into Islandora solution packs programmatically.
 
-While primarily a programmatic guide, this does, however, contain principles and guidelines potentially useful when creating XML forms using the XML Form Builder GUI.
+While primarily intended for programmatic XML form functionality, this guide also contain principles and guidelines potentially useful when creating XML forms using the XML Form Builder GUI.
 
 ***
 
@@ -114,7 +114,7 @@ Form elements that represent XML elements that will ultimately go into your XML 
 
 #### The form properties element
 
-The form properties element represents the properties of the top-level element of your form, and should include a `read` `#action` and a `type` of 'form'.
+The form properties element represents the properties of the top-level element of your form, and should include an `<action><read><read/></action>` entry, as well as `<type>form</type>`.
 
 ***
 
@@ -159,7 +159,7 @@ Type|Description
 `fieldset`|Used in the same way as `markup`, but in a way that allows the section to be visible on the form.
 `vertical_tabs`|Can be used to contain elements across tabs for ease of reading.
 `tabs` and `tabpanel`|Used together to create repeatable sections of elements (see "Making form elements repeatable" below).
-`tags` and `tag`||Used together to create single repeatable elements (see "Making form elements repeatable" below).
+`tags` and `tag`|Used together to create single repeatable elements (see "Making form elements repeatable" below).
 `creative_commons`|A custom Islandora XML Forms type that allows for the creation of Creative Commons form elements.
 
 ***
