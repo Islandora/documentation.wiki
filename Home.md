@@ -11,7 +11,8 @@ Islandora User Documentation Wiki
 https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ### Documentation for developers  
-[[Working With Fedora Objects Programmatically Via Tuque]]  
+[[Working With Fedora Objects Programmatically Via Tuque]]
+[[Working Programmatically With XML Forms]]
 [[Programming Solution Packs]]  
 [[Coding Standards]]  
 [[Git guidelines and best practices]]  
