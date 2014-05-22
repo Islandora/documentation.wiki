@@ -21,6 +21,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 - [[How Islandora Code Gets Made]]  
 - [[Installing and configuring codesniffer]]  
 - [[Windows support]]
+- [[Committers call agendas & notes]]
 
 ***
 
