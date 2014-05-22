@@ -418,7 +418,7 @@ function my_module_form_xml_form_builder_edit_datastream_form_alter(&$form, &$fo
 
 #### Making the actual alteration
 
-Because XML forms are Drupal forms, nearly any alteration supported by the Drupal Form API is also supported by XML forms. Some examples:
+Because of the broad level of crossover between XML forms and Drupal forms, nearly any alteration supported by the Drupal Form API is also supported by XML forms. Some examples:
 
 ```php
 function my_module_form_xml_form_builder_edit_datastream_form_alter(&$form, &$form_state, $form_id) {
