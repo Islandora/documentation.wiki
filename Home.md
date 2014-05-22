@@ -1,6 +1,6 @@
 ## Welcome to the islandora wiki!
 
-### Resources.  
+### Resources 
 Islandora Mailing List:  
 http://groups.google.com/group/islandora  
 Islandora Development Mailing List:  
