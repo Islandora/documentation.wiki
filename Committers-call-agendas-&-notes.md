@@ -1,7 +1,7 @@
 # 2013
-* [November 14, 2014](https://docs.google.com/document/d/1_WNUJi2ZbRvcfOOztKSlMzqDGJWuw2qtIFCowF-NK94/edit)
-* [November 28, 2013](https://docs.google.com/document/d/1_WNUJi2ZbRvcfOOztKSlMzqDGJWuw2qtIFCowF-NK94/edit)
-* [December 12, 2013](https://docs.google.com/document/d/1bWTloDMdjfdGlo4OpozrVevznItlbFZPTTIL-gLQrV0/edit#heading=h.u9a1kbvioiq4)
+* [November 14](https://docs.google.com/document/d/1_WNUJi2ZbRvcfOOztKSlMzqDGJWuw2qtIFCowF-NK94/edit)
+* [November 28](https://docs.google.com/document/d/1_WNUJi2ZbRvcfOOztKSlMzqDGJWuw2qtIFCowF-NK94/edit)
+* [December 12](https://docs.google.com/document/d/1bWTloDMdjfdGlo4OpozrVevznItlbFZPTTIL-gLQrV0/edit#heading=h.u9a1kbvioiq4)
 
 # 2014
 * [January 30](https://docs.google.com/document/d/1B70kpPvj492wP_giYbE25i6N6oseuJedtu_IhGluZmg/edit)
