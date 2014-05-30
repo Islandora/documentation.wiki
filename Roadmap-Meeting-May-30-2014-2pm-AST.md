@@ -11,7 +11,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Software offers (LSAP)
   * fcrepo (Python Fedora3 wrapper) DGI (offer)
     * Nick was going to inquire with DuraSpace and the original project owners
-* * * course of action: pull request for first pass. Wait for two weeks for response then move over to Islandora repository 
+* * Course of action: pull request for first pass. Wait for two weeks for response then move over to Islandora repository 
 
   * Islandora Video.js Nick Ruest/Nelson Hart (offer)
     * was accepted last meeting and is now in Islandora github repo
