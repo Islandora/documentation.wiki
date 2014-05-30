@@ -23,7 +23,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Islandora Camp updates
   * there will be mini camp at OR2014 (paul)
-    * beginner in morning, more advanced afternoon.
+    * for new users in morning, more advanced afternoon.
   
 # **New Business**
 
