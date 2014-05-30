@@ -69,7 +69,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             * Donald: +1
             * Melissa: +1
             * Peter: +1
+            * Mark: +1
+            * Gabriela: +1
       * Need to change LSAP to indicate modules should be transferred to the Islandora Foundation when accepted
+
    * Roundtable
       * Greg
          * Installing new release
