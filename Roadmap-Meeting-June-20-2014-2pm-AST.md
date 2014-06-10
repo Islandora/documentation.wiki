@@ -1,0 +1,23 @@
+* Chair: Peter Murray
+* Note taking: Kirsta Stapelfeldt
+
+Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
+
+* Attending: 
+* Apologies:
+
+# **Old Business**
+
+* Interest groups 
+
+* Preservation Interest Group (Donald)
+* Archival interest group (Nick)
+* Documentation interest group  
+* Islandora Camp updates
+  
+# **New Business**
+   * Documentation Interest Group (cloning current documentation for working draft)
+
+   * Roundtable
+
+    
