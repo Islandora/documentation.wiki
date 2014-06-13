@@ -10,6 +10,7 @@
 * [May 16](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-16-2014-2pm-AST)
 * [May 30](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-30-2014-2pm-AST)
 * [June 20](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-June-20-2014-2pm-AST)
-* [July 4](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-4-2014-2pm-AST)
-* [July 18](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-18-2014-2pm-AST)
-* [August 1](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-August-1-2014-2pm-AST)
+* [July 11](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-11-2014-2pm-AST)
+* [July 25](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-25-2014-2pm-AST)
+* [August 8](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-August-8-2014-2pm-AST)- please note: Camp GTA is running this week, attendance may be low for this meeting
+* [August 22](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-August-22-2014-2pm-AST)
