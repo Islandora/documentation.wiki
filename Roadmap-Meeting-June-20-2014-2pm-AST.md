@@ -7,10 +7,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Apologies: Donald Moses, Mark Leggott, Kirsta Stapelfeldt, Gabriela Mircea,  
 # **Old Business**
 
-* Interest groups 
+*** Interest groups **
   * Preservation Interest Group (Donald/Nick)
 First meeting: https://github.com/Islandora/Islandora-Preservation-Interest-Group/blob/master/meetings/01.md
 Started with a round of intros and overview of tools in the newest release relating to preservation. Followed by road-mapping discussions. Discussions at OR 2014 also related to topics for this interest group, including taking a look at archivematica's object ingest formation policy registry. Looking to meet bi-monthly or quarterly. Meeting again in August either right before or after iCamp GTA
+</br>
   * Archival interest group (Nick)
 UTS (University Toronto Scarborough) to take lead on terms of reference for community. Will hopefully have meeting and discussions towards end of summer. Some topics fit nicely with preservation interest group
   * Documentation interest group  
