@@ -20,6 +20,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * common calendar for scheduled meetings/subscribe to 
 * Documentation Interest Group (cloning current documentation for working draft)
 * [Islandora Deployments](https://github.com/ruebot/islandora_deployments)
+* Travis Server
 * Roundtable
 
     
