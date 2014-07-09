@@ -25,7 +25,7 @@ Action Items from Open Repositories
   
 ## New Business
 
-* LoC XSLT (Nick)
+* LoC XSLT -- MODS->MARC (Nick)
 * Roundtable
 
     
