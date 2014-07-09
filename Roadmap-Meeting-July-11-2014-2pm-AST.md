@@ -8,6 +8,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
+_fcrepo_ 
+* Pull request update
+* Transfer
+
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick)
 * Archival interest group (Nick)
@@ -17,10 +21,11 @@ _Interest Groups_
 _Islandora Camp updates_
 
 Action Items from Open Repositories 
-* discussion around week long intensive- gathering for work (Nick)
+* discussion around week long intensive - gathering for work (Nick)
   
 ## New Business
 
+* LoC XSLT (Nick)
 * Roundtable
 
     
