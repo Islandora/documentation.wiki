@@ -16,6 +16,7 @@ _Interest Groups_
 * Preservation Interest Group (Donald/Nick)
 * Archival interest group (Nick)
   * [Terms of Reference](https://docs.google.com/document/d/1BUX8fYlGcjEhgD5h3ElKdtRz3SfuJX6lQYP6IEnEu5Q/edit)
+  * Nick to draft an Islandora & AtoM integration document for IG
 * Documentation interest group (Kirsta/Gabriela)
 * Fedora 4 Interest Group (David)
 
