@@ -15,6 +15,7 @@ _fcrepo_
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick)
 * Archival interest group (Nick)
+  * [Terms of Reference](https://docs.google.com/document/d/1BUX8fYlGcjEhgD5h3ElKdtRz3SfuJX6lQYP6IEnEu5Q/edit)
 * Documentation interest group (Kirsta/Gabriela)
 * Fedora 4 Interest Group (David)
 
