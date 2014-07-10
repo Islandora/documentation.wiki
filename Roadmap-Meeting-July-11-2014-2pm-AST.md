@@ -12,6 +12,10 @@ _fcrepo_
 * Pull request update
 * Transfer
 
+_Travis hosting discussion_
+* Follow up on previous discussion
+* https://jira.duraspace.org/browse/ISLANDORA-993
+
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick)
 * Archival interest group (Nick)
