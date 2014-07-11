@@ -9,12 +9,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 _fcrepo_ 
-* Pull request update: https://github.com/infrae/fcrepo/pull/2
+* Pull request update: https://github.com/infrae/fcrepo/pull/2 - pull request has been open for a month, so will be moved to Islandora repo.
 * Transfer
 
 _Travis hosting discussion_
 * Follow up on previous discussion
 * https://jira.duraspace.org/browse/ISLANDORA-993
+* Get a working group together for Travis? Conversation has been ongoing. Some resources can be put toward this from DGI, but there is no hardware that is currently available. Nick might be able to swing it. Kirsta might be able to get a server. 
 
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) - no big updates. July 2nd meeting re: Archivematica Format Policy registry. Mark Jordan put together a proposal of what central functionality would be. Might be good for Fedora 4 Islandora. Document is here: https://docs.google.com/a/upei.ca/document/d/1TRjj-hezVgygWa3oXarB93dX7jtba_ivWzyskNFM2Ds/edit 
@@ -27,12 +28,15 @@ Lots of interest. More momentum for doing it in Drupal 7 then there was before. 
 
 _Islandora Camp updates_
 
+* 26 days out from camp GTA. Details are firmed up around logistics. Next meeting in two weeks to wrap up details. 
+* Do we want an institutional price option? Sam to do a proposal. Hoping for 3-4 more registrations, and then have an Islandora scholarship to provide an opportunity for new people to attend. Few early bird registrations for Colorado have come in. 
+
 Action Items from Open Repositories 
 * follow up discussion around week long intensive - gathering for work (Nick)
   
 ## New Business
 
-* LoC XSLT -- MODS->MARC (Nick)
+* LoC XSLT -- MODS->MARC (Nick) Issue with this XSLT and is hardwired into the module. MJs modified version better than LoC. Can we program that to be the default in the module? Best case scenario: get LoC to adopt changes? Post on list and suggest changes. 
 * Roundtable
 
 ## Closing Remarks
