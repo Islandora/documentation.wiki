@@ -23,7 +23,7 @@ _Interest Groups_
   * Nick to draft an Islandora & AtoM integration document for IG - discussions are ongoing, including relating to crowdfunding. An announcement should be sent out to the Islandora Mailing List (Nick to tell Sara to send). A foundation member should sit as a de facto member (Sam).
 * Documentation interest group (Kirsta/Gabriela): July 30th meeting. High level overview and gaps discussion happening here: https://docs.google.com/document/d/17Sg0yM0ltbBqXXycuoNFBVi6X5LnptppMWRkJBNCgNg/edit
 * Fedora 4 Interest Group (David): Productive meeting. Notes are here: https://github.com/Islandora/Islandora-Fedora4-Interest-Group/blob/master/meetings/01.md Began work on a document here: https://docs.google.com/document/d/17Rl7qC5CRHfiMLQnRiMqdp5kR7kcL9ok-Bb9MJkwUgE/edit
-Lots of interest. More momentum for doing it in Drupal 7 then there was before. Drupal 8 eta is summer 2015, later than before. Possible idea to have Fedora 4 camps (something similar to what the Red Island Repository Institute used to be, a 3-5 day event around the software). Good to have a discussion at GTA camp. Need an initial piece for prototype - suggested as core Islandora, solution pack, and Tuque API. 
+Lots of interest. More momentum for doing it in Drupal 7 then there was before. Drupal 8 eta is summer 2015, later than before. Possible idea to have Fedora 4 camps (something similar to what the Red Island Repository Institute used to be, a 3-5 day event around the software). Good to have a discussion at GTA camp. Need an initial piece for prototype - suggested as core Islandora, solution pack, and Tuque API. Next meeting will be in August. 
 
 _Islandora Camp updates_
 
