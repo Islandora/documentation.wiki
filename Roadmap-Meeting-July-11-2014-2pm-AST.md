@@ -36,7 +36,7 @@ Action Items from Open Repositories
   
 ## New Business
 
-* LoC XSLT -- MODS->MARC (Nick) Issue with this XSLT and is hardwired into the module. MJs modified version better than LoC. Can we program that to be the default in the module? Best case scenario: get LoC to adopt changes? Post on list and suggest changes. 
+* LoC XSLT -- MODS->MARC (Nick) Issue with this XSLT and is hardwired into the module. MJs modified version better than LoC. Can we program that to be the default in the module? Best case scenario: get LoC to adopt changes? Post on MODS list and suggest changes. 
 * Roundtable
 
 ## Closing Remarks
