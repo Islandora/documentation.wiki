@@ -4,12 +4,12 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending: Donald Moses, Nigel Banks, Sam Fritz, Paul Pound
-* Apologies: Mark Leggott
+* Apologies: Mark Leggott, Gabriela, 
 
 ## Old Business
 
 _fcrepo_ 
-* Pull request update
+* Pull request update: https://github.com/infrae/fcrepo/pull/2
 * Transfer
 
 _Travis hosting discussion_
@@ -22,7 +22,8 @@ _Interest Groups_
   * [Terms of Reference](https://docs.google.com/document/d/1BUX8fYlGcjEhgD5h3ElKdtRz3SfuJX6lQYP6IEnEu5Q/edit)
   * Nick to draft an Islandora & AtoM integration document for IG - discussions are ongoing, including relating to crowdfunding. An announcement should be sent out to the Islandora Mailing List (Nick to tell Sara to send). A foundation member should sit as a de facto member (Sam).
 * Documentation interest group (Kirsta/Gabriela): July 30th meeting. High level overview and gaps discussion happening here: https://docs.google.com/document/d/17Sg0yM0ltbBqXXycuoNFBVi6X5LnptppMWRkJBNCgNg/edit
-* Fedora 4 Interest Group (David)
+* Fedora 4 Interest Group (David): Productive meeting. Notes are here: https://github.com/Islandora/Islandora-Fedora4-Interest-Group/blob/master/meetings/01.md Began work on a document here: https://docs.google.com/document/d/17Rl7qC5CRHfiMLQnRiMqdp5kR7kcL9ok-Bb9MJkwUgE/edit
+Lots of interest. More momentum for doing it in Drupal 7 than there was before. 
 
 _Islandora Camp updates_
 
