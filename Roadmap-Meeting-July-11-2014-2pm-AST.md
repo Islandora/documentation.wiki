@@ -17,11 +17,11 @@ _Travis hosting discussion_
 * https://jira.duraspace.org/browse/ISLANDORA-993
 
 _Interest Groups_
-* Preservation Interest Group (Donald/Nick)
+* Preservation Interest Group (Donald/Nick) - no big updates. July 2nd meeting re: Archivematica Format Policy registry. Mark Jordan put together a proposal of what central functionality would be. Might be good for Fedora 4 Islandora. Document is here: https://docs.google.com/a/upei.ca/document/d/1TRjj-hezVgygWa3oXarB93dX7jtba_ivWzyskNFM2Ds/edit 
 * Archival interest group (Nick)
   * [Terms of Reference](https://docs.google.com/document/d/1BUX8fYlGcjEhgD5h3ElKdtRz3SfuJX6lQYP6IEnEu5Q/edit)
-  * Nick to draft an Islandora & AtoM integration document for IG
-* Documentation interest group (Kirsta/Gabriela)
+  * Nick to draft an Islandora & AtoM integration document for IG - discussions are ongoing, including relating to crowdfunding. 
+* Documentation interest group (Kirsta/Gabriela): July 30th meeting. High level overview and gaps discussion happening here: https://docs.google.com/document/d/17Sg0yM0ltbBqXXycuoNFBVi6X5LnptppMWRkJBNCgNg/edit
 * Fedora 4 Interest Group (David)
 
 _Islandora Camp updates_
