@@ -23,7 +23,7 @@ _Interest Groups_
   * Nick to draft an Islandora & AtoM integration document for IG - discussions are ongoing, including relating to crowdfunding. An announcement should be sent out to the Islandora Mailing List (Nick to tell Sara to send). A foundation member should sit as a de facto member (Sam).
 * Documentation interest group (Kirsta/Gabriela): July 30th meeting. High level overview and gaps discussion happening here: https://docs.google.com/document/d/17Sg0yM0ltbBqXXycuoNFBVi6X5LnptppMWRkJBNCgNg/edit
 * Fedora 4 Interest Group (David): Productive meeting. Notes are here: https://github.com/Islandora/Islandora-Fedora4-Interest-Group/blob/master/meetings/01.md Began work on a document here: https://docs.google.com/document/d/17Rl7qC5CRHfiMLQnRiMqdp5kR7kcL9ok-Bb9MJkwUgE/edit
-Lots of interest. More momentum for doing it in Drupal 7 than there was before. 
+Lots of interest. More momentum for doing it in Drupal 7 then there was before. 
 
 _Islandora Camp updates_
 
