@@ -34,4 +34,7 @@ Action Items from Open Repositories
 * LoC XSLT -- MODS->MARC (Nick)
 * Roundtable
 
+## Closing Remarks
+Next meeting: July 25th @ 2pm AST- volunteer for chair?
+
     
