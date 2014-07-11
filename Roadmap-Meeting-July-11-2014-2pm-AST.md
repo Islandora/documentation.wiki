@@ -27,7 +27,7 @@ _Interest Groups_
 _Islandora Camp updates_
 
 Action Items from Open Repositories 
-* discussion around week long intensive - gathering for work (Nick)
+* follow up discussion around week long intensive - gathering for work (Nick)
   
 ## New Business
 
