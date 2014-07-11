@@ -35,6 +35,6 @@ Action Items from Open Repositories
 * Roundtable
 
 ## Closing Remarks
-Next meeting: July 25th @ 2pm AST- volunteer for chair?
+Next meeting: July 25th @ 2pm AST- volunteer for chair? (Also first meeting in August will overlap with Camp GTA)
 
     
