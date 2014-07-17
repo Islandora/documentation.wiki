@@ -1,5 +1,5 @@
-* Chair: 
-* Note taking: 
+* Chair: Kirsta Stapelfeldt
+* Note taking: Nick Ruest
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
@@ -26,4 +26,4 @@ Action Items from Open Repositories
 * Roundtable
 
 ## Closing Remarks
-Next meeting: August 8 @ 2pm AST
+Next meeting: September 5 @ 2pm AST
