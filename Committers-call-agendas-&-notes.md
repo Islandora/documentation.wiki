@@ -26,4 +26,4 @@
 * [November 6](https://docs.google.com/document/d/11rVCPNY39CgFl9orIIO18k2LtAeArMmj5cMRZiams0w/edit?usp=sharing)
 * [November 20](https://docs.google.com/document/d/138i8lqAktyuujrAOQLUO0sitWX8q618wVtQ91C21r8w/edit?usp=sharing)
 * [December 4](https://docs.google.com/document/d/1GbrQ1QmkD_-8NCT0FbwaUWhcgXFttzuuJMpEIieyPCg/edit?usp=sharing)
-* [December 18]()
+* [December 18](https://docs.google.com/document/d/1kpu9p8oWmvzgDNOAjvYNmU5b9rvbGRaMOoH0Y92NpeQ/edit?usp=sharing)
