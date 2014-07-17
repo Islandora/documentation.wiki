@@ -18,8 +18,6 @@ _Interest Groups_
 _Islandora Camp updates_
 
 
-Action Items from Open Repositories 
-
   
 ## New Business
 
