@@ -26,4 +26,4 @@ Action Items from Open Repositories
 * Roundtable
 
 ## Closing Remarks
-Next meeting: August 8 @ 2pm AST
+Next meeting: August 22 @ 2pm AST
