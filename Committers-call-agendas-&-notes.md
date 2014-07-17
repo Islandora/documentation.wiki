@@ -19,6 +19,7 @@
 * [July 17](https://docs.google.com/a/islandora.ca/document/d/156jQ8xB8cK8mECbpquzSv29d7FajoYgvS_lVX2sToLc/edit)
 * [July 31](https://docs.google.com/a/islandora.ca/document/d/1Y5900AWmWOAZzB-JZPqU-EpLsJsKPETLEvBneeHoJq4/edit)
 * [August 14](https://docs.google.com/document/d/1jpAFCGC8SSK6mNKd2aWHfesX_A6X3uIha3LNYCKBm_8/edit#)
+* [August 28](https://docs.google.com/document/d/1qc3KDUuck706QhFCw7gGhkea5JAvulC2irqEq_Hp0Z0/edit?usp=sharing)
 * [September 11](https://docs.google.com/a/islandora.ca/document/d/1sVFwc_Ofyef296Pf18eE7N4EtGDRrPH79J7HITBWJ8c/edit)
 * [September 25](https://docs.google.com/a/islandora.ca/document/d/1e6zg6x4coIhr2JMj27Q8Aam7ns2xWyPyw2Lxy1Wmdyw/edit)
 * [October 9](https://docs.google.com/document/d/1wqGlzwsZEQMY5VsfIMTKLDBfSe1rw-Y9ZiKGAGMAunA/edit?usp=sharing)
