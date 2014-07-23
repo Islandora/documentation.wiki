@@ -8,10 +8,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick):
+  * [Islandora Background Processes Discussion Paper](https://github.com/Islandora/Islandora-Preservation-Interest-Group/tree/master/background_services_discussion_paper)
+  * Archivematica FPR document - meeting 2, August 2, 2014
 * Archival interest group (Nick):
+  * [Terms of Reference](https://github.com/Islandora/Islandora-Archival-Interest-Group/blob/master/README.md)
 * Documentation interest group (Kirsta):
 * Fedora 4 Interest Group (David): 
 
@@ -23,6 +25,7 @@ _Islandora Camp updates_
   
 ## New Business
 
+* Preliminary October 7.x-1.4 release discussion
 * Roundtable
 
 ## Closing Remarks
