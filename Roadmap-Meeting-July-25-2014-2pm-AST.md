@@ -18,8 +18,8 @@ _Interest Groups_
 * Fedora 4 Interest Group (David): 
 
 _Islandora Camp updates_
-* GTA - 32 bodies (24 registered, 4 comped, 4 faculty)
-* CO - 10 EB registrations
+* GTA - 32 bodies (24 registered, 4 comped, 4 faculty); offering 2 Islandora Scholarships (2 free registrations- waiting on letter of interest from community. The call for letters of interest is open until July 29th. Those selected will to attend will be notified by July 31st. 
+* CO - 10 EB registrations; looking at offering an institutional rate (some like a admin/dev combo and then each additional registration from an institution will receive discount on registration fee). Will be opening regular registration, call for proposals, and logo contest next week. 
 
 
   
