@@ -18,7 +18,7 @@ _Interest Groups_
 * Fedora 4 Interest Group (David): 
 
 _Islandora Camp updates_
-* GTA - 32 bodies (24 reg, 4 comped, 4 faculty)
+* GTA - 32 bodies (24 registered, 4 comped, 4 faculty)
 * CO - 10 EB registrations
 
 
