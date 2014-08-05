@@ -11,6 +11,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
+     * Archivematica FPR meeting
 * Archival interest group (Nick)
 * Documentation interest group 
 * Fedora 4 Interest Group (David): 
