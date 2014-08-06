@@ -22,6 +22,8 @@ _Islandora Camp updates_
   
 ## New Business
 
+* Resources for Islandora Website: e.g. Code Snippets
+
 * Roundtable
 
 ## Closing Remarks
