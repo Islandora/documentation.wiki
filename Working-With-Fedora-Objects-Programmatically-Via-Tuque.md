@@ -467,7 +467,7 @@ All of these return results described in an array.
 |`export($pid, $params)`|Exports information about an object.|
 |`getDatastream($pid, $dsid, $params)`|Returns information about the specified datastream.|
 |`getDatastreamHistory($pid, $dsid)`|Returns the datastream's history information.|
-|`getNextPid($namespace, $numpids)`|Gets a new, unused PID.|
+|`getNextPid($namespace, $numpids)`|Gets a new, unused PID, incrementing Fedora's PID counter for that namespace.|
 |`getObjectXml($pid)`|Returns the object's FOXML.|
 |`getRelationships($pid, $relationship)`|Returns the object's relationships.|
 |`ingest($params)`|Ingests an object.|
