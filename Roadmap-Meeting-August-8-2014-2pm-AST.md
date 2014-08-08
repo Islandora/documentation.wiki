@@ -1,12 +1,10 @@
 * Chair: Donald Moses
 * Note taking: Sam Fritz
 
-Regrets: Paul Pound
-
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending:
-* Apologies:
+* Regrets: Paul Pound
 
 ## Old Business
 * [minutes from July 25](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-25-2014-2pm-AST)
