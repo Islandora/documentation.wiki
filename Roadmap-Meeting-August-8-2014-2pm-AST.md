@@ -8,7 +8,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 * [minutes from July 25](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-25-2014-2pm-AST)
-
+* Foundation support for community contributions (Donald)
 
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
