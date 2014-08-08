@@ -4,7 +4,7 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending: Mark Leggott, Peter Murray, Nigel Banks, Jennifer Eustis
-* Regrets: Paul Pound
+* Regrets: Paul Pound, David Wilcox, Nick Ruest, Kirsta Stapelfeldt
 
 ## Old Business
 * [minutes from July 25](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-25-2014-2pm-AST)
