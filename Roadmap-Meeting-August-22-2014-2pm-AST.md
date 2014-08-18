@@ -1,5 +1,5 @@
-* Chair: Kirsta Stapelfeldt
-* Note taking: David Wilcox
+* Chair: David Wilcox
+* Note taking: Sam Fritz
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
@@ -19,6 +19,7 @@ _Islandora Camp updates_
 
   
 ## New Business
+* IIIF: http://iiif.io/technical-details.html
 
 * Roundtable
 
