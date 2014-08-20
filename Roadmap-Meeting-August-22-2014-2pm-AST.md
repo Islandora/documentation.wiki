@@ -20,6 +20,7 @@ _Islandora Camp updates_
   
 ## New Business
 * IIIF: http://iiif.io/technical-details.html
+* Fundraising for specific development goals (David)
 
 * Roundtable
 
