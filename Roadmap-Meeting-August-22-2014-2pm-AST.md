@@ -7,7 +7,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Apologies: Kirsta
 
 ## Old Business
-
+* [minutes from August 8] (https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-August-8-2014-2pm-AST)
 
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick):
