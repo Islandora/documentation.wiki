@@ -36,9 +36,13 @@ _Islandora Camp updates_
 * * take a look at initiating conversation among attendees about what they would like to learn (dev)
 * FL: pending
 * need to start looking at options for Islandora camps post fall 2014; look at venues in Europe. 
+* Other:
+* * Jennifer: virtual training/webinars? Something the Foundation can look at in the future to increase access. F4 workshop will be trying this- setting up adobe connect --> might be a model we can use for future camps
+* * Jennifer: Has the Foundation been approached for instances where the user needs to facilitate training volunteers and other trainers. E.g. dictionary to define terms. Something that can documentation can look at as well, especially in introductory section. E.g. list of terms and icons and where they are positioned. 
   
 ## New Business
 * IIIF: http://iiif.io/technical-details.html
+* * Community conversation: interest in how Islandora could facilitate repository of works of photographer, etc. One resource that was pointed towards was IIIF --> way of liking to images. There is a ticket to take out Jatoka and replace, possibility for 1.5. This is on the radar and JIRA tickets are in. 
 
 * Fundraising for specific development goals (David)
 * * specific goals: Fedora4 Development 
