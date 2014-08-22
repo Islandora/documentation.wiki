@@ -30,7 +30,7 @@ _Interest Groups_
 * *  currently making a list of components; requirements for getting work done (financial and resources). Taking a look at community evolvement and ownership. 
 
 _Islandora Camp updates_
-* GTA: finished 2 weeks ago; awesome turn out! Big thank you to all of our wonderful instructors for their time and enthusiasm 
+* GTA: finished 2 weeks ago; awesome turn out! Big thank you to all of our wonderful instructors for their time and enthusiasm! Taking a look at feedback for future camps. Look at breakdown for Camp: http://bit.ly/1uwExfY. Debriefing meeting next week with instructors. 
 * CO: Melissa and Nick have joined us for instructor. F4 training workshop after camp with andrew woods, free event. Appeal to camp attendees as well as those just attending F4 training; spots are filling up rapidly! Sign up here: https://www.eventbrite.com/e/fedora-4-training-tickets-12414567305  Lots of interest!!
 * * taking a look at adding to the instructor team 
 * * take a look at initiating conversation among attendees about what they would like to learn (dev)
