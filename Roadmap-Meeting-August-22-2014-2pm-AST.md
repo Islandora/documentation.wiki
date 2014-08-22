@@ -8,7 +8,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 *Review of [minutes from August 8] (https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-August-8-2014-2pm-AST)
-* * discussion about bounty hunter position may continue in other Roadmap meetings
+* discussion about bounty hunter position may continue in other Roadmap meetings
 
 _Interest Groups_
 
@@ -51,9 +51,19 @@ _Islandora Camp updates_
 
 * [7.x-1.4 Components](https://docs.google.com/spreadsheet/ccc?key=0AiI9it1LL-lNdF82Wmxoa005ckhSVnpfU2xNRi1md0E&usp=drive_web#gid=7)
 * * link to who has signed up so far, what is included in next release: new release videojs (video and audio viewer) 
-* * Mark: are we giving people sufficient notice that release is coming? If you want contributions to make release need to start submitting. Foundation noted that release come out twice a year (October and April).
+* * Mark: are we giving people sufficient notice that release is coming? Foundation noted that release come out twice a year (October and April). If you want contributions to make release need to start submitting.
+* * use JIRA more to an advantage going forward
+* * meet every other week/ off weeks from committers, committers calls would turn into dealing with tickets relating to release
+* * deployments: (https://github.com/ruebot/islandora_deployments): discussed at previous Roadmap meeting. Nick to transfer over to Foundation and send note to list saying it is there. 
+
+* Server for testing
+* * nick has server set up for Travis testing; hopefully up and running for release. 
+* * RIC notifications channel 2 
 
 * Roundtable
+* * Donald: launch new website for Library and integrating Islandora for PEI (citation collection for periodical material related to PEI). 
+* * 
+
 
 ## Closing Remarks
-Next meeting: September 5 @ 2pm AST
+Next meeting: September 5 @ 2pm AST 
