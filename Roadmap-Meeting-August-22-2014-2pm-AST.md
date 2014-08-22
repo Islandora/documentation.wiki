@@ -50,6 +50,8 @@ _Islandora Camp updates_
 * * Discussion: approach similar to F4 if there are other funding targets--> see if this modle could be used in future fundraising opportunities 
 
 * [7.x-1.4 Components](https://docs.google.com/spreadsheet/ccc?key=0AiI9it1LL-lNdF82Wmxoa005ckhSVnpfU2xNRi1md0E&usp=drive_web#gid=7)
+* * link to who has signed up so far, what is included in next release: new release videojs (video and audio viewer) 
+* * Mark: are we giving people sufficient notice that release is coming? If you want contributions to make release need to start submitting. Foundation noted that release come out twice a year (October and April).
 
 * Roundtable
 
