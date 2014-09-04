@@ -20,7 +20,7 @@ _Interest Groups_
 _Islandora Camp updates_
 
 
-_7.x-1.4_
+_7.x-1.4_Updates
 
 
   
