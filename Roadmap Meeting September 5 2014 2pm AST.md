@@ -16,9 +16,11 @@ _Interest Groups_
 * Archival interest group (Nick)
 * Documentation interest group 
 * Fedora 4 Interest Group (David): 
-* 7.x-1.4
 
 _Islandora Camp updates_
+
+
+_7.x-1.4_
 
 
   
