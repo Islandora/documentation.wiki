@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending:
+* Attending: Paul Pound (Chair), Kirsta Stapelfeldt, Peter Murray, Nigel Banks, Gabriela Mircea, Samantha Fritz, Nick Ruest, Jennifer Eustis, David Wilcox, Melissa Anez, Donald Moses (Notes)
 * Apologies: Mark Leggott
 
 ## Old Business
