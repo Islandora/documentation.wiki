@@ -21,7 +21,7 @@ _Islandora Camp updates_ (Sam)
 * CO
 * FL
 
-_7.x-1.4_Updates (Nick)
+_7.x-1.4_Updates_ (Nick)
 
 
   
