@@ -22,8 +22,11 @@ _Interest Groups_
    * Robin, Becky, Sam met.  Developing personas / audience
    * Sept 9 day long meeting planned
    * Islandora Community Survey - Islandora Documentation Interest Group (IDIG)
-       * Discussion related to the questions posed in the survey.  (eg. location of documentation, types of documentation, audiences, ranking of questions)
+       * Discussion related to the questions posed in the survey.  (eg. location of documentation, types of documentation, audiences, ranking of questions, review links).
 * Fedora 4 Interest Group (David): 
+   * preparing a prospectus
+       * https://docs.google.com/a/fedora-commons.org/document/d/17Rl7qC5CRHfiMLQnRiMqdp5kR7kcL9ok-Bb9MJkwUgE/edit 
+
 
 _Islandora Camp updates_ (Sam)
 * CO
