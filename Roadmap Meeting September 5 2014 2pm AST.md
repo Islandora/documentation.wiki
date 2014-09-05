@@ -62,6 +62,8 @@ _Testing Server_ (Nick/Nigel)
 * Roundtable (All)
    * Nick helped get Paul's article on Varnish pushed out to the islandora.ca site.
        * http://islandora.ca/content/varnish-islandora-and-islandnewspapersca
+   * Nick scaling horizontally - splitting the stack
+        * Djatoka / Fedora, Solr, GSearch / Drupal.
 
 ## Closing Remarks
-Next meeting: September 19 @ 2pm AST
+Next meeting: September 19 @ 2pm AST (Peter is chairing and Kirsta is notetaking)
