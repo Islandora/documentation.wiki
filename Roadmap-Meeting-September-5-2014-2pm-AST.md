@@ -24,6 +24,10 @@ _Islandora Camp updates_ (Sam)
 _7.x-1.4 Updates_ (Nick)
 
 _Testing Server_ (Nick/Nigel)
+* waiting on pull requests/in code review
+   * eg. https://github.com/Islandora/islandora_solution_pack_video/pull/80
+* Nick/YorkU is hosting the testing server
+
 
 
   
