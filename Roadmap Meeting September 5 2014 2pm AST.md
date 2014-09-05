@@ -26,13 +26,26 @@ _Interest Groups_
 * Fedora 4 Interest Group (David): 
    * preparing a prospectus
        * https://docs.google.com/a/fedora-commons.org/document/d/17Rl7qC5CRHfiMLQnRiMqdp5kR7kcL9ok-Bb9MJkwUgE/edit 
-
+   * seeking support for development.
 
 _Islandora Camp updates_ (Sam)
 * CO
+    * Admin Track: Melissa/Erin and Dev Track: Nick/Danny 
+    * 30 Participants
+    * e-Badge (mozilla open badge)
+    * recording camp sessions
+        * applications for audio recording the session.
 * FL
+    * Connected with local contact and discussing with local administrators.
+    * January ? 
+* Reviewing other camp locations
 
 _7.x-1.4 Updates_ (Nick)
+* Meeting Sept 4, 2014
+    * https://github.com/Islandora/islandora/wiki/7x14-20140904
+* Component Mgrs and Testers for modules 
+* Reviewed tickets for release
+    * A fair amount of work has been done on a number of tickets.
 
 _Testing Server_ (Nick/Nigel)
 * waiting on pull requests/in code review
