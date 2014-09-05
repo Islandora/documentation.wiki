@@ -12,7 +12,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 
 _Interest Groups_
-* Preservation Interest Group (Donald/Nick) 
+* Preservation Interest Group (Donald/Nick)
+    * Call Scheduled for Thursday Sept 11, 2014
+    * Agenda: https://github.com/Islandora/Islandora-Preservation-Interest-Group/blob/master/meetings/02.md   
 * Archival interest group (Nick)
 * Documentation interest group (Kirsta)
 * Fedora 4 Interest Group (David): 
