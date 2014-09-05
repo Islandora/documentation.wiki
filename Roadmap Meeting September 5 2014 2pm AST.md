@@ -14,19 +14,21 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
 * Archival interest group (Nick)
-* Documentation interest group 
+* Documentation interest group (Kirsta)
 * Fedora 4 Interest Group (David): 
 
-_Islandora Camp updates_
+_Islandora Camp updates_ (Sam)
+* CO
+* FL
 
-
-_7.x-1.4_Updates
+_7.x-1.4_Updates (Nick)
 
 
   
 ## New Business
+* Membership Project (Sam)
 
-* Roundtable
+* Roundtable (All)
 
 ## Closing Remarks
 Next meeting: September 19 @ 2pm AST
