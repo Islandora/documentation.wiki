@@ -14,7 +14,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick)
     * Call scheduled for Thursday Sept 11, 2014
-    * Agenda: https://github.com/Islandora/Islandora-Preservation-Interest-Group/blob/master/meetings/02.md   
+    * Agenda: https://github.com/Islandora/Islandora-Preservation-Interest-Group/blob/master/meetings/02.md 
+    * Meeting on Sept 4 re: Archivematica Format Policy Registry.   
 * Archival interest group (Nick)
 * Documentation interest group (Kirsta)
 * Fedora 4 Interest Group (David): 
