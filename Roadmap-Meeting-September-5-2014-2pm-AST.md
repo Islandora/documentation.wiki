@@ -52,13 +52,16 @@ _Testing Server_ (Nick/Nigel)
    * eg. https://github.com/Islandora/islandora_solution_pack_video/pull/80
 * Nick/YorkU is hosting the testing server
 
-
-
-  
 ## New Business
 * Membership Project (Sam)
+    * Addition of new membership level - Individual
+    * Update existing descriptions
+    * Communicate to the memberships
+    * Create an eBadge for membership levels
 
 * Roundtable (All)
+   * Nick helped get Paul's article on Varnish pushed out to the islandora.ca site.
+       * http://islandora.ca/content/varnish-islandora-and-islandnewspapersca
 
 ## Closing Remarks
 Next meeting: September 19 @ 2pm AST
