@@ -22,7 +22,8 @@ _Islandora Camp updates_ (Sam)
 * FL
 
 _7.x-1.4 Updates_ (Nick)
-Testing Server (Nick/Nigel)
+
+_Testing Server_ (Nick/Nigel)
 
 
   
