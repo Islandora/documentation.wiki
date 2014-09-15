@@ -66,4 +66,4 @@ The pull request process will roughly look like this:
 6. `git fetch --all`
 7. `git checkout 7.x-1.4` if that does not work, `git checkout islandora/7.x-1.4` then `git checkout -b 7.x-1.4`
 8. Make changes/cherry pick/copy changes from earlier, commit
-9. `git push origin 7.x-1.4` and issue a pull request on 7.x-1.3
+9. `git push origin 7.x-1.4` and issue a pull request on 7.x-1.4
