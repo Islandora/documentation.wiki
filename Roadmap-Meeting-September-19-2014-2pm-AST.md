@@ -19,7 +19,7 @@ _Interest Groups_
 _Islandora Camp updates_
   
 ## New Business
-
+* Intellij license via JetBrain's 
 * ISLANDORA-1015 - Maintain citeproc → discussed at Sept. 11th Committer's meeting and decided to bring to Roadmap
   * https://bitbucket.org/rjerome/citeproc-php/pull-request/2/basic-handling-of-csl-101s-et-al-use-last/diff 
   * currently, the ticket is open in JIRA
