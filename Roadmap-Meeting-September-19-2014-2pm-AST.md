@@ -4,7 +4,7 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending:Jen Marie, Donald Moses, Sam Fritz, Peter Murray, Gabriela, Paul, Nigel, Melissa, Kirsta
-* Apologies: Nick Ruest
+* Apologies: Nick, David
 
 ## Old Business
 
@@ -20,13 +20,22 @@ https://github.com/Islandora/Islandora-Preservation-Interest-Group/blob/master/m
  
 * [Archival](https://github.com/Islandora/Islandora-Archival-Interest-Group) interest group (Nick)
 
-Deferred to the next meeting, because Nick is not available. 
+Deferred to the next meeting, because Nick is not present.
 
 * Documentation interest group (Kirsta)
+
+Docathon is today. Survey has been approved, but will be held back so that we can garner reactions to the new release documentation.
+
 * [Fedora 4](https://github.com/Islandora/Islandora-Fedora4-Interest-Group) Interest Group (David): 
+
+Deferred to the next meeting, because David is not present.
 
 _Islandora Camp updates_
   
+49 registrants for iCamp CO - getting close. Exciting camp that will likely be well attended. 
+
+iCamp Florida being considered - 
+
 ## New Business
 * Intellij license via JetBrain
 * [ISLANDORA-1015](https://jira.duraspace.org/browse/ISLANDORA-1015) - Maintain citeproc → discussed at Sept. 11th Committer's meeting and decided to bring to Roadmap
