@@ -34,7 +34,9 @@ _Islandora Camp updates_
   
 49 registrants for iCamp CO - getting close. Exciting camp that will likely be well attended. 
 
-iCamp Florida being considered - Other locations being considered. Potential Contacts being considered. Document circulated to the group. Any ideas for potential camps to be added. Discussion followed about location and circulation of camps. Because this is the first year we've done multiple camps, approach is still developing.  
+iCamp Florida being considered - Melissa V. talking to her institution. Sam providing budget.
+
+Other locations being considered. Potential Contacts being considered. Document circulated to the group. Any ideas for potential camps to be added. Discussion followed about location and circulation of camps. Because this is the first year we've done multiple camps, approach is still developing.  
 
 ## New Business
 * Intellij license via JetBrain
