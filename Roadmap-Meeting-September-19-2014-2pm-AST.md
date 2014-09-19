@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending:Jen Marie, Donald Moses, Sam Fritz, Peter Murray, Gabriela, Paul, Nigel, Melissa, Kirsta
+* Attending:Jennifer Marie, Donald Moses, Sam Fritz, Peter Murray, Gabriela, Paul, Nigel, Melissa, Kirsta
 * Apologies: Nick, David
 
 ## Old Business
@@ -34,7 +34,7 @@ _Islandora Camp updates_
   
 49 registrants for iCamp CO - getting close. Exciting camp that will likely be well attended. 
 
-iCamp Florida being considered - 
+iCamp Florida being considered - Other locations being considered. Potential Contacts being considered. Document circulated to the group. Any ideas for potential camps to be added. Discussion followed about location and circulation of camps. Because this is the first year we've done multiple camps, approach is still developing.  
 
 ## New Business
 * Intellij license via JetBrain
