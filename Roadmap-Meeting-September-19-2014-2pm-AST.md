@@ -3,8 +3,8 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending:Jennifer Marie, Donald Moses, Sam Fritz, Peter Murray, Gabriela, Paul, Nigel, Melissa, Kirsta
-* Apologies: Nick, David
+* Attending:Jennifer, Donald, Sam, Peter, Gabriela, Paul, Nigel, Melissa, Paul, Kirsta
+* Apologies: Nick, David, Mark
 
 ## Old Business
 
@@ -39,7 +39,7 @@ iCamp Florida being considered.
 Other locations being considered. Potential Contacts/Ideas for next year's camp cycle being considered. Document circulated to the group. Any ideas for potential camps to be added. Discussion followed about location and circulation of camps. Because this is the first year we've done multiple camps, approach is still developing.  
 
 ## New Business
-* Intellij license via JetBrain
+* Intellij license via JetBrain - to get a free license, we would have to post the logo and a message about how we use the tool. This work has been completed, and this material has been sent to JetBrain. Discussion of how we can circulate this is as an option for Islandora committers. People should contact community@islandora.ca if they are interested in using it. Sam to create a post, and link to the Islandora post describing our use of the tool for circulation on dev and release team. 
 * [ISLANDORA-1015](https://jira.duraspace.org/browse/ISLANDORA-1015) - Maintain citeproc → discussed at Sept. 11th Committer's meeting and decided to bring to Roadmap
   * https://bitbucket.org/rjerome/citeproc-php/pull-request/2/basic-handling-of-csl-101s-et-al-use-last/diff 
   * currently, the ticket is open in JIRA
