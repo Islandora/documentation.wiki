@@ -3,16 +3,25 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending:
-* Apologies:
+* Attending:Jen Marie, Donald Moses, Sam Fritz, Peter Murray, Gabriela, Paul, Nigel, Melissa, Kirsta
+* Apologies: Nick Ruest
 
 ## Old Business
 
 * Review of minutes from [Sept. 5](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-5-2014-2pm-AST)
 
+Minutes approved with no amendments.
+
 _Interest Groups_
-* [Preservation](https://github.com/Islandora/Islandora-Preservation-Interest-Group) Interest Group (Donald/Nick) 
+* [Preservation](https://github.com/Islandora/Islandora-Preservation-Interest-Group) Interest Group (Donald/Nick)
+
+Preservation Interest Group. Met September 11 - Productive Meeting. Notes are available - work that group is interested in is outlined. One thing that may be of interest to Roadmap is striking small working group to look at PREMIS event specifically and see if other events can and should be captured in Islandora, and also to look again at the new version of the PREMIS standard. Content currently works against V2, and V3 has just been released. 
+https://github.com/Islandora/Islandora-Preservation-Interest-Group/blob/master/meetings/02.md
+ 
 * [Archival](https://github.com/Islandora/Islandora-Archival-Interest-Group) interest group (Nick)
+
+Deferred to the next meeting, because Nick is not available. 
+
 * Documentation interest group (Kirsta)
 * [Fedora 4](https://github.com/Islandora/Islandora-Fedora4-Interest-Group) Interest Group (David): 
 
