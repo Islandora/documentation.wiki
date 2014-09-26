@@ -43,7 +43,8 @@ Other locations being considered. Potential Contacts/Ideas for next year's camp 
 * [ISLANDORA-1015](https://jira.duraspace.org/browse/ISLANDORA-1015) - Maintain citeproc → discussed at Sept. 11th Committer's meeting and decided to bring to Roadmap 
   * https://bitbucket.org/rjerome/citeproc-php/pull-request/2/basic-handling-of-csl-101s-et-al-use-last/diff 
   * currently, the ticket is open in JIRA
-- We tried to contact maintainer, but were not successful (pull requests were not merged). For now, creating a fork under Islandora. Motion to fork and maintain on our own this citation style language code. Unanimously approved (Sam to reach out to Mark, David, and Nick for their votes)
+- We tried to contact maintainer, but were not successful (pull requests were not merged). For now, creating a fork under Islandora. Motion to fork and maintain on our own this citation style language code. Unanimously approved (Sam to reach out to Mark, David, and Nick for their votes).
+   
 
 * Roundtable
 
