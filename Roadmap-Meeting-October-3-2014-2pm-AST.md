@@ -21,6 +21,9 @@ _Islandora Camp updates_
   
 ## New Business
 
+* New software for LASP:
+   * [Entities SP](https://github.com/discoverygarden/islandora_solution_pack_entities) (Melissa)
+
 * Roundtable
 
 ## Closing Remarks
