@@ -2,7 +2,7 @@ In general we should follow the [[Git guidelines|https://wiki.duraspace.org/disp
 
 # Commit Messages
 
-Commit messages should follow the guidelines described in detail at http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html.
+Commit messages should follow the guidelines described in detail at [here](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
 
 In summary:
 
@@ -20,7 +20,7 @@ $
 ```
 # Tags
 
-Each major release of Islandora has a tag associated with it. This tag will point to a commit in a `-release` branch, that is the code actually released in the zip files on the islandora website. This way we will have an easily accessible archive of past releases.
+Each major release of Islandora has a tag associated with it. This tag will point to a commit in a given release branch. This is the code actually released in the zip files on a given release's release notes page. This allows us to have an easily accessible archive of past releases.
 
 # Branches
 
