@@ -1,22 +1,24 @@
 # Coding Standards
 
-The Islandora module follows the [Drupal coding standards](http://drupal.org/coding-standards). This will be tested at commit time by the [coder module](http://drupal.org/project/coder) . In order to make things easier try to test your code with the coder module before committing code to the Islandora GIT. There are also some great pages on the [Drupal wiki](http://drupal.org/node/147789) about how to setup your favorite IDE to use the Drupal standards.
+The Islandora module follows the [Drupal coding standards](http://drupal.org/coding-standards). This will be tested at commit time by the [coder module](http://drupal.org/project/coder), and/or via Travis when a pull request is initiated. In order to make things easier try to test your code with the coder module before creating a pull request. There are also some great pages on the [Drupal wiki](http://drupal.org/node/147789) about how to setup your favorite IDE to use the Drupal standards.
 
 Here are a couple:  
-[Netbeans](http://drupal.org/node/1019816) - What most people use  
-[VIM](http://drupal.org/node/29325)
+
+* [Netbeans](http://drupal.org/node/1019816) 
+* [VIM](http://drupal.org/node/29325)
 
 Some quick links to various Drupal coding standards:  
-Javascript - http://drupal.org/node/172169  
-PHP - http://drupal.org/coding-standards which is based on http://pear.php.net/manual/en/standards.php  
+
+* [Javascript](http://drupal.org/node/172169)
+* [PHP](http://drupal.org/coding-standards which is based on http://pear.php.net/manual/en/standards.php)
 
 Unfortunately to be consistent this also means using US spelling (e.g., "color" not "colour"). 
 
 ## PHP Version
 
-Islandora developers should be using PHP 5.2.5, in order to ensure that our code will run on CentOS boxes and we follow along with the minimum version of PHP supported by Drupal. Everyone is encouraged to install this older version of PHP on development boxes as there are significant differences between PHP 5.2.x and PHP 5.3.x, and even differences in the 5.2.x line. TODO: Someone should put a guide up on how to install PHP 5.2.5 on Ubuntu and OSX. 
+Islandora developers should be using PHP 5.3, in order to ensure that our code will run on CentOS boxes and we follow along with the [minimum version of PHP supported by Drupal](https://www.drupal.org/requirements). Everyone is encouraged to install this older version of PHP on development boxes as there are significant differences between PHP 5.2.x and PHP 5.3.x, and even differences in the 5.2.x line. TODO: Someone should put a guide up on how to install PHP 5.2.5 on Ubuntu and OSX. 
 
-Code that doesn't meet this guideline will not be accepted into an islandora release. 
+Code that doesn't meet this guideline will not be merged. 
 
 ## Module Theming Guidelines
 
@@ -43,9 +45,9 @@ Much can be summed up about the benefits of coding for themers in the document [
 
 _Sources:_
 
-* Semantics, Structure and Presentation http://drupal.org/node/464802
-* Class Naming - Semantic Approach http://jonrohan.me/guide/css/semantic-css-class-naming/
-* Accessible CSS - http://webaim.org/techniques/css/advantage
+* [Semantics, Structure and Presentation](http://drupal.org/node/464802)
+* [Class Naming - Semantic Approach](http://jonrohan.me/guide/css/semantic-css-class-naming/)
+* [Accessible CSS](http://webaim.org/techniques/css/advantage)
 
 # Documentation
 
@@ -505,4 +507,4 @@ Good: css/islandora-admin.css    Better: css/islandora.admin.css
 
 ## References
 
-Please refer to the Module documentation guidelines (http://drupal.org/node/161085) For more information on conventions.
+Please refer to the [Module documentation guidelines](http://drupal.org/node/161085) For more information on conventions.
