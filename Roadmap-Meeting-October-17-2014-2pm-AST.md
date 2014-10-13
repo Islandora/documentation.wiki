@@ -21,6 +21,9 @@ _Islandora Camp updates_
   
 ## New Business
 
+* LSAP submissions:
+   * [Entity Solution Pack](https://groups.google.com/d/msg/islandora/Dwee9NNFvVA/XTlZ_1owcpIJ) - dgi
+
 * Roundtable
 
 ## Closing Remarks
