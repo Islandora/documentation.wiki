@@ -249,7 +249,7 @@ Name|Type|Description
 `label`|`string`|The datastream label.
 `location`|`string`|A combination of the object ID, the DSID, and the DSID version ID.
 `logMessage`|`string`|The log message associated with actions in the Fedora audit datastream.
-`mimetype`|`string`|The datastrean's mimetype.
+`mimetype`|`string`|The datastream's mimetype.
 `parent`|`AbstractFedoraObject`|The object that the datastream was loaded from.
 `relationships`|`FedoraRelsInt`|The relationships that datastream holds internally within the object.
 `repository`|`FedoraRepository`|The `FedoraRepository` object this particular datastream was loaded from. This functions precisely the same as the `$repository` created in the "Accessing the repository" section above.
