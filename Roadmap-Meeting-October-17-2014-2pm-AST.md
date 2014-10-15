@@ -15,6 +15,10 @@ _Interest Groups_
 * Documentation interest group 
 * Fedora 4 Interest Group (David): 
 
+_CiteProc status_
+
+* [Fork follow-up](https://bitbucket.org/rjerome/citeproc-php/pull-request/2)
+
 _Islandora Camp updates_
 
 
@@ -23,7 +27,7 @@ _Islandora Camp updates_
 
 * LSAP submissions:
    * [Entity Solution Pack](https://groups.google.com/d/msg/islandora/Dwee9NNFvVA/XTlZ_1owcpIJ) - dgi
-
+   * [Islandora Path Auto](https://groups.google.com/forum/#!topic/islandora/RkKGYgepxlY)
 * Roundtable
 
 ## Closing Remarks
