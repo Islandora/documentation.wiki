@@ -28,6 +28,7 @@ _Islandora Camp updates_
 * LSAP submissions:
    * [Entity Solution Pack](https://groups.google.com/d/msg/islandora/Dwee9NNFvVA/XTlZ_1owcpIJ) - dgi
    * [Islandora Path Auto](https://groups.google.com/forum/#!topic/islandora/RkKGYgepxlY)
+* [Web Access Control standard in Fedora 4](https://docs.google.com/document/d/1pLcfruVy594ydtfL5G_Ony8oN6JeEKhtAWr5a6pE6Vg)
 * Roundtable
 
 ## Closing Remarks
