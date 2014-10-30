@@ -21,6 +21,8 @@ _Islandora Camp updates_
   
 ## New Business
 
+* 7.x-1.4 Release
+
 * Roundtable
 
 ## Closing Remarks
