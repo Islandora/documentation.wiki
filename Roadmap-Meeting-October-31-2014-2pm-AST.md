@@ -8,6 +8,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
+_Review of October 17 Minutes_
+* Changes to the LSAPs
+** Change to name of the Entities SP?
+** Rosie's offer
 
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
@@ -16,7 +20,8 @@ _Interest Groups_
 * Fedora 4 Interest Group (David): 
 
 _Islandora Camp updates_
-
+* Colorado Camp
+* Future Camps
 
   
 ## New Business
