@@ -17,11 +17,12 @@ _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
 * Archival interest group (Nick)
 * Documentation interest group 
-* Fedora 4 Interest Group (David): 
+* Fedora 4 Interest Group (David)
 
-_Islandora Camp updates_
+_Islandora Camp Updates_
 * Colorado Camp
 * Future Camps
+* Islandora Conference?
 
   
 ## New Business
