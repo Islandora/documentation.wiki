@@ -21,6 +21,7 @@ _Islandora Camp updates_
   
 ## New Business
 
+* Islandora Chef - License discussion
 * Roundtable
 
 ## Closing Remarks
