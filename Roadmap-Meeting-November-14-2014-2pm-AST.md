@@ -22,6 +22,7 @@ _Islandora Camp updates_
 ## New Business
 
 * Islandora Chef - License discussion
+* Welcome to new LYRASIS rep Chad Nelson. 
 * Roundtable
 
 ## Closing Remarks
