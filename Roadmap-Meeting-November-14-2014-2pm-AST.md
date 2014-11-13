@@ -16,12 +16,16 @@ _Interest Groups_
 * Fedora 4 Interest Group (David): 
 
 _Islandora Camp updates_
-
-
-  
+* iCampBC - Feb 16 - 18
+   * Instructors: Melissa, Erin, Mitch, Mark J
+* iCampEU2 - May 27 - 29
+* Islandora Conference (PEI) - August 3 - 7?
+* iCampCT - Oct or Nov
+ 
 ## New Business
 
 * Islandora Chef - License discussion
+* Changes to IF Board membership
 * Welcome to new LYRASIS rep Chad Nelson. 
 * From IDIG - Should IF gets its own Confluence from Atlassian?
 * Roundtable
