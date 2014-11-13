@@ -23,6 +23,7 @@ _Islandora Camp updates_
 
 * Islandora Chef - License discussion
 * Welcome to new LYRASIS rep Chad Nelson. 
+* From IDIG - Should IF gets its own Confluence from Atlassian?
 * Roundtable
 
 ## Closing Remarks
