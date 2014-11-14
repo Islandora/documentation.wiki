@@ -19,10 +19,15 @@ _Interest Groups_
   * Sarah will schedule a meeting soon
 * Documentation interest group (Kirsta)
   * Notes going to [GitHub](https://github.com/Islandora/Islandora-Documentation-Interest-Group)
-  * [Survey](https://docs.google.com/forms/d/1BDHEeT708Ufsvtf_U7whu5ts2HVr9qzH9hvUJpLoPOg/viewform) is out
+  * [Survey](https://docs.google.com/forms/d/1BDHEeT708Ufsvtf_U7whu5ts2HVr9qzH9hvUJpLoPOg/viewform) is out. 11 responses so far; encouraging the community to spread the word. IDIG will report back on the results someday.
   * Last meeting spent deciding on group procedures and roles
   * Some discussion on documenting the minimally viable Islandora installation
 * Fedora 4 Interest Group (David): 
+  * May have moved beyond being an interest group.
+  * Prospectus and Project Plan are in development.
+  * Funding plan in place. Looking for supporters to develop Islandora /Fedora 4 Prototype.
+  * Will hire technical lead on contract. Project lead is likely to be Nick.
+  * production release of Fedora 4.0 coming soon!
 
 _Islandora Camp updates_
 * iCampBC - Feb 16 - 18
