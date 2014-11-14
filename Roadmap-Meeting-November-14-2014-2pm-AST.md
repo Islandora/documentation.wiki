@@ -48,7 +48,12 @@ _Islandora Camp updates_
   * Priscilla Caplan has left the board. Peter Murray has taken her place.
 * Welcome to new LYRASIS rep Chad Nelson. 
 * From IDIG - Should IF gets its own Confluence from Atlassian?
+  * Open to the possibility, but more information is needed before we can discuss the pros and cons. Is OnDemand available for free, or just a free licence?
 * Roundtable
+  * Kirsta - USTC is hiring a new developer to work with Islandora
+  * Melissa - IF will soon be issuing Open Badges that are hosted through Fedora. Credit to Jeremy Nelson for the app that makes this possible.
+  * Nick - Doing a lot of work to clean up the chef install script; adding Drush stuff to help with installing libraries
+  * Donald - UPEI is working on next version of CAIRN (shared repo in Atlantic provinces). Has several new deployment docs to publish soon
 
 ## Closing Remarks
 Next meeting: November 28 @ 2pm AST
