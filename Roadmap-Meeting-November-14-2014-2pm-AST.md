@@ -33,13 +33,19 @@ _Islandora Camp updates_
 * iCampBC - Feb 16 - 18
    * Instructors: Melissa, Erin, Mitch, Mark J
 * iCampEU2 - May 27 - 29
+   * Instructors: Melissa, Nick, Luis (from FJM), last dev TBD
 * Islandora Conference (PEI) - August 3 - 7?
 * iCampCT - Oct or Nov
  
 ## New Business
 
 * Islandora Chef - License discussion
+  * Our LSAP says everything goes under GPLv3; chef recipe is under Apache 2. Is that ok?
+     * Rational is that this is more of a "meta-tool", not a module like other contributions.
+     * Some code in it is Apache 2, so may not be able to change it.
+  * May need to update LSAP to allow for non-Drupal modules to have open-source licences in general. (Melissa to create proposed new LSAP)
 * Changes to IF Board membership
+  * Priscilla Caplan has left the board. Peter Murray has taken her place.
 * Welcome to new LYRASIS rep Chad Nelson. 
 * From IDIG - Should IF gets its own Confluence from Atlassian?
 * Roundtable
