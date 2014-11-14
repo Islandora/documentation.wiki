@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending:
+* Attending: Nick, Melissa, Chad, Kirsta, David, Nigel, Donald, Paul, Jennifer
 * Apologies: Gabriela, Mark L
 
 ## Old Business
@@ -12,10 +12,16 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
   * Not much news. Notes are up for last meeting. Breaking out into two working groups.
-  * Donald has put up a [backup discussion document](https://github.com/Islandora/Islandora-Preservation-Interest-Group/tree/master/islandora_backup_discussion_document). 
-  * Background Services Discussion working group is coming together. looking for more member.s
+  * Donald has put up a [backup discussion document](https://github.com/Islandora/Islandora-Preservation-Interest-Group/tree/master/islandora_backup_discussion_document) looking at backing up Fedora objects
+     * Nick shared [York's backup plan](https://digital.library.yorku.ca/documentation/digital-preservation-backup-plan)
+  * Background Services Discussion working group is coming together. Looking for more members.
 * Archival interest group (Nick)
+  * Sarah will schedule a meeting soon
 * Documentation interest group (Kirsta)
+  * Notes going to [GitHub](https://github.com/Islandora/Islandora-Documentation-Interest-Group)
+  * [Survey](https://docs.google.com/forms/d/1BDHEeT708Ufsvtf_U7whu5ts2HVr9qzH9hvUJpLoPOg/viewform) is out
+  * Last meeting spent deciding on group procedures and roles
+  * Some discussion on documenting the minimally viable Islandora installation
 * Fedora 4 Interest Group (David): 
 
 _Islandora Camp updates_
