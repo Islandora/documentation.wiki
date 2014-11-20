@@ -2,7 +2,7 @@
 
 Islandora is committed to being a great open source project and to help improve that we are introducing new policies to improve our transparency. Communication is key to any successful project and we want to make sure the community is able to contribute in all discussions.
 
-All new features should be discussed openly in [jira] (http://jira.duraspace.org/browse/ISLANDORA); please create a feature ticket for discussion giving the full community the opportunity to make recommendations and contribute to the development. The feature will then be broken down into tasks that will be managed by jira tickets. Bugs will simply be represented as a bug ticket in the jira system. 
+All new features should be discussed openly in [JIRA] (http://jira.duraspace.org/browse/ISLANDORA). You will need to [sign up for a JIRA account](https://jira.duraspace.org/secure/Signup!default.jspa) to create a ticket. Please create a feature ticket for discussion giving the full community the opportunity to make recommendations and contribute to the development. The feature will then be broken down into tasks that will be managed by JIRA tickets. Bugs will simply be represented as a bug ticket in the JIRA system. 
 
 ## Code Repository
 
