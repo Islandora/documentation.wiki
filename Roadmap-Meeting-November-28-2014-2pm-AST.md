@@ -21,6 +21,8 @@ _Islandora Camp updates_
   
 ## New Business
 
+* Changes to Committers Call
+  * Weekly meetings - alternating road-mapping and tickets
 * Roundtable
 
 ## Closing Remarks
