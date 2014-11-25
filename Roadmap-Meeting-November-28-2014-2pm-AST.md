@@ -17,7 +17,10 @@ _Interest Groups_
 
 _Islandora Camp updates_
 
-
+* iCampBC
+* iCampEU2
+* Islandora Conference
+* iCampCT
   
 ## New Business
 
