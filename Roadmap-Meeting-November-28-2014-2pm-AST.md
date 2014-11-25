@@ -8,7 +8,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* Previous meeting notes (review)
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-November-14-2014-2pm-AST) (review)
 
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
