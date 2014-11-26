@@ -14,7 +14,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
-* Archival interest group (Nick)
+* Archival interest group (Nick or Melissa)
 * Documentation interest group (Kirsta)
 * Fedora 4 Interest Group (David) 
 
