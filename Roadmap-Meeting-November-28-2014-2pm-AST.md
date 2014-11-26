@@ -12,6 +12,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [LSAP changes](https://docs.google.com/document/d/1vSyB49jZGJY1TD5n8k2aZXKXKbuTg9nx30Fkz0toqWQ) - Needs approval (Melissa)
 
+* Entities Solution Pack LSAP - what's up? 
+
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
 * Archival interest group (Nick or Melissa)
