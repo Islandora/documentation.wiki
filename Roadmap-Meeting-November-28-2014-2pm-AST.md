@@ -10,11 +10,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-November-14-2014-2pm-AST) (review)
 
+* [LSAP changes](https://docs.google.com/document/d/1vSyB49jZGJY1TD5n8k2aZXKXKbuTg9nx30Fkz0toqWQ) - Needs approval (Melissa)
+
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
 * Archival interest group (Nick)
 * Documentation interest group 
-* Fedora 4 Interest Group (David): 
+* Fedora 4 Interest Group (David) 
 
 _Islandora Camp updates_
 
