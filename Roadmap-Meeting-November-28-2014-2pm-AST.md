@@ -33,7 +33,7 @@ _Islandora Camp updates_
   * Weekly meetings - alternating road-mapping and tickets
 * Islandora Badges [MA]
 * Module offer by Nelson Hart
-    * Islandora PDFjs - https://github.com/nhart/islandora_pdfjs
+    * [Islandora PDFjs](https://github.com/nhart/islandora_pdfjs)
 * Roundtable
 
 
