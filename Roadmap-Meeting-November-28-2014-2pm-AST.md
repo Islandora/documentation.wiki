@@ -32,6 +32,7 @@ _Islandora Camp updates_
 * Changes to Committers Call (Nick or Melissa)
   * Weekly meetings - alternating road-mapping and tickets
 * Roundtable
-
+* Module offer by Nelson Hart
+    * Islandora PDFjs - https://github.com/nhart/islandora_pdfjs
 ## Closing Remarks
 Next meeting: December 12 @ 2pm AST- Last meeting of the year
