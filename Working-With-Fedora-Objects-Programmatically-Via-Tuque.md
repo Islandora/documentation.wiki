@@ -263,7 +263,7 @@ Name|Type|Description
 Name|Description|Parameters|Return Value
 ----|-----------|----------|------------
 `count()`|The number of revisions in the datastream's history.|None|An `int` representing the number of revisions in the datastream history.
-`getContent()`|Returns the binary content of the datastream.|None|A `string` representing the contents of the datastream.
+`getContent($file)`|Gets the binary content of a datastream and writes it to `$file`.|`$file` - the file to write to.|`TRUE` on success, and `FALSE` on failure.
 `refresh()`|Clears the object cache so that fresh information can be requested from Fedora.|None|None
 `setContentFromFile($path)`|Sets the content of a datastream from the contents of a local file.|`$path` - the path to the file to be used.|None
 `setContentFromString($string)`|Sets the content of a datastream from a `string`.|`$string` - the string to set the content from.|None
