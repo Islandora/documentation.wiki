@@ -8,6 +8,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-November-28-2014-2pm-AST) (for review)
 * [LSAP changes](https://docs.google.com/document/d/1vSyB49jZGJY1TD5n8k2aZXKXKbuTg9nx30Fkz0toqWQ) -  (Melissa)
   * All votes in favor
 * Module offer by Nelson Hart
