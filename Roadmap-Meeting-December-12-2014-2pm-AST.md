@@ -13,6 +13,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Module offer by Nelson Hart
     * [Islandora PDFjs](https://github.com/nhart/islandora_pdfjs)
       * iCLA received
+
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
 * Archival interest group (Nick)
