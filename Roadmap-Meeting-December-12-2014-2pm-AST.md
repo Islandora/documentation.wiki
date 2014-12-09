@@ -8,7 +8,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-
+* [LSAP changes](https://docs.google.com/document/d/1vSyB49jZGJY1TD5n8k2aZXKXKbuTg9nx30Fkz0toqWQ) -  (Melissa)
+  * All votes in favor
+* Module offer by Nelson Hart
+    * [Islandora PDFjs](https://github.com/nhart/islandora_pdfjs)
+      * iCLA received
 _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
 * Archival interest group (Nick)
@@ -17,7 +21,9 @@ _Interest Groups_
 
 _Islandora Camp updates_
 
-
+* iCampBC
+* iCampEU2
+* Islandora Conference
   
 ## New Business
 
