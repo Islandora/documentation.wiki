@@ -49,9 +49,27 @@ _Islandora Camp updates_
 ## New Business
 
 * Roundtable
-   * G
+   * Gabriela
       * Migrating server and upgrading
-   * N
+      * homemade FRED machine (details?)
+   * Nick
       * Also migrating server. [Islandora Disk Image Solution Pack](https://github.com/ruebot/islandora_solution_pack_disk_image). Zack will be hiring a viewer for the solution pack. eg. see: http://journal.code4lib.org/articles/9773
       * Some issues with Travis.
+   * Nigel
+      * Danny team lead for F4. QADan moving to developer role. Seeking programmer and tester.
+      * Exploring DH tools
+   * Paul
+      * Varnish between 
+   * Stephen
+      * Leads Digital Library 
+      * Kevin Clarke working on F4 dev team.
+      * interested in F4 and migrations.
+      * Solr Cloud integration
+      * Manuscript SP (TEI, etc.)
+      * Interested in GIS SP
+
 ## Closing Remarks
+
+Next meeting: January 9th, 2015
+   * Chair: Chad
+   * Notetaker: Paul
