@@ -49,5 +49,9 @@ _Islandora Camp updates_
 ## New Business
 
 * Roundtable
-
+   * G
+      * Migrating server and upgrading
+   * N
+      * Also migrating server. [Islandora Disk Image Solution Pack](https://github.com/ruebot/islandora_solution_pack_disk_image). Zack will be hiring a viewer for the solution pack. eg. see: http://journal.code4lib.org/articles/9773
+      * Some issues with Travis.
 ## Closing Remarks
