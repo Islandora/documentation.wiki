@@ -38,12 +38,13 @@ _Interest Groups_
 
 _Islandora Camp updates_
 
-* iCampBC
+* [iCampBC](http://islandora.ca/camps/bc2015)
   * Question about limits on # of people from one institution (Melissa)
   * Registration is filling up. Many from BC.
-* iCampEU2
+* [iCampEU2](http://islandora.ca/camps/eu2015)
   * Promotion to follow.
-* Islandora Conference
+* [Islandora Conference](http://islandora.ca/camps/conference2015)
+  * Conference committee - Mark, Nick, Melissa, Erin, Alex Kent
   
 ## New Business
 
