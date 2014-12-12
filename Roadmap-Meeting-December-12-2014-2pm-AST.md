@@ -40,7 +40,9 @@ _Islandora Camp updates_
 
 * iCampBC
   * Question about limits on # of people from one institution (Melissa)
+  * Registration is filling up. Many from BC.
 * iCampEU2
+  * Promotion to follow.
 * Islandora Conference
   
 ## New Business
