@@ -30,6 +30,8 @@ _Islandora Camp updates_
   
 ## New Business
 
+* New module offered to the Foundation: [Disk Image SP](https://groups.google.com/d/msg/islandora/XLy96GEjNNI/6vvHMzzpaiwJ) from Nick Ruest
+
 * Roundtable
    
 ## Closing Remarks
