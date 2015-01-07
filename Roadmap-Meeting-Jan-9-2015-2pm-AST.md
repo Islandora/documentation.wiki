@@ -8,7 +8,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-November-28-2014-2pm-AST) (for review)
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-December-12-2014-2pm-AST) (for review)
 * Module offer by Nelson Hart
     * [Islandora PDFjs](https://github.com/nhart/islandora_pdfjs)
         * Code is considered to be well known.
@@ -35,5 +35,5 @@ _Islandora Camp updates_
 ## Closing Remarks
 
 Next meeting: January 23, 2015
-   * Chair: 
-   * Notetaker: 
+   * Chair: Jennifer
+   * Notetaker: Melissa
