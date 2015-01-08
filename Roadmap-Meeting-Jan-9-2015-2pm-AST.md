@@ -20,7 +20,7 @@ _Interest Groups_
 * Archival interest group (Nick)
 * Documentation interest group (Gabriela)
 * Fedora 4 Interest Group (Nick)
-   * Fedora 3-> 4 Migration survey. 
+   * Fedora 3-> 4 Migration [survey](https://docs.google.com/forms/d/19ODQliD9Oo5MpxWb1F3N39rm2srghiTUZPuXVZY8fZM/viewform). 
    
 _Islandora Camp updates_
 
