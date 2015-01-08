@@ -19,7 +19,8 @@ _Interest Groups_
 * Preservation Interest Group (Donald/Nick) 
 * Archival interest group (Nick)
 * Documentation interest group (Gabriela)
-* Fedora 4 Interest Group (Nick): 
+* Fedora 4 Interest Group (Nick)
+   * Fedora 3-> 4 Migration survey. 
    
 _Islandora Camp updates_
 
