@@ -37,6 +37,8 @@ _Islandora Camp updates_
 
 * New interest group officially convened: [GIS](https://github.com/Islandora/Islandora-GIS-Interest-Group)
 
+* Interested in a METS (Structured Metadata) Module?
+
 * Roundtable
    
 ## Closing Remarks
