@@ -31,6 +31,8 @@ _Islandora Camp updates_
   
 ## New Business
 
+* 7.x-1.5 Release team [call for volunteers](http://islandora.ca/content/call-7x-15-release-team-volunteers) is out.
+
 * New module offered to the Foundation: [Disk Image SP](https://groups.google.com/d/msg/islandora/XLy96GEjNNI/6vvHMzzpaiwJ) from Nick Ruest
 
 * New interest group officially convened: [GIS](https://github.com/Islandora/Islandora-GIS-Interest-Group)
