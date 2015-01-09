@@ -33,6 +33,8 @@ _Islandora Camp updates_
 
 * New module offered to the Foundation: [Disk Image SP](https://groups.google.com/d/msg/islandora/XLy96GEjNNI/6vvHMzzpaiwJ) from Nick Ruest
 
+* New interest group officially convened: [GIS](https://github.com/Islandora/Islandora-GIS-Interest-Group)
+
 * Roundtable
    
 ## Closing Remarks
