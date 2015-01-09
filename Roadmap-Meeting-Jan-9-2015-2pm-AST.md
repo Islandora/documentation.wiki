@@ -100,7 +100,7 @@ _Islandora Camp updates_
  * Nigel - interested in a METS structured Metadata module in particular a structmap.  Lyrasis maybe interested
  * Mark - Bowing Down home project, Island fiddle tunes.  includes rich RDF statements about tunes, artists etc.  Launch in March.  Story solution pack.  include FRBROO 
  * Donald - workflows for Bowing down home including scp and external data streams.
- * Chad - had multiple Fedoras in on tomcat with multiple gsearc installs etc.  Have changed to single Fedora's for each client.  Had also used cloudfuse for swift integration but found it made Fedora unstable i.e.
+ * Chad - had multiple Fedoras in one tomcat with multiple gsearch installs etc.  Have changed to single Fedora's for each client, they find it more stable.  Had also used cloudfuse for swift integration but found it made Fedora unstable i.e. minor network issues would cause Fedora to crash
    
 ## Closing Remarks
 
