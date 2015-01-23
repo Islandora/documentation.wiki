@@ -9,13 +9,26 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-Jan-9-2015-2pm-AST) (for review)
+   * Nigel has some fresh info on the METS issue from Donald and may have news in the future
 * New module offered to the Foundation: [Disk Image SP](https://groups.google.com/d/msg/islandora/XLy96GEjNNI/6vvHMzzpaiwJ) from Nick Ruest
    * All absentees voted +1; accepted into the IF
+   * [On GitHub](https://github.com/Islandora/islandora_solution_pack_disk_image)
         
 _Interest Groups_
 
 * Preservation Interest Group (Donald/Nick) 
+   * Mark Jordan has put out a poll for the next meeting
+   * PREMIS working group met last Friday.
 * Archival interest group (Melissa)
+   * The IAIG met on December 18, 2014 for a short planning meeting to determine the interest group's direction for the coming year. The notes are here. Significant outcomes:
+
+   * We set up a meeting schedule for 2015, which can be viewed [here](https://github.com/Islandora/Islandora-Archival-Interest-Group/blob/master/meetings/02_20141218.md).
+
+   * We established that there will be a roles roster for chairing and note-taking.
+
+   * Themes were proposed for our next three meetings: in January we will discuss the Manuscript Solution Pack, in February we will discuss Islandora and Archival Description Platforms, and in March we will discuss Archivematica-Islandora integration. In April, we'll review these meetings to ensure that everyone's happy and brainstorm more discussion topics.
+
+Our next meeting is Thursday, January 29th.
 * Documentation interest group (Kirsta)
 * Fedora 4 Interest Group (Nick)
 * GIS Interest Group
