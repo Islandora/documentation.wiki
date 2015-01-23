@@ -28,9 +28,21 @@ _Interest Groups_
 
    * Themes were proposed for our next three meetings: in January we will discuss the Manuscript Solution Pack, in February we will discuss Islandora and Archival Description Platforms, and in March we will discuss Archivematica-Islandora integration. In April, we'll review these meetings to ensure that everyone's happy and brainstorm more discussion topics.
 
-Our next meeting is Thursday, January 29th.
+   * Our next meeting is Thursday, January 29th.
+
 * Documentation interest group (Kirsta)
+
 * Fedora 4 Interest Group (Nick)
+   * Reconvened as a project group for the Fedora 4/Islandora 7 integration project
+   * first meeting at the end of January. Danny Lamb will present a proof-of-concept 
+   * Will use GitHub as a clearing house for suggestions, use-cases, discussions. Github Issues will be the discussion venue.
+   * Nick and Danny have joined Fedora 4 tech calls 
+   * York University is doing a Fedora 3 -> 4 upgration pilot case
+       * Working through modelling content models
+       * Will inform a generic Islandora 3.x -> 4.x migration because York's repos are close to standard Islandora
+   * Duraspace is starting a working group around Fedora-level utilities that effect different Fedora user communities (us, Hydra, etc)
+   * Project funding is sending Nick to join Danny at Code4Lib for face-to-face and promotion.
+
 * GIS Interest Group
  
 _Islandora Camp updates_
