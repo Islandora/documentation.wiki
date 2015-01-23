@@ -31,7 +31,8 @@ _Interest Groups_
    * Our next meeting is Thursday, January 29th.
 
 * Documentation interest group (Kirsta)
-   * Met on 
+   * Met on Jan 19th, reviewed results of documentation survey. Wiki will be the focus. We have a new sandbox wiki to try out some radical restructuring of the docs.
+
 * Fedora 4 Interest Group (Nick)
    * Reconvened as a project group for the Fedora 4/Islandora 7 integration project
    * first meeting at the end of January. Danny Lamb will present a proof-of-concept 
