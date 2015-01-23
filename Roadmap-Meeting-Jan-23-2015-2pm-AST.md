@@ -22,7 +22,7 @@ _Interest Groups_
 * Archival interest group (Melissa)
    * The IAIG met on December 18, 2014 for a short planning meeting to determine the interest group's direction for the coming year. The notes are here. Significant outcomes:
 
-   * We set up a meeting schedule for 2015, which can be viewed [here](https://github.com/Islandora/Islandora-Archival-Interest-Group/blob/master/meetings/02_20141218.md).
+   * We set up a meeting schedule for 2015, which can be viewed [here](https://github.com/Islandora/Islandora-Archival-Interest-Group/blob/master/meetings/00_master_list_meetings_2015.md).
 
    * We established that there will be a roles roster for chairing and note-taking.
 
