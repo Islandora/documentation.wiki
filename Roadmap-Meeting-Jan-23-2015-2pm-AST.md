@@ -31,7 +31,7 @@ _Interest Groups_
    * Our next meeting is Thursday, January 29th.
 
 * Documentation interest group (Kirsta)
-
+   * Met on 
 * Fedora 4 Interest Group (Nick)
    * Reconvened as a project group for the Fedora 4/Islandora 7 integration project
    * first meeting at the end of January. Danny Lamb will present a proof-of-concept 
@@ -44,6 +44,7 @@ _Interest Groups_
    * Project funding is sending Nick to join Danny at Code4Lib for face-to-face and promotion.
 
 * GIS Interest Group
+   * First meeting will be Jan 27 at 2:00 PM Atlantic
  
 _Islandora Camp updates_
 
@@ -54,9 +55,17 @@ _Islandora Camp updates_
 ## New Business
 
 * Roundtable
+
+ * Jennifer: UConn is building up an administrative back-end for multisite front-end for their consortium,  and gathering partners every day. Around 20 so far.
+ * David: Lots of Islandora related stuff in the Fedora 4 area. Working on a training curriculum for Fedora 4 (sent a note to the listserv with proposed topics). 2 or 3 day camp-style event.
+ * Donald: UPEI is trying to implement SFU's research data management modules. Built a drupal-based data planning tool. Working with partners in CAIRN and interested in UConn's model of dealing with admin backend for a consortium multisite.
+ * Melissa: Islandora Foundation is welcoming new Partners LYRASIS, McMaster University, and University of Manitoba, due in large part to support for the Fedora 4 integration project.
+ * Nick: updated YUDL twitter bot to use twitter cards.
+ * Nigel: dgi is adding pdf-based ingest to the Book SP. Much easier than splitting up pdfs and uploading with batch importer.
+ * Paul: migrating content from Drupal 6 to 7 and into new version of Fedora.
     
 ## Closing Remarks
 
 Next meeting: February 6
-   * Chair: Mark Leggott
+   * Chair: Mark Leggott (Nick alternate)
    * Notetaker: David Wilcox
