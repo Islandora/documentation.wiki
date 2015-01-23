@@ -20,7 +20,7 @@ _Interest Groups_
    * Mark Jordan has put out a poll for the next meeting
    * PREMIS working group met last Friday.
 * Archival interest group (Melissa)
-   * The IAIG met on December 18, 2014 for a short planning meeting to determine the interest group's direction for the coming year. The notes are here. Significant outcomes:
+   * The IAIG met on December 18, 2014 for a short planning meeting to determine the interest group's direction for the coming year. The notes are [here](https://github.com/Islandora/Islandora-Archival-Interest-Group/blob/master/meetings/02_20141218.md). Significant outcomes:
 
    * We set up a meeting schedule for 2015, which can be viewed [here](https://github.com/Islandora/Islandora-Archival-Interest-Group/blob/master/meetings/00_master_list_meetings_2015.md).
 
