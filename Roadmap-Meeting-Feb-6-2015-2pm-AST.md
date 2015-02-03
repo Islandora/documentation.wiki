@@ -17,7 +17,7 @@ _Interest Groups_
 * Archival interest group (Melissa)
 * Documentation interest group (Kirsta)
 * Fedora 4 Interest Group (Nick)
-* GIS Interest Group
+* GIS Interest Group (Melissa or Donald)
    * First meeting was Jan 27. [Notes](https://github.com/Islandora/Islandora-GIS-Interest-Group/blob/master/meetings/01.md)
   
  
