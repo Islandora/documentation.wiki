@@ -22,6 +22,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 - [[Installing and configuring codesniffer]]  
 - [[Windows support]]
 - [[Committers call agendas & notes]]
+- [[LOC transforms]]
 
 ***
 
