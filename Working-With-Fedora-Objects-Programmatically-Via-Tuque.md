@@ -50,6 +50,8 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 >>
 >> [Example of retrieving a filtered relationship](#example-of-retrieving-a-filtered-relationship)
 >>
+>> [Example of setting an isMemberOfCollection relationship](#example-of-setting-an-ismemberofcollection-relationship)
+>>
 >> [Example of a retrieved relationship array](#example-of-a-retrieved-relationship-array)
 >
 > [Using the Fedora A and M APIs](#using-the-fedora-a-and-m-apis)
@@ -374,6 +376,16 @@ This would return an array containing only the object's `hasModel` relationships
 
 ***
 
+#### Example of setting an isMemberOfCollection relationship
+
+Islandora provides the constant `FEDORA_RELS_EXT_URI` to make it easy to set the predicate as the first variable here:
+
+```php
+$object->relationships->add(FEDORA_RELS_EXT_URI, 'isMemberOfCollection', 'islandora:root');
+```
+
+This would add the object to the `islandora:root` collection.
+
 #### Example of a retrieved relationship array
 
 ```
@@ -417,7 +429,7 @@ Array
 
 Tuque can work with the Fedora repository's "Access" and "Manage" API services in much the same way one would using standard Fedora API requests. This functionality is mimicked using an instantiated `$repository`'s `api` property.
 
-Note that the methods above provide a much more PHP-friendly way of performing many of the tasks provided by API-A and API-M. They are nonetheless listed in full below for documentation purposes. When a method in this section and a method above share functionality (e.g. `addRelationship()` here versus `$repository->relationships->add()` above, or `listDatastreams()` here versus `foreach ($object as $datastream) { print_r($datastream); }` above), it is **always** recommended to use the method above, as we cannot predict the composition of the Fedora APIs in the future; if any Fedora functionality changes or is removed, your code may also lose functionality.
+Note that the methods above provide a much more PHP-friendly way of performing many of the tasks provided by API-A and API-M. They are nonetheless listed in full below for documentation purposes. When a method in this section and a method above share functionality (e.g. `addRelationship()` here versus `$repository->relationships->add()` above, or `listDatastreams()` here versus `$datastreams = array; foreach ($object as $datastream) { $datastreams[] = $datastream; }` above), it is **always** recommended to use the method above, as we cannot predict the composition of the Fedora APIs in the future; if any Fedora functionality changes or is removed, your code may also lose functionality.
 
 Documentation for the current version of each API can be found at:
 
