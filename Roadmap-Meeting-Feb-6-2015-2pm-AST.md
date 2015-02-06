@@ -29,6 +29,8 @@ _Islandora Camp updates_
      
 ## New Business
 
+* LOC transforms and forking has reared its head again. [Here's](https://github.com/Islandora/islandora/wiki/LOC-transforms) where the Committers voted for.
+
 * Roundtable
 
      
