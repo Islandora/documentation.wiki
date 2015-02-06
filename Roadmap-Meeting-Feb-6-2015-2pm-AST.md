@@ -31,6 +31,11 @@ _Islandora Camp updates_
 
 * LOC transforms and forking has reared its head again. [Here's](https://github.com/Islandora/islandora/wiki/LOC-transforms) where the Committers voted for.
 
+* OR2015
+    * Mark & Melissa have a proposal is for a general update on the community
+    * Nick, Danny, & Melissa have a proposal in on the Fedora 4 upgration
+
+
 * Roundtable
 
      
