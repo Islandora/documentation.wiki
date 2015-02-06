@@ -34,6 +34,6 @@ _Islandora Camp updates_
      
 ## Closing Remarks
 
-Next meeting: February 6
-   * Chair: Mark Leggott (Nick alternate)
-   * Notetaker: David Wilcox
+Next meeting: February 20
+   * Chair: Donald Moses
+   * Notetaker: Nick Ruest
