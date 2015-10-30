@@ -11,6 +11,9 @@ Islandora User Documentation Wiki
 https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ***
+### Islandora 7.x-2. Tech Calls
+- [[2015]]
+- [[2016]]
 
 ### Documentation for developers  
 - [[Working With Fedora Objects Programmatically Via Tuque]]
