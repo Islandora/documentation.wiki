@@ -12,6 +12,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Nick Ruest
+* Danny Lamb
+* Melissa Anez
+
 ## Agenda
 
 1. GitHub shuffle
