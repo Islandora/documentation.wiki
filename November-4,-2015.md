@@ -20,7 +20,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. GitHub shuffle
 2. Sprint Updates
-3. Tickets
+3. Updating Karaf -- see: https://github.com/Islandora-Labs/islandora/issues/57#issuecomment-153082525
+4. Tickets
 
 ## Minutes
 
