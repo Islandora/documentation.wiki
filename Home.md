@@ -13,6 +13,6 @@
   * http://future.islandora.ca/
 
 ***
-### Islandora 7.x-2. Tech Calls
+### Islandora 7.x-2.x Tech Calls
 - [[2015]]
 - [[2016]]
