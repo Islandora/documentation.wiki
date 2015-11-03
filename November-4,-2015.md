@@ -22,6 +22,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 2. Sprint Updates
 3. Updating Karaf -- see: https://github.com/Islandora-Labs/islandora/issues/57#issuecomment-153082525
 4. Tickets
+  * https://github.com/Islandora-Labs/islandora/issues/73
 
 ## Minutes
 
