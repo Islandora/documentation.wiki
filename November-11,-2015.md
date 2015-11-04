@@ -17,4 +17,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Sprint updates
+2. Continuing the derivative discussion
+3. ...
+
 ## Minutes
