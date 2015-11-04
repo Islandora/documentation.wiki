@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. GitHub shuffle
 2. Sprint Updates
 3. Updating Karaf -- see: https://github.com/Islandora-Labs/islandora/issues/57#issuecomment-153082525
+  * Leads to question, do we want to accept multipart/form-data directly from Drupal?  Should we not be exposing transactionality and provide a more appropriate rest api based on rdf and pcdm?  Shouldn't Drupal be responsible for converting it's own format into RDF? 
 4. Tickets
   * https://github.com/Islandora-Labs/islandora/issues/73
 
