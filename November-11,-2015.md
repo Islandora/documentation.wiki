@@ -23,3 +23,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 4. ...
 
 ## Minutes
+
+Call canceled do to Remembrance Day.
