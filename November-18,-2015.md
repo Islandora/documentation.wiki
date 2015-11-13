@@ -21,5 +21,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 2. Continuing the derivative discussion
 3. [Discuss: rdf namespaces and properties: dc, dcterms, schema.org and DPLA alignment](https://github.com/Islandora-CLAW/CLAW/issues/108)
 4. Adopting the upcoming [D8 release](https://www.drupal.org/drupal-8.0) literally the day after the meeting
+5. Project planning. What are our priorities if:
+    * We had funding to develop CLAW
+    * We had a developer's exclusive time (say, six months)
+
 
 ## Minutes
