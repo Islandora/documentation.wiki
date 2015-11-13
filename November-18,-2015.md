@@ -20,6 +20,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Sprint updates
 2. Continuing the derivative discussion
 3. [Discuss: rdf namespaces and properties: dc, dcterms, schema.org and DPLA alignment](https://github.com/Islandora-CLAW/CLAW/issues/108)
-4. ...
+4. Adopting the upcoming [D8 release](https://www.drupal.org/drupal-8.0) literally the day after the meeting
 
 ## Minutes
