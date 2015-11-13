@@ -8,7 +8,7 @@
 * Islandora Homepage:  
   * http://islandora.ca  
 * Islandora 7.x-2.x Documentation 
-  * http://islandora-labs.github.io/islandora/
+  * http://Islandora-CLAW.github.io/CLAW
 * Islandora 7.x-2.x Sandbox
   * http://future.islandora.ca/
 
