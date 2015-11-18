@@ -24,6 +24,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 5. Project planning. What are our priorities if:
     * We had funding to develop CLAW
     * We had a developer's exclusive time (say, six months)
+6. Installation woes
 
 
 ## Minutes
