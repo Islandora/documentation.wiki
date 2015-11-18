@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Melissa Anez
 * Diego Pino
 * Nick Ruest
-* Jared Whiklo
+* Jared Whiklo :star:
 * Nigel Banks
 * Donald Moses
 * Kelli Babcock
