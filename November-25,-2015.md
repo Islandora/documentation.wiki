@@ -16,6 +16,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. December sprint planning
+  * [Sprint topic (at the bottom of the article)](http://islandora.ca/content/islandora-claw-community-sprint-001-complete)
+  * Need to create tickets and assign them to [CLAW milestone](https://github.com/Islandora-CLAW/CLAW/milestones) and [Chullo milestone](https://github.com/Islandora-CLAW/chullo/milestones?with_issues=no)
 2. [Discuss: rdf namespaces and properties: dc, dcterms, schema.org and DPLA alignment](https://github.com/Islandora-CLAW/CLAW/issues/108)
 3. Drupal 8
 4. ...
