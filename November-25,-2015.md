@@ -40,7 +40,7 @@ The next sprint will, December 7th - 18th will have focus on planning and develo
 
 Daniel: basically what needs to be done is define features, starting with the obvious ones. Will open a github issue to open/keep this discussion and we will probably have a pre-sprint planning meeting.
 
-### Merge 7.x-2.x-dev into 7.x-2.x
+### 2. Merge 7.x-2.x-dev into 7.x-2.x
 
 Jared did a massive [pull](https://github.com/Islandora-CLAW/CLAW/pull/119) (great Jared!) to bring latest 2.x-dev branch changes to 7.x-2.x branch. This involved rebasing and manual fixes. This also means the end for 7.x-2.x-dev branch because it's too difficult to maintain.
 
