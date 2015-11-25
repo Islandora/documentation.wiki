@@ -99,7 +99,7 @@ Diego: tried to volunteer on porting current modules CLAW modules to Drupal 8
 
 Daniel: recommended to wait for the Board and Roadmap decision on this. Nick and Melissa where already bringing this to discussion there. Also raised the relevant question to investigate what current Drupal 7 modules where not already ported to Druapl 7 that could be of use for Islandora users.
 
-Conclusion: positive on Drupal 8, will wait on discussion at higher levels.
+**Conclusion:** positive on Drupal 8, will wait on discussion at higher levels.
 
 ### 5. Who's the master?
 
@@ -118,5 +118,7 @@ Daniel: expressed that anyway, we need to define a consistent sync mechanism and
 Donald: asked if sync was not implemented for deletes originated on the Fedora 4 side.
 
 Dani: said it was and if not working there could be a bug. @TODO: make an issue.
+
+***
 
 This conversation ended well over the hour, and should be continued because: it's of fundamental need to sort this out since currently even with a few concurrent operations from multiple sources the system can/could fail.
