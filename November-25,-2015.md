@@ -21,6 +21,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 2. Merge 7.x-2.x-dev into 7.x-2.x
 3. [Discuss: rdf namespaces and properties: dc, dcterms, schema.org and DPLA alignment](https://github.com/Islandora-CLAW/CLAW/issues/108)
 4. Drupal 8
-5. ...
+5. Who's the master?
+  * Fedora as a warehouse?
+  * Drupal that just flushes to Fedora?
 
 ## Minutes
