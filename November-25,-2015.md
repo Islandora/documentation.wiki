@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 3. Nigel Banks
 4. Donald Moses
 5. Lingling Jiang
-6. Diego Pino
+6. Diego Pino :star: 
 
 ## Agenda
 
