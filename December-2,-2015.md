@@ -18,6 +18,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. December sprint planning
   * [Sprint topic (at the bottom of the article)](http://islandora.ca/content/islandora-claw-community-sprint-001-complete)
   * Need to create tickets and assign them to [CLAW milestone](https://github.com/Islandora-CLAW/CLAW/milestones) and [Chullo milestone](https://github.com/Islandora-CLAW/chullo/milestones?with_issues=no)
+  * [Service API Design](https://github.com/Islandora-CLAW/CLAW/issues/120)
+  * [Better replication techniques for Fedora / Drupal synchronization](https://github.com/Islandora-CLAW/CLAW/issues/121)
 2. Short-term contract, CLAW deliverables
 3. ...
 
