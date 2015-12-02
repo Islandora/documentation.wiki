@@ -12,7 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 * Nick Ruest
-* Daniel Lamb
+* Daniel Lamb :star2: 
 * Diego Pino
 * Andy Wagner
 * Kelli Babcock
