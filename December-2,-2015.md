@@ -12,6 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 1. Nick Ruest
+2. Daniel Lamb
 
 ## Agenda
 
