@@ -11,8 +11,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-1. Nick Ruest
-2. Daniel Lamb
+* Nick Ruest
+* Daniel Lamb
+* Diego Pino
+* Andy Wagner
+* Kelli Babcock
+* Nigel Banks
+* Jared Whiklo
+* Andrew Woods 
 
 ## Agenda
 
