@@ -16,8 +16,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Drupal 8 Prospectus
-2. [Better replication techniques for Fedora / Drupal synchronization](https://github.com/Islandora-CLAW/CLAW/issues/121)
-3. ...feel free to add...
+1. Sprint updates
+2. Drupal 8 Prospectus
+3. [Better replication techniques for Fedora / Drupal synchronization](https://github.com/Islandora-CLAW/CLAW/issues/121)
+4. ...feel free to add...
 
 ## Minutes
