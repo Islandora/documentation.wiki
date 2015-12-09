@@ -37,7 +37,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Jared - Where should we setup silex? In Drupal as a Library? Somewhere else? Putting it inside of Drupal would require a wrapper so folks settled on having a separate virtual host configured in Apache.
   * Kim Pham - Will we be able to reuse code from Solution Packs? Likely not much other, then the lessons learned from previous work, along with some small portions of logic around derivatives.
 * Drupal 8 Prospectus
-  * Nick is working on the Drupal 8 prospectus and has made the [document available](https://docs.google.com/document/d/1kHxqt4mpQ_VkfBxty9V__aURnpNTQb1SjahLFyYwNVU/edit#heading=h.2pcxf28ege0v) for everyone so others can contribute the goal is to have it ready for next week sometime.
+  * Nick is working on the Drupal 8 prospectus and has made the [document available](https://docs.google.com/document/d/1kHxqt4mpQ_VkfBxty9V__aURnpNTQb1SjahLFyYwNVU/edit#heading=h.2pcxf28ege0v) for everyone so others can contribute. The goal is to have it ready for next week sometime.
 * Replication / Sync Ideas
   * Diego - is looking for more input on his thoughts here: https://github.com/Islandora-CLAW/CLAW/issues/121
   * Everyone agrees more research is needed.
