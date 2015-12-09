@@ -18,7 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Mark Cooper
 * Kim Pham
 * Sunny Lee
-* Nigel Banks
+* Nigel Banks :star: 
 
 ## Agenda
 
