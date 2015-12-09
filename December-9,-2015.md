@@ -29,9 +29,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Minutes
 * Sprint Update
-** Focused on [Services API](https://docs.google.com/document/d/1zLeLf4V1pDOGrsMK5uqWAUCwd408nhML5fnjK7_Ti5E/edit#)
-** Monday / Tuesday were used to discuss and create [issues](https://github.com/Islandora-CLAW/CLAW/milestones/Community%20Sprint%20-%2002).
-** Danny created a [example](https://github.com/Islandora-CLAW/CLAW/pull/126) of a Transaction Service API we can work from.
+  * Focused on [Services API](https://docs.google.com/document/d/1zLeLf4V1pDOGrsMK5uqWAUCwd408nhML5fnjK7_Ti5E/edit#)
+  * Monday / Tuesday were used to discuss and create [issues](https://github.com/Islandora-CLAW/CLAW/milestones/Community%20Sprint%20-%2002).
+  * Danny created a [example](https://github.com/Islandora-CLAW/CLAW/pull/126) of a Transaction Service API we can work from.
 * Sprint Questions
-** Diego - Transactions shouldn't return a new instance of chullo for each function call. Lines 18-20 in the [pull request](https://github.com/Islandora-CLAW/CLAW/pull/126). Everyone says cool.
-
+  * Diego - Transactions shouldn't return a new instance of chullo for each function call. Lines 18-20 in the [pull request](https://github.com/Islandora-CLAW/CLAW/pull/126). Everyone says cool.
