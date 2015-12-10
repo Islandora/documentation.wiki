@@ -17,7 +17,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Sprint updates
 2. Drupal 8 Prospectus
-3. ...feel free to add...
+3. Add docker-compose to chullo?
+  * https://github.com/Islandora-CLAW/chullo/issues/29
+4. ...feel free to add...
 
 ## Minutes
 
