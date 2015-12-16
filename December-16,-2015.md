@@ -24,7 +24,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 Diego and Danny (and others) working on updates to php services.
 Build services based on silex framework.
-Two services in progress, transactions and resources -- through data through silex to fedora.
+Two services in progress, transactions and resources -- pass data through silex to fedora.
 Silex services very slim, doing some basic verification of inputs / outputs.
 
 Problem: fedora returning data with the host header of the requester, so when different ports used to access fedora than what fedora is using then the returned data doesn't match what is in fedora (sorry if not captured diego's explanation well).
