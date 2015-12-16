@@ -15,7 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Melissa
 * Diego
 * Aaron
-* Mark (C.)
+* Mark (C.) :star:
 
 ## Agenda
 
