@@ -12,11 +12,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
-* Melissa
-* Diego
-* Aaron
-* Mark (C.) :star:
-
 ## Agenda
 
 1. Sprint wrap up
