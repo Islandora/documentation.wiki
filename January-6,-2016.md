@@ -14,6 +14,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Daniel Lamb
 2. Diego Pino
 3. Nick Ruest
+4. Melissa Anez :star:
+5. Ed Fugikawa
+6. Jared Whiklo
+7. David Wilcox
 
 ## Agenda
 
@@ -21,7 +25,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 2. https://github.com/Islandora-CLAW/CLAW/pull/131
 3. https://github.com/Islandora-CLAW/CLAW/pull/126
 4. Sprint planning
-5. ...
+5. Islandora Foundation contract
+6. California Fedora Camp
+7. ...
 
 ## Minutes
 
