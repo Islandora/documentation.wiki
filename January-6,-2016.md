@@ -27,7 +27,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 4. Sprint planning
 5. Islandora Foundation contract
 6. California Fedora Camp
-7. ...
 
 ## Minutes
 
