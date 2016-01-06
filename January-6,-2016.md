@@ -13,6 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Attendees
 1. Daniel Lamb
 2. Diego Pino
+3. Nick Ruest
 
 ## Agenda
 
