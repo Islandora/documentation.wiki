@@ -14,6 +14,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ...
+1. Sprint planning
+2. Can these be merged now?
+  * https://github.com/Islandora-CLAW/chullo/pull/30
+  * https://github.com/Islandora-CLAW/CLAW/pull/131
+  * https://github.com/Islandora-CLAW/CLAW/pull/126
+3. ...
 
 ## Minutes
