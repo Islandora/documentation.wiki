@@ -19,6 +19,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * https://github.com/Islandora-CLAW/chullo/pull/30
   * https://github.com/Islandora-CLAW/CLAW/pull/131
   * https://github.com/Islandora-CLAW/CLAW/pull/126
-3. ...
+3. Update on Ansible
 
 ## Minutes
