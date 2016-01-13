@@ -21,5 +21,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * https://github.com/Islandora-CLAW/CLAW/pull/126
 3. Update on Ansible
 4. Fedora 4 discussion around API support for transactions (https://groups.google.com/d/msg/fedora-tech/LAsEn46N5N0/4NxVFgjoAAAJ)
+5. Drupal 8
 
 ## Minutes
