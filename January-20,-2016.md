@@ -14,6 +14,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ...
+1. Sprint updates
+2. Updates on Ansible work
+3. Transactions
+4. Monthly meeting for Fedora 4 IG
+5. [Issues](https://github.com/Islandora-CLAW/CLAW/issues)
+6. [Use cases](https://github.com/islandora-interest-groups/Islandora-Fedora4-Interest-Group/issues)
+7. Drupal 8
 
 ## Minutes
