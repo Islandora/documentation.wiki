@@ -61,9 +61,8 @@ DiegoPino found it slightly slower during run-time, but might have be his comput
 2. Cleaning out and confirming, squashing commits. Should have something to test shortly.
 
 3. Fedora is looking for use cases around Transactions.
-Atomic Isolated Durable and eventually Consistent would be fine for our uses.
+  * Atomic Isolated Durable and eventually Consistent would be fine for our uses.
 https://wiki.duraspace.org/display/FF/Islandora+CLAW+Transaction+Use+Case
-  
   * Danny says "It's fine...it's fine."
 
 4. Fedora 4 IG calls, should we have them? Should we push them to the Fedora Tech Call? 
