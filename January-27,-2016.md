@@ -16,6 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Sprint updates
 2. Ansible update
-3. ... (feel free to add agenda items)
+3. [Fedora 4 IG Terms of Reference](https://github.com/islandora-interest-groups/Islandora-Fedora4-Interest-Group/blob/master/README.md#terms-of-reference)
+4. ... (feel free to add agenda items)
 
 ## Minutes
