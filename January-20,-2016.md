@@ -33,6 +33,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Minutes
 
+[irc log](http://irclogs.islandora.ca/2016-01-20.html)
+
 1. Work for sprint 2 focuses on the main ticket #132, as well as carry-over tickets #127 and #128. Lastly is the
 index triplestore from Drupal (#100) based on work Danny did supported by discoveryGarden and University of Manitoba.
 
