@@ -17,7 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Transactions
   * [Isolation](https://wiki.duraspace.org/display/FF/Islandora+CLAW+Transaction+Use+Case)
   * Is snapshot isolation sufficient?
-  * ajs6f might join us to flesh things out more conversation-wise
+  * [A. Soroka](https://github.com/ajs6f/) might join us to flesh things out more conversation-wise
 2. Sprint updates
 3. Ansible update
 4. [Fedora 4 IG Terms of Reference](https://github.com/islandora-interest-groups/Islandora-Fedora4-Interest-Group/blob/master/README.md#terms-of-reference)
