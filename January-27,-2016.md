@@ -23,7 +23,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Nigel Banks
 
 ## Agenda
-[irc log](http://irclogs.islandora.ca/2016-01-27.html)
 
 1. Transactions
   * [Isolation](https://wiki.duraspace.org/display/FF/Islandora+CLAW+Transaction+Use+Case)
@@ -35,6 +34,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 5. ... (feel free to add agenda items)
 
 ## Minutes
+[irc log](http://irclogs.islandora.ca/2016-01-27.html)
 
 1. Transactions. 
 Has come up on the Fedora tech call over the past few weeks. Working through a [CLAW use case](https://wiki.duraspace.org/display/FF/Islandora+CLAW+Transaction+Use+Case) for it. Jared and Nick brought it to the [Fedora Tech call last week](https://wiki.duraspace.org/display/FF/2016-01-21+-+Fedora+Tech+Meeting). Adam Soroka is joining here to talk through the details.
