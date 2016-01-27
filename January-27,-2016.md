@@ -23,6 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Nigel Banks
 
 ## Agenda
+[irc log](http://irclogs.islandora.ca/2016-01-27.html)
 
 1. Transactions
   * [Isolation](https://wiki.duraspace.org/display/FF/Islandora+CLAW+Transaction+Use+Case)
