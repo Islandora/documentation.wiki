@@ -36,7 +36,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Minutes
 
 1. Transactions. 
-Has come up on the Fedora tech call over the past few weeks. Working through a [CLAW use case](https://wiki.duraspace.org/display/FF/Islandora+CLAW+Transaction+Use+Case) for it. Jared and Nick brought it to the tech call. Adam Soroka is joining here to talk through the details.
+Has come up on the Fedora tech call over the past few weeks. Working through a [CLAW use case](https://wiki.duraspace.org/display/FF/Islandora+CLAW+Transaction+Use+Case) for it. Jared and Nick brought it to the [Fedora Tech call last week](https://wiki.duraspace.org/display/FF/2016-01-21+-+Fedora+Tech+Meeting). Adam Soroka is joining here to talk through the details.
   1. [Consistency](https://en.wikipedia.org/wiki/Consistency_(database_systems)): 
     
     **Diego**: When we are talking about consistency, are we talking about data or states? When something fails during a transaction. Doesn't think we should leave data to Fedora. Wants our state to stay the same if something fails. For example, Solr uses acid transactions. When you put something bad in Solr, the previous index stays consistent. You can add new data.
@@ -45,7 +45,7 @@ Has come up on the Fedora tech call over the past few weeks. Working through a [
 
     **Jared**: The key is that it's bad in the sense that the transaction cannot complete. We have data in Fedora. Whatever it is, if you open a transaction and try to take actions, and it doesn't take - Diego wants it to roll back. 
 
-    **Adam**: [Atomicity](https://en.wikipedia.org/wiki/Atomicity_(database_systems)) is the notion that either something works entirely or fails entirely. That's not consistency. Fedora has atomicity and will continue to do so. But it does not have data consistency in the API. If you offer data triple that make no sense, Fedora is fine with that, and that's how it should work. 
+    **Adam**: [Atomicity](https://en.wikipedia.org/wiki/Atomicity_(database_systems)) is the notion that either something works entirely or fails entirely. That's not consistency. Fedora has atomicity and will continue to do so. But it does not have data consistency in the API. If you offer data, triples that make no sense, Fedora is fine with that, and that's how it should work. 
 
     **Jared**: How about if we specify that we want in the use case as part of atomicity. To ensure that it is enshrined in our use case for Fedora.
 
@@ -65,7 +65,7 @@ Has come up on the Fedora tech call over the past few weeks. Working through a [
 
     **Adam**: Not in the Fedora conversation right now. Most are talking about network consistency. One way to distinguish  is that when we talk about transactions, acid, etc - we are not talking about the implementation. We have no idea if it's clustered or not. So the kind of consistency Danny is talking about is outside of the discussion because we're not aware of that part of the implementation- although a very important topic on its own. 
 
-    **Aaron**: Would add to that: Danny's consistency is from the [CAP theorem](https://en.wikipedia.org/wiki/CAP_theorem), so there's an unfortunate double use of the term "consistency" in the sense of [ACID](https://en.wikipedia.org/wiki/ACID) transcations. So if your replicas are not 'consistent', the implication is that you may have transactions that appear inter-meshed instead of synchronized. It touches more on [isolation](https://en.wikipedia.org/wiki/Isolation_(database_systems)) than consistency. 
+    **Aaron**: Would add to that: Danny's consistency is from the [CAP theorem](https://en.wikipedia.org/wiki/CAP_theorem), so there's an unfortunate double use of the term "consistency" in the sense of [ACID](https://en.wikipedia.org/wiki/ACID) transactions. So if your replicas are not 'consistent', the implication is that you may have transactions that appear inter-meshed instead of synchronized. It touches more on [isolation](https://en.wikipedia.org/wiki/Isolation_(database_systems)) than consistency. 
 
     **Danny**: Agreed on all that, including punting the topic. We're talking about what an implementation must provide. Is looking at, for our use case, that we need atomicity. Individual applications should provide the consistency that we're talking about today. So what about isolation? 
 
@@ -93,7 +93,7 @@ Has come up on the Fedora tech call over the past few weeks. Working through a [
 
     **Adam**: You definitely do not want to miss any important use cases. 
 
-    **Danny**: One of our angles is to take advantage of Drupal, which has a relational database. If we filter a lot of this stuff through mySQL, some of this may get taken care of. 
+    **Danny**: One of our angles is to take advantage of Drupal, which has a relational database. If we filter a lot of this stuff through MySQL, some of this may get taken care of. 
 
     **Diego**: Multi-sites could still be a problem. 
 
@@ -119,6 +119,6 @@ Has come up on the Fedora tech call over the past few weeks. Working through a [
 
    Danny's could merge first, then Nigel will integrate changes for Ansible.
 
-   Nigel has added alot of Docker stuff, changing roles to change what is provisioned based on architecture, etc. 
+   Nigel has added a lot of Docker stuff, changing roles to change what is provisioned based on architecture, etc. 
 
-   **_Consensus_**: Danny will submit a PR to Nigel's branch to review, if it is small then Nigel can integrate into his changes.
+   **_Consensus_**: Danny will submit a PR to review, if it is small then Nigel will integrate into his changes.
