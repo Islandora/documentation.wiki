@@ -14,6 +14,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. Next Sprint
+1. CLAW Lessons 
+1. Project Plan
+1.... (feel free to add agenda items)
 
 ## Minutes
