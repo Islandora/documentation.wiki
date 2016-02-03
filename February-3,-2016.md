@@ -16,6 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Sprint debrief
 2. Project Plan
-3. ... (feel free to add agenda items)
+3. Next Sprint
+4. ... (feel free to add agenda items)
 
 ## Minutes
