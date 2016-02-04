@@ -38,7 +38,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
     **Nigel** has been investigating Git sub-modules and sub-trees. If you are simply a consumer it is okay, but for developers there is a little more burden. But Nigel thinks it might be worth it. But there is also some catches, you have to keep the sub-trees clearly separated or you can't maintain external repositories on each of those sub-trees. Nigel feels that sub-modules are a little more work, but we are less likely to mess it up later. 
 
-    **Ben** says that is how they (Barnard) use it to deploy Islandora. **Danny**: If we want to get on Drupal.org we will need to split it up at some point. [Ben's repo](https://github.com/BarnardArchives/digitalcollections.barnard.edu) allows him to do a ```git submodules init```(sp?) when spinning up a new vagrant and it pulls the head of each defined submodules. Ben clarified that he runs a bash script to iterate through the submodule folders to fetch head on each.
+    **Ben** says that is how they (Barnard) use it to deploy Islandora. **Danny**: If we want to get on Drupal.org we will need to split it up at some point. [Ben's repo](https://github.com/BarnardArchives/digitalcollections.barnard.edu) allows him to do a ```git submodule init && git submodule update``` when spinning up a new vagrant and it pulls the head of each defined submodules. Ben clarified that he runs a bash script to iterate through the submodule folders to fetch head on each.
 
     **Nigel** feels like we are missing out on the additional Docker tooling that we could use with split up repositories. Which would provide us with essentially free continuous integration.
     
