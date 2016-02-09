@@ -15,6 +15,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Next Sprint
+  * https://github.com/Islandora-CLAW/CLAW/issues/132
+  * https://github.com/Islandora-CLAW/CLAW/issues/120
+  * Or should these go under item 4?
 2. [Chullo releases](https://github.com/Islandora-CLAW/chullo/issues/33#issuecomment-181841499)
 3. CLAW Lessons
 4. Project Plan
