@@ -18,6 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 2. [Chullo releases](https://github.com/Islandora-CLAW/chullo/issues/33#issuecomment-181841499)
 3. CLAW Lessons
 4. Project Plan
-5. ... (feel free to add agenda items)
+5. Update Terms of Reference or dissolve IG
+6. ... (feel free to add agenda items)
 
 ## Minutes
