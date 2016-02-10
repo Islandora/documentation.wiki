@@ -98,7 +98,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
    **Diego**: Is the length of an hour too short, too long?
 
-   **Danny**: More shorter sessions is probably better. **Nick** agrees. A little bit of a crash course. Like an appetizer. **Danny** Or tapas...
+   **Danny**: More shorter sessions is probably better. **Nick** agrees. A little bit of a crash course. Like an appetizer. Or tapas...
 
 5. Update Terms of Reference or dissolve IG
 
