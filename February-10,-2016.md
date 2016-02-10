@@ -23,6 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 4. Project Plan
 5. Update Terms of Reference or dissolve IG
 6. UUID predicate
-7. ... (feel free to add agenda items)
+7. Islandora namespace abbreviation
+8. ... (feel free to add agenda items)
 
 ## Minutes
