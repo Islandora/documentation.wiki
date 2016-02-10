@@ -17,6 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Islandora namespace abbreviation
  * PREFIX claw: <https://wherever/models#> ??
  * ..others ??
-2. ... (feel free to add agenda items)
+2. Project Plan / Services Document
+ 1. What are something discreet pieces of code we'd like to work on.
 
 ## Minutes
