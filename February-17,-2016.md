@@ -14,7 +14,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Ed Fujikawa
 * Nigel Banks
 * Diego Pino Navarro
-* Melissa Manez
+* Melissa Anez :joy_cat:
 * Danny Lamb
 * Jared Whiklo :pencil2: :sparkles: 
 
