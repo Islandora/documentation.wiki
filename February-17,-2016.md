@@ -18,6 +18,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
  * PREFIX claw: <https://wherever/models#> ??
  * ..others ??
 2. Project Plan / Services Document
- 1. What are something discreet pieces of code we'd like to work on.
+ * What are something discreet pieces of code we'd like to work on
+3. Sprint updates
+4. CLAW Lessons (updates)
+5. ... (anything you want to add!)
 
 ## Minutes
