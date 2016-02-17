@@ -20,6 +20,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 2. Project Plan / Services Document
  * What are something discreet pieces of code we'd like to work on
 3. Sprint updates
+ * link rel="" for indirect containers definition.
 4. CLAW Lessons (updates)
 5. ... (anything you want to add!)
 
