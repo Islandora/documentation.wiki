@@ -74,7 +74,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
     Idea is to have your data model built on top of ontologies which are resources inside your repository. Being able to extend and create new data models without creating new hard-coded data models.
 
-    (_this blurb was written by Jared and may not reflect any form of reality as presented in the the attached paper_)
+    (_this blurb was written by Jared and may not reflect any form of reality as presented in the attached paper_)
 
 6. **Danny** wrote up a short blurb in the project plan around _Improved Sync_, copied here for visibility:
 
