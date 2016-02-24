@@ -35,7 +35,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Sprint updates
   * Nick gave an overview of what the sprint team has been working on for this sprint
-  * The example pull requests are to demonstrate dependency injection. This is based on [conversations Danny, Diego, and Jared were having yesterday (Feb. 23, 2016) in irc](https://github.com/Islandora-CLAW/CLAW/pull/158).
+  * The example pull requests are to demonstrate dependency injection. This is based on [conversations Danny, Diego, and Jared were having yesterday (Feb. 23, 2016) in irc](http://irclogs.islandora.ca/2016-02-23.html).
 * Danny walk through the example pull requests above
   * #36: basically a UUID generator
   * #36: ...and use for type checking
