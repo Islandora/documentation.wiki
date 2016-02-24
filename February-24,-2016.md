@@ -17,6 +17,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Sprint updates
   * https://github.com/Islandora-CLAW/CLAW/milestones
   * Yak shaving; controllers, injection, for fun and middleware profit
+    * https://github.com/Islandora-CLAW/CLAW/pull/159
+    * https://github.com/Islandora-CLAW/chullo/pull/36
 2. Project plan
 3. ... (feel free to add agenda items)
 
