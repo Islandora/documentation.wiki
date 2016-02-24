@@ -16,6 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Ed Fujikawa
 * Ben Rosner
 * Mark Cooper
+* Nigel Banks
 * Danny Lamb :star:
 * Nick Ruest :star:
 
