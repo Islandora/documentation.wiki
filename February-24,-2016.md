@@ -27,7 +27,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Yak shaving; controllers, injection, for fun and middleware profit
     * https://github.com/Islandora-CLAW/CLAW/pull/159
     * https://github.com/Islandora-CLAW/chullo/pull/36
-2. Project plan
+2. CLAW Lessons update
 3. ... (feel free to add agenda items)
 
 ## Minutes
