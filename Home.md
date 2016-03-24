@@ -11,6 +11,8 @@
   * http://Islandora-CLAW.github.io/CLAW
 * Islandora 7.x-2.x Sandbox
   * http://future.islandora.ca/
+* Using CLAW PHP Microservices
+  * https://github.com/Islandora-CLAW/CLAW/wiki/Using-CLAW-PHP-Microservices
 
 ***
 ### Islandora 7.x-2.x Tech Calls
