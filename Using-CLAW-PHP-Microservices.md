@@ -125,7 +125,7 @@ This makes use of the [ResourceService](https://github.com/whikloj/islandora/tre
 
     `curl -i -XPUT -H"Content-type: text/turtle" --data-binary "@object.ttl" http://localhost:8282/islandora/resource//object1`
 
-    **Important** to use the **PUT** HTTP method you need to have **2** backslashes between `resource` and the name of the object.
+    **Important** to use the **PUT** HTTP method to create a resource at the **root** level, you need to have **2** backslashes between `resource` and the name of the object.
 
 If all goes well you should see something like:
 
