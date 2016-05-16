@@ -23,7 +23,7 @@ All of these examples are using the PHP microservices. This is **not** using the
 
     ```
 cd CLAW
-git checkout sprint-002
+git checkout -b sprint-002 origin/sprint-002
 ```
  2. Go to the **install** sub-directory and start the vagrant virtual machine.
 
