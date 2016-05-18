@@ -18,3 +18,7 @@
 ### Islandora 7.x-2.x Tech Calls
 - [[2015]]
 - [[2016]]
+
+### Developer Resources
+- http://stephencoakley.com/2015/06/11/integrating-guzzle-6-asynchronous-requests-with-reactphp
+- http://composer.json.jolicode.com/
