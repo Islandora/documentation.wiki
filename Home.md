@@ -1,4 +1,4 @@
-## Welcome to the islandora wiki!
+## Welcome to the CLAW wiki!
 
 ### Resources 
 * Islandora Mailing List:  
