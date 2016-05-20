@@ -6,7 +6,7 @@
 * Islandora Development Mailing List:  
   * http://groups.google.com/group/islandora-dev  
 * Islandora Homepage:  
-  * http://islandora.ca  
+  * http://islandora.ca/CLAW
 * Islandora 7.x-2.x Documentation 
   * http://Islandora-CLAW.github.io/CLAW
 * Islandora 7.x-2.x Sandbox
