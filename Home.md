@@ -13,6 +13,8 @@
   * http://future.islandora.ca/
 * Using CLAW PHP Microservices
   * https://github.com/Islandora-CLAW/CLAW/wiki/Using-CLAW-PHP-Microservices
+* Use Case Template
+  * https://github.com/Islandora-CLAW/CLAW/wiki/Use-Case-template
 
 ***
 ### Islandora 7.x-2.x Tech Calls
