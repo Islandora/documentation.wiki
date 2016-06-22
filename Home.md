@@ -17,7 +17,7 @@
   * https://github.com/Islandora-CLAW/CLAW/wiki/Use-Case-template
 
 ***
-### Islandora 7.x-2.x Tech Calls
+### Islandora CLAW Tech Calls
 - [[2015]]
 - [[2016]]
 
