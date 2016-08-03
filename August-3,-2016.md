@@ -23,5 +23,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   2. Content Modeling
   3. Revisit API Design
   4. Revisit RDFUI / RDFUI Builder
+  5. Revisit Install Procedure
 
 ## Minutes
