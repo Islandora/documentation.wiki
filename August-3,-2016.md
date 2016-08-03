@@ -20,7 +20,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. What it means to have a tech lead
 2. MVP with Drupal 8
   1. Revisit Architecture
-  2. Revisit API Design
-  3. Revisit RDFUI / RDFUI Builder
+  2. Content Modeling
+  3. Revisit API Design
+  4. Revisit RDFUI / RDFUI Builder
 
 ## Minutes
