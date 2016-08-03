@@ -16,6 +16,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Tell Danny what he has missed
-1. ... (feel free to add agenda items)
+2. What it means to have a tech lead
+3. MVP with Drupal 8
+  1. Revisit Architecture
+  2. Revisit API Design
+  3. Revisit RDFUI / RDFUI Builder
 
 ## Minutes
