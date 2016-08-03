@@ -127,7 +127,7 @@ Checks in to see if everyone is cool with this or concerned about having their w
 
 **Danny**: There's a lot we could talk about. Too much. Drops a bunch of acronyms and tools that are definitely not spelled like they sound, to make the notetaker's life interesting; Swagger, RAML.
 
-**Nick**: Reminds us that [Format Policy Registry](https://gitlab.amherst.edu/acdc/repository-extension-services/) is a thing. Also: [ldpath](http://marmotta.apache.org/ldpath/) (and blogged by [Chris Beer](http://blog.cbeer.info/2015/ldpath/)).
+**Nick**: Reminds us that Format Policy Registry is a thing, and shared a [link](https://gitlab.amherst.edu/acdc/repository-extension-services/) the Amherst repository extensions work. Also: [ldpath](http://marmotta.apache.org/ldpath/) (and blogged by [Chris Beer](http://blog.cbeer.info/2015/ldpath/)).
 
 **Aaron**: The ldpath that currently works with Fedora paths doesn't quite work. Ok for demos, but he is working on something more functional. It's like XPath, but XPath that can go out and walk the linked data cloud. 
 
