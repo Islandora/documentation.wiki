@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. Should we switch to using [Gradle](http://gradle.org) as a build/test system for JAVA code? See [#348](https://github.com/Islandora-CLAW/CLAW/issues/348) and [#363](https://github.com/Islandora-CLAW/CLAW/issues/363) and [#16](https://github.com/Islandora-CLAW/Alpaca/pull/16). 
+2. ... (feel free to add agenda items)
 
 ## Minutes
