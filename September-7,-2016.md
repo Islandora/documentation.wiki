@@ -23,7 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Nat Kanthan
 - Kim Pham
 - Caden Armstrong
-- Melissan Anez
+- Melissa Anez
 
 
 ## Agenda
