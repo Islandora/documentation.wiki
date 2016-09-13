@@ -16,6 +16,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. RDF Inference, part 1: What is inference? What is simple RDFS Entailment?
-2. ... (feel free to add agenda items)
+2. September Sprint; September 19 - October 3
+  - Sprint objectives
+  - [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestone/13)
+  - [Sprint sign-up](https://docs.google.com/spreadsheets/d/1hVeyoiSNNBk8RvtUAZxYQ57QURx89JFFzNey0yOUzcg/edit#gid=327993656)
+3. ... (feel free to add agenda items)
 
 ## Minutes
