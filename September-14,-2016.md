@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. RDF Inference, part 1: What is inference? What is simple RDFS Entailment?
+2. ... (feel free to add agenda items)
 
 ## Minutes
