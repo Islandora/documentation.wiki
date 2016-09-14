@@ -34,6 +34,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   - Sprint objectives
   - [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestone/13)
   - [Sprint sign-up](https://docs.google.com/spreadsheets/d/1hVeyoiSNNBk8RvtUAZxYQ57QURx89JFFzNey0yOUzcg/edit#gid=327993656)
-4. ... (feel free to add agenda items)
+4. Fedora Import/Export sprint
+  - [Phase 1 report out](https://groups.google.com/forum/#!topic/fedora-community/YXQntDuGhAo)
+  - Penn State sprint, September 19-23, 2016
+5. ... (feel free to add agenda items)
 
 ## Minutes
