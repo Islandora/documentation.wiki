@@ -12,6 +12,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+- Nick Ruest
+- Danny Lamb
+- NatKeeran
+- Marcus Barnes
+- Caden Armstrong
+- Aaron Coburn
+- Ryan Townshend
+- Jared Whiklo
+- Melissa Anez
+- Ed Fugikawa
+- Kim Pham :star: 
 
 ## Agenda
 
