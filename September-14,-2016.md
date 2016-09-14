@@ -40,3 +40,104 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 5. ... (feel free to add agenda items)
 
 ## Minutes
+
+_1. RDF Inference_
+
+* Talk about OWL and inference on IRC, questions about it
+
+Aaron:
+
+* Inference
+** If you have an RDF graph, the whole point of inference is to take existing RDF triples and make more triples. For instance if a triple that says if something is a dc:terms title via inference we will know dc:terms title will be the same as a dc:title
+
+* RDFS entailment
+** RDFS is a small vocabulary, 4 relevant properties -  rdfs:range, rdfs:domain, subclassof, subpropertyof
+using SKOS vocab and using SKOS broader, note in ontology if domain skos:concept and range skos:concept, not in subject or object
+** With RDFS entailment (a kind of inference), without stating that a subject resourceis a skos:concept we know that it is because it's using skos:broader with rdfs:domain and rdfs:range skos:concept
+** thus an additional triple rdf:type appears
+** with RDFS entailment in a lot of cases, you don't need to indicate an rdf:type of a particular resource, in a lot of cases it's inferred
+** you have a minimal graph that contains all semantic meaning of entailed graph, and you don't need to include all of the triples becuase it's going to be inferred
+
+Danny: OOP terms, is this something that could be essentially used if you say that a domain of a property is a deep down sub-class, pcdm:object e.g. and you give property islandora:image, saying you can pass in a child class and it would understand that?
+
+Aaron: If you're using simple RDFS it gets more complicated with OWL union sets. you don't have to pass in anything in terms of types. e.g. some resource pcdm:hasfile you don't ahve to use pcdm file or object or any of those because they're all inferred
+
+Danny: & you don't have to put them in fedora? (no)
+
+Danny: how about polymorphism, a service that works on ore:aggregates, instead provide to that service a way to look for all infant PCDM objects
+
+Aaron: API-X service binds to ORE aggregates. your resource uses pcdm:hasmember but we dont use pcdm at all. In RDFs entailment pcdm:hasmember is subclass of ore:aggregates, with pcdm:object domain, ore:aggregates domain ore:aggregation (sic). For pcdm:hasfile via inference (api-x) you will know that that resource is in fact an ore:aggregation (sic)
+
+Danny: can you catch the inference from something else entirely?
+
+Aaron: Sure. The inference engine needs to be fed this information (e.g. OWL imports, load ontologies into triplestore, in code)
+
+Danny: What is the cutoff point where RDFs entailment not enough? need to use something more complex?
+
+Aaron: api-x has a particular service that binds to an ore:aggregate, can use RDFs entialment to get to an aggregate. To bind to more complicated entities, e.g. an ore:aggregate that has at least 5 pcdm members, subject is individuals or list of authors. Not taking just the type of object but also structural characteristics. A complete object could have a preflabel, dcterms:subject etc. you can use an OWL:restriction, restrict objects that meet the following criteria = structural typing.
+
+Danny: If we wrote our own ontology for our own types of objects, unless we want to validate/confirm structure we could get away with just RDFS?
+
+Aaron: For most ontologies where you describe a hierarchy of properties/subproperties classes/subclasses, RDFs pretty complete. For defining structural typing you would need OWL for something more expressive. Lots of triplestores support RDFs, some OWL. Full OWL is computationally expensive.
+
+Aaron: Certain classes of OWL FULL are theoretical, no actual full Free open source implementation
+
+Jared: so do you see a need for OWL for PCDM? or just RDFS
+
+Aaron: PCDM could use some OWL, pcdm:collection can have hasMember to an object, but pcdm:object can also hasMember to fileset or file. Once you start to introduce "or" operators, things get complex, OWL comes in here
+
+pcdm:hasmember some other resource, what can I say about those two things if I know that the object is a collection, in principle infer that the subject is also a collection, if subject is a pcdm:bject should be able to infer this. Right now it falls back on ore:aggregate.
+
+Jared: So a collection in pcdm can hold an object or another collection, object can hold an object but not hold a collection.
+
+Aaron: pretty sure in OWL you can enforce this (where's Diego when you need him?)
+
+Danny: even though at this point triplestore doesn't drive display, performance wise is it hog to use a triplestore (e.g. Fuseki)?
+
+Aaron: You could cache it. Use as few triples as possible in fedora, when a new resource is created message goes out, triplsetore populated, get callback, query entailed graph (rather than minimal) do stuff with json-ld,get cached with document store/drupal and what will drive the downstream application.
+
+_2. API-X? See Issue on github_
+
+Danny: General interest but there was no definitive confirmation if we're going to use it. API-X all comes down to notion of microservices, small services but if you have them working on Fedora resources then it's tightly coupled with that, not good. You make small services that work on things like imagemagick convert etc. endpoint to post an image spitting out a thumbnail service. To invoke that service on a Fedora object, use API-X. API-X is a proxy that sits in front of fedora, with additional routes added, path to resource but then /thumbnailservice will actually go and pull out of fedora, pass it to small little service that works on images.
+
+Breaks services apart. Can be a component for registering/unregistering services. Make a new route to pass object to fedora, which is an extension. You can bind extensions to services with API-X, which has profound implications - e.g. derivative generation from preservation master by working on object and passing it to fedora
+
+Dannt to all: Asked about API-X on github, claw committers approve, asking for additional opinions.
+
+Jared: worse case scenario archivematica format policy registry service, best case scenario anyone can write service in spec and plug it in.
+
+Danny: e.g. FITS server, want to execute on fedora resources. it standardizes us to something and service oriented architecture principles
+
+Action: We're going to use it
+
+3. September Sprint; September 19 - October 3
+Sprint objectives
+Sprint Milestone
+Sprint sign-up
+
+Danny:
+* have MVP document hopefully by Friday, read and comment on document and discuss
+* discuss authorization schemes (webac etc)
+* review diego PR drupal 8
+* automating CLAW documentation
+
+Nick:
+* testing of Diego, one outstanding PR on vagrant, when merged will be easier to pull PR and spin up environment
+* sprint sign up sheets https://docs.google.com/spreadsheets/d/1hVeyoiSNNBk8RvtUAZxYQ57QURx89JFFzNey0yOUzcg/edit#gid=327993656. sign up by end of Thursday, will schedule a sprint kickoff call on Monday
+* should discuss MVP document for Monday sprint call
+* daily standups
+* you can sign up and be an observer as well
+
+Danny:
+* sign up participate in discussions you do not necessarily need to code,
+
+_4. Fedora Import/Export sprint_
+Phase 1 report out
+Penn State sprint, September 19-23, 2016
+
+Nick:
+* report out about phase I
+* next week monday-friday will be working on the project again. Esme, Nick, Andrew Woods, Jon Stroop, Adam Wead working on bugs, also starting phase II - bagit support
+* everyone please feel free to keep an eye on it, also invitaton to become a stakeholder, become a tester
+
+End: 13:45 EDT
