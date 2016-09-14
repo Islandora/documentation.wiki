@@ -50,7 +50,7 @@ _1. RDF Inference_
 Aaron:
 
 * Inference
-  * If you have an RDF graph, the whole point of inference is to take existing RDF triples and make more triples. For instance if a triple that says if something is a `dcterms:title` via inference we will know that the literal object of `dcterms:title` will also be the object of `dc:title`.
+  * If you have an RDF graph, the whole point of inference is to take existing RDF triples and make more triples. For instance if a resource has this triple: `<> dcterms:title "A Title"@en .`, we know via inference, that we also have this triple: `<> dc:title "A Title"@en .`. That is because `dcterms:title rdfs:subPropertyOf dc:title`.
 
 * RDFS entailment
   * RDFS is a small vocabulary, 4 relevant properties -  `rdfs:range`, `rdfs:domain`, `rdfs:subClassOf`, `rdfs:subPropertyOf`
