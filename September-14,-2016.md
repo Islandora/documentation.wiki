@@ -125,11 +125,11 @@ Nick:
 * testing of Diego, one outstanding PR on vagrant, when merged will be easier to pull PR and spin up environment
 * sprint sign up sheets https://docs.google.com/spreadsheets/d/1hVeyoiSNNBk8RvtUAZxYQ57QURx89JFFzNey0yOUzcg/edit#gid=327993656. sign up by end of Thursday, will schedule a sprint kickoff call on Monday
 * should discuss MVP document for Monday sprint call
-* daily standups
+* planning for daily standups
 * you can sign up and be an observer as well
 
 Danny:
-* sign up participate in discussions you do not necessarily need to code,
+* sign up participate in discussions you do not necessarily need to code
 
 _4. Fedora Import/Export sprint_
 
