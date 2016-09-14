@@ -14,7 +14,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 - Nick Ruest
 - Danny Lamb
-- Nat Keeran
+- Natkeeran Kanthan
 - Marcus Barnes
 - Caden Armstrong
 - Aaron Coburn
