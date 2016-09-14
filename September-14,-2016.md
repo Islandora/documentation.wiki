@@ -50,12 +50,12 @@ _1. RDF Inference_
 Aaron:
 
 * Inference
-  * If you have an RDF graph, the whole point of inference is to take existing RDF triples and make more triples. For instance if a triple that says if something is a `dc:terms` title via inference we will know `dc:terms` title will be the same as a `dc:title`
+  * If you have an RDF graph, the whole point of inference is to take existing RDF triples and make more triples. For instance if a triple that says if something is a `dcterms:title` via inference we will know that the literal object of `dcterms:title` will also be the object of `dc:title`.
 
 * RDFS entailment
-  * RDFS is a small vocabulary, 4 relevant properties -  `rdfs:range`, `rdfs:domain`, `subclassof`, `subpropertyof`
-using SKOS vocab and using SKOS broader, note in ontology if domain `skos:concept` and range `skos:concept`, not in subject or object
-  * With RDFS entailment (a kind of inference), without stating that a subject resource is a skos:concept we know that it is because it's using `skos:broader` with `rdfs:domain` and `rdfs:range` `skos:concept`
+  * RDFS is a small vocabulary, 4 relevant properties -  `rdfs:range`, `rdfs:domain`, `rdfs:subClassOf`, `rdfs:subPropertyOf`
+using SKOS vocab and using `skos:broader`, note in ontology if domain `skos:Concept` and range `skos:Concept`, not in subject or object
+  * With RDFS entailment (a kind of inference), without stating that a subject resource is a `skos:Concept` we know that it is because it's using `skos:broader` with `rdfs:domain` and `rdfs:range` `skos:Concept`
   * thus an additional triple `rdf:type` appears
   * with RDFS entailment in a lot of cases, you don't need to indicate an `rdf:type` of a particular resource, in a lot of cases it's inferred
   * you have a minimal graph that contains all semantic meaning of entailed graph, and you don't need to include all of the triples because it's going to be inferred
@@ -66,17 +66,17 @@ Aaron: If you're using simple RDFS it gets more complicated with OWL union sets.
 
 Danny: & you don't have to put them in fedora? (no)
 
-Danny: how about polymorphism, a service that works on `ore:Aggregates`, instead provide to that service a way to look for all infant PCDM objects
+Danny: how about polymorphism, a service that works on `ore:aggregates`, instead provide to that service a way to look for all infant PCDM objects
 
-Aaron: API-X service binds to ORE aggregates. your resource uses `pcdm:hasMember` but we don't use PCDM at all. In RDFs entailment `pcdm:hasMember` is subclass of ore:aggregates, with `pcdm:Object` domain, `ore:Aggregates` domain ore:aggregation. For `pcdm:hasFile` via inference (API-X) you will know that that resource is in fact an `ore:Aggregation`
+Aaron: API-X service binds to `ore:Aggregation`. your resource uses `pcdm:hasMember` but we don't use PCDM classes at all. In RDFs entailment `pcdm:hasMember` is a subclass of `ore:aggregates`, with `pcdm:Object` domain, `ore:Aggregates` domain for `ore:aggregation`. For `pcdm:hasFile` via inference (API-X) you will know that that resource is in fact an `ore:Aggregation`
 
 Danny: can you catch the inference from something else entirely?
 
-Aaron: Sure. The inference engine needs to be fed this information (e.g. OWL imports, load ontologies into triplestore, in code)
+Aaron: Sure. The inference engine needs to be fed this information (e.g. `owl:imports`, load ontologies into triplestore, in code)
 
 Danny: What is the cutoff point where RDFS entailment not enough? need to use something more complex?
 
-Aaron: API-X has a particular service that binds to an ore:aggregate, can use RDFs entailment to get to an aggregate. To bind to more complicated entities, e.g. an `ore:Aggregate` that has at least 5 pcdm members, subject is individuals or list of authors. Not taking just the type of object but also structural characteristics. A complete object could have a preflabel, `dcterms:subject` etc. you can use an `owl:restriction`, restrict objects that meet the following criteria = structural typing.
+Aaron: API-X has a particular service that binds to an `ore:Aggregation`, can use RDFs entailment to get to an aggregate. To bind to more complicated entities, e.g. an `ore:Aggregation` that has at least 5 pcdm members, subject is individuals or list of authors. Not taking just the type of object but also structural characteristics. A complete object could have a `skos:prefLabel`, `dcterms:subject` etc. you can use an `owl:Restriction`, restrict objects that meet the following criteria = structural typing.
 
 Danny: If we wrote our own ontology for our own types of objects, unless we want to validate/confirm structure we could get away with just RDFS?
 
@@ -88,7 +88,7 @@ Jared: so do you see a need for OWL for PCDM? or just RDFS
 
 Aaron: PCDM could use some OWL, `pcdm:Collection` can have `pcdm:hasMember` to an object, but `pcdm:Object` can also `pcdm:hasMember` to `pcdm:FileSet` or file. Once you start to introduce "or" operators, things get complex, OWL comes in here
 
-e.g. `pcdm:hasMember` to some other resource, what can I say about those two things if I know that the object is a collection? in principle you can infer that the subject is also a collection, if subject is a `pcdm:Object` should be able to infer this. Right now it falls back on ore:aggregate.
+e.g. `pcdm:hasMember` to some other resource, what can I say about those two things if I know that the object is a collection? in principle you can infer that the subject is also a collection, if subject is a `pcdm:Object` should be able to infer this. Right now it falls back on `ore:aggregates`.
 
 Jared: So a collection in PCDM can hold an object or another collection, object can hold an object but not hold a collection.
 
