@@ -48,15 +48,15 @@ _1. RDF Inference_
 Aaron:
 
 * Inference
-** If you have an RDF graph, the whole point of inference is to take existing RDF triples and make more triples. For instance if a triple that says if something is a dc:terms title via inference we will know dc:terms title will be the same as a dc:title
+  * If you have an RDF graph, the whole point of inference is to take existing RDF triples and make more triples. For instance if a triple that says if something is a dc:terms title via inference we will know dc:terms title will be the same as a dc:title
 
 * RDFS entailment
-** RDFS is a small vocabulary, 4 relevant properties -  rdfs:range, rdfs:domain, subclassof, subpropertyof
+  * RDFS is a small vocabulary, 4 relevant properties -  rdfs:range, rdfs:domain, subclassof, subpropertyof
 using SKOS vocab and using SKOS broader, note in ontology if domain skos:concept and range skos:concept, not in subject or object
-** With RDFS entailment (a kind of inference), without stating that a subject resourceis a skos:concept we know that it is because it's using skos:broader with rdfs:domain and rdfs:range skos:concept
-** thus an additional triple rdf:type appears
-** with RDFS entailment in a lot of cases, you don't need to indicate an rdf:type of a particular resource, in a lot of cases it's inferred
-** you have a minimal graph that contains all semantic meaning of entailed graph, and you don't need to include all of the triples becuase it's going to be inferred
+  * With RDFS entailment (a kind of inference), without stating that a subject resourceis a skos:concept we know that it is because it's using skos:broader with rdfs:domain and rdfs:range skos:concept
+  * thus an additional triple rdf:type appears
+  * with RDFS entailment in a lot of cases, you don't need to indicate an rdf:type of a particular resource, in a lot of cases it's inferred
+  * you have a minimal graph that contains all semantic meaning of entailed graph, and you don't need to include all of the triples becuase it's going to be inferred
 
 Danny: OOP terms, is this something that could be essentially used if you say that a domain of a property is a deep down sub-class, pcdm:object e.g. and you give property islandora:image, saying you can pass in a child class and it would understand that?
 
