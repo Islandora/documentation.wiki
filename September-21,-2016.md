@@ -11,14 +11,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-* Mark Cooper
-* Danny Lamb
-* Marcus Barnes
-* Kim Pham
-* Natkeeran Ledchumykanthan
-* Bryan Brown
-* Jared Whiklo
-* Audrey 
+- Audrey Templeton
+- Jared Whiklo
+- Daniel Lamb
+- Marcus Barnes
+- Kim Pham
+- Caden Armstrong
+- Natkeeran Ledchumykanthan
+- Ed Fugikawa
+- Mark Cooper
+- Diego Pino
+- Melissa Anez
 
 ## Agenda
 
