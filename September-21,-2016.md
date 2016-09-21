@@ -15,6 +15,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Closed [#357](https://github.com/Islandora-CLAW/CLAW/issues/357), but now have [#375](https://github.com/Islandora-CLAW/CLAW/issues/375)
+1. [Auth Talk](https://github.com/Islandora-CLAW/CLAW/issues/372)
+  - Need to define scope for dev environment
+  - How far do we go?  Preserve users in addition to content.  How much do we expect to be done as backups / features on Drupal level?
 1. ... (feel free to add agenda items)
 
 ## Minutes
