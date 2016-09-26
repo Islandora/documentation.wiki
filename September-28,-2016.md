@@ -16,12 +16,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Fedora Import/Export
-  - [Penn State Concentrate report](https://groups.google.com/d/msg/islandora/sU0na35e1MY/_F1AMIr1BAAJ)
-  - [Phase 1 report](https://groups.google.com/d/msg/fedora-community/_f5sT0Z0UVI/lqsm0zUqAQAJ)
-  - [Phase 2 planning](https://groups.google.com/d/msg/fedora-community/FEUmoVKX5BQ/38iHg4MwAQAJ)
+  - [Penn State Concentrate; report](https://groups.google.com/d/msg/islandora/sU0na35e1MY/_F1AMIr1BAAJ)
+  - [Phase 1; report](https://groups.google.com/d/msg/fedora-community/_f5sT0Z0UVI/lqsm0zUqAQAJ)
+  - [Phase 2; planning](https://groups.google.com/d/msg/fedora-community/FEUmoVKX5BQ/38iHg4MwAQAJ)
 2. Determine where json-ld repository should go?
   - Move to Islandora-CLAW as a stand alone repo?
-  - Move to Islandora-CLAW/islandora as a sub-module
+  - Move to Islandora-CLAW/islandora as a sub-module?
   - Something else?
 3. ... (feel free to add agenda items)
 
