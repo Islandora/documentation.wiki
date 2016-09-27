@@ -23,6 +23,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   - Move to Islandora-CLAW as a stand alone repo?
   - Move to Islandora-CLAW/islandora as a sub-module?
   - Something else?
-3. ... (feel free to add agenda items)
+3. Documentation
+  - [Does CLAW documentation need to be tied to a version number](https://github.com/Islandora-CLAW/CLAW/issues/265#issuecomment-249824803)?
+  - Should we remove any 7.x-2.x documentation?
+  - Depending on the above, should we pull down future.islandora.ca?
+4. ... (feel free to add agenda items)
 
 ## Minutes
