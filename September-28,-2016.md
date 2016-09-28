@@ -28,6 +28,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   - [Does CLAW documentation need to be tied to a version number](https://github.com/Islandora-CLAW/CLAW/issues/265#issuecomment-249824803)?
   - Should we remove any 7.x-2.x documentation?
   - Depending on the above, should we pull down future.islandora.ca?
-4. ... (feel free to add agenda items)
+4. [PCDM Community Call; October 6th](https://github.com/duraspace/pcdm/wiki/October-6%2C-2016)
+5. ... (feel free to add agenda items)
 
 ## Minutes
