@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 2. [Add OCR Service](https://github.com/Islandora-CLAW/CLAW/issues/389)
 3. [~~Prune Alpaca~~ Shearing an Alpaca](https://github.com/Islandora-CLAW/CLAW/issues/387)
 4. [MVP Discussion](https://docs.google.com/document/d/19Jn9o-QFM-maBNjLu-heRh95Gnw65kL4fzq_iO-BajI/edit?usp=sharing)
+5. [Solr version](https://github.com/Islandora-CLAW/CLAW/issues/379)
 5. ... (feel free to add agenda items)
 
 ## Minutes
