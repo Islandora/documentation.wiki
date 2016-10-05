@@ -14,6 +14,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 * Nick Ruest
 * Danny Lamb
+* Bryan Brown
+* Mark Cooper
+* Jared Whiklo :star2: 
+* Marcus Barnes
+* Don Richards
+* Natkeeran Ledchumykanthan
+* Ed Fugikawa
+* Deoyani 
 
 ## Agenda
 
