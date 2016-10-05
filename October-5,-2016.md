@@ -21,7 +21,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Don Richards
 * Natkeeran Ledchumykanthan
 * Ed Fugikawa
-* Deoyani 
+* Deoyani Nandrekar Heinis
+* Aaron Coburn
 
 ## Agenda
 
@@ -33,10 +34,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 5. ... (feel free to add agenda items)
 
 ## Minutes
+[irclog](http://irclogs.islandora.ca/2016-10-05.html)
 
 1. Chair
 
-     Assume this will be Danny, but does anyone want to chair.
+     Assume this will be Danny, but does anyone want to chair?
+     
+     Danny will chair, and send out the meeting highlights to both lists.
 
      Also if there is something **you** would like to discuss, please add it to a [future agenda](https://github.com/Islandora-CLAW/CLAW/wiki/2016). 
 
@@ -44,11 +48,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
     Trying to get ready for API-X. Prune the stuff we don't need, and add in new requirements. Also adding some of Amherst College's (Aaron's) work. Clearing the path to start working on future services. Removed stuff we used to execute PHP in Camel. We can get it back, but it doesn't look like that is part of the plan.
 
-     Now that Salmon is removed from Alpaca, we are going to remove the root karaf resource/gradle build so both of these services can reference. 
+    Now that Salmon is removed from Alpaca, we are going to remove the root karaf resource/gradle build so both of these services can reference. 
 
     We moved from Maven to Gradle for Alpaca, and we will do that in Salmon but should we do that first.
 
-    Pushing SNAPSHOT artifacts to Sonatype
+    Pushing SNAPSHOT artifacts to Sonatype (https://github.com/Islandora-CLAW/CLAW/issues/363)
 
     To avoid building all the artifacts you want to test. Especially for API-X stuff
 
@@ -56,13 +60,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
     This will be an API-X service, but getting the API well defined is the key. 
 
-    Would this do PDF OCR? No that would be a separate service. That uses GhostScript or something.
+    Would this do PDF OCR? No that would be a separate service. That uses `ghostScript` or `pdftotext`.
 
     It will do some sort of check to determine what services are available (through API-X) to that type.
 
     Suggesting we start with the OCR service as that is the one we are going to write. Amherst already has an image service in place, so this would be very similar but use tesseract.
 
-    FITS Web Service produces XML, so once FITS produces its output we need to map the contents to RDF. That still needs to be decided on.
+    FITS Web Service produces XML, so once FITS produces its output we need to map the contents to RDF. Which still needs to be implemented.
 
     Basic workflow : File comes in check what you can do, go off and do those things, but then what do you do with the results of these API-X services.
 
@@ -74,7 +78,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
      There are lots of issues that could occur and become obvious as you implement, we will hold these discussions to the Github tickets. 
 
-     Add desires for the OCR service API on the ticket.
+     TODO: Add desires for the OCR service API on the ticket.
 
 4. MVP - https://docs.google.com/document/d/19Jn9o-QFM-maBNjLu-heRh95Gnw65kL4fzq_iO-BajI/edit?usp=sharing
 
