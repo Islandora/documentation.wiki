@@ -17,6 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. How to proceed with [#372](https://github.com/Islandora-CLAW/CLAW/issues/372) (nruest)
 2. Discuss: "[What routes do we provide for FedoraResource entities](https://github.com/Islandora-CLAW/CLAW/issues/398)" (nruest)
-3. ... (feel free to add agenda items)
+3. Discuss Islandora Metadata Interest Group's wish to support CLAW efforts somehow.
+4. ... (feel free to add agenda items)
 
 ## Minutes
