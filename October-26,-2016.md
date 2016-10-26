@@ -12,6 +12,20 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Nick Ruest
+* Don Richards
+* Jared Whiklo :star: 
+* Amanda Lehman
+* Tom Shorock
+* Ed Fugikawa
+* John Green
+* Marcus Barnes
+* Bryan Brown
+* Danny Lamb
+* Natkeeran
+* Melissa Anez
+* Aaron Coburn
+
 
 ## Agenda
 
