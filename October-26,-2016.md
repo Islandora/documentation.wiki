@@ -18,7 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Amanda Lehman
 * Tom Shorock
 * Ed Fugikawa
-* John Green
+* Jon Green
 * Marcus Barnes
 * Bryan Brown
 * Danny Lamb
