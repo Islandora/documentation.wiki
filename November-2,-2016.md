@@ -15,6 +15,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. [Vagrant -> 16.04](https://github.com/Islandora-CLAW/CLAW/pull/408)
+2. [Vagrant -> Solr 6.+](https://github.com/Islandora-CLAW/CLAW/pull/407)
+3. ... (feel free to add agenda items)
 
 ## Minutes
