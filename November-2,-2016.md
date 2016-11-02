@@ -23,6 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Jared Whiklo
 * Melissa Anez
 * Jon Green
+* Tom Shorock
 
 ## Agenda
 
