@@ -24,6 +24,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Melissa Anez
 * Jon Green
 * Tom Shorock
+* Mark Cooper
 
 ## Agenda
 
