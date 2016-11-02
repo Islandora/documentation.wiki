@@ -55,7 +55,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 4. ... (feel free to add agenda items) - https://github.com/Islandora-CLAW/CLAW/issues/398
 
-  Danny: I am running into an issues mapping routes and operations (CRUD) for entity resources.  Druapl needs to know type of entity and the bundle (entity type) to create a new entity resource.  Currently drupal expects a URI local to its installation (ex :http//mydomain:8080/rest/type/node/page).  This is problematic because the ontology required by the drupal would have to be specific to its installation.  I.e JsonLD request has to point to the local URIs.  This will require people publish own set of ontologies for each islandora installation!!
+  Danny: I am running into an issues mapping routes and operations (CRUD) for entity resources.  Drupal needs to know type of entity and the bundle (entity type) to create a new entity resource.  Currently drupal expects a URI local to its installation (ex :http//mydomain:8080/rest/type/node/page).  This is problematic because the ontology required by the drupal would have to be specific to its installation.  I.e JsonLD request has to point to the local URIs.  This will require people publish own set of ontologies for each islandora installation!!
 
   Diego: We cannot use domain specific URIs.  Will be problematic for people using separate fedora and drupal installations.   
 
