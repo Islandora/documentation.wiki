@@ -15,6 +15,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. Introduction of Emperor Trump
+2. Follow-up on last week's pull requests
+ - https://github.com/Islandora-CLAW/CLAW/pull/408
+ - https://github.com/Islandora-CLAW/CLAW/pull/407
+3. [How do we create resources based on JSON-LD?](https://github.com/Islandora-CLAW/CLAW/issues/410)
+4. ... (feel free to add agenda items)
 
 ## Minutes
