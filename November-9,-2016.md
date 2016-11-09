@@ -11,16 +11,20 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
+
 * Nick Ruest
-* Amanda Lehman
 * Natkeeran Ledchumykanthan
-* Aaron Coburn
+* Kim Pham :star: 
 * Don Richards
-* Danny
-* Bryan
-* Diego
-* Jared
+* Bryan Brown
+* Amanda Lehman
+* Tom Shorock
+* Diego Pino
+* Danny Lamb
 * Mark Cooper
+* Aaron Coburn
+* Jon Green
+* Melissa Anez
 
 ## Agenda
 
