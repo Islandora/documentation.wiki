@@ -36,8 +36,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Minutes
 
-1. Follow-up on last week's pull requests
-###  https://github.com/Islandora-CLAW/CLAW/pull/408
+### 1. Follow-up on last week's pull requests
+
+https://github.com/Islandora-CLAW/CLAW/pull/408
 
 Ubuntu
 
