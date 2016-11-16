@@ -16,6 +16,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Metadata IG - follow-up 
-1. ... (feel free to add agenda items)
+2. Can a third person test this? https://github.com/Islandora-CLAW/CLAW/issues/411
 
 ## Minutes
