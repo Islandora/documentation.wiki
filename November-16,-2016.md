@@ -23,6 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Danny Lamb
 * Jon Green
 * Martin Dow
+* Aaron Coburn
 
 ## Agenda
 
@@ -52,6 +53,8 @@ Some of the work that the IR IG is doing around finding common ontologies for sc
 
 3. Small bug in the Views UI which is not documented. Just to have someone test it. Simple and just need a test.
 
+    Nick volunteered to test
+
 4. Versioning
 
     Open conversation about versioning and snapshotting and how we interact with Fedora through Drupal. The way Fedora4 does snapshotting is different from Fedora 3. Drupal has a defined way of doing versioning, and the question is do we want versions sync'd back to Drupal or can they live only in Fedora. They we just need someway to browse the versions from Fedora in realtime and revert on demand. 
@@ -62,7 +65,7 @@ Some of the work that the IR IG is doing around finding common ontologies for sc
 
     **Jon**: It's sometimes hard to get use cases out of people. Which can make building and iterating the way to go.
 
-    **Nick**: I see versions in an Islandora site like Glaciar. They need to be there, but we want the front end of the Islandora site to be fast. So if you need to revert that will be a costly (in time) operation, and you'll need to allow for that.
+    **Nick**: I see versions in an Islandora site like Glacier. They need to be there, but we want the front end of the Islandora site to be fast. So if you need to revert that will be a costly (in time) operation, and you'll need to allow for that.
 
     **Danny**: If we store all the versions information in Drupal then using Drupal versioning pre and post create call to Fedora.
 
