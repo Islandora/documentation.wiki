@@ -19,7 +19,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Ed Fugikawa
 * Melissa Anez ✨ 
 * Kim Pham
-* Nat Keeran
+* Natkeeran Ledchumykanthan
 * John Yobb
 
 
