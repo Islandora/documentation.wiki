@@ -12,6 +12,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Danny Lamb
+* Nick Ruest
+* Diego Pino
+* Jared Whiklo
+* Ed Fugikawa
+* Melissa Anez ✨ 
+* Kim Pham
+* Nat Keeran
+* John Yobb
+
 
 ## Agenda
 
@@ -23,3 +33,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 
 ## Minutes
+
+1. Need testing for Fedora 4.7.1. All that is needed is: Fedora PR; Make sure that Fedora is up, and working. **Nat** and **Ed** to test.
+Testing Solr 6.2.1. Similar to above - just update and install, see if stuff it working, and Bob's yer uncle. **Nat** and **Ed** to test this too.
+2. OR2017 - the IF has put in some proposals, with focus on CLAW. There should be a shiny prototype to demo by then, based on MVP.
+
+Happy Thanksgiving to our American colleagues 🍗 
