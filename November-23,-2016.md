@@ -19,7 +19,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   - https://github.com/Islandora-CLAW/CLAW/pull/425
   - https://github.com/Islandora-CLAW/CLAW/pull/407
 2. CLAW at OR2017
-3. Future plans for CLAW + Docker?
 1. ... (feel free to add agenda items)
 
 
