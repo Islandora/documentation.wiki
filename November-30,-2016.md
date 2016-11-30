@@ -15,6 +15,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. RDF UI Call for use cases
 
 ## Minutes
