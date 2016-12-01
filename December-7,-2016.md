@@ -15,7 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW + Docker
+1. Supported outputs from CLAW other than PHP code (Vagrant, Docker, Ansible, etc)
 2. ... (feel free to add agenda items)
 
 
