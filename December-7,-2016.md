@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Supported outputs from CLAW other than PHP code (Vagrant, Docker, Ansible, etc)
-2. ... (feel free to add agenda items)
+2. Response to call for RDF UI Use Cases https://groups.google.com/forum/#!topic/islandora/x2UaNrCElzo
 
 
 ## Minutes
