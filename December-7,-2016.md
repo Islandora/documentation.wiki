@@ -17,6 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Supported outputs from CLAW other than PHP code (Vagrant, Docker, Ansible, etc)
 2. Response to call for RDF UI Use Cases https://groups.google.com/forum/#!topic/islandora/x2UaNrCElzo
-
+3. [Fedora API specification update](https://github.com/fcrepo/fcrepo-specification)
+4. [Fedora Camp slides](https://wiki.duraspace.org/display/Events/Fedora+Camp+NYC+-+28-30+November+2016)
 
 ## Minutes
