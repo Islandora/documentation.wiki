@@ -131,6 +131,7 @@ Nick:
 
 
 ### Fedora API specification update
+
 https://github.com/fcrepo/fcrepo-specification
 http://fcrepo.github.io/fcrepo-specification/
 
@@ -161,7 +162,7 @@ https://github.com/Islandora-CLAW/islandora/pull/21
 ### Newbie tickets
 
 Nick:
-- Available https://github.com/Islandora-CLAW/CLAW/issues?q=is%3Aissue+is%3Aopen+label%3Anewbie to jump in
+- Available https://github.com/Islandora-CLAW/CLAW/issues?q=is%3Aissue+is%3Aopen+label%3Anewbie for anyone to jump in
 
 Danny:
 - Need a collection view, one of newbie issues teaser display mode, building up to collection view, make a view a newbie task
