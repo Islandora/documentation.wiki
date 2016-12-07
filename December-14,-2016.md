@@ -15,6 +15,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. Take over the RDF UI (Drupal) module and extend it to external/any Ontologies. How to approach that, how to interact with Drupal code directly(they have a different workflow). Why? I have some ideas (Diego)
+https://www.drupal.org/project/rdfui
+
 
 ## Minutes
