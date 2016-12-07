@@ -20,5 +20,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 3. [Fedora API specification update](https://github.com/fcrepo/fcrepo-specification)
 4. [Fedora Camp slides](https://wiki.duraspace.org/display/Events/Fedora+Camp+NYC+-+28-30+November+2016)
 5. [Drupal tests!](https://github.com/Islandora-CLAW/CLAW/issues/446)
+6. [Newbie tickets](https://github.com/Islandora-CLAW/CLAW/issues?q=is%3Aissue+is%3Aopen+label%3Anewbie)
 
 ## Minutes
