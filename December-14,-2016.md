@@ -20,5 +20,5 @@ https://www.drupal.org/project/rdfui
 2. [SHACL](w3.org/TR/shacl). Bryan Brown via social media reminded us we had this conversations long ago. Should we explore this for the UI/UX side of things? Maybe also for graph validation and restricting pre ingest?
 3. Vagrant issues: [#448](https://github.com/Islandora-CLAW/CLAW/issues/448) led to [#458](https://github.com/Islandora-CLAW/CLAW/issues/458), [#459](https://github.com/Islandora-CLAW/CLAW/issues/459), and [#460](https://github.com/Islandora-CLAW/CLAW/issues/460) :(
 4. PR's are up for [#450](https://github.com/Islandora-CLAW/CLAW/issues/450): https://github.com/Islandora-CLAW/islandora/issues/23 and https://github.com/Islandora-CLAW/CLAW/issues/451
-
+5. This will get us set up for end-to-end testing, to help us catch Vagrant install fails earlier: https://github.com/Islandora-CLAW/CLAW/issues/455
 ## Minutes
