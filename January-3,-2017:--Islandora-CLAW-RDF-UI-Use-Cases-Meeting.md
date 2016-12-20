@@ -14,3 +14,4 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 Attendees
 
 Agenda
+* https://docs.google.com/document/d/1lwJajCuRTAlNqs3qL3SnKjlNylDNyOgo5OTDEONOo34/edit?usp=sharing
