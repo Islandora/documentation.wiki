@@ -20,6 +20,7 @@
 ### Islandora CLAW Tech Calls
 - [[2015]]
 - [[2016]]
+- [[2017]]
 
 ### Developer Resources
 - http://stephencoakley.com/2015/06/11/integrating-guzzle-6-asynchronous-requests-with-reactphp
