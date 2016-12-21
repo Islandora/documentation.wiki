@@ -12,6 +12,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Nick Ruest
+* Diego Pino
+* Jon Green
+* Danny Lamb
+* Melissa Anez :star: 
 
 ## Agenda
 
