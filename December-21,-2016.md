@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Milestone achieved: https://github.com/Islandora-CLAW/CLAW/pull/457
 1. ... (feel free to add agenda items)
 
 ## Minutes
