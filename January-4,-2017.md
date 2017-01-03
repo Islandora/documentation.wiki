@@ -16,6 +16,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. [Break apart github repos for islandora modules](https://github.com/Islandora-CLAW/CLAW/issues/475)
-2.... (feel free to add agenda items)
+2. ... (feel free to add agenda items)
 
 ## Minutes
