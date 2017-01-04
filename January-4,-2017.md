@@ -52,6 +52,6 @@ https://github.com/dannylamb/islandora_collection
 https://github.com/Islandora-CLAW/CLAW/pull/476/files
 
 * Nick: Asked CLAW group if anyone has a strong objection to Danny's proposal.
-* No major objections from the group in the CLAW call about this approach
+   * No major objections from the group in the CLAW call about this approach
 * Jonathan Green: the way git looks is the way packages should look. more work packaging and release mgr. with some automation it is possible to do that. try to make things easier for people
 * Danny, Melissa:  Fine to bring this up in Roadmap this Friday
