@@ -12,6 +12,18 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Nick Ruest
+* Amanda Lehan
+* Marcus Barnes
+* Don Richards
+* Natkeeran Ledchumykanthan
+* Diego Pino
+* Ed Fugikawa
+* Kim Pham :star:
+* Bryan Brown
+* Danny Lamb
+* Melissa Anez
+* Jonathan Green
 
 ## Agenda
 
