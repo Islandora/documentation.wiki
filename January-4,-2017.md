@@ -46,10 +46,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Diego: It's yours, until you update. update drupal, or update islandora.So we need to document carefully also this stuff
 
 Link examples: 
-https://github.com/Islandora-CLAW/drupal-project
-https://github.com/Islandora-CLAW/drupal-project/pull/1/files 13:24
-https://github.com/dannylamb/islandora_collection
-https://github.com/Islandora-CLAW/CLAW/pull/476/files
+ - https://github.com/Islandora-CLAW/drupal-project
+ - https://github.com/Islandora-CLAW/drupal-project/pull/1/files
+ - https://github.com/dannylamb/islandora_collection
+ - https://github.com/Islandora-CLAW/CLAW/pull/476/files
 
 * Nick: Asked CLAW group if anyone has a strong objection to Danny's proposal.
    * No major objections from the group in the CLAW call about this approach
