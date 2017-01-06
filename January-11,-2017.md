@@ -17,6 +17,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Recap of [January 3 Islandora CLAW RDFUI Use Cases Meeting](https://github.com/Islandora-CLAW/CLAW/wiki/January-3,-2017:--Islandora-CLAW-RDF-UI-Use-Cases-Meeting)
 2. [Newbie tickets](https://github.com/Islandora-CLAW/CLAW/issues?q=is%3Aissue+is%3Aopen+label%3Anewbie)
-3. ... (feel free to add agenda items)
+3. Is CLAW predicated on an idea of mirroring data between Drupal and Fedora?
 
 ## Minutes
