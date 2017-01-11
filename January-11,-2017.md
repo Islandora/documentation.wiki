@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Amanada Lehman
 * Melissa Anez :star:
 * Adam Soroka
+* John Yobb
 
 ## Agenda
 
