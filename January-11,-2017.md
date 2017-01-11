@@ -23,6 +23,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Adam Soroka
 * John Yobb
 * Bryan Brown
+* Aaron Coburn
+* Martin Dow
+* Natkeeran Ledchumykanthan
 
 ## Agenda
 
