@@ -12,6 +12,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Nck Ruest
+* Danny Lamb
+* Marcus Barnes
+* Kim Pham
+* Don Richards
+* Ed Fugikawa
+* Amanada Lehman
+* Melissa Anez :star:
+* Adam Soroka
 
 ## Agenda
 
