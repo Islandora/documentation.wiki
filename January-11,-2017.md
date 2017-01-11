@@ -12,7 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
-* Nck Ruest
+* Nick Ruest
 * Danny Lamb
 * Marcus Barnes
 * Kim Pham
