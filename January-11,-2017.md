@@ -21,3 +21,4 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 4. (add agenda items)...
 
 ## Minutes
+[irclog](http://irclogs.islandora.ca/2017-01-11.html)
