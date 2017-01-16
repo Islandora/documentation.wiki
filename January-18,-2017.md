@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Getting on packagist for stable releases of PHP code
+1. Getting on packagist for stable releases of PHP code  
+2. Use case scenario discussion on Harvests from [Islandora Metadata Interest Group Issues](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/issues/38)
 
 ## Minutes
