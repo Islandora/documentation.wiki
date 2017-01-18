@@ -16,6 +16,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. "How to talk about CLAW" documentation (Islandora 1.x glossary with CLAW equivalents)
+  - Get more 1.x folks into the RDF mindset
+  - Give them the tools to communicate their needs better
 2. ... (feel free to add agenda items)
 
 ## Minutes
