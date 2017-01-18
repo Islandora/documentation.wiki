@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. "How to talk about CLAW" documentation (Islandora 1.x glossary with CLAW equivalents)
+2. ... (feel free to add agenda items)
 
 ## Minutes
