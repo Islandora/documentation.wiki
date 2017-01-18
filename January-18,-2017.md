@@ -23,7 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Natkeeran Ledchumykanthan
 * Kim Pham
 * Ed Fugikawa
-* Marcus Barners
+* Marcus Barnes
 
 ## Agenda
 
