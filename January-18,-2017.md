@@ -12,6 +12,18 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Nick Ruest
+* Bryan Brown
+* John Yobb
+* Diego Pino
+* Melissa Anez
+* Jared Whiklo :star: 
+* Danny Lamb
+* Jonathan Green
+* Natkeeran Ledchumykanthan
+* Kim Pham
+* Ed Fugikawa
+* Marcus Barners
 
 ## Agenda
 
