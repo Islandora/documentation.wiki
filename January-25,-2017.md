@@ -47,7 +47,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * [Fedora 4 Glossary](https://wiki.duraspace.org/display/FEDORA4x/Glossary)
 * [Fedora 3 to 4 Data Models](https://wiki.duraspace.org/display/FF/Fedora+3+to+4+Data+Models)
 
-Bryan will have a look at the existing documents and see how they address the need, may look into updating/expanding on them. Will try to report at the next meeting on what needs to be done. There will be a ticket to track this.
+Bryan will have a look at the existing documents and see how they address the need, may look into updating/expanding on them. Will try to report at the next meeting on what needs to be done. There will be a ticket to track this ([Issue #510](https://github.com/Islandora-CLAW/CLAW/issues/510)).
 
 ## 2 - Tickets, newbie tickets, and mentorship
 
