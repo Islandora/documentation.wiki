@@ -36,6 +36,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Minutes
 
+[irclogs](http://irclogs.islandora.ca/2017-01-25.html)
+
+## 0
+
+Nick let the group know about LYRASIS' allocation of Jonathan Green to the CLAW project, and thanked LYRASIS for the contribution, and welcomed Jonathan Green.
+
 ## 1 - CLAW Documentation
 
 **Bryan:** It can be difficult to get 1.x users on board without giving them a context based on what they know. Documentation on the differences could help communication and get us better use cases.
