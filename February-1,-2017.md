@@ -15,7 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ajs6f: What's the grand scheme for the relationship between JSON-LD contexts (and framing), RDF vocabularies, Drupals bundles, and anything else I am forgetting?
+1. ajs6f: What's the grand scheme for the relationship between JSON-LD contexts (and framing), RDF vocabularies, Drupal bundles, and anything else I am forgetting?
 2. ... (feel free to add agenda items)
 
 ## Minutes
