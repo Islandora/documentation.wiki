@@ -23,6 +23,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Bryan Brown :star: 
 * Favenzio Calvo
 * Adam Soroka
+* Jennifer Eustis
+* Martin Dow
 
 ## Agenda
 
