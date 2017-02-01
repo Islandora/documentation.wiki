@@ -22,9 +22,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Jared Whiklo
 * Bryan Brown :star: 
 * Favenzio Calvo
-* Adam Soroka
 * Jennifer Eustis
 * Martin Dow
+* Danny Lamb
+* Jonathan Green
+* Kim Pham
 
 ## Agenda
 
