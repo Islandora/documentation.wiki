@@ -15,10 +15,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ajs6f: What's the grand scheme for the relationship between JSON-LD contexts (and framing), RDF vocabularies, Drupal bundles, and anything else I am forgetting?
-2. bryjbrown & Natkeeran: CLAW documentation
+1. bryjbrown & Natkeeran: CLAW documentation
   - [Updating existing CLAW docs](https://github.com/Islandora-CLAW/CLAW/issues/510)
   - [Expanding CLAW docs for 1.x users](https://github.com/Islandora-CLAW/CLAW/issues/510)
+2. ajs6f: What's the grand scheme for the relationship between JSON-LD contexts (and framing), RDF vocabularies, Drupal bundles, and anything else I am forgetting?
 3. ... (feel free to add agenda items)
 
 ## Minutes
