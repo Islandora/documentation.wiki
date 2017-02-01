@@ -12,6 +12,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Nick Ruest
+* Amanda Lehman
+* John Yobb
+* Melissa Anez
+* Ed Fugikawa
+* Natkeeran Ledchumykanthan
+* Diego Pino
+* Jared Whiklo
+* Bryan Brown :star: 
+* Favenzio Calvo
+* Adam Soroka
 
 ## Agenda
 
