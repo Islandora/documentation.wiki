@@ -19,4 +19,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 2. CLAW mentorship meeting at Islandoracon?
 3. Vector Clock or Version Vector, open question here https://github.com/Islandora-CLAW/CLAW/issues/526
 4. ... (feel free to add agenda items)
+
 ## Minutes
