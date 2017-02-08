@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Discuss the relationship between bundles and JSON-LD contexts and the limitations that Drupal puts on it.
-1. CLAW mentorship meeting at Islandoracon?
-1. ... (feel free to add agenda items)
+2. CLAW mentorship meeting at Islandoracon?
+3. Vector Clock or Version Vector, open question here https://github.com/Islandora-CLAW/CLAW/issues/526
 
 ## Minutes
