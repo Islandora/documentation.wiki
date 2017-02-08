@@ -62,7 +62,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
    **Melissa**: Don't want to pass up the opportunity to have a whole bunch of people in one place talking about CLAW.
 
-**EDIT TO ADD**: [Google Doc to brainstorm ideas](https://docs.google.com/document/d/1r_CSesSXA740L-s1toH181EGD18rXq7husRfwl92sGI)
+   **EDIT TO ADD**: [Google Doc to brainstorm ideas](https://docs.google.com/document/d/1r_CSesSXA740L-s1toH181EGD18rXq7husRfwl92sGI)
 
 3. Vector clocks vs Version vectors
 
