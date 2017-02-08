@@ -23,6 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Kim Pham
 * Melissa Anez
 * Martin Dow
+* Jonathan Green
 
 ## Agenda
 
