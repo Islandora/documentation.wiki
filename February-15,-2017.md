@@ -17,12 +17,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Diego Pino
 * Amanda Lehman
 * John Yobb
-* Melissa Anez :star: 
+* Melissa Anez  
 * Jonathan Green
-* Jared Whiklo
+* Jared Whiklo :star:
 * Marcus Barnes
 * Ed Fugikawa
 * Kim Pham
+* Don Richards
 
 ## Agenda
 
@@ -32,3 +33,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+
+1. Having a CLAW meet-up at IslandoraCon, there is now a Google doc to add what you would like to see happen at this meet up. Please add your ideas in there.
+
+2. There are a couple newbie tickets that could be grabbed, ping one of the committers if you want us to assign it to you or if you have any questions about it.
+
+3. **Nat**: How to contribute to the wiki, and are their any guidelines with respect to contributing. 
+
+    **Nick/Melissa**: All documentation is in the code base, so you can open PRs to it.
+
+    **Nat**: Where would information about the Alpaca stack go?
+
+    **Jared**: This is personal preference, but I put information about how to install/configure and run something in the README of that repo, general structural documentation I'd stick under **technical documentation** but that is my preference. You can open a PR where you think and if others disagree we can talk it out there.
+
