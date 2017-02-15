@@ -7,12 +7,8 @@
   * http://groups.google.com/group/islandora-dev  
 * Islandora Homepage:  
   * http://islandora.ca/CLAW
-* Islandora 7.x-2.x Documentation 
-  * http://Islandora-CLAW.github.io/CLAW
-* Islandora 7.x-2.x Sandbox
-  * http://future.islandora.ca/
-* Using CLAW PHP Microservices
-  * https://github.com/Islandora-CLAW/CLAW/wiki/Using-CLAW-PHP-Microservices
+* Islandora CLAW Documentation 
+  * http://islandora-claw.github.io/CLAW/
 * Use Case Template
   * https://github.com/Islandora-CLAW/CLAW/wiki/Use-Case-template
 
