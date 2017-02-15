@@ -17,6 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. CLAW meetup at Islandoracon - [suggestions doc](https://docs.google.com/document/d/1r_CSesSXA740L-s1toH181EGD18rXq7husRfwl92sGI)
 2. [Open newbie tickets](https://github.com/Islandora-CLAW/CLAW/labels/newbie)
+3. How to contribute to wiki 
 1. ... (feel free to add agenda items)
 
 ## Minutes
