@@ -18,6 +18,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Ed Fugikawa
 * Marcus Barnes
 * Jennifer Eustis
+* Nat Kanthan
+* Jon Green
 
 ## Agenda
 
