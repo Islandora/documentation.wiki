@@ -28,3 +28,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+
+1. Review the Google doc and add your desires for the meetup.
+1. There are newbie tickets to try out, especially https://github.com/Islandora-CLAW/CLAW/issues/449 (Nat took it 👏 ).
+1. Discussion about various things...
