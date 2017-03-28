@@ -18,6 +18,8 @@ The rest of my CLAW code is under `/sw/var/www/DAM2`, so:
 ...
 ```
 
+**Note:** You can [use XDebug with REST requests](#using-xdebug-with-rest-requests)
+
 ## Steps 
 
 1. Edit your Vagrantfile to add a synced_folder to include your live code. I added one new `synced_folder` below.
@@ -141,3 +143,15 @@ ln -s /home/ubuntu/claw_code/claw-jsonld .
    1. Click OK to save.
 
 14. You should be ready to go. The test in the source article worked for me and I hope it works for you.
+
+## Using XDebug with REST requests
+
+To test how your code handles REST requests you can't simply use `curl` as it won't send the necessary cookie to get XDebug  to send your information. Luckily there is [Postman](https://www.getpostman.com/). You **must** use the native application (not the browser app).
+
+Then you can follow [Postman's help](https://www.getpostman.com/docs/working_with_cookies) to set a cookie like
+
+```
+XDEBUG_SESSION=PHPSTORM; path=/; domain=localhost;
+```
+
+Then you can include this cookie in your POST/PATCH/GET/PUT/DELETE/etc request and activate your breakpoints via XDebug.
