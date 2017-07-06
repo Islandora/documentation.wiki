@@ -29,6 +29,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Minutes
 1. Summary
+
     This was meant to be informative, but due to the attendees we can do more. Want to arrange community based sprints around installation code. This has always been the hardest part of Islandora. Probably the easiest thing that helps the largest group. 
 
     Stakeholders are individuals or organizations that have a vested interested in seeing the goals of the sprint fulfilled. So you have a large degree of influence on the outcomes, but you have to provide time during planning and development. Want to give people a chance to influence the work in a community fashion, the other is to stop getting de-railed with use cases that are not supported by someone spending time on it.
@@ -57,7 +58,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
     Github, no more no less
 
-1. Logistics
+1. Scope
 
     Limiting the scope as much as possible. But still make something that is generally usable for the majority of the people. Also useful for building on top of this work for greater reach.
 
@@ -79,4 +80,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
     Deliverables are build out the claw-playbook above on Ubuntu 16.04 for use on a single machine (ie. vagrant). Then work towards deploying the sandbox. Then work towards containerization and separation of large chunks of concerns.
 
+    Danny to write up a Google doc to cover the scope and so we can send it around to drum up support and developer resources.
     
