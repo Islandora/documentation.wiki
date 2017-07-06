@@ -16,7 +16,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Bryan Brown
 1. Jared Whiklo
 1. Adam Soroka
-1. Martin Taheri?
+1. Martin Teheri
+1. Jon Green
+1. Melissa Anez
 
 ## Agenda
 
