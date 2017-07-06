@@ -12,6 +12,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+1. Gavin Morris
+1. Bryan Brown
+1. Jared Whiklo
+1. Adam Soroka
+1. Martin Taheri?
+
 ## Agenda
 
 1. Stakeholder's Summary
