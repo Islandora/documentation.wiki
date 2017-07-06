@@ -19,9 +19,7 @@
 - [[2017]]
 
 ### Developer Resources
-- http://stephencoakley.com/2015/06/11/integrating-guzzle-6-asynchronous-requests-with-reactphp
 - http://composer.json.jolicode.com/
 - http://befused.com/drupal/first-drupal8-module
-- http://amiaopensource.github.io/ffmprovisr/
 - https://getcomposer.org/doc/articles/troubleshooting.md
 - [Setting up CLAW Vagrant with xDebug](https://github.com/Islandora-CLAW/CLAW/wiki/Setting-up-CLAW-Vagrant-w-Xdebug)
