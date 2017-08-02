@@ -15,6 +15,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Install Sprint
+    1. https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit?usp=sharing
+    1. https://doodle.com/poll/gswi34fv8n46c4yy
 1. https://github.com/Islandora-CLAW/Crayfish/pull/38
 1. https://github.com/dannylamb/islandora_xml_import
 1. ... (feel free to add agenda items)
