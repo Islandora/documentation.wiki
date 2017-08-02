@@ -15,6 +15,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. https://github.com/Islandora-CLAW/Crayfish/pull/38
+1. https://github.com/dannylamb/islandora_xml_import
 1. ... (feel free to add agenda items)
 
 ## Minutes
