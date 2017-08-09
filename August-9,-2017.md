@@ -16,6 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. https://github.com/Islandora-CLAW/CLAW/issues/686
+    1. Same thing that's blocking https://github.com/Islandora-CLAW/Crayfish/pull/38
 1. https://github.com/Islandora-CLAW/CLAW/issues/685
     1. Workaround for now: https://gist.github.com/dannylamb/0becb59b890403f8035915319bf086f1
 1. https://github.com/Islandora-CLAW/islandora/pull/66
