@@ -24,8 +24,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 
 ## Minutes
--[] Apache
--[] Tomcat
+-[ ] Apache
+-[ ] Tomcat
 -[] Karaf
 
 -[] PHP
