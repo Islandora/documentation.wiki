@@ -40,10 +40,8 @@ Softwares
 - [x] Drupal Modules
 - [x] MySQL
 - [x] Fcrepo
-- [ ] Non-Api-X Crayfish
-- [ ] Houdini
-- [ ] Hypercube
-- [ ] Api-X and Alpaca
+- [ ] Crayfish
+- [ ] Karaf Features (Api-X and Alpaca)
 - [ ] Openseadragon
 - [ ] Cantaloupe
 - [x] Composer
