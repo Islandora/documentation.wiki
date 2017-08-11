@@ -36,6 +36,7 @@ Languages
 
 Softwares
 - [ ] Activemq
+- [x] Fits
 - [x] Drupal
 - [x] Drupal Modules
 - [x] MySQL
