@@ -24,17 +24,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 
 ## Minutes
-- [] Apache
-- [] Tomcat
-- [] Karaf
+-[] Apache
+-[] Tomcat
+-[] Karaf
 
-- [] PHP
-- [] Java
+-[] PHP
+-[] Java
 
-- [] Activemq
-- [] Drupal
-- [] Drupal Modules
-- [] Non-Api-X Crayfish
-- [] Houdini
-- [] Hypercube
-- [] Api-X and Islandora Connectors
+-[] Activemq
+-[] Drupal
+-[] Drupal Modules
+-[] Non-Api-X Crayfish
+-[] Houdini
+-[] Hypercube
+-[] Api-X and Islandora Connectors
