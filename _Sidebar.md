@@ -1,4 +1,4 @@
-# Islandora CLAW Calls
+# CLAW Calls
 
 - [[2015]]
 - [[2016]]
