@@ -37,4 +37,4 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Privileges
   - In order assign issues and move them around the Project board, you need to be a "Collaborator", so be on the lookout for an invite
 
-- Danny will be creating a new Github organization to hold all the repositories, since this can potentially be broken out into a repository per Ansible role.  Danny and Jon Green will coordinate and transfer claw-playbook to that organization.  Anyone in the sprint will have permission to merge the code, and be on the lookout for invites to a new organzation. 
+- Danny will be creating a new Github organization to hold all the repositories, since this can potentially be broken out into a repository per Ansible role.  Danny and Jon Green will coordinate and transfer claw-playbook to that organization.  Anyone in the sprint will have permission to merge the code, and check for invites to the new organization. 
