@@ -11,7 +11,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+1. Natkeeran
+1. Bryan Brown
+1. Adam Soroka
+1. Jonathan Green
+1. Melissa Anez
+1. Jared Whiklo
+1. Daniel Lamb
 
 ## Agenda
 
