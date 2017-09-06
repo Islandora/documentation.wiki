@@ -18,6 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Melissa Anez
 1. Jared Whiklo
 1. Daniel Lamb
+1. Bethany Seeger
 
 ## Agenda
 
