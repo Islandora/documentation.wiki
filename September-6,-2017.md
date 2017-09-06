@@ -16,6 +16,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Sprint Recap
+1. Remaining Sprint Issues/PRs
+    1. https://github.com/Islandora-CLAW/CLAW/issues/709
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/9
+    1. https://github.com/Islandora-CLAW/CLAW/issues/692
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/7 (Depends on the others getting wrapped up)
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/11
 1. ... (feel free to add agenda items)
 
 ## Minutes
