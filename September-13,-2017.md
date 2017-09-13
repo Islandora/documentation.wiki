@@ -11,7 +11,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-* Jonathan Green
+* Jonathan Green 🌟 
 * Adam Soroka
 * Yamil Suarez
 * Natkeeran
@@ -23,3 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Danny and Melissa are both out of office. Anyone want to be a hero and chair this thing?
 
 ## Minutes
+
+1. Adam will chair the meeting. 
+2. Nat was wondering if there is any progress on the syncing issue with CLAW. No one had any real info for him about it. Marcus noted the issue is this one: https://github.com/Islandora-CLAW/CLAW/issues/686 and that if anyone can try to reproduce it, it would be helpful.
+3. Call ended in a record time of 8 minutes. 🥇 
