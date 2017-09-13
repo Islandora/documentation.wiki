@@ -16,6 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Yamil Suarez
 * Natkeeran
 * Marcus Barnes
+* Seth Shaw
 
 ## Agenda
 
