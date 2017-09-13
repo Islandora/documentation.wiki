@@ -15,6 +15,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. Danny and Melissa are both out of office. Anyone want to be a hero and chair this thing?
 
 ## Minutes
