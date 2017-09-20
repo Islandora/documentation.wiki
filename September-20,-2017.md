@@ -54,7 +54,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
      Adam - One compromise might be to get a library of RDF mapping.  Because UI can take a lot of LOE.  
 
-     Danny - In addition to RDF mapping, we would need fields/content types.  
+     Danny - In addition to RDF mapping, we would need fields/content types etc.  
 
 5. Content Types
 
