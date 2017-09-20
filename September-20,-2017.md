@@ -78,7 +78,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
      Rosie - Wikidata is a linked data platform for Wikipedia content.  Wikidata has reference to verify each property.  Also, properties can be attached to properties!  Example: https://www.wikidata.org/wiki/Q467027
 
-     Adam - Wikidata technology comes from DBPedia.  Also, infobox templates are structured data.  Are you pointing to this to develop similar features in CLAW?
+     Adam - Wikidata technology is informed by DBPedia.  Also, infobox templates are structured data.  Are you pointing to this to develop similar features in CLAW?
 
      Rosie - Yes.  Metadata Interest Group is interested in qualified statements.
 
