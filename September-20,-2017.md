@@ -84,7 +84,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
      Adam - They may be using named graph.  Named graphs is like having quads instead of triples.  Additional info: https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/#section-dataset.  
 
-     Adam - If Wikidata uses [RdfReification](https://www.w3.org/wiki/RdfReification), then that would be difficult to implement.  [NB after more research Rosie and Adam fond out that Wikidata is actually using a model even _more_ complex and abstract that RDF reification!]
+     Adam - If Wikidata uses [RdfReification](https://www.w3.org/wiki/RdfReification), then that would be difficult to implement.  (NB after more research Rosie and Adam found out later that day that Wikidata is actually using a [model even _more_ complex and abstract](https://gist.github.com/rosiel/af0aaefa586f055cd2b1d4fce3d4503b) that usual RDF reification!)
 
      Danny - CLAW does not use named graphs right now.  
 
