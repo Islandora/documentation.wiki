@@ -39,7 +39,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     * [issue#661](https://github.com/Islandora-CLAW/CLAW/issues/661) - Adds correct `@type` strings to the JSON-LD serialization.
 
 2. Open PRs
-    * [PR#44](https://github.com/Islandora-CLAW/Alpaca/pull/44) - Breaks down fedora tests and makes them parallel.
+    * [PR#44](https://github.com/Islandora-CLAW/Alpaca/pull/44) - Breaks down fedora tests into smaller units and makes them parallel.
     * [PR#13](https://github.com/Islandora-Devops/claw-playbook/pull/13) - Adds two new [Ansible modules](http://docs.ansible.com/ansible/latest/modules.html) for interacting with Karaf.
 
 3. In addition to this [PR#13](https://github.com/Islandora-Devops/claw-playbook/pull/13), there exists [one additional issue](https://github.com/Islandora-CLAW/CLAW/issues/702) for claw-playbook.  After that, claw-vagrant will be deprecated.  
