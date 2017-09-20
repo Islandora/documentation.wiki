@@ -11,7 +11,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+1. Kim Pham
+1. Eddie Rubeiz
+1. Adam Soroka
+1. Melissa Anez
+1. Daniel Lamb
 
 ## Agenda
 
