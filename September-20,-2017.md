@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Open PRs
     1. https://github.com/Islandora-CLAW/Alpaca/pull/44
     1. https://github.com/Islandora-Devops/claw-playbook/pull/13
+1. One remaining issue until claw-playbook is at feature parity: https://github.com/Islandora-CLAW/CLAW/issues/702
 1. ... (feel free to add agenda items)
 
 ## Minutes
