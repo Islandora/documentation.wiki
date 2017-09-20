@@ -55,6 +55,7 @@ Adam - One compromise might be to get a library of RDF mapping.  Because UI can 
 Danny - In addition to RDF mapping, we would need fields/content types.  
 
 5. Content Types
+
 Danny - There are simple content types that we can create relatively fast.  There are other content types such as compound objects.
 
 Rossie -  Are you still planning to make use of PCDM’s ordering proxies for those complex ordered objects you mentioned?
@@ -62,6 +63,7 @@ Rossie -  Are you still planning to make use of PCDM’s ordering proxies for th
 Danny - Possibly yes.  Re-ordering can be a performance hit, but that operation does get used that often.  However, that is the motivation behind PCDM’s ordering proxies.
 
 6. PCDM
+
 Adam - Is there any way to verify if something is PCDM? 
 
 Danny - You can selectively use PCDM.  There is no kit to verify PCDM compliance.  We would like READ/WRITE compatibility.  
@@ -71,6 +73,7 @@ Adam - PCDM is not an abstraction from implementation, rather an abstraction dem
 Danny - We may have to iterate to get to a working implementation.
 
 7. Wikidata
+
 Rossie - Wikidata is a linked data of Wikipedia content.  Wikidata has reference to verify each property.  Also, properties can be attached to properties!  Example: https://www.wikidata.org/wiki/Q467027
 
 Adam - Wikidata technology comes from DBPedia.  Also, infobox templates are structured data.  Are you pointing to this to develop similar features in CLAW?
@@ -84,5 +87,6 @@ Adam - If Wikidata uses [RdfReification](https://www.w3.org/wiki/RdfReification)
 Danny - CLAW does not use named graph right now.  
 
 8. Snapshot builds
+
 Jon Green - We talked about doing snapshot releases to handle claw-playbook issues.
 Danny - Yes, we should do that.
