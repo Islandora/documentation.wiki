@@ -58,7 +58,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 5. Content Types
 
-     Danny - There are simple content types that we can create relatively fast.  There are other content types such as compound objects.
+     Danny - There are simple content types that we can create relatively fast.  There are other content types such as compound objects that will require more work.
 
      Rosie -  Are you still planning to make use of PCDM’s ordering proxies for those complex ordered objects you mentioned?
 
@@ -72,11 +72,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
      Adam - PCDM is not an abstraction from implementation, rather an abstraction demanding an implementation.  
 
-     Danny - We may have to iterate to get to a working implementation.
+     Danny - We may have to iterate to get it to a working implementation.
 
 7. Wikidata
 
-     Rosie - Wikidata is a linked data of Wikipedia content.  Wikidata has reference to verify each property.  Also, properties can be attached to properties!  Example: https://www.wikidata.org/wiki/Q467027
+     Rosie - Wikidata is a linked data platform for Wikipedia content.  Wikidata has reference to verify each property.  Also, properties can be attached to properties!  Example: https://www.wikidata.org/wiki/Q467027
 
      Adam - Wikidata technology comes from DBPedia.  Also, infobox templates are structured data.  Are you pointing to this to develop similar features in CLAW?
 
@@ -84,9 +84,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
      Adam - They may be using named graph.  Named graphs is like having quads instead of triples.  Additional info: https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/#section-dataset.  
 
-     Adam - If Wikidata uses [RdfReification](https://www.w3.org/wiki/RdfReification) then that would be difficult to implement.  
+     Adam - If Wikidata uses [RdfReification](https://www.w3.org/wiki/RdfReification), then that would be difficult to implement.  
 
-     Danny - CLAW does not use named graph right now.  
+     Danny - CLAW does not use named graphs right now.  
 
 8. Snapshot builds
 
