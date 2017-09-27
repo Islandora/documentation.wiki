@@ -14,7 +14,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 
 ## Agenda
-
+1. Recent Alpaca improvements:
+    1. SNAPSHOT builds: https://github.com/Islandora-CLAW/CLAW/issues/713
+    1. PMD: https://github.com/Islandora-CLAW/CLAW/issues/725
+    1. Parallel Tests: https://github.com/Islandora-CLAW/CLAW/issues/712
+1. New deployment issue: https://github.com/Islandora-CLAW/CLAW/issues/727
+1. New REST issues:
+    1. https://github.com/Islandora-CLAW/CLAW/issues/721
+    1. https://github.com/Islandora-CLAW/CLAW/issues/720
+    1. https://github.com/Islandora-CLAW/CLAW/issues/718
+    1. https://github.com/Islandora-CLAW/CLAW/issues/717
+    1. https://github.com/Islandora-CLAW/CLAW/issues/716
 1. ... (feel free to add agenda items)
 
 ## Minutes
