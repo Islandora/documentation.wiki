@@ -11,10 +11,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+1. Daniel Lamb
+1. Natkeeran
+1. Jon Green
+1. Bethany Seeger
 
 ## Agenda
 
+1. Sprint Dates: November 6th - November 17th
 1. https://github.com/Islandora-CLAW/CLAW/issues/722
 1. https://github.com/Islandora-CLAW/CLAW/issues/726
 1. https://github.com/Islandora-CLAW/CLAW/issues/640 has some PRs, but no install PR yet.
