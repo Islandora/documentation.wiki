@@ -16,6 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Jon Green
 1. Bethany Seeger
 1. Marcus Barnes
+1. Adam Soroka
 
 ## Agenda
 
