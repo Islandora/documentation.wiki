@@ -17,6 +17,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. https://github.com/Islandora-CLAW/CLAW/issues/722
 1. https://github.com/Islandora-CLAW/CLAW/issues/726
+1. https://github.com/Islandora-CLAW/CLAW/issues/640 has some PRs, but no install PR yet.
+    1. https://github.com/Islandora-CLAW/islandora/pull/67
+    1. https://github.com/Islandora-CLAW/islandora_image/pull/19
+    1. https://github.com/Islandora-CLAW/Alpaca/pull/48
+    1. https://github.com/Islandora-CLAW/Crayfish-Commons/pull/14
+    1. https://github.com/Islandora-CLAW/Crayfish/pull/43
+1. Can we drop 5.6 already?
 1. ... (feel free to add agenda items)
 
 ## Minutes
