@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Audrey Templeton
 1. Adam Soroka
 1. Natkeeran Kanthan
+1. Minnie Rangel
 
 ## Agenda
 
