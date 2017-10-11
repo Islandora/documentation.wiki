@@ -15,6 +15,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Second Ansible Sprint Sign-Up: https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=130055771
+1. https://github.com/Islandora-CLAW/CLAW/issues/730
+1. https://github.com/Islandora-CLAW/CLAW/issues/731
+1. https://github.com/Islandora-CLAW/CLAW/issues/729 pending @Natkeeran
 1. ... (feel free to add agenda items)
 
 ## Minutes
