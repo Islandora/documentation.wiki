@@ -11,7 +11,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+1. Rosie LeFaive
+1. Jonathan Green
+1. Bryan Brown
+1. Eddie Rubiz
+1. Yamil Suarez
+1. Favenzio Calvo
+1. Jared Whiklo
+1. Audrey Templeton
+1. Adam Soroka
+1. Natkeeran Kanthan
 
 ## Agenda
 
