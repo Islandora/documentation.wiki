@@ -15,7 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. JWT authentication and using [existing/registered claims](https://tools.ietf.org/html/rfc7519#section-4.1) and/or the [webid](https://github.com/solid/webid-oidc-spec) claim rather than purely [custom claims](https://git.io/vdP9M).
+1. JWT authentication and using [existing/registered claims](https://tools.ietf.org/html/rfc7519#section-4.1) and/or the [webid](https://github.com/solid/webid-oidc-spec) claim rather than purely [custom claims](https://git.io/vdP9M) (acoburn).
 2. ... (feel free to add agenda items)
 
 ## Minutes
