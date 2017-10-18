@@ -13,6 +13,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Attendees
 - Daniel Lamb
 - Jonathan Green
+- Yamil Suarez
+- Natkeeran Kanthan
 
 ## Agenda
 
