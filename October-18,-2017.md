@@ -23,3 +23,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 2. ... (feel free to add agenda items)
 
 ## Minutes
+- Using registered claims seems like a good idea but it will require some investigations to see if both the PHP and Java JWT libraries we're using support them. 
+- Clarification on CLAW: We will be targeting Fedoara 5, which means existing users will go from Drupal 7 and Fedora 3 to Drupal 8 and Fedora 5.  For programmers it would be a bigger deal because of changes in interaction models, but to end users, the difference between 4 and 5 is pretty small.
