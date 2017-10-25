@@ -11,7 +11,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+* Eddie Rubiez
+* Yamil Suarez
+* Danny Lamb
+* Bethany Seeger
+* Aaron Coburn
+* Bryan Brown
+* Jared Whiklo
+* Jonathan Green
 
 ## Agenda
 
