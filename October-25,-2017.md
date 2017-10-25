@@ -15,6 +15,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. JWT authentication and using [existing/registered claims](https://tools.ietf.org/html/rfc7519#section-4.1) and/or the [webid](https://github.com/solid/webid-oidc-spec) claim rather than purely [custom claims](https://git.io/vdP9M) (acoburn).
+1. https://github.com/fcrepo4-labs/fcrepo-api-x/issues/149#issuecomment-339011500
+    1. https://github.com/Islandora-CLAW/CLAW/issues/738
+1. https://github.com/Islandora-CLAW/CLAW/issues/640 is ready to test
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/21
+    1. https://github.com/Islandora-CLAW/claw_vagrant/pull/55
 1. ... (feel free to add agenda items)
 
 ## Minutes
