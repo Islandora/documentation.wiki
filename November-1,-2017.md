@@ -15,6 +15,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Yamil Suarez
 - Kim Pham
 - Natkeeran
+- Danny Lamb
+- Melissa Anez
 
 ## Agenda
 
