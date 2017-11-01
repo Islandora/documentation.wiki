@@ -15,6 +15,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. https://github.com/Islandora-CLAW/CLAW/issues/738 and https://github.com/Islandora-CLAW/CLAW/issues/739 have pending PRs for both claw_vagrant and claw-playbook
+    1. https://github.com/Islandora-CLAW/claw_vagrant/pull/56
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/22
+1. Drupal 8.4 has been released:
+    1. https://github.com/Islandora-CLAW/CLAW/issues/741
+1. Drupal's one-way relationships: Have Media refer to Node (mediaOf) for easier views / action links.  
+1. Derivatives https://github.com/Islandora-CLAW/CLAW/issues/687: 
+    1. Configurable per Media Bundle, Mimetype, and parent Node?
 1. ... (feel free to add agenda items)
 
 ## Minutes
