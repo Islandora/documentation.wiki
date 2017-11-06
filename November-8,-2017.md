@@ -15,6 +15,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. Metadata Interest Group: We'd like your collaboration with how we can represent metadata in RDF, and yet still display and facet on useful parameters. For instance, if I have a digitized copy of Anne of Green Gables then I want to use Linked Data to say <this book> dcterms:creator <http://id.loc.gov/authorities/names/n81018346>. Or maybe it's a local history and the author doesn't have a LOC uri, so I made an "authority" for them myself and state that <this book> dcterms:creator <myurl.org/people/1023>.
+
+I (as the user and metadata manager) should not need to enter any more than this URI into the book's metadata. Logically, that single URI connects the information the system knows about the author (the spelling of their name, their dates, etc) with the book. But now I want to display the author on the book's landing, or facet, or search by name. Unless the string "Montgomery, Lucy Maud" is indexed somewhere with the book, we're going to be in some Special User Hell of navigating a linked data graph (see: British Museum) instead of a repository with human-readable metadata. What is our plan? Is there a microservice that can solve this? 
 
 ## Minutes
