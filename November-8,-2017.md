@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Jared Whiklo :star2:
 - Jon Green
 - Natkeeran
+- A. Soroka
 
 
 ## Agenda
