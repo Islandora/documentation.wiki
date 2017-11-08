@@ -18,7 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Bethany Seeger
 - Kim Pham
 - Melissa Anez
-- Jared Whiklo
+- Jared Whiklo :star2:
 - Jon Green
 - Natkeeran
 
