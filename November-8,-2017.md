@@ -104,6 +104,6 @@ I (as the user and metadata manager) should not need to enter any more than this
 
      Each institution's mapping will be different. It will be great to re-use predicates where people are describing the same data, but there will be unique differences.
 
-     Kim - UTSC is working on moving some metadata in to CLAW. "where we have a flat list of vocabularies that become nodes, then we ingest records of people/documents that have fields that use these vocabularies that reference those nodes or generate new nodes if those vocabulary terms don’t exist"
+     Kim - UTSC is working on moving some metadata in to CLAW. "where we have a flat list of vocabularies that become nodes, then we ingest records of people/documents that have fields that use these vocabularies that reference those nodes or generate new nodes if those vocabulary terms don’t exist" https://github.com/digitalutsc/dragomans_migrate
 
      Bethany - in case it's helpful, this is a great website to show linked data in action on a digital repo - and how you can keep going through related information:  http://lod.library.unlv.edu/nav/jhp/#http://ld.library.unlv.edu/jhp000065
