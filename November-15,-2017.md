@@ -14,7 +14,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 
 ## Agenda
-
+1. Install Sprint 2 Ongoing: https://github.com/orgs/Islandora-CLAW/projects/2
+1. https://github.com/Islandora-CLAW/CLAW/issues/741
+1. https://github.com/Islandora-CLAW/CLAW/issues/748
+1. https://github.com/Islandora-CLAW/CLAW/issues/754
+    1. If everyone agrees to using PHP 7, then removing 5.6 support is on the table.
+1. https://github.com/Islandora-CLAW/CLAW/issues/755
 1. ... (feel free to add agenda items)
 
 ## Minutes
