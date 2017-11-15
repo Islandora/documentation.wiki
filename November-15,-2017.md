@@ -11,6 +11,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
+* Jared Whiklo
+* Melissa Anez ⭐️ 
+* Marcus Barnes
+* Seth Shaw
+* Jonathan Roby
+* Natkeeran
 
 
 ## Agenda
