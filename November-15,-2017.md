@@ -43,6 +43,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * https://github.com/Islandora-CLAW/CLAW/issues/755
     * Some simple, but very doable, changes to increase security for the CLAW playbook
     * Break them out into separate tickets, so they're easier for people to tackle. Nat will do this.
-Closing notes:
+
+**Closing notes:**
 
 * Jared asks for more people to try out https://github.com/Islandora-CLAW/CLAW/issues/640 and test. Important changes to go in after the sprint. 
