@@ -21,5 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 ## Minutes
-
+* Seth is looking into moving his institution to CLAW, and is looking into helping with development. 
+* Got a lot done during the sprint. 
+* Going to look at merging some PRs today.
     
