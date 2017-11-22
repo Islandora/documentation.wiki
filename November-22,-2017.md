@@ -12,6 +12,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Melissa Anez
+* Marcus Barnes
+* Rosie Le Faive
+* Seth Shaw
+* Danny Lamb
+* Natkeeran
+* Jared Whiklo
 
 ## Agenda
 1. Sprint Recap
