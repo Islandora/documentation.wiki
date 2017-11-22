@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 1. Sprint Recap
+1. Fedora API Specification Release Candidate on the way
 1. https://github.com/Islandora-CLAW/CLAW/issues/656
     1. Proposal to use [Context](https://www.drupal.org/project/context) module instead of Rules?
 1. ... (feel free to add agenda items)
