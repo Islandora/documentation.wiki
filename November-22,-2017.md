@@ -25,7 +25,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Fedora API Specification Release Candidate on the way
 1. https://github.com/Islandora-CLAW/CLAW/issues/656
     1. Proposal to use [Context](https://www.drupal.org/project/context) module instead of Rules?
-1. https://groups.google.com/forum/#!msg/islandora-dev/WqgmbkLlUUY/cGVzS2OIAgAJ
-1. ... (feel free to add agenda items)
+1. Storing Drupal URIs in Fedora?
 
 ## Minutes
