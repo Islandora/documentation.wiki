@@ -19,6 +19,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Danny Lamb
 * Natkeeran
 * Jared Whiklo
+* Jonathan Green
 
 ## Agenda
 1. Sprint Recap
