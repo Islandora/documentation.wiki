@@ -16,7 +16,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Sandbox
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/40
 1. Context Explorations
+    1. https://github.com/Islandora-CLAW/islandora/compare/8.x-1.x...dannylamb:context-preconfigured
 1. Derivative workflow
 1. ... (feel free to add agenda items)
 
