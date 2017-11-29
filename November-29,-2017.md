@@ -68,3 +68,14 @@ Additional discussion:
   - Rosie: “versions of inline entities” —> for metadata or for derivative binaries?
   - Danny and Jared: Both they are tied together
   - Perhaps we could toggle when versions are flushed to Fedora. Have 'temporary' changes saved in Drupal. 
+  - Question becomes when we flush things to Fedora, is there an additional button for that. Maybe trigger on cron or something. 
+  - Rosie: Can a RDF source be versioned?
+  - Danny: They can, but this gets very tricky quickly. 
+  - Since there are pointers in the RDF we only version one thing, but the pointers could change under your feet and we can't do too much about that. Just depending. If you want to version the full graph, you have to actually copy the full graph each time. Often we don't have control over the external URIs that are referenced.
+  - If things work with momento then its possible to point to particular versions.
+- Rosie: If I have a book and the book has an author, and I've represented the author locally. When I add a death date to the author what gets updated. 
+  - Danny: Only the author gets updated. 
+  - Jared: Momento gives an easy way to get older versions of things, based on headers. Things have time maps, and then you can request things on that time map. So if things support momento, then we could possibly load things based on versions, so that we load older versions of resources referenced by RDF. 
+  - Jared: In this example, if you look at a book you would get the latest author because we are dereferencing an URI. 
+- Rosie: People are very concerned about the `metadata record` and when that changes. Since things are not a flat document anymore, we have to consider that people will be concerned when the metadata record changes, which encompasses all of the URIs that are references in a RDF graph. 
+   - Versions of books for example won't contain an `audit trail` of history because the URIs that it reference could be updated and the book wouldn't know about the changes when looking at history. 
