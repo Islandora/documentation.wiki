@@ -15,6 +15,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Sandbox
+1. Context Explorations
 1. ... (feel free to add agenda items)
 
 ## Minutes
