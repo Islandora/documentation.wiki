@@ -17,6 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Seth Shaw
 1. Marcus Barnes
 1. Jonathan Green
+1. Yamil Suarez
 
 ## Agenda
 
