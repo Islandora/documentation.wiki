@@ -11,7 +11,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- John Yobb
+- Seth Shaw
+- Bryan Brown
+- Natkeeran
+- Jon Green
+- Yamil
 
 ## Agenda
 
