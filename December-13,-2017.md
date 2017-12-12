@@ -15,6 +15,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. ... (feel free to add agenda items)
+1. or2018 - who's thinking of going? is anyone going to pitch anything CLAW related?
 
 ## Minutes
