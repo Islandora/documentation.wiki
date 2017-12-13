@@ -19,6 +19,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Kim Pham
 - Marcus Barnes
 - Narkeeran
+- Jonathan Green
 
 
 ## Agenda
