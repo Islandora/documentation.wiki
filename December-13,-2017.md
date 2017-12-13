@@ -12,6 +12,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 - Danny Lamb (regrets)
+- Danny Lamb (regrets)
+- Melissa Anez
+- Seth Shaw
+- Jared Whiklo
+- Kim Pham
+- Marcus Barnes
+
 
 ## Agenda
 
