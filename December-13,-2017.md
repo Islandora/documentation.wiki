@@ -18,7 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Jared Whiklo
 - Kim Pham
 - Marcus Barnes
-- Narkeeran
+- Natkeeran
 - Jonathan Green
 
 
