@@ -15,7 +15,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW-Playbook & CentOS
-2. ... (feel free to add agenda items)
+1. ... (feel free to add agenda items)
 
 ## Minutes
