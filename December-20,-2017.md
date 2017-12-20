@@ -11,10 +11,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Marcus Barnes
+- Jared Whiklo
+- Jon Green
+- Danny Lamb
+- Seth Shaw
 
 ## Agenda
 
 1. https://github.com/Islandora-CLAW/islandora/pull/68
+1. https://github.com/Islandora-CLAW/CLAW/issues/764
 
 ## Minutes
