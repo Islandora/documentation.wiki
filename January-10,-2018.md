@@ -14,7 +14,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Kim Pham
 - Jared Whiklo
 - Danny Lamb
-- Natkeeran
+- Natkeeran :star2: 
 - Rosie LeFaive
 - Mark Jordan
 - Seth Shaw
