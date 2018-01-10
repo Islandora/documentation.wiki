@@ -20,7 +20,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora-CLAW/islandora/pull/70 and https://github.com/Islandora-CLAW/islandora_collection/pull/24 need to be reworked
 1. https://github.com/Islandora-Devops/claw-playbook/pull/43 is pending.  What else should go in first?
     1. Currently testing a re-work of https://github.com/Islandora-Devops/claw-playbook/pull/22 that will affect multiple roles
-    1. https://github.com/Islandora-Devops/claw-playbook/pull/44 needs testing too, but won't be affected by #43.
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/44 needs testing too, but won't affect #43.
 1. ... (feel free to add agenda items)
 
 ## Minutes
