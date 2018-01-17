@@ -1,7 +1,7 @@
 ## Time/Place
 
 This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join. Here is the info:
-* Time: 9:00am Eastern Daylight Time US (UTC-4)
+* Time: 1:00am Eastern Daylight Time US (UTC-4)
 * Dial-in Number: (641) 715-3570
   * Participant Code: 304589#
   * International numbers: [[Conference Call Information]]
@@ -15,7 +15,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+1. Github permissions: In order to assign labels or move issues around in a project, you must have write permissions!
+1. Need another tester: https://github.com/Islandora-CLAW/islandora/pull/71
+1. https://github.com/Islandora-CLAW/islandora/pull/70 closed in favor of https://github.com/Islandora-CLAW/islandora/pull/72
 1. ... (feel free to add agenda items)
 
 ## Minutes
