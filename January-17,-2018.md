@@ -35,4 +35,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. If we get pull/72 (follow-up to 71), we'll pretty much have a full-on REST API. 
 1. Now that this has merged, roles are external and are pulled from Galaxy. If you have a claw-playbook PR, and it hits "roles", you'll have to close it and make a new one. However there are still overlapping variable definitions that need to be separated . In fcrepo syn we use the tomcat variable, but there's not one for that, so we should define one and synchronize it in the playbook to whatever it should be set to... 
 
-Discussion of setting up a multi-server setup that Nat is working on.
+Non-Agenda-based discussion:
+
+Discussion of setting up a multi-server setup that Nat is working on. We want to have standard roles (with enough flexibility that you can use your own), e.g. for installing tomcat. So we don't want to make "our" roles mandatory. 
+
+Sprint soon! Danny will put feelers out for what needs to be done. Suggestions: 
+
+* documentation.
+* Content models. 
+* metadata transforms
+
+Fedora community is talking about how Blazegraph is being sold to Amazon (rumour?) and how the OS version of Blazegraph is stagnating (according to Cavendish which is an implementation of the Fedora4 API on BG). Should we consider Fuseki despite current performance being poorer? Whikloj sees no reason to change for now, but be aware (and maybe consider building an Ansible Role that instals Fuseki?)
