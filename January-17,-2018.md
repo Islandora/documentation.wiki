@@ -18,6 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Github permissions: In order to assign labels or move issues around in a project, you must have write permissions!
 1. Need another tester: https://github.com/Islandora-CLAW/islandora/pull/71
 1. https://github.com/Islandora-CLAW/islandora/pull/70 closed in favor of https://github.com/Islandora-CLAW/islandora/pull/72
+1. https://github.com/Islandora-Devops/claw-playbook/pull/43 has been merged.  Existing claw-playbook PRs targeting these roles need to be made against their new repos.
 1. ... (feel free to add agenda items)
 
 ## Minutes
