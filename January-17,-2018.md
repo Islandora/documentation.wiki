@@ -29,3 +29,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+
+1. Seems that to do basic stuff, you need pretty high permissions! Unless you're a committer, you can't assign labels or move issues. This isn't ideal. However, the CLAW repo is no longer used for code anymore (except Chullo). Decision: We're going to switch the default permission to 'write' for people within the Islandora Claw organization. So: just because you now *can* merge code, you're not allowed to by our policy unless you're a big-C Committer.
+1. Don't be scared of this PR, we need another tester on pull/71! 
+1. If we get pull/72 (follow-up to 71), we'll pretty much have a full-on REST API. 
+1. Now that this has merged, roles are external and are pulled from Galaxy. If you have a claw-playbook PR, and it hits "roles", you'll have to close it and make a new one. However there are still overlapping variable definitions that need to be separated . In fcrepo syn we use the tomcat variable, but there's not one for that, so we should define one and synchronize it in the playbook to whatever it should be set to... 
+
+Discussion of setting up a multi-server setup that Nat is working on.
