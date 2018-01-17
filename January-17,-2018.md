@@ -18,7 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Jared Whiklo
 - Marcus Barnes
 - Natkeeran
-
+- Rosie LeFaive
 
 ## Agenda
 
