@@ -6,7 +6,7 @@
 * Islandora Development Mailing List:  
   * http://groups.google.com/group/islandora-dev 
 * Islandora IRC Channel:
-  * Join the #islandora chat room via Freenode Web IRC (enter a unique nick)
+  * Join the #islandora chat room via [Freenode Web IRC](http://webchat.freenode.net/) (enter a unique nick)
   * Or point your IRC client to #islandora on irc.freenode.net
 * Islandora Homepage:  
   * http://islandora.ca/CLAW
