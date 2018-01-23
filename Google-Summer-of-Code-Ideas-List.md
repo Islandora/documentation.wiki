@@ -10,7 +10,7 @@ Design an API for an PDF text extraction web service and implement it using PHP 
 
 ### Fedora Flysystem Adapter
 
-Create a Drupal module that provides a [Flystem](https://flysystem.thephpleague.com/) adapter for a Fedora repository. This will make the Fedora repository a bona fide file system for Drupal. Once this is complete, users will be able to upload their master files directly to Fedora via Drupal, saving space and avoiding duplication of potentially large files.  See the [Drupal flysystem](https://www.drupal.org/project/flysystem) module for more information.
+Create a Drupal module that provides a [Flystem](https://flysystem.thephpleague.com/) adapter for a [Fedora repository](http://fedorarepository.org/). This will make the Fedora repository a bona fide file system for Drupal. Once this is complete, users will be able to upload their master files directly to Fedora via Drupal, saving space and avoiding duplication of potentially large files.  See the [Drupal flysystem](https://www.drupal.org/project/flysystem) module for more information.
 
 ### Metadata Profile Module
 
