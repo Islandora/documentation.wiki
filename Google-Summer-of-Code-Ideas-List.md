@@ -1,3 +1,5 @@
+Please join us on IRC at #islandora on chat.freenode.net to discuss project ideas with community members.  You can also start a conversation on our developer list: islandora-dev@googlegroups.com
+
 All projects are expected to be developed with tests which will be integrated with [TravisCI](https://travis-ci.org/Islandora-CLAW) and applied to the code base with every pull request.
 
 ### Audio Conversion Web Service
