@@ -77,9 +77,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
      Focus could be on metadata and the tools we might need to develop around it.
 
      Metadata Interest Group is interested in this too. The community has settled around Bibframe because it seems to be the most generic and fits the general library models.
-          * Example data - https://github.com/Islandora-Labs/claw_porcus/tree/aee552d3504fab7ae560d2e468856be686c1a408
-          * Context module allows us to swap out view modes and edit modes based on user permissions.
-          * How are the blank nodes going to end up looking. Individual statements.
-          * LOC has a Bibframe editor - http://bibframe.org/tools/editor/#
+
+      * Example data - https://github.com/Islandora-Labs/claw_porcus/tree/aee552d3504fab7ae560d2e468856be686c1a408
+      * Context module allows us to swap out view modes and edit modes based on user permissions.
+      * How are the blank nodes going to end up looking. Individual statements.
+      * LOC has a Bibframe editor - http://bibframe.org/tools/editor/#
 
      Bibframes use of blank nodes could eventually be a performance problem as we will have a bunch of fields and no one really knows how many fields are too many. 
