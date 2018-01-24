@@ -15,7 +15,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+1. Google Summer of Code
+1. CLAW Lunch and Learn: Feb 23, 12:00-3:00 PM Eastern
+1. Recent Activity
+    1. https://github.com/Islandora-CLAW/CLAW/issues/777
+    1. https://github.com/Islandora-CLAW/CLAW/issues/776
+    1. https://github.com/Islandora-CLAW/CLAW/issues/775
+    1. https://github.com/Islandora-CLAW/CLAW/issues/736
+1. Still needs a tie break: https://github.com/Islandora-CLAW/islandora/pull/71
 1. ... (feel free to add agenda items)
 
 ## Minutes
