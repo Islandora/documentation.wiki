@@ -11,6 +11,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
+- Daniel Lamb
+- Jared Whiklo
+- Seth Shaw
+- Jonathan Green
+- Rosie LeFaive
+- Kim Pham
+- Yamil Suarez
+- Bryan Brown
+- Natkeeran
 
 
 ## Agenda
