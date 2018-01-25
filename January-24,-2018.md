@@ -51,7 +51,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 3. Recent activity
 
     * Syn not installed in claw-playbook, Jared will open issue-736 PR and issue-777 PR for ansible-role-fcrepo-syn.
-    * Centos order of operation will be ~~selinux~~, php-repo-remi, [webserver-app](https://github.com/Islandora-Devops/claw-playbook/pull/49), [openseadragon](https://github.com/Islandora-Devops/ansible-role-drupal-openseadragon/pull/2), [tomcat 8](https://github.com/Islandora-Devops/ansible-role-tomcat8/pull/3), [grok](https://github.com/Islandora-Devops/ansible-role-grok/pull/2), crayfish
+    * Centos order of operation will be ~~selinux~~, [php-repo-remi](https://github.com/Islandora-Devops/claw-playbook/pull/51), [webserver-app Drupal & JWT](https://github.com/Islandora-Devops/claw-playbook/pull/49), [openseadragon](https://github.com/Islandora-Devops/ansible-role-drupal-openseadragon/pull/2), [tomcat 8](https://github.com/Islandora-Devops/ansible-role-tomcat8/pull/3), [grok](https://github.com/Islandora-Devops/ansible-role-grok/pull/2), then [crayfish](https://github.com/Islandora-Devops/ansible-role-crayfish/pull/3).
     * Eventually we could serve RPMs for those things we need to compile from source to avoid the lag.
 
 4. Still need a tie-break test to move this along, there is work stacking up that was based off this (ie. https://github.com/Islandora-CLAW/islandora/pull/72) so we need to know if this is a code or configuration issue.
