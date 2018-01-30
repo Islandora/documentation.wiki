@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
-1. Depreciate Islandora-CLAW/drupal-project/claw-vagrant, Islandora-CLAW/drupal-project
+1. Depreciate Islandora-CLAW/claw-vagrant, Islandora-CLAW/drupal-project
 1. ... (feel free to add agenda items)
 
 ## Minutes
