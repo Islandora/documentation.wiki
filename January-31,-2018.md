@@ -16,7 +16,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Depreciate Islandora-CLAW/claw-vagrant, Islandora-CLAW/drupal-project
-1. Good to merge? https://github.com/Islandora-CLAW/islandora/pull/71
+1. Good to merge? 
+    1. https://github.com/Islandora-CLAW/islandora/pull/71
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/40
+1. Next CENTOS obstacle: https://github.com/Islandora-Devops/claw-playbook/pull/51
 1. Recent Issues:
     1. https://github.com/Islandora-CLAW/CLAW/issues/780
     1. https://github.com/Islandora-CLAW/CLAW/issues/781
