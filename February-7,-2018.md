@@ -11,7 +11,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Mark Jordan
+- Danny Lamb
+- Jared Whiklo
+- Seth Shaw
+- Jon Green
 
 ## Agenda
 
