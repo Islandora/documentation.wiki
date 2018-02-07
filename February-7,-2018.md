@@ -16,6 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Jared Whiklo
 - Seth Shaw
 - Jon Green
+- Natkeeran
 
 ## Agenda
 
