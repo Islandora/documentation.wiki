@@ -18,6 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. [SUPER COOL ANSIBLE TESTING](https://github.com/Islandora-CLAW/CLAW/issues/794)
 1. https://github.com/Islandora-CLAW/CLAW/issues/793
 1. [Neat usage stats use case](https://github.com/Islandora-CLAW/CLAW/issues/792)
+1. https://github.com/Islandora-CLAW/CLAW/issues/795
 1. ..feel free to add you own agenda items
 
 ## Minutes
