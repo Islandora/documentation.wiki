@@ -24,8 +24,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. Any other ideas!
     1. Dublin Core Metadata Profile
     1. Metadata cross walk
-
-
+1. https://github.com/Islandora-CLAW/CLAW/issues/798
+1. https://github.com/Islandora-CLAW/CLAW/issues/799
+1. https://github.com/Islandora-CLAW/CLAW/issues/768
 1. ... (feel free to add agenda items)
 
 ## Minutes
