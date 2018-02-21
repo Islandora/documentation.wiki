@@ -11,11 +11,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Danny Lamb
+- Jared Whiklo
+- Seth Shaw
+- Mark Jordan
+- Natkeeran
+- Bryan Brown
+- Yamil Suarez
 
 ## Agenda
 
-1. CLAW Lunch and Learn, Friday @ UTSC
+1. CLAW Lunch and Learn, Friday @ UTSC: https://duraspace.zoom.us/j/480608518
 1. https://github.com/Islandora-CLAW/islandora/pull/78
 1. https://github.com/Islandora-CLAW/jsonld/pull/24/files and https://github.com/Islandora-CLAW/islandora/pull/77
 1. Devops PRs
