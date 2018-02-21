@@ -15,8 +15,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. CLAW Lunch and Learn, Friday @ UTSC
 1. https://github.com/Islandora-CLAW/islandora/pull/78
 1. https://github.com/Islandora-CLAW/jsonld/pull/24/files and https://github.com/Islandora-CLAW/islandora/pull/77
+1. Recent issues:
+    1. https://github.com/Islandora-CLAW/CLAW/issues/801
+    1. https://github.com/Islandora-CLAW/CLAW/issues/802
+    1. https://github.com/Islandora-CLAW/CLAW/issues/803
+    1. https://github.com/Islandora-CLAW/CLAW/issues/804
 1. ... (feel free to add agenda items)
 
 ## Minutes
