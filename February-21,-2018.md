@@ -18,6 +18,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. CLAW Lunch and Learn, Friday @ UTSC
 1. https://github.com/Islandora-CLAW/islandora/pull/78
 1. https://github.com/Islandora-CLAW/jsonld/pull/24/files and https://github.com/Islandora-CLAW/islandora/pull/77
+1. Devops PRs
+    1. https://github.com/Islandora-Devops/ansible-role-tomcat8/pull/3
+    1. https://github.com/Islandora-Devops/ansible-role-tomcat8/pull/7
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/58
+    1. https://github.com/Islandora-Devops/ansible-role-crayfish/pull/3
 1. Recent issues:
     1. https://github.com/Islandora-CLAW/CLAW/issues/801
     1. https://github.com/Islandora-CLAW/CLAW/issues/802
