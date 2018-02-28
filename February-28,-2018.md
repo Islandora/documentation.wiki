@@ -16,6 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
+1. Testing...there is plenty.
 1. ... (feel free to add agenda items)
 
 ## Minutes
