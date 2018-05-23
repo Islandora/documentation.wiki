@@ -1,7 +1,7 @@
 ## Time/Place
 
 This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join. Here is the info:
-* Time: 9:00am Eastern Daylight Time US (UTC-4)
+* Time: 1:00pm Eastern Daylight Time US (UTC-4)
 * Dial-in Number: (641) 715-3570
   * Participant Code: 304589#
   * International numbers: [[Conference Call Information]]
