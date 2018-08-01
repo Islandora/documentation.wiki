@@ -12,6 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Sandbox projects on drupal.org
 1. Please merge: https://github.com/Islandora-CLAW/CLAW/issues/883
 1. For discussion: https://github.com/Islandora-CLAW/CLAW/issues/887
 1. For discussion: https://github.com/Islandora-CLAW/CLAW/issues/888
