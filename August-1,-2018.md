@@ -8,7 +8,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Paul Clifford :stars:
+- Daniel Lamb
+- Melissa Anez
+- Bryan Brown
+- Donald Moses
+- Marcus Barnes
+- Mark Jordan
+- Minnie Rangel
+- Rosie LeFaive
 
 ## Agenda
 
