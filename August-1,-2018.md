@@ -17,6 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Mark Jordan
 - Minnie Rangel
 - Rosie LeFaive
+- Jonathan Green
 
 ## Agenda
 
