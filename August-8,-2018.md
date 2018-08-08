@@ -8,7 +8,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Daniel lamb
+- Melissa Anez
+- Ann McShane
+- Andrija Sagic 
+- Jared Whiklo
+- Jonathan Green
+- Paul Clifford
+- Rosie LeFaive
+- Seth Shaw
 
 ## Agenda
 
