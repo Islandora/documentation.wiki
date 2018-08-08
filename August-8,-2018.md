@@ -30,3 +30,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Migration Sprint Planning Document: https://docs.google.com/document/d/1MrdiukTePa6iRg0yknF9DnM1rI_sHZ_Qz_yS8xmAsAo/edit?usp=sharing
 
 ## Minutes
+
+1. FlySystem stuff Needs testing. Last hugely breaking massive pull request, we hope!
+1. New sprint planning document! 
+- Sample MODS file and included. 
+- Still Planning to have one entity for the "object" and a separate content type for entities. Flattening everything else.
+- Seth shaw has an Access Control Terms module / that could be included/rolled in: https://github.com/seth-shaw-unlv/controlled_access_terms
+- to implement schema.org's subtypes, you have to create a separate bundle for each one that you implement 
+- Discussed issues with trying to have a field (with a dropdown) that maps directly to rdf:type (the rdf module maps bundles to fields)
