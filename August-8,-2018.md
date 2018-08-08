@@ -12,7 +12,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+1. Travis approves of the Flysystem PRs
+    1. Install PR (for testing): https://github.com/Islandora-Devops/claw-playbook/pull/72
+    1. https://github.com/Islandora-CLAW/islandora/pull/92
+    1. https://github.com/Islandora-CLAW/Alpaca/pull/51
+    1. https://github.com/Islandora-CLAW/openseadragon/pull/5
+    1. https://github.com/Islandora-CLAW/Crayfish/pull/48
+    1. https://github.com/Islandora-CLAW/islandora_image/pull/24 (depends on https://github.com/Islandora-CLAW/islandora/pull/92 getting merged before tests will pass)
 1. ... (feel free to add agenda items)
 
 ## Minutes
