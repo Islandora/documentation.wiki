@@ -19,6 +19,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora-CLAW/openseadragon/pull/5
     1. https://github.com/Islandora-CLAW/Crayfish/pull/48
     1. https://github.com/Islandora-CLAW/islandora_image/pull/24 (depends on https://github.com/Islandora-CLAW/islandora/pull/92 getting merged before tests will pass)
-1. ... (feel free to add agenda items)
+1. Migration Sprint Planning Document: https://docs.google.com/document/d/1MrdiukTePa6iRg0yknF9DnM1rI_sHZ_Qz_yS8xmAsAo/edit?usp=sharing
 
 ## Minutes
