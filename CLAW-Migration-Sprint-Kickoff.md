@@ -8,7 +8,22 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Adam Soroka
+- Benjamin Rosner
+- Ann McShane
+- Carolyn Moritz
+- Seth Shaw
+- Rosie LeFaive
+- Andrija Sagic
+- LSU (Jason, Cara, Scott)
+- Jared Whiklo
+- Paul Pound
+- Michael Bolam
+- Rachel Tillay
+- Marcus Barnes
+- Jonathan Green
+- Patrick Dunlavey
+- Yamil Suarez
 ## Agenda
 - Best way to test?
 - Full list of tickets: https://github.com/Islandora-CLAW/CLAW/issues?q=is%3Aissue+is%3Aopen+label%3Amigration
