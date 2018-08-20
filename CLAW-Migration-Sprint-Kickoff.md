@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Rosie LeFaive
 - Andrija Sagic
 - LSU (Jason, Cara, Scott)
-- Jared Whiklo
+- Jared Whiklo :stars:
 - Paul Pound
 - Michael Bolam
 - Rachel Tillay
