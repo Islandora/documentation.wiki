@@ -1,0 +1,10 @@
+- Best way to test?
+- Full list of tickets: https://github.com/Islandora-CLAW/CLAW/issues?q=is%3Aissue+is%3Aopen+label%3Amigration
+  - https://github.com/Islandora-CLAW/CLAW/issues/889
+  - https://github.com/Islandora-CLAW/CLAW/issues/893
+  - https://github.com/Islandora-CLAW/CLAW/issues/894
+  - https://github.com/Islandora-CLAW/CLAW/issues/895
+  - https://github.com/Islandora-CLAW/CLAW/issues/896
+  - https://github.com/Islandora-CLAW/CLAW/issues/897
+  - https://github.com/Islandora-CLAW/CLAW/issues/898
+- Any missing tickets we need to make?
