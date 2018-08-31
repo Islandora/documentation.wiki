@@ -10,5 +10,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Attendees
 
 ## Agenda
-
+- Issues
+  - https://github.com/Islandora-CLAW/CLAW/issues/908
+  - https://github.com/Islandora-CLAW/CLAW/issues/905
+  - https://github.com/Islandora-CLAW/CLAW/issues/902
+  - https://github.com/Islandora-CLAW/CLAW/issues/901
+  - https://github.com/Islandora-CLAW/CLAW/issues/912
+  - https://github.com/Islandora-CLAW/CLAW/issues/913
+  - https://github.com/Islandora-CLAW/CLAW/issues/914
+  - https://github.com/Islandora-CLAW/CLAW/issues/915
+  - OpenRefine Thoughts?
+  - Roundtable
 ## Minutes
