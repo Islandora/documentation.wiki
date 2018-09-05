@@ -12,7 +12,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+1. Migration sprint debrief
+1. Next steps?
+    1. https://github.com/Islandora-CLAW/CLAW/issues/916
+    1. https://github.com/Islandora-CLAW/CLAW/issues/917
+    1. https://github.com/Islandora-CLAW/CLAW/issues/908
+        1. https://github.com/Islandora-CLAW/islandora/pull/97
+    1. https://github.com/Islandora-CLAW/controlled_access_terms/pull/8
+1. Some UX improvements
+    1. https://github.com/Islandora-CLAW/CLAW/issues/909
+    1. https://github.com/Islandora-CLAW/CLAW/issues/919
+1. Any more questions re: https://groups.google.com/forum/#!topic/islandora/urzXEpRDQWw ?
 1. ... (feel free to add agenda items)
 
 ## Minutes
