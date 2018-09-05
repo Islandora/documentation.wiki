@@ -22,6 +22,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Some UX improvements
     1. https://github.com/Islandora-CLAW/CLAW/issues/909
     1. https://github.com/Islandora-CLAW/CLAW/issues/919
+1. Minnie's spotlight
 1. Any more questions re: https://groups.google.com/forum/#!topic/islandora/urzXEpRDQWw ?
 1. ... (feel free to add agenda items)
 
