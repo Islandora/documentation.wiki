@@ -44,7 +44,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora-CLAW/CLAW/issues/917 - see issue.
     1. https://github.com/Islandora-CLAW/CLAW/issues/908 - see issue.
         1. https://github.com/Islandora-CLAW/islandora/pull/97
-    1. https://github.com/Islandora-CLAW/controlled_access_terms/pull/8 - @nat will help test; also @seth-shaw-unlv will open a new PR to include a demo metadata profile.
+    1. https://github.com/Islandora-CLAW/controlled_access_terms/pull/8 - @Natkeeran will help test; also @seth-shaw-unlv will open a new PR to include a demo metadata profile.
 1. Some UX improvements
     1. https://github.com/Islandora-CLAW/CLAW/issues/909: Some discussion of how to handle this. Perhaps add an option to delete "children" in the existing confirm form?
     1. https://github.com/Islandora-CLAW/CLAW/issues/919 - see issue. Probably doesn't need a solution as complex as the current multistep forms, something simpler will likely do.
