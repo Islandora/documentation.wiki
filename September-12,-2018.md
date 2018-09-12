@@ -12,7 +12,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+1. CLAW Roadmap
+1. https://github.com/Islandora-CLAW/CLAW/issues/920
+1. https://github.com/Islandora-CLAW/CLAW/issues/917
+1. https://github.com/Islandora-CLAW/CLAW/issues/896
+1. https://github.com/Islandora-CLAW/CLAW/issues/888
+1. Some fun ones for UX
+    1. https://github.com/Islandora-CLAW/CLAW/issues/878
+    1. https://github.com/Islandora-CLAW/CLAW/issues/877
 1. ... (feel free to add agenda items)
 
 ## Minutes
