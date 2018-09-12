@@ -8,7 +8,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Alan Stanley
+- Marcus Barnes
+- Natkeeran
+- Seth Shaw
+- Minnie Rangel
+- Paul Clifford
+- Racel Tillay
+- Yamil Suarez
+- Bethany Seeger
 
 ## Agenda
 
