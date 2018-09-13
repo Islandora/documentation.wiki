@@ -48,8 +48,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - some rough stuff already set up here
 
 ### https://github.com/Islandora-CLAW/CLAW/issues/896
-- dates are plain textfields because Drupal date relies on UNIX time stamps so doesn't work pre 1970
-- uses LOC extended datetime format
+- dates are plain textfields ~~because Drupal date relies on UNIX time stamps so doesn't work pre 1970~~ *Update: This proved to be incorrect; the Drupal date field does support dates before 1970-01-01. Thanks to @Natkeeran for clarifying this. What Drupal dates don't support is uncertainty (which LOC EDTF does support). Also, using a text field allows us to store dates we can't easily parse; either because they use unidentified or inconsistent formats.*
+- uses [LOC extended date/time format (EDTF)](https://www.loc.gov/standards/datetime/pre-submission.html)
 - we don't know how this will work with Search API
 - we need to figure out how to make this work 
 - some wonkiness with Features
