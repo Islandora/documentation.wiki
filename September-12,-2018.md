@@ -13,7 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Natkeeran
 - Seth Shaw
 - Minnie Rangel
-- Paul Clifford
+- Paul Clifford :stars:
 - Racel Tillay
 - Yamil Suarez
 - Bethany Seeger
