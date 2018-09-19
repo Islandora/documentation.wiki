@@ -35,3 +35,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+1. Discussed options for zoom recording (when Melissa isn't available to record the calls).
+1. Blog/promotions for Roadmap issues coming soon. Use roadmap and meta-issue tags on issues as appropriate.
+1. [Meta-issues/use-cases](https://github.com/Islandora-CLAW/CLAW/issues/647) developed a few years ago are nearly all fulfilled! 
+1. 
