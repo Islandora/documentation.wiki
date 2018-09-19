@@ -12,8 +12,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
-1. https://github.com/Islandora-CLAW/CLAW/issues/923
+1. Roadmap issues (still a few more left to make): https://github.com/Islandora-CLAW/CLAW/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3ARoadmap+label%3A%22Meta+Issue%22+
+1. Recent activity
+    1. https://github.com/Islandora-CLAW/CLAW/issues/924
+    1. https://github.com/Islandora-CLAW/CLAW/issues/893
+    1. https://github.com/Islandora-CLAW/CLAW/issues/920
+1. New Issues
+    1. https://github.com/Islandora-CLAW/CLAW/issues/923
+    1. https://github.com/Islandora-CLAW/CLAW/issues/931
 1. ... (feel free to add agenda items)
 
 ## Minutes
