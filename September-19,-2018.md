@@ -8,7 +8,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Daniel Lamb
+- Alan Stanley
+- Eli Zoller
+- Jared Whiklo
+- Minnie Rangel
+- Natkeeran
+- Paul Pound
+- Paul Clifford
+- Rachel Tillay :stars:
+- Seth Shaw
+- Yamil Suarez
 
 ## Agenda
 
