@@ -30,3 +30,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+
+1.    * Danny wrote a blog post on Islandora.ca
+      * There is a google doc and the CLAW issue queue
+      * Thats where to go to give feedback or input on issues
+      * Open for community review
+      * The idea is that this is priority order 
+      * Feedback will be compiled into a final draft, which will eventually be presented to the board
+      * *PLEASE* give feedback! More feedback the better
