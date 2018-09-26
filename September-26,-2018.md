@@ -64,14 +64,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ### Additional chat
  
-* Paul: Are taxonomy terms versionable? 
+* Are taxonomy terms versionable? 
   * https://www.drupal.org/project/drupal/issues/2880149
   * It looks like they are not currently
-  * Paul isn't sure if its a big deal or not
+  * Not sure if its a big deal or not
   * Something we might want to refer to metadata folks
   * If we are happy with taxonomy terms for everything else, then maybe we can pull versioning from Drupal
   * Its possible we could work on contributing versioning back to Drupal as well
-
 * Is anyone paying attention to [OCFL](https://ocfl.io)?
   * Might be something that we want to consider for Islandora
   * Filenames are important with OCFL, so its something we need to pay attention to
