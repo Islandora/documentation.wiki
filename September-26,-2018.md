@@ -52,7 +52,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * Command is hanging
       * Might be a issue with pipes
       * Patch that demonstrates the possible issue here: https://www.drupal.org/files/issues/deadlock-2842555-12.patch
-1.    * [Matomo (formerly Piwik)](https://github.com/Islandora-CLAW/CLAW/issues/792)
+1.    * [Matomo (formerly Piwik)](https://github.com/Islandora-CLAW/CLAW/issues/792) 🙌🏻
       * Nat made a ansible role for matomo
       * PR that will install server in playbook
       * PR also installs module 
