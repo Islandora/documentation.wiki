@@ -41,7 +41,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1.    * We broke core block placement in 8.6 
       * Nat found the issues
       * Our conditions are getting added to other blocks
-      * No way to deal with that right now, some core drupal tickets
+      * No way to deal with that right now, (core drupal ticket)[https://www.drupal.org/node/2284687]
       * Out fix is to form alter the conditions out of the form
       * This uncovered that we broke travis 🤮
           * fix out there for this as well
