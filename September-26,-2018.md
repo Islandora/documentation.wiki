@@ -32,6 +32,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Minutes
 
+### Items from Agenda
+
 1.    * Danny wrote a blog post on Islandora.ca
       * There is a google doc and the CLAW issue queue
       * Thats where to go to give feedback or input on issues
@@ -60,7 +62,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1.    * Danny is working on [#888](https://github.com/Islandora-CLAW/CLAW/issues/888) 
       * Having some issues with the rebase
 
-Additional chat: 
+### Additional chat
+ 
 * Paul: Are taxonomy terms versionable? 
   * https://www.drupal.org/project/drupal/issues/2880149
   * It looks like they are not currently
@@ -68,3 +71,7 @@ Additional chat:
   * Something we might want to refer to metadata folks
   * If we are happy with taxonomy terms for everything else, then maybe we can pull versioning from Drupal
   * Its possible we could work on contributing versioning back to Drupal as well
+
+* Is anyone paying attention to [OCFL](https://ocfl.io)
+  * Might be something that we want to consider for Islandora
+  * Filenames are important with OCFL, so its something we need to pay attention to
