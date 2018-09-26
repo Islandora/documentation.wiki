@@ -16,7 +16,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. [Broken Block Placement](https://github.com/Islandora-CLAW/CLAW/issues/931)
     1. [PR to fix](https://github.com/Islandora-CLAW/islandora/pull/99) blocked by...
     1. [PR to fix Travis](https://github.com/Islandora-CLAW/CLAW/pull/944)
-1. 
+1. [Running ffmpeg using CmdExecuteService](https://github.com/Islandora-CLAW/CLAW/issues/943)
+    1. This could get us audio and video derivatives
+1. [Matomo (formerly Piwik)](https://github.com/Islandora-CLAW/CLAW/issues/792)
 1. ... (feel free to add agenda items)
 
 ## Minutes
