@@ -8,6 +8,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
+
 - Daniel Lamb
 - Melisssa Anez
 - Alan Stanley
@@ -56,3 +57,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * PR that will install server in playbook
       * PR also installs module 
       * Super exciting work to get statistics working in CLAW 👏🏻
+1.    * Danny is working on #888 
+      * Having some issues with the rebase
