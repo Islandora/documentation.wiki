@@ -38,11 +38,21 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * The idea is that this is priority order 
       * Feedback will be compiled into a final draft, which will eventually be presented to the board
       * *PLEASE* give feedback! More feedback the better
-1.    * We broke core block placement in 8.6 
+1.    * [PR to fix](https://github.com/Islandora-CLAW/islandora/pull/99)
+      * We broke core block placement in 8.6 
       * Nat found the issues
       * Our conditions are getting added to other blocks
-      * No way to deal with that right now, (core drupal ticket)[https://www.drupal.org/node/2284687]
+      * No way to deal with that right now, [core drupal ticket](https://www.drupal.org/node/2284687)
       * Out fix is to form alter the conditions out of the form
       * This uncovered that we broke travis 🤮
           * fix out there for this as well
           * just needs someone to merge
+1.    * [Running ffmpeg using CmdExecuteService](https://github.com/Islandora-CLAW/CLAW/issues/943)
+      * Command is hanging
+      * Might be a issue with pipes
+      * Patch that demonstrates the possible issue here: https://www.drupal.org/files/issues/deadlock-2842555-12.patch
+1.    * [Matomo (formerly Piwik)](https://github.com/Islandora-CLAW/CLAW/issues/792)
+      * Nat made a ansible role for matomo
+      * PR that will install server in playbook
+      * PR also installs module 
+      * Super exciting work to get statistics working in CLAW 👏🏻
