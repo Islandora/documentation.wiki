@@ -57,5 +57,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * PR that will install server in playbook
       * PR also installs module 
       * Super exciting work to get statistics working in CLAW 👏🏻
-1.    * Danny is working on #888 
+1.    * Danny is working on [#888](https://github.com/Islandora-CLAW/CLAW/issues/888) 
       * Having some issues with the rebase
