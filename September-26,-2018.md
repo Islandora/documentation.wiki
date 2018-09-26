@@ -48,11 +48,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * This uncovered that we broke travis 🤮
           * fix out there for this as well
           * just needs someone to merge
-1.    * [Running ffmpeg using CmdExecuteService](https://github.com/Islandora-CLAW/CLAW/issues/943)
+1.    * [Running ffmpeg using CmdExecuteService](https://github.com/Islandora-CLAW/CLAW/issues/943) 🙌🏻
       * Command is hanging
       * Might be a issue with pipes
       * Patch that demonstrates the possible issue here: https://www.drupal.org/files/issues/deadlock-2842555-12.patch
-1.    * [Matomo (formerly Piwik)](https://github.com/Islandora-CLAW/CLAW/issues/792) 🙌🏻
+1.    * [Matomo (formerly Piwik)](https://github.com/Islandora-CLAW/CLAW/issues/792)
       * Nat made a ansible role for matomo
       * PR that will install server in playbook
       * PR also installs module 
@@ -66,3 +66,5 @@ Additional chat:
   * It looks like they are not currently
   * Paul isn't sure if its a big deal or not
   * Something we might want to refer to metadata folks
+  * If we are happy with taxonomy terms for everything else, then maybe we can pull versioning from Drupal
+  * Its possible we could work on contributing versioning back to Drupal as well
