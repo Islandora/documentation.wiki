@@ -59,3 +59,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * Super exciting work to get statistics working in CLAW 👏🏻
 1.    * Danny is working on [#888](https://github.com/Islandora-CLAW/CLAW/issues/888) 
       * Having some issues with the rebase
+
+Additional chat: 
+* Paul: Are taxonomy terms versionable? 
+  * https://www.drupal.org/project/drupal/issues/2880149
+  * It looks like they are not currently
+  * Paul isn't sure if its a big deal or not
+  * Something we might want to refer to metadata folks
