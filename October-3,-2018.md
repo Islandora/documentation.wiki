@@ -13,6 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
+1. [Riprap](https://github.com/mjordan/riprap) fixity microservice overview and demo
 1. ... (feel free to add agenda items)
 
 ## Minutes
