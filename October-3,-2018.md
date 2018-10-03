@@ -13,6 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. [Riprap](https://github.com/mjordan/riprap) fixity microservice overview and demo
+   * How do we crawl a repository? https://github.com/mjordan/riprap/issues/6
 1. Islandora CLAW and OpenAIRE: How does it fit into our roadmap?
    * [DSpace statement](https://duraspace.org/statement-from-dspace-steering-group-on-the-dspace-7-data-model/)
 1. [New PR](https://github.com/Islandora-Devops/claw-playbook/pull/79) to install/test all changes for Islandora-CLAW/CLAW#888
