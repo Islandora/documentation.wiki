@@ -19,7 +19,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Natkeeran :stars:
 - Paul Pound
 - Seth Shaw
-
+https://guidelines.openaire.eu/en/latest/
 ## Agenda
 
 1. [Roadmap](https://docs.google.com/document/d/1zQb-XTAcVTdrY7MCuoP1BbKsZgSZIbjjmYr1POKaI_s/edit?usp=sharing) still open for review
@@ -50,7 +50,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * MJ is looking for users to test and provide feedback for this module.
 
 **3. OpenAIRE**
-* Melissa noted that OpenAIRE people have reached out to her to see if Islandora CLAW is planning to support OpenAIRE v4.  Several people noted that they did not fully understand what supporting OpenAIRE fully entails.
+* Melissa noted that [OpenAIRE](https://guidelines.openaire.eu/en/latest/) people have reached out to her to see if Islandora CLAW is planning to support OpenAIRE v4.  Several people noted that they did not fully understand what supporting OpenAIRE fully entails.
 
 * JG/MJ noted that supporting OAI-PMH may go long way in OpenAIRE.  Support for OAI-PMH is a priority roadmap item for CLAW.  Making OAI-PMH elements templateable can fulfil much of OpenAIRE requirements.
 
