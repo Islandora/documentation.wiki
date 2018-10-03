@@ -14,6 +14,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. CLAW Update
 1. [Riprap](https://github.com/mjordan/riprap) fixity microservice overview and demo
+1. Islandora CLAW and OpenAIRE: How does it fit into our roadmap?
+   * [DSpace statement](https://duraspace.org/statement-from-dspace-steering-group-on-the-dspace-7-data-model/)
 1. ... (feel free to add agenda items)
 
 ## Minutes
