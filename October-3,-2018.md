@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Jared WHiklo
 - Jon Green
 - Mark Jordan
-- Natkeeran
+- Natkeeran :stars:
 - Paul Pound
 - Seth Shaw
 
