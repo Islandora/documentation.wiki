@@ -60,7 +60,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 * Danny/Melissa to create an issue to follow up as well as to provide response to OpenAIRE.
 
-**4. [PR](https://github.com/Islandora-Devops/claw-playbook/pull/79) - refining the Islandora CLAW vocabularies **
+**4. [PR](https://github.com/Islandora-Devops/claw-playbook/pull/79) - refining the Islandora CLAW vocabularies**
 
 * This PR pushes major changes (mostly configuration) to refine the vocabularies or tags that drive much of Islandora CLAW's drupal behavior.  It makes use of [DCMI Type Vocabulary](http://dublincore.org/documents/2010/10/11/dcmi-type-vocabulary/).  
 
