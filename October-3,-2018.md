@@ -12,6 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. [Roadmap](https://docs.google.com/document/d/1zQb-XTAcVTdrY7MCuoP1BbKsZgSZIbjjmYr1POKaI_s/edit?usp=sharing) still open for review
 1. [Riprap](https://github.com/mjordan/riprap) fixity microservice overview and demo
    * How do we crawl a repository? https://github.com/mjordan/riprap/issues/6
 1. Islandora CLAW and OpenAIRE: How does it fit into our roadmap?
