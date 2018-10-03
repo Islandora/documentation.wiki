@@ -12,10 +12,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
 1. [Riprap](https://github.com/mjordan/riprap) fixity microservice overview and demo
 1. Islandora CLAW and OpenAIRE: How does it fit into our roadmap?
    * [DSpace statement](https://duraspace.org/statement-from-dspace-steering-group-on-the-dspace-7-data-model/)
+1. [New PR](https://github.com/Islandora-Devops/claw-playbook/pull/79) to install/test all changes for Islandora-CLAW/CLAW#888
+    1. Inline entity form, content browser, field_group, field_permissions, permissions_by_term... lots of good stuff
+    1. Also separates out vocabularies and adds separate fields for each.
 1. ... (feel free to add agenda items)
 
 ## Minutes
