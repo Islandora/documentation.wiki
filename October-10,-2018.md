@@ -27,8 +27,8 @@ Recent Issues:
 1. https://github.com/Islandora-CLAW/CLAW/issues/888
 *  Add more granular fields for taxonomy terms #888
 *  Danny played Icarus, needs to sort some things
-**   pushed things needing to do with authorizations based on Taxonomies and field permissions on that to the islandora-demo module 
-**   this leaves core islandora agnostic
+* * pushed things needing to do with authorizations based on Taxonomies and field permissions on that to the islandora-demo module 
+* * this leaves core islandora agnostic
 **   removing caused some stuff to blow up 
 ***   when you re-export config some settings not being cleared out.
 **   working to get this back into shape and push once he confirms installer still works
