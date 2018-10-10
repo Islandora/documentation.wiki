@@ -25,28 +25,28 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 Recent Issues:
 1. https://github.com/Islandora-CLAW/CLAW/issues/888
-	⁃	Add more granular fields for taxonomy terms #888
-	⁃	Danny played Icarus, needs to sort some things
-	⁃	pushed things needing to do with authorizations based on Taxonomies and field permissions on that to the islandora-demo module 
-	⁃	this leaves core islandora agnostic
-	⁃	removing caused some stuff to blow up 
-	⁃	when you re-export config some settings not being cleared out.
-	⁃	working to get this back into shape and push once he confirms installer still works
-	⁃	As a side effect of all this, we had an organizational change
-	⁃	Danny went through all the claw repos and converted those that were running travis as a service to the GitHub app  
-	⁃	Everything looks like it is working but if something funky happens, report
+	**  Add more granular fields for taxonomy terms #888
+	**  Danny played Icarus, needs to sort some things
+	**  pushed things needing to do with authorizations based on Taxonomies and field permissions on that to the islandora-demo module 
+	**  this leaves core islandora agnostic
+	**  removing caused some stuff to blow up 
+	***  when you re-export config some settings not being cleared out.
+	**  working to get this back into shape and push once he confirms installer still works
+	*  As a side effect of all this, we had an organizational change
+	**  Danny went through all the claw repos and converted those that were running travis as a service to the GitHub app  
+	**  Everything looks like it is working but if something funky happens, report
 
 1. https://github.com/Islandora-CLAW/CLAW/issues/953
-	⁃	Add a search block #953
-	⁃	been meaning to get through for a while 
-	⁃	just add a drupal search block and export configuration and ship with demo module
-	⁃	all the search stuff is set up and wired into solr 
+	*  Add a search block #953
+	*  been meaning to get through for a while 
+	*  just add a drupal search block and export configuration and ship with demo module
+	*  all the search stuff is set up and wired into solr 
 
 1. https://github.com/Islandora-CLAW/CLAW/issues/954
-	⁃	Class 'Islandora\Tuque\Guzzle\Client' not found during migrations #954
-	⁃	Mark discovered issue
-	⁃	will issue pull request to update the readme
-	⁃	will need to run composer in drupal base directory as opposed to running composer via composer json files in various modules 
+	*  Class 'Islandora\Tuque\Guzzle\Client' not found during migrations #954
+	*  Mark discovered issue
+	**  will issue pull request to update the readme
+	**  will need to run composer in drupal base directory as opposed to running composer via composer json files in various modules 
 				(in particular for tuque)
 		Danny:
 	⁃	running in drupal root will make it a site wide requirement 
