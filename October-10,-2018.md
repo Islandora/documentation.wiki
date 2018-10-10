@@ -29,12 +29,12 @@ Recent Issues:
 *  Danny played Icarus, needs to sort some things
 * * pushed things needing to do with authorizations based on Taxonomies and field permissions on that to the islandora-demo module 
 * * this leaves core islandora agnostic
-**   removing caused some stuff to blow up 
-***   when you re-export config some settings not being cleared out.
-**   working to get this back into shape and push once he confirms installer still works
-*  As a side effect of all this, we had an organizational change
-**  Danny went through all the claw repos and converted those that were running travis as a service to the GitHub app  
-**  Everything looks like it is working but if something funky happens, report
+* * removing caused some stuff to blow up 
+* * * when you re-export config some settings not being cleared out.
+* * working to get this back into shape and push once he confirms installer still works
+* As a side effect of all this, we had an organizational change
+* * Danny went through all the claw repos and converted those that were running travis as a service to the GitHub app  
+* * Everything looks like it is working but if something funky happens, report
 
 1. https://github.com/Islandora-CLAW/CLAW/issues/953
 	*  Add a search block #953
