@@ -36,13 +36,13 @@ Recent Issues:
 * * Danny went through all the claw repos and converted those that were running travis as a service to the GitHub app  
 * * Everything looks like it is working but if something funky happens, report
 
-1. https://github.com/Islandora-CLAW/CLAW/issues/953
+2. https://github.com/Islandora-CLAW/CLAW/issues/953
 *  Add a search block #953
 *  been meaning to get through for a while 
 *  just add a drupal search block and export configuration and ship with demo module
 *  all the search stuff is set up and wired into solr 
 
-1. https://github.com/Islandora-CLAW/CLAW/issues/954
+3. https://github.com/Islandora-CLAW/CLAW/issues/954
 *  Class 'Islandora\Tuque\Guzzle\Client' not found during migrations #954
 *  Mark discovered issue
 * *  will issue pull request to update the readme
@@ -61,57 +61,57 @@ Recent Issues:
 
 * Mark will also be writing the migration for the audit?
 		
-1. https://github.com/Islandora-CLAW/CLAW/issues/947
-	⁃	Import features using a variable #947
-	⁃	currently only one in there now
-	⁃	replace hard-coded features 
-	⁃	add .yml files  
-	⁃	hiccup—Danny is specifying what bundle the features are in and need to remove that specificity 
+4. https://github.com/Islandora-CLAW/CLAW/issues/947
+* Import features using a variable #947
+* currently only one in there now
+* replace hard-coded features 
+* add .yml files  
+* hiccup—Danny is specifying what bundle the features are in and need to remove that specificity 
 
-1. https://github.com/Islandora-CLAW/CLAW/issues/943
-	⁃	Issue in running ffmpeg using CmdExecuteService #943
-	⁃	I heard a bunch of BLAH BLAH BLAH
-	⁃	Nat working on video derivatives with micro services
-	⁃	ffmpeg will accept an http url in the command line
-	⁃	
-	⁃	Nat has skeleton on the CmdExecuteService up on GitHub
-	⁃	sending to the image micro service
-	⁃	
-	⁃	you will get in the event header the URI which gets set as the LD location
-	⁃	will need to not do the APIX micro service to the controller
-	⁃	don’t try to dereference the file, just pass it in to ffmpeg
-	⁃	MORE BLAH BLAH BLAH (got really technical for a bit there)
-	⁃	Jared testing ffmpeg, hasn’t tested calling through CmdExecService
-	⁃	
-	⁃	islandora image module can be generalized to work with any format, just pass in header what derivative needs creating
-	⁃	just point to correct queue 
-	⁃	test—taking connector already in ALPACA  
-	⁃	take the hard coded houdini url code and in the configurations decided where to go
-	⁃	Danny will play around with this
-	⁃	things got really down in the weeds on derivative generation for a while so for Danny (some more BLAHs)
-	⁃	so to summarize, will eliminate a bunch of code and reuse a bunch more
+5. https://github.com/Islandora-CLAW/CLAW/issues/943
+* Issue in running ffmpeg using CmdExecuteService #943
+* I heard a bunch of BLAH BLAH BLAH
+* Nat working on video derivatives with micro services
+* ffmpeg will accept an http url in the command line
 
-	⁃	Notes from IRC: 
-	⁃	[12:48] <whikloj> ffmpeg -i http://localhost:8080/fcrepo/rest/2018-10/Giv%20me%20fud%20.mp4 -f avi pipe:1 > test3.avi
-	⁃	Jared posted the output to the IRC channel
+* Nat has skeleton on the CmdExecuteService up on GitHub
+* * sending to the image micro service
 
-	⁃	tickets needed (Danny will create)
-	⁃	for the micro service itself 
-	⁃	question on how to handle mime type mapping
-	⁃	abstract derivative generation action
-	⁃	check out deploying by dropping in config file 
+* you will get in the event header the URI which gets set as the LD location
+* will need to not do the APIX micro service to the controller
+* don’t try to dereference the file, just pass it in to ffmpeg
+* MORE BLAH BLAH BLAH (got really technical for a bit there)
+* Jared testing ffmpeg, hasn’t tested calling through CmdExecService
+	
+* islandora image module can be generalized to work with any format, just pass in header what derivative needs creating
+* * just point to correct queue 
+* test—taking connector already in ALPACA  
+* * take the hard coded houdini url code and in the configurations decided where to go
+* * Danny will play around with this
+* things got really down in the weeds on derivative generation for a while so for Danny (some more BLAHs)
+* * so to summarize, will eliminate a bunch of code and reuse a bunch more
+
+* Notes from IRC: 
+<whikloj> ffmpeg -i http://localhost:8080/fcrepo/rest/2018-10/Giv%20me%20fud%20.mp4 -f avi pipe:1 > test3.avi
+* Jared posted the output to the IRC channel
+
+* tickets needed (Danny will create)
+* * for the micro service itself 
+* * * question on how to handle mime type mapping
+* * abstract derivative generation action
+* * check out deploying by dropping in config file 
  		
 re-use of https://github.com/Islandora-CLAW/islandora_image/blob/8.x-1.x/src/Plugin/Action/GenerateImageDerivative.php
 
-1. ... (feel free to add agenda items)
-	⁃	Pre-Release Audit #950
-	⁃	using as a meta issue to set things up and track things
-	⁃	GitHub permission settings
-	⁃	PR templates
-	⁃	expand on copyright statements
-	⁃	adding contributors to the license as best practice 
-	⁃	audit will start after next islandora 7.x release
-	⁃	follows that format
+6. ... (feel free to add agenda items)
+* Pre-Release Audit #950
+* using as a meta issue to set things up and track things
+* GitHub permission settings
+* PR templates
+* expand on copyright statements
+* * adding contributors to the license as best practice 
+* audit will start after next islandora 7.x release
+* * follows that format
 
 
 ## Minutes
