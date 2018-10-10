@@ -37,29 +37,29 @@ Recent Issues:
 * * Everything looks like it is working but if something funky happens, report
 
 1. https://github.com/Islandora-CLAW/CLAW/issues/953
-	*  Add a search block #953
-	*  been meaning to get through for a while 
-	*  just add a drupal search block and export configuration and ship with demo module
-	*  all the search stuff is set up and wired into solr 
+*  Add a search block #953
+*  been meaning to get through for a while 
+*  just add a drupal search block and export configuration and ship with demo module
+*  all the search stuff is set up and wired into solr 
 
 1. https://github.com/Islandora-CLAW/CLAW/issues/954
-	*  Class 'Islandora\Tuque\Guzzle\Client' not found during migrations #954
-	*  Mark discovered issue
-	**  will issue pull request to update the readme
-	**  will need to run composer in drupal base directory as opposed to running composer via composer json files in various modules 
-				(in particular for tuque)
-		Danny:
-	⁃	running in drupal root will make it a site wide requirement 
-	⁃	had to run composer require and point to tuque to get it working 
-	⁃	unknown if that is the best way to do it
-	⁃	Jared shared link https://www.drupal.org/docs/8/extending-drupal-8/installing-modules-composer-dependencies
-	⁃	with/ Jared, had to do a crazy mix of stuff to get migrate to work
-	⁃	Danny adding it to packages
-	⁃	by adding migrate to packages, if you run composer on drupal root it will pull all the dependancies and put them in the needed areas
-	⁃	shouldn’t interfere with features configuration files
-	⁃	Mark will test and update the readme
+*  Class 'Islandora\Tuque\Guzzle\Client' not found during migrations #954
+*  Mark discovered issue
+* *  will issue pull request to update the readme
+* *  will need to run composer in drupal base directory as opposed to running composer via composer json files in various modules 
+* * * (in particular for tuque)
+* Danny:
+* * running in drupal root will make it a site wide requirement 
+* * had to run composer require and point to tuque to get it working 
+* * unknown if that is the best way to do it
+* Jared shared link https://www.drupal.org/docs/8/extending-drupal-8/installing-modules-composer-dependencies
+* * Danny with/ Jared, had to do a crazy mix of stuff to get migrate to work
+* Danny adding it to packages
+* * by adding migrate to packages, if you run composer on drupal root it will pull all the dependancies and put them in the needed areas
+* * shouldn’t interfere with features configuration files
+* * Mark will test and update the readme
 
-	⁃	Mark will also be writing the migration for the audit?
+* Mark will also be writing the migration for the audit?
 		
 1. https://github.com/Islandora-CLAW/CLAW/issues/947
 	⁃	Import features using a variable #947
