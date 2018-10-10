@@ -24,6 +24,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 Recent Issues:
+0. PSST, I want my star!
 1. https://github.com/Islandora-CLAW/CLAW/issues/888
 *  Add more granular fields for taxonomy terms #888
 *  Danny played Icarus, needs to sort some things
