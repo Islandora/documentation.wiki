@@ -56,11 +56,11 @@ Recent Issues:
 * Jared shared link https://www.drupal.org/docs/8/extending-drupal-8/installing-modules-composer-dependencies
   * Danny with/ Jared, had to do a crazy mix of stuff to get migrate to work
 * Danny adding it to packages
-  * by adding migrate to packages, if you run composer on drupal root it will pull all the dependancies and put them in the needed areas
+  * by adding migrate to http://packagist.org, if you run composer on drupal root it will pull all the dependancies and put them in the needed areas
   * shouldn’t interfere with features configuration files
   * Mark will test and update the readme
 
-* Mark will also be writing the migration for the audit?
+* Mark will also be writing the migration for the audit (https://github.com/Islandora-CLAW/CLAW/issues/917)
 		
 4. https://github.com/Islandora-CLAW/CLAW/issues/947
 * Import features using a variable #947
