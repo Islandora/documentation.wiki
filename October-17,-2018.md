@@ -15,7 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Mark Jordan
 - Minnie Rangel
 - Natkeeran
-- Paul Clifford :stars:
+- Paul Clifford :herb:
 
 ## Agenda
 
