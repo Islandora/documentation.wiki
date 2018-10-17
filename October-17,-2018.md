@@ -35,7 +35,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - prob at least 50/50 CLAW/7.x
 
 ### 2. Hiccups with new Travis Github App
-- The expect you're a paying customer
+- They expect you're a paying customer
 - It's on its way to being fixed
 
 ### 3. https://github.com/Islandora-CLAW/CLAW/issues/886 and https://github.com/mjordan/islandora_whole_object
