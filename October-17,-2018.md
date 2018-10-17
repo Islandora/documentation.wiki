@@ -12,7 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+1. Migration Improvements: https://github.com/Islandora-Devops/migrate_7x_claw/compare/master...dannylamb:linked-agents?expand=1
 1. https://github.com/Islandora-CLAW/CLAW/issues/886 and https://github.com/mjordan/islandora_whole_object
 1. Islandoracon Oct 7 - 11, 2019
 1. ... (feel free to add agenda items)
