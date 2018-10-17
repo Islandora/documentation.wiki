@@ -15,7 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Mark Jordan
 - Minnie Rangel
 - Natkeeran
-- Paul Clifford :herb:
+- Paul Clifford :herb::ok_hand:
 
 ## Agenda
 
@@ -54,7 +54,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ### 5. https://github.com/Islandora-CLAW/CLAW/issues/959
 - https://github.com/Islandora-Devops/migrate_7x_claw/compare/master...dannylamb:linked-agents?expand=1
 - improvements to the migration code
-- less of a big deal for folks who want to take their data over as is (with OpenRefine or the like)
+- less of a big deal for folks who want to take their data over as is (with Open Refine or the like)
 - if you run this, all the collections migrate with all of the objects
 - Also, it's creating taxonomy terms for Corporations and Persons
 - You can do a lot with just YAML
@@ -65,7 +65,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Will focus on migrating from both 7.x and plain files in a directory
 
 ### Questions
-- Q: Why is the deafault Max upload set to 32MB?
--- A: It's a default with Drupal projects
+- Q: Why is the default Max upload set to 32MB?
+A: It's a default with Drupal projects
 - Q: Can Flysystem use multiple sources?
--- A: yes, see (https://github.com/Islandora-Devops/claw-playbook/blob/master/roles/internal/webserver-app/tasks/drupal.yml#L12)
+A: yes, see (https://github.com/Islandora-Devops/claw-playbook/blob/master/roles/internal/webserver-app/tasks/drupal.yml#L12)
