@@ -12,11 +12,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+
 1. Recommendations for testing (with eye on moving to production)
 - Install on Vagrant VM or native OS? (keeping future updates in mind)
 - Is Ubuntu 16.04 best choice for native OS? Does it matter?  
 - How to open up on the network (not just localhost)?
+1. Travis is back :tada:?  
+1. https://github.com/Islandora-CLAW/CLAW/issues/888: test with https://github.com/Islandora-Devops/claw-playbook/pull/79
+    1. https://github.com/Islandora-CLAW/islandora/pull/102
+    1. https://github.com/Islandora-CLAW/controlled_access_terms/pull/9
+    1. https://github.com/Islandora-CLAW/islandora_demo/pull/4
 1. ... (feel free to add agenda items)
 
 ## Minutes
