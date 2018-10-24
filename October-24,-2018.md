@@ -13,6 +13,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
+1. Recommendations for testing (with eye on moving to production)
+- Install on Vagrant VM or native OS? (keeping future updates in mind)
+- Is Ubuntu 16.04 best choice for native OS? Does it matter?  
+- How to open up on the network (not just localhost)?
 1. ... (feel free to add agenda items)
 
 ## Minutes
