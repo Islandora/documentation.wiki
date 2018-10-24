@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Jared Whiklo
 - Jonathan Green
 - Marcus Barnes
-- Mark Jordan
+- Mark Jordan :stars:
 - Minnie Rangel
 - Paul Clifford
 - Paul Pound
