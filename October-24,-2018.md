@@ -18,6 +18,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. Is Ubuntu 16.04 best choice for native OS? Does it matter?  
     1. How to open up on the network (not just localhost)?
 1. Travis is back :tada:?  
+1. Merged PRs
+    1. https://github.com/Islandora-Devops/ansible-role-matomo/pull/1
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/80
 1. https://github.com/Islandora-CLAW/CLAW/issues/888: test with https://github.com/Islandora-Devops/claw-playbook/pull/79
     1. https://github.com/Islandora-CLAW/islandora/pull/102
     1. https://github.com/Islandora-CLAW/controlled_access_terms/pull/9
