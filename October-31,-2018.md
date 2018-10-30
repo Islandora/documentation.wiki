@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. :jack_o_lantern::jack_o_lantern::jack_o_lantern::jack_o_lantern::jack_o_lantern::jack_o_lantern: 
 1. CLAW Update
 1. Should I run OS updates (on a Ubuntu server)? How to test for breaking changes? 
+1. Demo: Preservation Reports (https://github.com/mjordan/preservation_reports)
 1. ... (feel free to add agenda items)
 
 ## Minutes
