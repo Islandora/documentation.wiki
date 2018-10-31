@@ -13,12 +13,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. :jack_o_lantern::jack_o_lantern::jack_o_lantern::jack_o_lantern::jack_o_lantern::jack_o_lantern: 
-1. CLAW Update
 1. Should I run OS updates (on a Ubuntu server)? How to test for breaking changes? 
 1. Demo: Preservation Reports (https://github.com/mjordan/preservation_reports)
    * Related to https://github.com/Islandora-CLAW/CLAW/issues/927.
 1. TIFF has "Unable to Open" error in OpenSeadragon area; bug, config, or?
 1. What to show off at iCampCA? Especially basic stuff for Admin track...
+1. https://github.com/Islandora-Devops/migrate_7x_claw/pull/10
 1. ... (feel free to add agenda items)
 
 ## Minutes
