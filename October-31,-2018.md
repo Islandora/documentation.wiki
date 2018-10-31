@@ -8,7 +8,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Daniel Lamb
+- Melissa Anez
+- Jared Whiklo
+- Marcus Barnes
+- Mark Jordan
+- Minnie Rangel
+- Natkeeran
+- Paul Clifford :jack_o_lantern:
+- Paul Pound
+- Seth Shaw
 
 ## Agenda
 
