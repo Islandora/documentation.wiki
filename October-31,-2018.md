@@ -34,15 +34,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Minutes
 
-
-## CLAW Updates
+### CLAW Updates
 Islandora-CLAW/controlled_access_terms/pull/13
 - consolidate search into single term
 - mostly getting rid of extraneous config
 - PR needs to be tested and merged
 - Danny needs to test with link headers code and authorities
 
-## Should I run OS updates (on a Ubuntu server)? How to test for breaking changes?
+### Should I run OS updates (on a Ubuntu server)? How to test for breaking changes?
 - No right or wrong
 - Danny would run them and test
 - Danny hasn't experience breaking changes
@@ -50,7 +49,7 @@ Islandora-CLAW/controlled_access_terms/pull/13
 - Always want latest Apache, Tomcat, etc. 
 - It may be considering how much CLAW should control the OS updates
 
-## Demo: Preservation Reports (https://github.com/mjordan/preservation_reports)
+### Demo: Preservation Reports (https://github.com/mjordan/preservation_reports)
 - Related to https://github.com/Islandora-CLAW/CLAW/issues/927
 - ChartJS can make nice charts of what's in the repo
 - Mark Jordan demoed some of these
@@ -60,7 +59,7 @@ Islandora-CLAW/controlled_access_terms/pull/13
 - Feature request: be able to download the data (as .csv)
 - Can find the code on Mark's github for testing
 
-## TIFF has "Unable to Open" error in OpenSeadragon area; bug, config, or?
+### TIFF has "Unable to Open" error in OpenSeadragon area; bug, config, or?
 - probably Cantalope having a problem with the TIFF
 - We should use JP2s? 
 - CLAW tried to use free tools
@@ -68,7 +67,7 @@ Islandora-CLAW/controlled_access_terms/pull/13
 - confirm that you can do it directly in Cantalope is a way to try
 - connection refused probably means that service is not running 
 
-## What to show off at iCampCA? Especially basic stuff for Admin track...
+### What to show off at iCampCA? Especially basic stuff for Admin track...
 - Melissa wants to make sure what to cover at the camp
 - Danny: the forms and the fields have expanded a lot
 - Try to cover more Drupal specific and less Islandora specific
@@ -78,7 +77,7 @@ Islandora-CLAW/controlled_access_terms/pull/13
 - Can show what DSIDs map to, vocabulary...
 - NOTE: we should be using lobster pictures whenever possible
 
-## Demo: https://github.com/Islandora-Devops/migrate_7x_claw/pull/10 
+### Demo: https://github.com/Islandora-Devops/migrate_7x_claw/pull/10 
 - Danny demoed 
 - Photos from [Pexels](https://www.pexels.com/)
 - It runs faster than before because of SOLR
