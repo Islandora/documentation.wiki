@@ -18,7 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
    * Related to https://github.com/Islandora-CLAW/CLAW/issues/927.
 1. TIFF has "Unable to Open" error in OpenSeadragon area; bug, config, or?
 1. What to show off at iCampCA? Especially basic stuff for Admin track...
-1. https://github.com/Islandora-Devops/migrate_7x_claw/pull/10
+1. Demo: https://github.com/Islandora-Devops/migrate_7x_claw/pull/10
 1. ... (feel free to add agenda items)
 
 ## Minutes
