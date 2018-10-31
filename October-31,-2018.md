@@ -17,7 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Should I run OS updates (on a Ubuntu server)? How to test for breaking changes? 
 1. Demo: Preservation Reports (https://github.com/mjordan/preservation_reports)
    * Related to https://github.com/Islandora-CLAW/CLAW/issues/927.
-1. How to have a JPEG or MP3 display on the item level? What's the link between repo item and media file? 
+1. How to have a file display on the item level? What's the link between repo item and media file? 
 1. TIFF has "Unable to Open" error in OpenSeadragon area; bug, config, or?
 1. ... (feel free to add agenda items)
 
