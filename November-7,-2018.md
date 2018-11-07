@@ -34,10 +34,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     Jared:
     1. https://github.com/Islandora-CLAW/islandora_demo/pull/6
     1. https://github.com/Islandora-CLAW/islandora/pull/103
+
     Matt provided PRS for Crayfish & Crayfish-commons
     1. https://github.com/Islandora-CLAW/Crayfish/pull/52
     1. https://github.com/Islandora-CLAW/Crayfish-Commons/pull/20
+
+    Danny started on:
     1. Starting on https://github.com/Islandora-CLAW/CLAW/issues/957
+       * go through in alpaca and separate the xml out of each of the modules and make them separate so that we can reuse the houdini connector to create derivative generation for video & ocr
+       * we will have 1 piece of JAVA code that you deploy for each configuration
+
 1. Batch Export: https://github.com/dannylamb/migrate_7x_claw/tree/batch-import
     1. https://github.com/dannylamb/migrate_7x_claw/blob/batch-import/src/Plugin/migrate/source/Directory.php
     1. https://github.com/dannylamb/migrate_7x_claw/blob/batch-import/src/Plugin/migrate_plus/data_parser/PathInfo.php
