@@ -8,7 +8,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Daniel Lamb
+- Bethany Seeger
+- Jonathan Green
+- Marcus Barnes
+- Minnie Rangel
+- Natkeeran
+- Paul Clifford
+- Seth Shaw
+- Yamil Suarez
 
 ## Agenda
 
