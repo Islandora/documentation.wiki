@@ -21,7 +21,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. iCamp CA is happening
+*   No Melissa so no recording (so shaky notes)
+*   adding more claw into the material at the iCamps, devoting 1/2 day in the Admin Track
+
 1. https://github.com/Islandora-CLAW/CLAW/issues/968
+*   Ticket submitted, Seth Shaw added a PR which Danny Merged so testing
+	* the issue was a bug with #888
 1. Video Derivatives:
     1. https://github.com/Islandora-CLAW/islandora_demo/pull/6
     1. https://github.com/Islandora-CLAW/islandora/pull/103
