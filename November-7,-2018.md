@@ -31,6 +31,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Batch Export: https://github.com/dannylamb/migrate_7x_claw/tree/batch-import
     1. https://github.com/dannylamb/migrate_7x_claw/blob/batch-import/src/Plugin/migrate/source/Directory.php
     1. https://github.com/dannylamb/migrate_7x_claw/blob/batch-import/src/Plugin/migrate_plus/data_parser/PathInfo.php
+1. Rename islandora_demo to islandora_ext?
 1. ... (feel free to add agenda items)
 
 ## Minutes
