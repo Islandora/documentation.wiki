@@ -12,7 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Bethany Seeger
 - Jonathan Green
 - Marcus Barnes
-- Minnie Rangel
+- Minnie Rangel 🌟 
 - Natkeeran
 - Paul Clifford
 - Seth Shaw
@@ -25,8 +25,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
    * adding more claw into the material at the iCamps, devoting 1/2 day in the Admin Track
 
 2. https://github.com/Islandora-CLAW/CLAW/issues/968
-   * Ticket submitted, Seth Shaw added a PR which Danny Merged so testing
-	* the issue was a bug with #888
+  * Ticket submitted, Seth Shaw added a PR which Danny Merged so testing
+  * the issue was introduced with Islandora-CLAW/controlled_access_terms#9 but masked by composer linking the 888 branch.
 3. Video Derivatives:
     * work going on here: 4 PRs going on right now 
     * Pulling islandora image module to ship with it
