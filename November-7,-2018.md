@@ -12,7 +12,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+1. iCamp CA is happening
+1. https://github.com/Islandora-CLAW/CLAW/issues/968
+1. Video Derivatives:
+    1. https://github.com/Islandora-CLAW/islandora_demo/pull/6
+    1. https://github.com/Islandora-CLAW/islandora/pull/103
+    1. https://github.com/Islandora-CLAW/Crayfish/pull/52
+    1. https://github.com/Islandora-CLAW/Crayfish-Commons/pull/20
+    1. Starting on https://github.com/Islandora-CLAW/CLAW/issues/957
+1. Batch Export: https://github.com/dannylamb/migrate_7x_claw/tree/batch-import
+    1. https://github.com/dannylamb/migrate_7x_claw/blob/batch-import/src/Plugin/migrate/source/Directory.php
+    1. https://github.com/dannylamb/migrate_7x_claw/blob/batch-import/src/Plugin/migrate_plus/data_parser/PathInfo.php
 1. ... (feel free to add agenda items)
 
 ## Minutes
