@@ -21,11 +21,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. iCamp CA is happening
-*   No Melissa so no recording (so shaky notes)
-*   adding more claw into the material at the iCamps, devoting 1/2 day in the Admin Track
+   * No Melissa so no recording (so shaky notes)
+   * adding more claw into the material at the iCamps, devoting 1/2 day in the Admin Track
 
 2. https://github.com/Islandora-CLAW/CLAW/issues/968
-*   Ticket submitted, Seth Shaw added a PR which Danny Merged so testing
+   * Ticket submitted, Seth Shaw added a PR which Danny Merged so testing
 	* the issue was a bug with #888
 3. Video Derivatives:
     * work going on here: 4 PRs going on right now 
@@ -45,9 +45,33 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
        * we will have 1 piece of JAVA code that you deploy for each configuration
 
 1. Batch Export: https://github.com/dannylamb/migrate_7x_claw/tree/batch-import
+    * Danny has managed to duplicate the islandora 7x drush functionality to migrate by extension
+        * just point to directory, can parse using plugin to get data if don't need file
+    * between these two can create one migration that will run through all files in a directory to create the file entities
+    * for the nodes you iterate over the xml files to extract the metadata (xml file name needs to be in metadata to match with object)
+    * plans to do another using a csv for the metadata
+
     1. https://github.com/dannylamb/migrate_7x_claw/blob/batch-import/src/Plugin/migrate/source/Directory.php
     1. https://github.com/dannylamb/migrate_7x_claw/blob/batch-import/src/Plugin/migrate_plus/data_parser/PathInfo.php
-1. Rename islandora_demo to islandora_ext?
-1. ... (feel free to add agenda items)
+
+5. Rename islandora_demo to islandora_ext?
+   * Seth Shaw: there is a lot in demo that would be nice to use as a jumping off point 
+       * call it islandora_ext and use it as an extension of core.
+       * need to extract the config pieces from the demo
+         * islandora_object & repository_item and call that default 
+         * context configs then the configs can be islandora_ext 
+
+   * Danny: agrees it needs to be done but not sure how to pull it off...will create an issue for it
+
+6) Seth brought up an issue with Openseadragon 
+   * Created a block view for a collection and its children
+     * this caused openseadragon to appear for each media in the view instead of just the teaser
+   * Danny adding an issue for it
+
+## Action Items:  
+1. Danny creating an issue for creating two parts from islandora_demo
+   * islandora_ext as an extension of core for the config piece
+   * islandora_default for islandora_object & repository_item examples
+1. Danny Creating an issue for openseadragon craziness reported by Seth
 
 ## Minutes
