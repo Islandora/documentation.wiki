@@ -64,8 +64,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
    * Danny: agrees it needs to be done but not sure how to pull it off...will create an issue for it
 
 6) Seth brought up an issue with Openseadragon 
-   * Created a block view for a collection and its children
-     * this caused openseadragon to appear for each media in the view instead of just the teaser
+   * Created a block view for a collection to display its children
+     * applying the openseadragon display hint to the collection caused each media in the view to use the openseadragon display mode instead of the teaser
    * Danny adding an issue for it
 
 ## Action Items:  
