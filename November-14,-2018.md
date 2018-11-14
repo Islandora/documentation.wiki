@@ -12,15 +12,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
 1. [Provide a utility to replace Islandora Datastream CRUD?](https://github.com/Islandora-CLAW/CLAW/issues/965)
 1. [fcrepo_data_dir in ansible-role-fcrepo is misleading](https://github.com/Islandora-CLAW/CLAW/issues/971)
 1. [Test Fedora 5 RC](https://github.com/Islandora-CLAW/CLAW/issues/966)
-1. https://github.com/Islandora-CLAW/CLAW/issues/960
-1. https://github.com/Islandora-CLAW/CLAW/issues/972
-1. https://github.com/Islandora-CLAW/CLAW/issues/974
-1. https://github.com/Islandora-CLAW/CLAW/issues/975
-
+1. [ml/JsonLD doesn't support PHP 7.2 ](https://github.com/Islandora-CLAW/CLAW/issues/960)
+1. [Use Case: UI report of migration to show all items have been migrated](https://github.com/Islandora-CLAW/CLAW/issues/972)
+1. [Remove islandora-connector-broadcast](https://github.com/Islandora-CLAW/CLAW/issues/974)
+1. [.ova created from claw-playbook won't launch if it can't write to a local log file](https://github.com/Islandora-CLAW/CLAW/issues/975)
 1. ... (feel free to add agenda items)
 
 ## Minutes
