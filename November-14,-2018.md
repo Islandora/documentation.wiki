@@ -9,6 +9,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+- Daniel Lamb
+- Melissa Anez
+- Bryan Brown
+- Jared Whiklo
+- Marcus Barnes
+- Mark Jordan
+- Natkeeran
+- Paul Clifford
+- Paul Pound
+- Seth Shaw
+- Yes, It's Rosie!
 
 ## Agenda
 
