@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Marcus Barnes
 - Mark Jordan
 - Natkeeran
-- Paul Clifford
+- Paul Clifford :stars:
 - Paul Pound
 - Seth Shaw
 - Yes, It's Rosie!
