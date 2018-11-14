@@ -19,6 +19,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. [Use Case: UI report of migration to show all items have been migrated](https://github.com/Islandora-CLAW/CLAW/issues/972)
 1. [Remove islandora-connector-broadcast](https://github.com/Islandora-CLAW/CLAW/issues/974)
 1. [.ova created from claw-playbook won't launch if it can't write to a local log file](https://github.com/Islandora-CLAW/CLAW/issues/975)
+1. Disable derivative generation during migration, then mass generation...
 1. ... (feel free to add agenda items)
 
 ## Minutes
