@@ -20,6 +20,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Paul Pound
 - Seth Shaw
 - Yes, It's Rosie!
+- Yamil Suarez
 
 ## Agenda
 
