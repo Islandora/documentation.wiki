@@ -13,9 +13,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
-1. https://github.com/Islandora-CLAW/CLAW/issues/965
-1. https://github.com/Islandora-CLAW/CLAW/issues/971
-1. https://github.com/Islandora-CLAW/CLAW/issues/966
+1. [Provide a utility to replace Islandora Datastream CRUD?](https://github.com/Islandora-CLAW/CLAW/issues/965)
+1. [fcrepo_data_dir in ansible-role-fcrepo is misleading](https://github.com/Islandora-CLAW/CLAW/issues/971)
+1. [Test Fedora 5 RC](https://github.com/Islandora-CLAW/CLAW/issues/966)
 1. https://github.com/Islandora-CLAW/CLAW/issues/960
 1. https://github.com/Islandora-CLAW/CLAW/issues/972
 1. https://github.com/Islandora-CLAW/CLAW/issues/974
