@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Seth Shaw
 - Yes, It's Rosie!
 - Yamil Suarez
+- Jonathan Green
 
 ## Agenda
 
