@@ -13,7 +13,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. 🦃 🦃 🦃 🐫 
-1. CLAW Update
+1. In-Flight Tickets
+    1. [Testing Fcrepo 5](https://github.com/Islandora-CLAW/CLAW/issues/966)
 1. ... (feel free to add agenda items)
 
 ## Minutes
