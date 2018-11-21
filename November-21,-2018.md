@@ -11,9 +11,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Danny Lamb
 - Melissa Anez
 - heeeeeeeeere's rosie
-- Jared Whiklo
+- Jared Whiklo :stars:
 - Marcus Barnes
-- Mark Jordan
+- Mark Jordan 
 - Paul Clifford
 - Paul Pound
 - Seth Shaw
