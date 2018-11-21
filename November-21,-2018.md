@@ -15,6 +15,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. 🦃 🦃 🦃 🐫 
 1. In-Flight Tickets
     1. [Testing Fcrepo 5](https://github.com/Islandora-CLAW/CLAW/issues/966)
+        1. [Using Standard JWT Claims](https://github.com/Islandora-CLAW/CLAW/issues/736): https://github.com/Islandora-CLAW/islandora/pull/84
+    1. [First scaling issue](https://github.com/Islandora-CLAW/CLAW/issues/978)
+    1. [Tomcat8 role doesn't work with tags](https://github.com/Islandora-CLAW/CLAW/issues/979)
 1. ... (feel free to add agenda items)
 
 ## Minutes
