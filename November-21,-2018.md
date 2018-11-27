@@ -34,7 +34,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
-1. Seth's in-laws have a nice computer.
 1. Issues.
    1. Fedora 5's Shiro scheme uses a servlet filter so moving our Syn from a Valve to a Filter.
        * Need a new release of Syn cut.
