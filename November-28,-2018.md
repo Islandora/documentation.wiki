@@ -22,6 +22,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Rosie LeFaive :stars:
 - Seth Shaw
 - Yamil Suarez
+- Bethany Seeger
 
 ## Agenda
 
