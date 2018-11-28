@@ -12,7 +12,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+1. Welcom new committer: Rosie LeFaive :champagne: 
+1. https://github.com/Islandora-CLAW/CLAW/issues/966
+    1. https://github.com/Islandora-CLAW/Syn/pull/13
 1. https://github.com/mjordan/islandora_riprap demo (related to https://github.com/Islandora-CLAW/CLAW/issues/927)
 1. ... (feel free to add agenda items)
 
