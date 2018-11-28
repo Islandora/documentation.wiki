@@ -23,6 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Seth Shaw
 - Yamil Suarez
 - Bethany Seeger
+- Alan Stanley
 
 ## Agenda
 
