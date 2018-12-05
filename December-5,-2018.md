@@ -18,6 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. Crayfish Authentication Exceptions: https://github.com/Islandora-CLAW/CLAW/issues/981
     1. Migrating AUDIT datastreams: https://github.com/Islandora-CLAW/CLAW/issues/917
         1. PR: https://github.com/Islandora-Devops/migrate_7x_claw/pull/11
+    1. Idexing EDTF in Solr: https://github.com/Islandora-CLAW/CLAW/issues/962
 1. ... (feel free to add agenda items)
 
 ## Minutes
