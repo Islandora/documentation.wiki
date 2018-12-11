@@ -13,6 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
+1. CLAW topics for [Islandoracon Workshops](https://docs.google.com/document/d/1FgGH0VVJ2FaensG470fy8mxga8K6DVKJCEkC6vRR9cU/edit#)
 1. ... (feel free to add agenda items)
 
 ## Minutes
