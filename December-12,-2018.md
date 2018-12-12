@@ -33,7 +33,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Looking for Islandora CLAW workshop ideas for Islandoracon 2019. They'll go into a survey for community votes in the new year.
 
-2. **Making derivative media types configurable.** PR is going, but it needs some PHPBGF (???). Nat has tested. This fixes where derivative creation assumes that the thing you're feeding it is the thing it should be (image-> image, etc). This lets you configuration, so video -> image is possible. Also, Crayfish needs to be updated to point to the newer Chullo.
+2. **Making derivative media types configurable.** PR is going, but it needs some coding standard fixes. Nat has tested. This fixes where derivative creation assumes that the thing you're feeding it is the thing it should be (image-> image, etc). This lets you configuration, so video -> image is possible. Also, Crayfish needs to be updated to point to the newer Chullo.
 
 3. **Altering `rdf:type` using Context**. Configure how you alter rdf based on a configurable field. Any field that provides a list of predicates. Just text - not a list of uris. Needs testing. Other great stuff is coming down the pipe for handling RDF, getting us to nearly where we need to be.
 
