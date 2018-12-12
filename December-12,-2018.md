@@ -8,7 +8,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Danny Lamb
+- Melissa Anez :stars:
+- Cricket Deane
+- Don Richards
+- Jared Whiklo
+- Jonathan Green
+- Long string of Rosie characters
+- Paul Pound
+- Seth Shaw
 
 ## Agenda
 
