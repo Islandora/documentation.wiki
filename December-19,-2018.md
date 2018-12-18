@@ -12,7 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Time to start thinking about _The Release_
+1. Time to start thinking about the release process
 1. ... (feel free to add agenda items)
 
 ## Minutes
