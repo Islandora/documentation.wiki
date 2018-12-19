@@ -9,6 +9,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+* Danny Lamb
+* Melissa Anez 🤶 
+* Alan Stanley
+* Seth Shaw
+* Eli Zoller
+* Natkeeran
+* Mark Jordan
+
 
 ## Agenda
 
@@ -27,3 +35,20 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+
+1. New Year's Resolutions - goals for early 2019. Documentation needs some love, so a targeted sprint would be good. It's also time to formalize our workflow. We've been kind of using the 7.x workflow, but we should write something down. There are new things in GitHub that make things different, which we should account for. And we should release!
+
+2. Fedora 5 now works! Thanks whikloj for liaising with Fedora to get us there. This is seamless to the end user, but is a big milestone for the back end as we can now program against it. New features are coming.
+
+3. https://github.com/Islandora-Devops/migrate_7x_claw/pull/10 needs testing by some one other than dhlamb and mjordan because they have both touched the commit. This is *most* of what you need to migrate from 7.x to Islandora CLAW.
+
+4. Danny's super detailed CSV migration docs are coming into our repo docs.
+
+### Issue round up:
+
+1. https://github.com/Islandora-CLAW/jsonld/pull/31 - recently merged
+1. https://github.com/Islandora-CLAW/islandora/pull/107 - one half of JSON-LD handling stuff. It should go first because the other one builds on it. 
+1. Easy one to test: https://github.com/Islandora-CLAW/CLAW/issues/990 - pull in the features and test. We're missing rdf mappings; this fixes that
+1. Easy one to do: https://github.com/Islandora-CLAW/CLAW/issues/991
+
+Next meeting is 2019!
