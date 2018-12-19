@@ -18,7 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. Release!
  
 1. ~https://github.com/Islandora-CLAW/CLAW/issues/966~ We now ship with Fedora 5! :champagne: :champagne: :champagne: 
-1. qq Someone Please Test https://github.com/Islandora-Devops/migrate_7x_claw/pull/10 qq
+1. Someone Please Test https://github.com/Islandora-Devops/migrate_7x_claw/pull/10 T.T
 1. Gonna bring this into the Foundation's github org: https://github.com/dannylamb/migrate_islandora_csv
 1. https://github.com/Islandora-CLAW/jsonld/pull/31
 1. ... (feel free to add agenda items)
