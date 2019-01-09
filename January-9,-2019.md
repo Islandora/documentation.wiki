@@ -8,6 +8,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
+* Danny Lamb
+* Melissa Anez
+* Rosie Le Faive
+* Jared Whiklo
+* Mike Bolam
+* Seth Shaw
+* Don Richards
 
 
 ## Agenda
