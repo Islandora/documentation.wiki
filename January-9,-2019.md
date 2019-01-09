@@ -12,7 +12,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Welcome back! :chains: :chains: :chains: 
 1. Re-published documentation: https://islandora-claw.github.io/CLAW/
 1. Formalizing the Committer's Workflow: https://drive.google.com/file/d/1tq55NWIZrqvUrgmBXHEUt0__cCPfn6_r/view?usp=sharing
 1. Video derivatives are ready to test: https://github.com/Islandora-Devops/claw-playbook/pull/89
