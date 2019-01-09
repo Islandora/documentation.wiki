@@ -10,7 +10,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Attendees
 * Danny Lamb
 * Melissa Anez
-* Rosie Le Faive
+* Rosie Le Faive ✨ 
 * Jared Whiklo
 * Mike Bolam
 * Seth Shaw
