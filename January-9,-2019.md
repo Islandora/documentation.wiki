@@ -13,6 +13,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
+1. Re-published documentation: https://islandora-claw.github.io/CLAW/
+1. Formalizing the Committer's Workflow: https://drive.google.com/file/d/1tq55NWIZrqvUrgmBXHEUt0__cCPfn6_r/view?usp=sharing
+1. Video derivatives are ready to test: https://github.com/Islandora-Devops/claw-playbook/pull/89
+1. Issue Roundup
+    1. https://github.com/Islandora-CLAW/CLAW/issues/994
+    1. https://github.com/Islandora-CLAW/CLAW/issues/995
+    1. https://github.com/Islandora-CLAW/CLAW/issues/998
+    1. https://github.com/Islandora-CLAW/CLAW/issues/999
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1000
+
 1. ... (feel free to add agenda items)
 
 ## Minutes
