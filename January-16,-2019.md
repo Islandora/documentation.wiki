@@ -46,7 +46,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     * Thoughts on how we move away from the CLAW branding. 
     * Move to Islandora 8 or does CLAW have a lot of branding.
     * Can we use CLAW as a product name.
-    * The image that the word CLAW gives some people in a broader context to the product. Decision makers at a higher level might not appreciate the name compared to some other vendors.
+    * The image that the word CLAW gives some people in a broader context to the product may not be favourable. Decision makers at a higher level might not appreciate the name when compared to some other vendors.
     * We don't want to silo the products, Islandora 7 -> Islandora 8 is better for people to accept.
     * It gets in to code and can cause long term confusion.
     * Fedora is going through this right now with.
