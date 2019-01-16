@@ -13,6 +13,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
+1. Islandoracon
+     1. [CFP](https://docs.google.com/forms/d/1R8UPd51pgHoPhwUR9hBJHIfv8wc2-7PuaVzEi4C8s54)
+     1. [Workshops](https://docs.google.com/forms/d/1eQrwmQ9C9eCWOWzFZFwIbKtiCqitynUeNGsEnxA60CE)
+1. De-CLAWing (re-branding for the long-term)
 1. ... (feel free to add agenda items)
 
 ## Minutes
