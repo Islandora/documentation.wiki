@@ -49,15 +49,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     * The image that the word CLAW gives some people in a broader context to the product may not be favourable. Decision makers at a higher level might not appreciate the name when compared to some other vendors.
     * We don't want to silo the products, Islandora 7 -> Islandora 8 is better for people to accept.
     * It gets in to code and can cause long term confusion.
-    * Fedora is going through this right now with.
-    * We should decouple from the Drupal version as there are going to be more versions.
+    * Fedora is going through this right now with Fedora 4 -> 5 -> 6.
+    * We should decouple from the Drupal version as there are going to be more versions of Drupal and coming more quickly.
     * Can we call it 8.x to match with the current 7.x names
-    * We are tied to Drupal for our modules so we should follow the naming scheme
+    * We are tied to Drupal for our modules so we should follow the naming scheme.
     * Some parts of Islandora CLAW will not need to be released at the same time (ie. Alpaca) so we may need to consider a set of versions.
     * Do Drupal distributions use the same naming scheme or is it de-coupled and open to our own choice?
-    * Good to tie to some form of versioning.
+    * Good to tie to some form of versioning as early as possible.
     * Are we okay with something loosely tied to Drupal. ie. Islandora 8 version 1.0.
-    * From the librarian perspective, having version numbers make sense in a orderly form helps people.
+    * From the librarian perspective, having version numbers that make sense in a orderly form helps people understand.
     * We should clarify the old planned 8.x-2.x versions if we diverge from it.
     * Need to clearly define what the version is for people. Islandora 8 is name, version is different.
     * Does semantic versioning have a requirement or can we specify other bits.
