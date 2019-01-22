@@ -1,5 +1,3 @@
-# Proposed Technical Roadmap
-
 These are roughly in order of priority (1 being highest priority), each with a short description.  This list is not final until formally accepted by the community.
 
 1. Migration Tools
