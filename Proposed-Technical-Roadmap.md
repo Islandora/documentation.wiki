@@ -1,5 +1,6 @@
 # Proposed Technical Roadmap
-These are roughly in order of priority (1 being highest priority)
+
+These are roughly in order of priority (1 being highest priority), each with a short description.  This list is not final until formally accepted by the community.
 
 1. Migration Tools
     1. Document and provide examples of migration strategies into CLAW for both new and existing users coming from 7.x.
@@ -8,12 +9,12 @@ These are roughly in order of priority (1 being highest priority)
 1. Expose RDF Mappings through UI
     1. Allow front end-users to control what triples are sent to Fedora and the Triplestore via a GUI.
 1. Resource Versioning 
-    1, Create versions for resources in Fedora when Drupal versions are created.
+    1. Create versions for resources in Fedora when Drupal versions are created.
 1. Web Accessibility
     1. Support integration with Drupal distributions that support web accessibility guidelines.
 1. Audit service
-    1. Allow users to verify the fixity of repository content.
-1.OAI-PMH Endpoint
+    1. Allow users to verify the fixity of repository content
+1. OAI-PMH Endpoint
     1. Allow repository content to be exposed for harvesting via an OAI-PMH endpoint in a user specified metadata profile (DC, OpenAire, etc...)
 1. SEO
     1. Add support for improving search engine ranking and AMP search results.
