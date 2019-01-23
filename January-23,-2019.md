@@ -49,7 +49,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 2. [Travis-CI acquired by Idera](https://blog.travis-ci.com/2019-01-23-travis-ci-joins-idera-inc)
 
-   * Jonathan Green - Have some concerns about the private equity company that acquired it.  May have to consider options, i.e Circle CI.  
+   * Jonathan Green - Have some concerns about the private equity company that acquired it.  May have to consider other CI options, i.e Circle CI.  
 
 3. [PDF Viewer!](https://github.com/Islandora-Devops/claw-playbook/pull/90) 
 
@@ -62,7 +62,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 4. Issue Roundup
 
 * typed string - https://github.com/Islandora-CLAW/CLAW/issues/1006: 
-   * Seth - Creating new field types complicates search.  Recommend using this feature with a widget.
+   * Seth - Creating new field types complicates search.  Recommends implementing this feature with a widget.
 
 * claw-playbook should use PHP 7.1 - https://github.com/Islandora-CLAW/CLAW/issues/1007
    * Danny - We need to move it to 7.1.  Though, our tests are run against 7.1, the installation is still using 7.0.  We also should move it to Ubuntu 18.
@@ -72,12 +72,3 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 * Upgrade Process - https://github.com/Islandora-CLAW/CLAW/issues/1011
    * Danny - We will discuss this in detail in the next meeting.
-
-
-
-
-
-
-
-
-
