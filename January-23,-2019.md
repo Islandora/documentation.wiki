@@ -8,7 +8,20 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Danny Lamb
+- Melissa Anez
+- Aaron Birkland
+- Alan Stanley
+- Alexander O'Neill
+- Cricket Deane
+- Don Richards
+- Jared Whiklo
+- Jonathan Green
+- Marcus Barnes
+- Mark Jordan
+- Minnie Rangel
+- Natkeeran
+- Seth Shaw
 
 ## Agenda
 
