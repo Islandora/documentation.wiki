@@ -41,14 +41,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Minutes
 1. [CLAW Release](https://islandora.ca/content/release-kraken) and Call to Action announcement.  [Documentation sprint signup](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=464391084).  No prior experience with CLAW or programming experience is required.  After this sprint, we will have a testing sprint.  
 
-   * Mark Jordan - How do we document and inform the differences between Islandora 8 vs Islandora 7.  How explicit this should in the documentation?
-
-   * Danny - Have to balance the documentation between targeting greenfield and 7.x audience.  
-   * Mark Jordan - Need to provide as much support as possible to make the transition from 7.x to 8.x.
-   * Mark Jordan - What is the communities input regarding this?
-   * Jared - It is important, but keep it as separate documentation.  The main difference is the object model.  
-
-   * Danny - We will write is as a greenfield installation. What 8 doex.  Will provide separate supplementary documentation for 7.x comparison and migration.  
+   * Mark Jordan - How do we document and inform the differences between Islandora 8 vs Islandora 7.  How explicit this information need to be presented in the Islandora 8 documentation?
+   * Danny - Have to balance the documentation between targeting greenfield and 7.x audience?
+   * Mark Jordan - Need to provide as much support as possible to make the transition from 7.x to 8.x.  Need the community input regarding this.  
+   * Jared - It is important, but keep we need to keep the documentation separate.  The main difference is the object model.  
+   * Danny - We will write the Islandora 8 documentation describing the features and how/to for Islandora 8.  We will provide separate supplementary documentation for 7.x comparison and migration info.  
 
 2. [Travis-CI acquired by Idera](https://blog.travis-ci.com/2019-01-23-travis-ci-joins-idera-inc)
 
