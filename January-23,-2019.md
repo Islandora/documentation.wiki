@@ -13,6 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
+1. [Travis-CI acquired by Idera](https://blog.travis-ci.com/2019-01-23-travis-ci-joins-idera-inc)
 1. ... (feel free to add agenda items)
 
 ## Minutes
