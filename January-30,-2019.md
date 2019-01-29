@@ -14,6 +14,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. CLAW Update
 1. [Google Summer of Code](https://opensource.googleblog.com/2019/01/seeking-projects-for-gsoc-2019.html) - Applications due soon
+1. https://github.com/Islandora-CLAW/CLAW/issues/930
 1. ... (feel free to add agenda items)
 
 ## Minutes
