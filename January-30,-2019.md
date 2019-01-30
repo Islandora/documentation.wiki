@@ -17,6 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Meet your newest Social Media Influencer :rofl: https://www.youtube.com/watch?v=fEDzfSPjKEo
 1. [Google Summer of Code](https://opensource.googleblog.com/2019/01/seeking-projects-for-gsoc-2019.html) - Applications due soon
 1. https://github.com/Islandora-CLAW/CLAW/issues/930 (aac as default, mp3 as optional; Do we need lame or can ffmpeg with libmp3lame will do?)
+1. Please review and merge https://github.com/Islandora-CLAW/controlled_access_terms/pull/18
 1. Issue Roundup
     1. https://github.com/Islandora-CLAW/CLAW/issues/1014
     1. https://github.com/Islandora-CLAW/CLAW/issues/1013
