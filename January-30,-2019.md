@@ -21,7 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Mark Jordan
 - Minnie Rangel
 - Natkeeran
-- Seth Shwa
+- Seth Shaw
 - Tunde Molnar
 - Yamil Suarez
 
