@@ -15,7 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Brian Mathews
 - Cricket Deane
 - Don Richards
-- Jared Whiklo
+- Jared Whiklo :stars:
 - Jonathan Green
 - Marcus Barnes
 - Mark Jordan
