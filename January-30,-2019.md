@@ -44,7 +44,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. We applied for Google Summer of Code last year, but were not successful. This is a project to get people involved with OSS projects funded by Google. We need to figure out some projects that the community needs and could get buy in for. We also need a mentor for this person and project.
     1. Jared suggests editing the RDF mapping in Drupal and that a librarian or metadata specialist would be best as a mentor, but he would certainly help. Perhaps Rosie.
 1. The only audio derivatives in 7.x are MP3, should we change to AAC for CLAW. In the current (7.x) video solution pack we use AAC as the audio stream. What about WebM? Has anyone used the HTML streaming features of videojs product? No one on the call has. Consensus to start with one and expand but definitely cover AAC and MP3.
-1. Danny tested this and it seems to work. Update hooks will enable easy export of the updates to islandora_demo.
+1. Nat tested this before the update hook was added. Update hooks will enable easy export of the updates to islandora_demo. Danny will test today.
 1. Issue Round-up:
     1. Changes to the UrlMinter seem not to be taking effect. Jared thinks Milliner has a copy as its dependency in its `/vendor`. But there is not, so something else is happening. Danny also worried about the **default** hostname, it should the actual Drupal URI.
     1. Some way of collecting collection agreements and storing them with the data. License agreements much the same want to store it with the object it references. Just wanted to get these out for comment by the community. Perhaps using the [Workflow](https://www.drupal.org/project/workflow) module would get us a lot of the way there?
