@@ -13,7 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Documentation Sprint: https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=464391084
-    1. Sandbox is back up! future.islandora.ca
+    1. Sandbox is back up! http://future.islandora.ca
 1. Meet your newest Social Media Influencer :rofl: https://www.youtube.com/watch?v=fEDzfSPjKEo
 1. [Google Summer of Code](https://opensource.googleblog.com/2019/01/seeking-projects-for-gsoc-2019.html) - Applications due soon
 1. https://github.com/Islandora-CLAW/CLAW/issues/930 (aac as default, mp3 as optional; Do we need lame or can ffmpeg with libmp3lame will do?)
