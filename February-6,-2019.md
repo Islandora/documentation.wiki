@@ -47,7 +47,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       - Documentation sprint is happening March 4th. 
       - Please sign up if you have availability and want to help!
       - https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo
-1.    - **PR to fix extra / in gemini urls**
+1. **PR to fix extra / in gemini urls**
       - New PR here: https://github.com/Islandora-CLAW/islandora/pull/113
       - From Mark J
       - Maybe it would be a good thing to add some tests to
