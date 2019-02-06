@@ -14,7 +14,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Alexander O'Neill
 1. Bryan Brown
 1. Don Richards
-1. Jonathan Green
+1. Jonathan Green :stars:
 1. Mark Jordan
 1. Natkeeran
 1. Rosie LeFaive
