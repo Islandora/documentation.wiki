@@ -29,7 +29,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. [7.x Migration Metadata Preview](https://github.com/Islandora-CLAW/CLAW/issues/1021)
 1. [Easy newbie ticket](https://github.com/Islandora-CLAW/CLAW/issues/1020)
 1. [How best to handle long names/titles when D8 has maxlength set to 255?](https://github.com/Islandora-CLAW/CLAW/issues/1017)
-1. [Audio derivatives!](https://github.com/Islandora-CLAW/CLAW/issues/1017) Thanks @Natkeeran!
+1. [Audio derivatives!](https://github.com/Islandora-CLAW/CLAW/issues/930) Thanks @Natkeeran!
     1. https://github.com/Islandora-CLAW/Crayfish/pull/58
     1. https://github.com/Islandora-CLAW/islandora/pull/114
     1. https://github.com/Islandora-CLAW/islandora_demo/pull/18
