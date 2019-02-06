@@ -39,7 +39,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Minutes
 
-1.    - *New Documentation Spreadsheet* 
+1.    - **New Documentation Spreadsheet**
       - https://docs.google.com/spreadsheets/d/1wI_K5Y0XJSIBXoJ84VxObcy8TT07TuypIE_P3C0rnzU
       - Help keep people on track
       - Rosie and Danny have been working on it
