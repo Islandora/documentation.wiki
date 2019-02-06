@@ -12,7 +12,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
 1. [docs spreadsheet](https://docs.google.com/spreadsheets/d/1wI_K5Y0XJSIBXoJ84VxObcy8TT07TuypIE_P3C0rnzU) for the sprint
 1. [PR to fix extra / in gemini urls](https://github.com/Islandora-CLAW/islandora/pull/113)
 1. [7.x Migration Metadata Preview](https://github.com/Islandora-CLAW/CLAW/issues/1021)
@@ -22,7 +21,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora-CLAW/Crayfish/pull/58
     1. https://github.com/Islandora-CLAW/islandora/pull/114
     1. https://github.com/Islandora-CLAW/islandora_demo/pull/18
-1. [The long and winding saga for pdf.js that could've been avoided if Travis was provisioned with Ansible](https://github.com/Islandora-CLAW/islandora_demo/pull/16)
+1. [The long and winding saga for pdf.js that could've been avoided if Travis was provisioned with Ansible: A cautionary tale](https://github.com/Islandora-CLAW/islandora_demo/pull/16)
+1. [PHP 7.1](https://github.com/Islandora-Devops/claw-playbook/pull/91)
 1. ... (feel free to add agenda items)
 
 ## Minutes
