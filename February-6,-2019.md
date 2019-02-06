@@ -8,7 +8,19 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+1. Daniel Lamb
+1. Melissa Anez
+1. Aaron Birkland
+1. Alexander O'Neill
+1. Bryan Brown
+1. Don Richards
+1. Jonathan Green
+1. Mark Jordan
+1. Natkeeran
+1. Rosie LeFaive
+1. Alan Stanley
+1. Seth Shaw
+1. Tunde Molnar
 
 ## Agenda
 
