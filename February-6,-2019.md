@@ -22,6 +22,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora-CLAW/Crayfish/pull/58
     1. https://github.com/Islandora-CLAW/islandora/pull/114
     1. https://github.com/Islandora-CLAW/islandora_demo/pull/18
+1. [The long and winding saga for pdf.js that could've been avoided if Travis was provisioned with Ansible](https://github.com/Islandora-CLAW/islandora_demo/pull/16)
 1. ... (feel free to add agenda items)
 
 ## Minutes
