@@ -38,3 +38,35 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+
+1.    - https://docs.google.com/spreadsheets/d/1wI_K5Y0XJSIBXoJ84VxObcy8TT07TuypIE_P3C0rnzU
+      - Help keep people on track
+      - Rosie and Danny have been working on it
+      - If anyone wants to add more rows / pages / suggestions please feel free its a work in progress.
+      - Documentation sprint is happening March 4th. 
+      - Please sign up if you have availability and want to help!
+      - https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo
+1.    - New PR here: https://github.com/Islandora-CLAW/islandora/pull/113
+      - From Mark J
+      - Maybe it would be a good thing to add some tests to
+      - Events are currently tested, but we could add more there
+      - Mark and Danny to talk offline about it. 
+1.    - New ticket here: https://github.com/Islandora-CLAW/CLAW/issues/1021
+      - Create a custom Migrate destination plugin that allows testing of metadata migrations
+      - Would be nice to be able to have a preview. 
+      - Lot of commitment as its currently written, you can roll back migrations, but it takes a lot of work to iterate like that. 
+      - Make a sort of dashboard. Maybe have available through the UI. 
+1.    - https://github.com/Islandora-CLAW/CLAW/issues/1020
+      - As part of the de-clawing of Islandora, we should change the name of the vagrant site
+      - Probably more things to be changed as we continue to declawify
+      - Brian volunteered to help take this on. 
+      - The vagrant machine name should probably change as well
+      - Might be a good documentation task to grep though the code for CLAW
+1.    - https://github.com/Islandora-CLAW/CLAW/issues/1017
+      - Taxonomies populated during migration cannot contain term names longer than 255 characters
+      - Migrate blows up if titles are longer then 255 
+      - A suggestion is to make a new long field to put in titles into, and populate the title field with a truncated field. 
+      - Seth suggested a module that modifies the length of the field in core. 
+      - Alexander made some suggestions about how we might architect a solution using fields rather then modifying the code Drupal tables.
+1.    - 🎶 Audio derivatives
+      - https://github.com/Islandora-CLAW/CLAW/issues/930
