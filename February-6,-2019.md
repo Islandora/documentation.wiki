@@ -70,3 +70,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       - Alexander made some suggestions about how we might architect a solution using fields rather then modifying the code Drupal tables.
 1.    - 🎶 Audio derivatives
       - https://github.com/Islandora-CLAW/CLAW/issues/930
+      - Tested and working
+      - Very exciting to get added in
+      - May be some DRYing of the code by collapsing some code/modules together
+      - One plugin that does everything for FFMPEG instead of separate for audio / video
+      - If we keep it separate, there is some boilerplate, but then we get to keep two repos
+      - Nat is leaning towards keeping them separate instead of collapsing them together to keep our options open with drift between audio and video in the future.
+1.    - https://github.com/Islandora-CLAW/islandora_demo/pull/16
+      - "The long and winding saga for pdf.js that could've been avoided if Travis was provisioned with Ansible: A cautionary tale"
