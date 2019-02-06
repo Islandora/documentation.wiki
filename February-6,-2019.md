@@ -14,6 +14,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. CLAW Update
 1. [docs spreadsheet](https://docs.google.com/spreadsheets/d/1wI_K5Y0XJSIBXoJ84VxObcy8TT07TuypIE_P3C0rnzU) for the sprint
+1. [PR to fix extra / in gemini urls](https://github.com/Islandora-CLAW/islandora/pull/113)
+1. [7.x Migration Metadata Preview](https://github.com/Islandora-CLAW/CLAW/issues/1021)
+1. [Easy newbie ticket](https://github.com/Islandora-CLAW/CLAW/issues/1020)
+1. [How best to handle long names/titles when D8 has maxlength set to 255?](https://github.com/Islandora-CLAW/CLAW/issues/1017)
 1. ... (feel free to add agenda items)
 
 ## Minutes
