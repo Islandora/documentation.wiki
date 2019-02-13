@@ -12,9 +12,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
 1. Islandora [version Support Timeline](https://islandora.ca/content/islandora-7-and-8-version-support-timeline)
 1. Say it with us: **Islandora 8**
+1. [Mission Statement up for community review](https://docs.google.com/document/d/1CXpwBsolN7yRIzt5_V6rJF9sgHgWcSU3JBfndGgYCeM)
+1. [Anyone out there with D8 multi-site experience?](https://groups.google.com/forum/#!topic/islandora-dev/DS4-0b00rCs)
+1. https://github.com/Islandora-CLAW/CLAW/issues/1022
+1. https://github.com/Islandora-CLAW/CLAW/issues/1023
+1. https://github.com/Islandora-CLAW/CLAW/issues/1024
 1. ... (feel free to add agenda items)
 
 ## Minutes
