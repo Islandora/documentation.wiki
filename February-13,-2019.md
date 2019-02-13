@@ -13,6 +13,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. CLAW Update
+1. Islandora [version Support Timeline](https://islandora.ca/content/islandora-7-and-8-version-support-timeline)
+1. Say it with us: **Islandora 8**
 1. ... (feel free to add agenda items)
 
 ## Minutes
