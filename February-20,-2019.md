@@ -12,6 +12,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Have we considered supporting Paragraphs?
+1. "Simple" Upload demo
 1. https://github.com/Islandora-CLAW/CLAW/issues/1025
 1. https://github.com/Islandora-CLAW/CLAW/issues/1026
 1. https://github.com/Islandora-CLAW/CLAW/issues/1028
