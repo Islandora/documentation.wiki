@@ -14,8 +14,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Islandora 8 Update
 1. Dropping PHP 7.1 support?
-1. JWTs: How often/how do we renew them?
+1. [JWTs: How often/how do we renew them?](https://github.com/Islandora-CLAW/CLAW/issues/1030)
 1. [Islandora Cookbook](https://github.com/manez/Islandora-Cookbook)
+1. [Audio/Video streaming use case](https://github.com/Islandora-CLAW/CLAW/issues/1031)
+1. [One file per Media and other assumptions we should abolish](https://github.com/Islandora-CLAW/CLAW/issues/1032)
+1. [Updating D8 core](https://github.com/Islandora-CLAW/CLAW/issues/1034)
 1. ... (feel free to add agenda items)
 
 ## Minutes
