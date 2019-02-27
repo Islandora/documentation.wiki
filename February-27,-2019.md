@@ -12,6 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. [Docuementation sprint spreadsheet still open](https://docs.google.com/spreadsheets/d/1wI_K5Y0XJSIBXoJ84VxObcy8TT07TuypIE_P3C0rnzU/edit#gid=0)
 1. [Dropping PHP 7.1 support?](https://github.com/Islandora-Devops/claw-playbook/pull/95)
 1. [JWTs: How often/how do we renew them?](https://github.com/Islandora-CLAW/CLAW/issues/1030)
 1. [Islandora Cookbook](https://github.com/manez/Islandora-Cookbook)
