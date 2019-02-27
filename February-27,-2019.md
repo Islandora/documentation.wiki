@@ -12,9 +12,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. CLAW Update
+1. Islandora 8 Update
 1. Dropping PHP 7.1 support?
 1. JWTs: How often/how do we renew them?
+1. [Islandora Cookbook](https://github.com/manez/Islandora-Cookbook)
 1. ... (feel free to add agenda items)
 
 ## Minutes
