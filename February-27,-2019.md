@@ -20,6 +20,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. [Updating D8 core](https://github.com/Islandora-CLAW/CLAW/issues/1034)
 1. [PR for fixing prepopulate bug](https://github.com/Islandora-CLAW/CLAW/issues/1028)
 1. [Browsing Media revisions](https://github.com/Islandora-CLAW/CLAW/issues/1035)
+1. [Transcripts!](https://github.com/Islandora-CLAW/CLAW/issues/1003)
 1. ... (feel free to add agenda items)
 
 ## Minutes
