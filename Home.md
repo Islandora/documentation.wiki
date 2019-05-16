@@ -15,6 +15,7 @@
 * Use Case Template
   * https://github.com/Islandora-CLAW/CLAW/wiki/Use-Case-template
 * [Proposed Technical Roadmap](https://github.com/Islandora-CLAW/CLAW/wiki/Proposed-Technical-Roadmap)
+* [Islandora 8 Committers](https://github.com/Islandora-CLAW/CLAW/blob/master/docs/contributing/committers.md)
 
 ***
 ### Islandora CLAW Tech Calls
