@@ -1,4 +1,4 @@
-## Welcome to the CLAW wiki!
+## Welcome to the Islandora 8 (previously CLAW) wiki!
 
 ### Resources 
 * Islandora Mailing List:  
@@ -18,7 +18,7 @@
 * [Islandora 8 Committers](https://github.com/Islandora-CLAW/CLAW/blob/master/docs/contributing/committers.md)
 
 ***
-### Islandora CLAW Tech Calls
+### Islandora 8 Tech Calls
 - [[2015]]
 - [[2016]]
 - [[2017]]
