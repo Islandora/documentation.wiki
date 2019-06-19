@@ -1,4 +1,4 @@
-# CLAW Calls
+# Islandora 8 Calls
 
 - [[2015]]
 - [[2016]]
