@@ -1,5 +1,6 @@
 | Organization | Project | Launch Date | Link |
 | --------------| --------| ------------|--------------|
+| Arizona State University | | TBD| No Link|
 | Centre for Digital Humanities, Eötvös Loránd University | Knowledge Base of Hungarian Philosophy and  Research Journals of the Faculty of Humanities | Fall 2019 | No Link |
 | Christchurch City Libraries Digital Heritage Repository | | TBD | No Link|
 | Johns Hopkins University | Special Collections and Archives | 2020 | No Link|
