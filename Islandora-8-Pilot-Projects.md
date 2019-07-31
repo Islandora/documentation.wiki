@@ -5,6 +5,6 @@
 | Johns Hopkins University | Special Collections and Archives | 2020 | No Link|
 | Kent State University | Institutional Repository, Special Collections, public endpoint for Journals and Events | Early 2020 | No Link |
 | University of Prince Edward Island | Research Data Management | 2020 | No Link|
-| University of Nevada Las Vegas | End of  2019 | Migration of photographs, manuscripts, oral histories, and newspapers from CONTENTdm. Born digital collections to follow. | No Link| 
+| University of Nevada Las Vegas | Migration of photographs, manuscripts, oral histories, and newspapers from CONTENTdm. Born digital collections to follow.| End of 2019 | No Link| 
 | University of Texas at Austin | Latin American Digital Initiatives (LADI) | November 2019 | No Link |
 | University of Toronto Scarborough | Dragoman Renaissance Research Platform | 2020 | [Beta](https://dragomans.digitalscholarship.utsc.utoronto.ca/home)|
