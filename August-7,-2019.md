@@ -24,7 +24,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora-CLAW/islandora/pull/154
     1. https://github.com/Islandora-CLAW/Alpaca/pull/61
     1. https://github.com/Islandora-CLAW/Crayfish/pull/74
-1. 1. Silex -> Symfony 4 PRs (Don't want this to sit too long)
+1. Silex -> Symfony 4 PRs (Don't want this to sit too long)
+    * I'm avoiding the ansible-roles, 'cause it seems daunting to have 1/6ths Symfony and 5/6ths Silex configuration.
     1. https://github.com/Islandora-CLAW/Crayfish-Commons/pull/26
     1. https://github.com/Islandora-CLAW/Crayfish/pull/73
 1. Better MODS fields
