@@ -13,6 +13,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Islandora 8 Update
+1. Issue Roundup
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1234
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1235
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1236
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1237
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1238
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1239
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1240
 1. ... (feel free to add agenda items)
 
 ## Minutes
