@@ -8,7 +8,19 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Danny Lamb
+- Melissa Anez
+- Alexander O'Neill
+- Debbie Flitner
+- Eli Zoller
+- Ian Stewart
+- Jared Whiklo
+- Mark Jordan
+- Natkeeran
+- Noella MacIntyre
+- Rosie Le Faive
+- Tammy Wolf
+- Tommy Keswick
 
 ## Agenda
 
