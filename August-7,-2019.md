@@ -32,6 +32,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora-CLAW/CLAW/issues/1238
     1. https://github.com/Islandora-CLAW/CLAW/issues/1239
     1. https://github.com/Islandora-CLAW/CLAW/issues/1240
+1. Silex -> Symfony 4 PRs (Don't want this to sit too long)
+    1. https://github.com/Islandora-CLAW/Crayfish-Commons/pull/26
+    1. https://github.com/Islandora-CLAW/Crayfish/pull/73
 1. ... (feel free to add agenda items)
 
 ## Minutes
