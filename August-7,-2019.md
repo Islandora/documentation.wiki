@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Ian Stewart
 - Jared Whiklo
 - Mark Jordan
-- Natkeeran
+- Natkeeran :stars:
 - Noella MacIntyre
 - Rosie Le Faive
 - Tammy Wolf
