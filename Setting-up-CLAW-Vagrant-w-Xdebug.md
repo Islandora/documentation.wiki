@@ -35,42 +35,13 @@ The rest of my CLAW code is under `/sw/var/www/DAM2`, so:
 
 2. Bring up vagrant to build the machine, (if you haven't already).
 
-3. Login to vagrant. When you run `vagrant ssh` watch the prompt when you get inside it will identify how vagrant sees your host machine's IP.
-
-```
-                      _______     
-             \\ //   /   -^--\ |  
-             ||||   / /\_____/ /  
-  {\         ______{ }        /   
-  {_}{\{\{\{|         \=@____/    
- <{_{-{-{-{-| ====---- >>>        
-  { }{/{/{/{|______  _/=@_____    
-  {/               { }        \   
-             ||||  \ \______   \  
-             // \\   \    _^_\ |  
-                      \______/    
-
-
-
-
-    __  _       ____  __    __ 
-   /  ]| T     /    T|  T__T  T
-  /  / | |    Y  o  ||  |  |  |
- /  /  | l___ |     ||  |  |  |
-/   \_ |     T|  _  |l  `  '  !
-\     ||     ||  |  | \      / 
- \____jl_____jl__j__j  \_/\_/  
-                               
-Last login: Wed Mar  1 20:48:43 2017 from 10.0.2.2
-```
-
-   So **10.0.2.2** is where PHPStorm will be.
+3. Login to vagrant. By running `vagrant ssh`.
 
 4. Install xdebug (we don't currently, that could change)
    
    `sudo apt-get install php-xdebug`
 
-5. To setup xdebug, edit the file `/etc/php/7.0/mods-available/xdebug.ini` it should look like this
+5. To setup xdebug, edit the file `/etc/php/7.2/mods-available/xdebug.ini` it should look like this
 
 ```
 zend_extension=xdebug.so
@@ -81,15 +52,11 @@ zend_extension=xdebug.so
 ```
 [xdebug]
 zend_extension=xdebug.so
-xdebug.idekey="debugit"
-xdebug.remote_host=10.0.2.2
 xdebug.remote_connect_back=1
 xdebug.remote_enable=1
 xdebug.remote_autostart=0
 xdebug.remote_handler="dbgp"
 ```
-
-   **Note**: the `remote_host` is the IP you got in step 3.
 
 6. Restart apache, `sudo /etc/init.d/apache2 graceful`
 
