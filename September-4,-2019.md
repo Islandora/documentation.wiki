@@ -59,7 +59,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Workload for paged content is all diviied up and expect to finalize working version in 2 weeks!
 
-Rosie's feedback issues
+1. Rosie's feedback issues
 
 1. Possible solution to the irritating tabs problem? https://github.com/Islandora-CLAW/CLAW/issues/1057 found by Mark...request tester. This is a last resort option, but we've tried everything else. 
   * Goal is to get this in by 1.1 (at latest by 1.2)
