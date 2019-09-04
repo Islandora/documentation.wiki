@@ -43,3 +43,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+1. Review of paged content project plan
+  * Single parent, single ordering; simplest use case
+  * Sequence number in RDF
+  * Escalate into multiple lists in RDF if multiple ordering is needed
+  * Last issue is to add a paged content and page term to signify difference between OCR and non-OCR
+  * Minnie Rangel described separate work on this, which is a more advanced option: database table ordering with ??? auto-increment the weight? Drag and drop pages in book module to reorganize; Using prev next viewer; should still work, but require a swapped view
+  * 12 levels for EAD aren't functional. Max is 9 with this plan.
