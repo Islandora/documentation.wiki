@@ -12,7 +12,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Islandora 8 Update
+1. Paged Content Sprint
+    1. Meta-Issue: https://github.com/Islandora-CLAW/CLAW/issues/932
+        1. https://github.com/Islandora-CLAW/CLAW/issues/1261
+        1. https://github.com/Islandora-CLAW/CLAW/issues/1262
+        1. https://github.com/Islandora-CLAW/CLAW/issues/1263
+        1. https://github.com/Islandora-CLAW/CLAW/issues/1264
+        1. https://github.com/Islandora-Devops/claw-playbook/pull/138
 1. Possible solution to the irritating tabs problem? https://github.com/Islandora-CLAW/CLAW/issues/1057
 1. ... (feel free to add agenda items)
 
