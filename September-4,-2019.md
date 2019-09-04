@@ -13,6 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Islandora 8 Update
+1. Possible solution to the irritating tabs problem? https://github.com/Islandora-CLAW/CLAW/issues/1057
 1. ... (feel free to add agenda items)
 
 ## Minutes
