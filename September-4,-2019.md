@@ -18,6 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. https://github.com/Islandora-CLAW/CLAW/issues/1262
         1. https://github.com/Islandora-CLAW/CLAW/issues/1263
         1. https://github.com/Islandora-CLAW/CLAW/issues/1264
+        1. https://github.com/Islandora-CLAW/CLAW/issues/1265
         1. https://github.com/Islandora-Devops/claw-playbook/pull/138
 1. Issues based on @rosiel's feedback
     1. Possible solution to the irritating tabs problem? https://github.com/Islandora-CLAW/CLAW/issues/1057
