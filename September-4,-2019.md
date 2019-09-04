@@ -9,6 +9,21 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+- Melissa Anez
+- Aaron Birkland
+- Alan Stanley
+- Alexander O'Neill
+- Chris Kellen
+- Daniel Bernstein
+- Debbie Flitner
+- Eli Zoller
+- Jonathan Green
+- Mark Jordan
+- Jared Whiklo
+- Minnie Rangel
+- Tammy Wolf
+- Tillay :stars:
+- Tommy Keswick
 
 ## Agenda
 
