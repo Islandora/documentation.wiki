@@ -1,4 +1,5 @@
 `# ![Alt text](Mascot Image) Repository Name `
+
 `[![Minimum PHP Version](link)](link)`
 `[![Build Status](link)](link)`
 `[![Contribution Guidelines](http://img.shields.io/badge/CONTRIBUTING-Guidelines-blue.svg)](./CONTRIBUTING.md)`
