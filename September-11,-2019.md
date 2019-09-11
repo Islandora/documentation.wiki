@@ -17,7 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Debbie Flitner
 - Don Richards
 - Eli Zoller
-- Jared Whiklo
+- Jared Whiklo 🏴 
 - Minnie Rangel
 - Noella MacIntyre
 - Rosie Le Faive
