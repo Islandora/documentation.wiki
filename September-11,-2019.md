@@ -8,7 +8,23 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Daniel Lamb
+- Melissa Anez
+- Aaron Birkland
+- Alexander O'Neill
+- Brandon Weigel
+- Chris Kellen
+- Debbie Flitner
+- Don Richards
+- Eli Zoller
+- Jared Whiklo
+- Minnie Rangel
+- Noella MacIntyre
+- Rosie Le Faive
+- Seth Shaw
+- Seth Shaw
+- Tommy Keswick
+- Yamil Suarez
 
 ## Agenda
 
