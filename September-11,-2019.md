@@ -13,6 +13,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Islandora 8 Update
+1. Sprint Issues:
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1269
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1264
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1262
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1263
 1. ... (feel free to add agenda items)
 
 ## Minutes
