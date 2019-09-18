@@ -69,3 +69,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * Mirador will accept the manifest directly but openseadragon doesn't so Danny's work has to parse the manifest
       * Eli suggested that we look into working with/updating the Mirador module in future
       * discussion on configurations 
+   1. https://github.com/Islandora-Devops/claw-playbook/pull/140
+      1. https://github.com/Islandora-CLAW/Crayfish/pull/77
+      1. https://github.com/Islandora-CLAW/islandora/pull/163
+      1. https://github.com/Islandora-CLAW/islandora_defaults/pull/7
+      1. https://github.com/Islandora-Devops/ansible-role-crayfish/pull/30
+
+      * if PDF code extraction done by HyperCube
+      * else uses Tesseract
+      * still using Alan Stanley's work just small changes to try to "mush" it in 
+      * looks for content tagged as a "Page" or "PDF" 
+      * creates special media type to display all the text 
+      * text also gets put into a field so that it gets indexed in SOLR for searching
