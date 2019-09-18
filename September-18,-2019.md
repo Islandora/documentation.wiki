@@ -12,7 +12,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Islandora 8 Update
+1. Paged Content Sprint COMPLETE.  But...
+    1. https://github.com/Islandora-CLAW/islandora/pull/167
+    1. https://github.com/Islandora-CLAW/openseadragon/pull/14
+    1. https://github.com/Islandora-Devops/claw-playbook/pull/140
+        1. https://github.com/Islandora-CLAW/Crayfish/pull/77
+        1. https://github.com/Islandora-CLAW/islandora/pull/163
+        1. https://github.com/Islandora-CLAW/islandora_defaults/pull/7
+        1. https://github.com/Islandora-Devops/ansible-role-crayfish/pull/30
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1272
+    1. https://github.com/Islandora-CLAW/islandora_defaults/pull/9
 1. ... (feel free to add agenda items)
 
 ## Minutes
