@@ -81,3 +81,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * looks for content tagged as a "Page" or "PDF" 
       * creates special media type to display all the text 
       * text also gets put into a field so that it gets indexed in SOLR for searching
+
+   1. https://github.com/Islandora-CLAW/CLAW/issues/1272
+      * very simple, just changes the tab to children instead of members
+
+   1. https://github.com/Islandora-CLAW/islandora_defaults/pull/9
+      * Seth used weight module "pieces" to get the drag-n-drop to work
+      * now accounts for children who have no weight values
+      * went with integer weights because semantically speaking negative numbers make no sense as an order
+
+      * general discussion on "weighting" 
+      * question about schema:positon vs schema:index
+      * google was insisting on changing the integer types when using position vs index
+      * that made use of the schema:position to complicated for the sprint needs
+      * discussion on how rdf mapping can take multiple mappings and easily customizable by user so use of either/both can fall on user choice 
