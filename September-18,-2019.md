@@ -22,6 +22,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. https://github.com/Islandora-Devops/ansible-role-crayfish/pull/30
     1. https://github.com/Islandora-CLAW/CLAW/issues/1272
     1. https://github.com/Islandora-CLAW/islandora_defaults/pull/9
+1. Other recent issues
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1273
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1274
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1275
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1276
 1. ... (feel free to add agenda items)
 
 ## Minutes
