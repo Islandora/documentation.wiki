@@ -8,7 +8,21 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Alan Stanley
+- Alexander O'Neill
+- Minnie Rangel :stars: 
+- Joe Corall
+- Eli Zoller
+- Natkeeran
+- Melissa Anez
+- Don Richards
+- Seth Shaw
+- Chris Kellen
+- Paul Cummins
+- Jared Whiklo
+- Charlie Tillay
+- Daniel Aitken
+- Noella MacIntyre
 
 ## Agenda
 
