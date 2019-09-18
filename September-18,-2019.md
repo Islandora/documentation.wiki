@@ -44,3 +44,28 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+
+1. Paged Content Sprint COMPLETE. But...
+   * a little late but everyone continued working 
+   * closing PRs resulting in a Paged Content feature
+   * very important feature 
+     * ability to read & create IIIF manifest 
+     * ability to view the pages
+     * drag-n-drop of pages for reordering
+   * stuck to drupaly ways as much as possible
+
+   1. https://github.com/Islandora-CLAW/islandora/pull/167
+      * Currently only accepts AND logic on the multitags
+      * decided to accept PR and work on the OR logic as an improvement
+      * being merged by Seth Shaw
+
+   1. https://github.com/Islandora-CLAW/openseadragon/pull/14
+      * Danny has it set for the view to display the openseadragon in a block
+      * using Context it passes the manifest to the viewer 
+      * Eli tested and had a failed issue so further testing needed
+      * possible configuration issue
+      * Eli also working on getting Mirador in a block to work so looking forward to that
+      * Danny found a module for Mirador but Eli hasn't had success with it because it is using an old version of Mirador so will continue working with updated Mirador in block tests.
+      * Mirador will accept the manifest directly but openseadragon doesn't so Danny's work has to parse the manifest
+      * Eli suggested that we look into working with/updating the Mirador module in future
+      * discussion on configurations 
