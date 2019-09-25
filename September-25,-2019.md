@@ -76,5 +76,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     - https://github.com/Islandora-CLAW/CLAW/issues/1278
         - need to disable stream caching for the HTTP client
         - danny will play with it
-        - Aaron: API-X had to use &disableStreamCache=true for all http producer and consumers
+        - Aaron: API-X had to use `&disableStreamCache=true` for all http producer and consumers
         - don has a script for expanding disk in the vagrant vm - https://gist.github.com/DonRichards/6dc6c81ae9fc22cba8d7a57b90ab1509, will add to documentation
