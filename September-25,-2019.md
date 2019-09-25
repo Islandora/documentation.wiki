@@ -36,6 +36,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora-CLAW/CLAW/issues/1280
     1. https://github.com/Islandora-CLAW/CLAW/issues/1281
     1. https://github.com/Islandora-CLAW/CLAW/issues/1282
+1. https://github.com/Islandora-Devops/claw-playbook/pull/142
 1. ... (feel free to add agenda items)
 
 ## Minutes
