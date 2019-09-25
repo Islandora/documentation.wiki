@@ -15,6 +15,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Islandora 8 Update
 1. [CLAWdit](https://docs.google.com/spreadsheets/d/10KUQGfDP5x4uHnvkVtz8EV_S0pjLFxrJqSYhcMf7-C0) - Please adopt your favourite repos
     1. Also needs the [PR template](https://github.com/Islandora-CLAW/CLAW/pull/1271) approved.
+1. Bumping https://github.com/Islandora-CLAW/islandora/pull/164
+1. Issue Roundup:
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1278
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1280
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1281
+    1. https://github.com/Islandora-CLAW/CLAW/issues/1282
 1. ... (feel free to add agenda items)
 
 ## Minutes
