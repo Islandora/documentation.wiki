@@ -13,7 +13,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Islandora 8 Update
-1. [Moving forward with Islandor 8](https://docs.google.com/document/d/1fKynWjP7d-g16Eh0AMBvWXPnasJie-xEzmzajukhUww) - new documentation and some ideas about how to explain 'objects'
+1. [Moving forward with Islandora 8](https://docs.google.com/document/d/1fKynWjP7d-g16Eh0AMBvWXPnasJie-xEzmzajukhUww) - new documentation and some ideas about how to explain 'objects'
+1. [CLAWdit](https://github.com/Islandora-CLAW/CLAW/issues/1267) is underway! More [Auditors](https://docs.google.com/spreadsheets/d/10KUQGfDP5x4uHnvkVtz8EV_S0pjLFxrJqSYhcMf7-C0) needed.
 1. ... (feel free to add agenda items)
 
 ## Minutes
