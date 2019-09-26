@@ -13,6 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Islandora 8 Update
+1. [Moving forward with Islandor 8](https://docs.google.com/document/d/1fKynWjP7d-g16Eh0AMBvWXPnasJie-xEzmzajukhUww) - new documentation and some ideas about how to explain 'objects'
 1. ... (feel free to add agenda items)
 
 ## Minutes
