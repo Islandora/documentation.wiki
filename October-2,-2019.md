@@ -8,7 +8,21 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Melissa Anez
+- Daniel Lamb
+- Minnie Rangel
+- Alan Stanley
+- Alex Kent
+- Chris Kellen
+- Daniel Aitken
+- Debbie Flitner
+- Don Richards
+- Eli Zoller
+- Jared Whiklo :stars:
+- Minnie Rangel
+- Noella MacIntyre
+- Rosie Le Faive
+- Seth Shaw
 
 ## Agenda
 
