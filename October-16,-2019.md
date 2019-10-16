@@ -25,7 +25,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. [Collection Searching](https://github.com/Islandora/documentation/issues/1275) and its [associated Google Doc](https://docs.google.com/document/d/14a2nsMCojl2aIFBlHac6Npb3LXprBFqbddwfyOcXz28/edit?usp=sharing) and [presentation](https://docs.google.com/presentation/d/1QUg4zWwNByU9JQG4U_hzhVouaiZIXyrqbw0xJedJ1v0/edit?usp=sharing)
         1. [Alexa and Islandora?!](https://docs.google.com/presentation/d/13Jn_D-kCPuv8Uez58QFUNtc0vUnbq5SrT5edHnRWxcM/edit)
 1. The great de-CLAWing has begun
-
+1. Other issues
+    1. [Files with square brackets in their file names don't persist to Fedora](https://github.com/Islandora/documentation/issues/1309)
+    1. [500 error when viewing new Audio Media](https://github.com/Islandora/documentation/issues/1308)
+    1. [Media tab behavior](https://github.com/Islandora/documentation/issues/1307)
+    1. [Remove IRC from from code](https://github.com/Islandora/documentation/issues/1306)
+    1. [What the heck does "Map URI to Predicate" mean?](https://github.com/Islandora/documentation/issues/1303)
+    1. [Move NormalizerAlterReaction and JsonldTypeAlterReaction to jsonld module](https://github.com/Islandora/documentation/issues/1297)
+    1. [Create Github issue templates to guide users between submitting "bug reports" v.s. "feature request"](https://github.com/Islandora/documentation/issues/1295)
+    1. [openseadragon does not display Paged Content](https://github.com/Islandora/documentation/issues/1294)
+    1. [claw-playbook: ERROR! 'debugger' is not a valid attribute for a Play](https://github.com/Islandora/documentation/issues/1293)
 1. ... (feel free to add agenda items)
 
 ## Minutes
