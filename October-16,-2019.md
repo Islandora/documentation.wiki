@@ -33,6 +33,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. [Islandora-as-IR: It’s Not Just Scholar](https://tiny.utk.edu/Islandora-as-IR-2019)
         1. [ISLE: Installing and Managing Islandora with Docker](https://docs.google.com/presentation/d/1RJ9iwDANeCQ9JgnKEGShZB9hP2GY4RswDBI6f0Ufiz0)
         1. [Digitized Okanagan History: Aggregating the Regional Archival Record with Arca/Islandora](https://docs.google.com/presentation/d/1ld7Kg9z--1UXjR35ijCFZmNRDOH-fAhpzJ3wbW919E8)
+        1. [Microbrewing](https://docs.google.com/presentation/d/1QZWIfQNDaj8cM0z6ytE4odV_BoFMoBLyD_DeFv-16NI/edit#slide=id.p)
     1. Use-a-thon issues!
         1. [Oral Histories](https://github.com/Islandora/documentation/issues/1305)
         1. [Exhibitions](https://github.com/Islandora/documentation/issues/1301)
@@ -40,6 +41,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. [Audio Thumbnails](https://github.com/Islandora/documentation/issues/1298)
         1. [Collection Searching](https://github.com/Islandora/documentation/issues/1275) and its [associated Google Doc](https://docs.google.com/document/d/14a2nsMCojl2aIFBlHac6Npb3LXprBFqbddwfyOcXz28/edit?usp=sharing) and [presentation](https://docs.google.com/presentation/d/1QUg4zWwNByU9JQG4U_hzhVouaiZIXyrqbw0xJedJ1v0/edit?usp=sharing)
         1. [Alexa and Islandora?!](https://docs.google.com/presentation/d/13Jn_D-kCPuv8Uez58QFUNtc0vUnbq5SrT5edHnRWxcM/edit)
+        1. [Drupal/Islandora 8 as an IR](https://tinyurl.com/islandora8ir)
 1. The great de-CLAWing has begun
 1. Issue Roundup
     1. [Files with square brackets in their file names don't persist to Fedora](https://github.com/Islandora/documentation/issues/1309)
