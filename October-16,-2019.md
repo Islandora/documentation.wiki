@@ -30,6 +30,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. [Migrating from 7 to 8](https://drive.google.com/open?id=18kfw25pa8akiqbLBAIpXmmUCH4NW3Hh7gYGVLVsMedQ)
         1. [Working with Linked Data and Ontologies](https://drive.google.com/open?id=13viuOlasEVCBXr3L-7ocjtl4MCJGJsstg7tRqR3L1iw)
         1. [Islandora 8 and Beyond](https://docs.google.com/presentation/d/1uTnClyXULAnPeM71M56rbh4uJ1rbvqAxDsNcLel4TU8/edit?usp=sharing)
+        1. [Islandora-as-IR: It’s Not Just Scholar](https://tiny.utk.edu/Islandora-as-IR-2019)
     1. Use-a-thon issues!
         1. [Oral Histories](https://github.com/Islandora/documentation/issues/1305)
         1. [Exhibitions](https://github.com/Islandora/documentation/issues/1301)
