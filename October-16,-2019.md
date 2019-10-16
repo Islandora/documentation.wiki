@@ -58,3 +58,36 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. ... (feel free to add agenda items)
 
 ## Minutes
+
+Islandora 8 Weekly Tech Call Minutes
+
+1. Islandoracon Stuff
+    i.
+        a. Danny listed out slides, asks for people to add your own slides here also.
+        b. Migrating 7-8 - desperately need people to give that a shot and provide feedback
+    ii. Use-a-thon
+        a. Very successful, issues linked in the agenda
+        b. [Oral Histories](https://github.com/Islandora/documentation/issues/1305) (to a new level)
+        c. [Exhibits + TimelineJS](https://github.com/Islandora/documentation/issues/1301)
+        d. [Multi-tenancy](https://github.com/Islandora/documentation/issues/1300) (winner!)
+        e. [Audio thumbnails](https://github.com/Islandora/documentation/issues/1298)  (PR up, will soon become the default)
+        f. [Collection searching](https://github.com/Islandora/documentation/issues/1275) (2nd place) - [detailed google doc](https://docs.google.com/document/d/14a2nsMCojl2aIFBlHac6Npb3LXprBFqbddwfyOcXz28/edit?usp=sharing)   [presentation](https://docs.google.com/presentation/d/1QUg4zWwNByU9JQG4U_hzhVouaiZIXyrqbw0xJedJ1v0/edit?usp=sharing)
+        g. [Alexa and Islandora](https://docs.google.com/presentation/d/13Jn_D-kCPuv8Uez58QFUNtc0vUnbq5SrT5edHnRWxcM/edit ) (trainable via CSV)
+        h. [Islandora 8 as an IR](https://tinyurl.com/islandora8ir)
+    iii. early next year Melissa will put out a call for expressions of interest
+    iv. people had a great time! big thank you to melissa and organizing committees!
+2. the great de-CLAWing has begun
+    i. Danny has migrated repositories, copied PRs, added people, created committers team, working on setting up permissions, github helped moving the issue queue over.
+    ii. CLAW repo is now documentation repo, docs now live at http://islandora.github.io/documentation (name not set in stone)
+    iii. old PRs still in islandora-claw/islandora, once those are closed/merged that org can cease to exist
+    iv. seth did a build after the moves and seems to be working ok. travis may have issues.
+    v. eli will test pushing to the PR branch for versioning in the islandora repo to check if permissions are working
+3. Issue Roundup
+    i. [files with square brackets in the names don't persist to fedora](https://github.com/Islandora/documentation/issues/1309) - failing silently - works in Drupal but doesn't end up in Fedora (ajax error in the Drupal log). we'll need to deal with the file name sanitization. should test with fedora straight also. more a question of where in the stack the url gets santized - need to url encode just the base name not the whole url. could possibly raise this to the level of configuration. also could use flysystem with other storage layers like aws which may not allow brackets in the file name either. could be supported by recording the name of the original file -  https://github.com/Islandora/documentation/issues/1276
+    ii. [GeminiLookup RequestException throws 500 error](https://github.com/Islandora/documentation/issues/1308)  - newbie ticket
+    iii. [Media tab behavior](https://github.com/Islandora/documentation/issues/1307) - basically just modifying the default views for files and media to clean things up, relabel things
+    iv. Remove IRC from the code Remove IRC from from code - pending auto registration of slack. https://blog.mrdaniels.ch/warz/slack-auto-signup/ like how fedora does it? would have to remove this from everywhere - readmes, etc
+    v. [What the heck does "Map URI to Predicate" mean?](https://github.com/Islandora/documentation/issues/1303), rosie put in a [PR](https://github.com/Islandora/islandora/pull/729/files) Bethany - wondering if you want to tie yourself into the JSON-LD serialization of RDF. cake vs lasagna debate - fedora as a dark archive or fedora as a public LDP-server. so which one do you want?
+    vi. [Move NormalizerAlterReaction and JsonldTypeAlterReaction to jsonld module](https://github.com/Islandora/documentation/issues/1297) - Seth going to work on a PR to discuss on. trying to unravel dependency.
+    vii. [Create Github issue templates to guide users between submitting "bug reports" v.s. "feature request"](https://github.com/Islandora/documentation/issues/1295) new feature available in github. another new feature is that you can assign yourself tickets without being able to write to the repository.
+
