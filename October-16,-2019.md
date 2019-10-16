@@ -8,6 +8,19 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
+1. Daniel Lamb
+1. Melissa Anez
+1. Eli Zoller
+1. Chris Kellen
+1. Don Richards
+1. Tommy Keswick
+1. Paige Morfitt
+1. Seth Shaw
+1. Debbie Flitner
+1. Daniel Aitken
+1. Jared Whiklo
+1. Noella MacIntyre
+1. Bethany Seeger
 
 
 ## Agenda
