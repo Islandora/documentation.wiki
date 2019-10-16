@@ -13,6 +13,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Islandora 8 Update
+1. Islandoracon stuff!
+1. The great de-CLAWing
 1. ... (feel free to add agenda items)
 
 ## Minutes
