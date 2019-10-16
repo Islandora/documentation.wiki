@@ -32,6 +32,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. [Islandora 8 and Beyond](https://docs.google.com/presentation/d/1uTnClyXULAnPeM71M56rbh4uJ1rbvqAxDsNcLel4TU8/edit?usp=sharing)
         1. [Islandora-as-IR: It’s Not Just Scholar](https://tiny.utk.edu/Islandora-as-IR-2019)
         1. [ISLE: Installing and Managing Islandora with Docker](https://docs.google.com/presentation/d/1RJ9iwDANeCQ9JgnKEGShZB9hP2GY4RswDBI6f0Ufiz0)
+        1. [Digitized Okanagan History: Aggregating the Regional Archival Record with Arca/Islandora](https://docs.google.com/presentation/d/1ld7Kg9z--1UXjR35ijCFZmNRDOH-fAhpzJ3wbW919E8)
     1. Use-a-thon issues!
         1. [Oral Histories](https://github.com/Islandora/documentation/issues/1305)
         1. [Exhibitions](https://github.com/Islandora/documentation/issues/1301)
