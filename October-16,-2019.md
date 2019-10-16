@@ -10,7 +10,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Attendees
 1. Daniel Lamb
 1. Melissa Anez
-1. Eli Zoller
+1. Eli Zoller :stars:
 1. Chris Kellen
 1. Don Richards
 1. Tommy Keswick
