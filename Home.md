@@ -26,6 +26,7 @@
 - [[2017]]
 - [[2018]]
 - [[2019]]
+- [[2020]]
 
 ### Developer Resources
 - http://composer.json.jolicode.com/
