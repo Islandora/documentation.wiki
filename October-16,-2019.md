@@ -54,7 +54,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. [Create Github issue templates to guide users between submitting "bug reports" v.s. "feature request"](https://github.com/Islandora/documentation/issues/1295)
     1. [openseadragon does not display Paged Content](https://github.com/Islandora/documentation/issues/1294)
     1. [claw-playbook: ERROR! 'debugger' is not a valid attribute for a Play](https://github.com/Islandora/documentation/issues/1293)
-1. [Documentation on resizing VM for testing](https://github.com/Islandora/documentation/pull/1283)
+1. [(PR) Documentation on resizing VM for testing](https://github.com/Islandora/documentation/pull/1283)
 1. ... (feel free to add agenda items)
 
 ## Minutes
