@@ -10,14 +10,14 @@
   * _(deprecated)Or point your IRC client to #islandora on irc.freenode.net_
   * Join the #islandora8 chat room via [Slack](https://islandora.slack.com) channel. Use the [signup form](https://docs.google.com/forms/d/1oV38f6yLEc7MkbQPjHxtjEV6QOTLSZE_R3S702L-_2E) to join.
 * Islandora Homepage:  
-  * http://islandora.ca/CLAW
-* Islandora CLAW Documentation 
-  * http://islandora-claw.github.io/CLAW/
+  * https://islandora.ca/islandora8
+* Islandora 8 Documentation 
+  * https://islandora.github.io/documentation/
 * Use Case Template
-  * https://github.com/Islandora-CLAW/CLAW/wiki/Use-Case-template
-* [Proposed Technical Roadmap](https://github.com/Islandora-CLAW/CLAW/wiki/Proposed-Technical-Roadmap)
-* [Islandora 8 Committers](https://github.com/Islandora-CLAW/CLAW/blob/master/docs/contributing/committers.md)
-* [Pilot Projects](https://github.com/Islandora-CLAW/CLAW/wiki/Islandora-8-Pilot-Projects)
+  * https://github.com/Islandora/documentation/wiki/Use-Case-template
+* [Proposed Technical Roadmap](https://github.com/Islandora/documentation/wiki/Proposed-Technical-Roadmap)
+* [Islandora 8 Committers](https://github.com/Islandora/documentation/blob/master/docs/contributing/committers.md)
+* [Pilot Projects](https://github.com/Islandora/documentation/wiki/Islandora-8-Pilot-Projects)
 
 ***
 ### Islandora 8 Tech Calls
@@ -32,4 +32,4 @@
 - http://composer.json.jolicode.com/
 - http://befused.com/drupal/first-drupal8-module
 - https://getcomposer.org/doc/articles/troubleshooting.md
-- [Setting up CLAW Vagrant with xDebug](https://github.com/Islandora-CLAW/CLAW/wiki/Setting-up-CLAW-Vagrant-w-Xdebug)
+- [Setting up Islandora 8 Vagrant with xDebug](https://github.com/Islandora/documentation/wiki/Setting-up-CLAW-Vagrant-w-Xdebug)
