@@ -35,6 +35,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. [Digitized Okanagan History: Aggregating the Regional Archival Record with Arca/Islandora](https://docs.google.com/presentation/d/1ld7Kg9z--1UXjR35ijCFZmNRDOH-fAhpzJ3wbW919E8)
         1. [Microbrewing](https://docs.google.com/presentation/d/1QZWIfQNDaj8cM0z6ytE4odV_BoFMoBLyD_DeFv-16NI/edit#slide=id.p)
         1. [Preservation Capabilities in Islandora 8](https://docs.google.com/presentation/d/1IgVm_q5csGTu_ClYKjzEV87eKWZV-eMHx6jiycitpM8)
+        1. [DevOps Troubleshooting and Performance Considerations](https://static.sched.com/hosted_files/islandoracon2019/71/IslandoraCon%20performance%20and%20troubleshooting.pdf)
     1. Use-a-thon issues!
         1. [Oral Histories](https://github.com/Islandora/documentation/issues/1305)
         1. [Exhibitions](https://github.com/Islandora/documentation/issues/1301)
