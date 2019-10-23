@@ -9,6 +9,20 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+- Rosie Le Faive
+- Alan Stanley
+- Seth Shaw
+- Mark Jordan
+- Debbie Flitner
+- Eli Zoller
+- Melissa Anez
+- Don Richards
+- Chris Kellen
+- Jared Whiklo
+- Yamil Suarez
+- Nat Kanthan
+
+
 
 ## Agenda
 
