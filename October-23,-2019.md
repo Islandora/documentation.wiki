@@ -12,7 +12,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Islandora 8 Update
+1. Upcoming Webinars
+1. Github Migration
+1. Documentation Sprint
+1. CLAWdit
+1. Issue Roundup
 1. ... (feel free to add agenda items)
 
 ## Minutes
