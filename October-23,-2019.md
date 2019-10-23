@@ -23,7 +23,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora/Crayfish-Commons/pull/30
     1. https://github.com/Islandora/islandora/pull/739
 1. Issue Roundup
-    1.
+    1. [Audio Thumbnails (super easy)](https://github.com/Islandora/documentation/issues/1298)
+    1. [Versioning](https://github.com/Islandora/documentation/issues/740)
+    1. [FITS](https://github.com/Islandora/documentation/issues/934)
 1. ... (feel free to add agenda items)
 
 ## Minutes
