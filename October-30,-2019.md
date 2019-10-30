@@ -14,6 +14,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 :jack_o_lantern: :jack_o_lantern: :jack_o_lantern: 
 
+1. Documentation Sprint - November 11th - 22nd
+    1. [Sign Up Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit?usp=sharing)
+    1. [Pick a page](https://docs.google.com/spreadsheets/d/1E-kRw9xE60CKK0qL1-phzeVKjEZu3qBKZ9d3LH1hDEE/edit?usp=sharing)
 1. [Islandora/Fedora Camp](https://www.lyrasis.org/Content/Pages/Event-Details.aspx?Eid=5F12A402-E7F4-E911-80FE-00155D73CF3B) next February
 1. [CLAWdit](https://github.com/Islandora/documentation/issues/1267) is nearly done. [Spreadsheet](https://docs.google.com/spreadsheets/d/10KUQGfDP5x4uHnvkVtz8EV_S0pjLFxrJqSYhcMf7-C0)
 1. Issue Roundup
