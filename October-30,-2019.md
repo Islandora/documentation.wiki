@@ -9,6 +9,18 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+- Danny Lamb
+- Melissa Anez
+- Alan Stanley
+- Alexander O'Neill
+- Daniel Aitken
+- Don Richards
+- Eli Zoller :stars:
+- Jared Whiklo
+- Noella MacIntyre
+- Rosie Le Faive
+- Seth Shaw
+- Yamil Suarez
 
 ## Agenda
 
