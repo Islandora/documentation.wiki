@@ -13,6 +13,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Islandora 8 Update
+1. [Islandora/Fedora Camp](https://www.lyrasis.org/Content/Pages/Event-Details.aspx?Eid=5F12A402-E7F4-E911-80FE-00155D73CF3B) next February
+1. [CLAWdit](https://github.com/Islandora/documentation/issues/1267) is nearly done. [Spreadsheet](https://docs.google.com/spreadsheets/d/10KUQGfDP5x4uHnvkVtz8EV_S0pjLFxrJqSYhcMf7-C0)
 1. ... (feel free to add agenda items)
 
 ## Minutes
