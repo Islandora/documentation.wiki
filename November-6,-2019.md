@@ -13,6 +13,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. Islandora 8 Update
+1. Islandora Beacon (service that sends basic info about an Islandora instance to the Islandora Foundation)
 1. ... (feel free to add agenda items)
 
 ## Minutes
