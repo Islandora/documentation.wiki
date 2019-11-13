@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. [Documentation Sprint Progress](https://docs.google.com/spreadsheets/d/1E-kRw9xE60CKK0qL1-phzeVKjEZu3qBKZ9d3LH1hDEE)
 1. Can we close the [meta-issue on versioning](https://github.com/Islandora/documentation/issues/740)?
 1. FITS is still out there: https://github.com/Islandora-Devops/islandora-playbook/pull/129
+1. Upload Form Demo
 1. Issue Roundup:
     1. [Filemime constant mapping](https://github.com/Islandora/documentation/issues/1326)
     1. [Auto-publish docs?](https://github.com/Islandora/documentation/issues/1327)
