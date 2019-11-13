@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Noella MacIntyre
 1. Rosie Le Faive
 1. Seth Shaw
+1. Cary Gordon
 
 ## Agenda
 
