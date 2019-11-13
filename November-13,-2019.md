@@ -15,7 +15,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. [Documentation Sprint Progress](https://docs.google.com/spreadsheets/d/1E-kRw9xE60CKK0qL1-phzeVKjEZu3qBKZ9d3LH1hDEE)
 1. Can we close the [meta-issue on versioning](https://github.com/Islandora/documentation/issues/740)?
 1. FITS is still out there: https://github.com/Islandora-Devops/islandora-playbook/pull/129
-1. 
+1. Issue Roundup:
+    1. [Filemime constant mapping](https://github.com/Islandora/documentation/issues/1326)
+    1. [Auto-publish docs?](https://github.com/Islandora/documentation/issues/1327)
+    1. [Openseadragon view mode sets the viewer to a small fixed width](https://github.com/Islandora/documentation/issues/1328)
+    1. [Islandora.tomcat8 Ansible role has deprecated 'sudo:' directives](https://github.com/Islandora/documentation/issues/1329)
 1. ... (feel free to add agenda items)
 
 ## Minutes
