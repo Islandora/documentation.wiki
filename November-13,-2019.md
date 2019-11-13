@@ -9,6 +9,18 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+1. Daniel Lamb
+1. Melissa Anez
+1. Alexander O'Neill
+1. Chris Kellen
+1. Debbie Flitner :stars:
+1. Don Richards
+1. Jared Whiklo
+1. Mark Jordan
+1. Natkeeran
+1. Noella MacIntyre
+1. Rosie Le Faive
+1. Seth Shaw
 
 ## Agenda
 
