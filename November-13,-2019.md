@@ -52,13 +52,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * Maybe let this be a documented issue and put in the roadmap to fix in a future release.
       * Could also delete the media with the file to get a new one. Can version all other resources/nodes that are non-binary/not files.
 
-**Decision:** Hold off on closing until everything is done and documented.
+    **Decision:** Hold off on closing until everything is done and documented.
 
 3. FITS PR still out there. Still works just fine. Please check it out and test so we can merge it.
 
 4. Upload Form Demo: **TL;DR:** The demo shows a great feature but opened a can of worms regarding what is an Islandora Object and what are we doing anyway?
 
-  1. Danny shows the demo:
+    1. Danny shows the demo:
       * Hijacked add media and add children buttons to point to this new form. Still need to figure out how to handle paged content.
       * Add media goes straight to add file button and usage checkboxes. 
       * Add children just goes straight to add (multiple) file field, easy removal of added files.
@@ -70,7 +70,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * Cuts down on a lot of clicking for adding lots of items.
       * Has config to do some settings, upload URL pattern, content type to make, what mime types to allow.
 
-  2. Discussion of demo:
+
+    2. Discussion of demo:
       * Lots of cool stuff to do with it, we should define some of them. Make some use cases, etc. 
       * Need options for pulling in metadata for items.
       * It makes some assumptions about how we interact with our objects and perhaps we need to rethink our assumptions.
@@ -86,7 +87,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
       * Develop skeletons to meet these needs rather than trying to have one thing that does everything.
       * Concern raised about PCDM. Docs refer to PCDM and we use some of the vocabulary but we don’t require PCDM or say it anywhere though we are doing it by default.
 
-Danny wanted to make the upload form as small as possible. Reduce clicks and make a better user experience. It definitely also kicked off a giant discussion.
+    Danny wanted to make the upload form as small as possible. Reduce clicks and make a better user experience. It definitely also kicked off a giant discussion.
 
 5. Issue roundup:
    1. Skipped.
