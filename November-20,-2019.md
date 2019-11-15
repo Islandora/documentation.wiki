@@ -12,7 +12,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Islandora 8 Update
+1. Islandora 8 Special Topics Call: Core Islandora 8 Concept of an Object. Questions to pose?
 1. ... (feel free to add agenda items)
 
 ## Minutes
