@@ -5,7 +5,20 @@ Anyone is welcome to join this meeting. Here is the info:
 * Zoom link: https://zoom.us/j/203396828
 
 ## Attendees
-
+- Danny Lamb
+- Melissa Anez
+- Aaron Birkland
+- Alan Stanley
+- Alexander O'Neill
+- Chris Kellen
+- Debbie Flitner
+- Don Richards UTK
+- Eli Zoller
+- Jared Whiklo :stars:
+- Noella MacIntyre
+- Seth Shaw
+- Willow Gillingham
+- Yamil Suarez
 
 ## Agenda
 
