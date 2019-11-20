@@ -10,7 +10,7 @@ Anyone is welcome to join this meeting. Here is the info:
 - Aaron Birkland
 - Alan Stanley
 - Alexander O'Neill
-- ~Carey~ Cary Gordon
+- Carey Gordon
 - Chris Kellen
 - Debbie Flitner
 - Don Richards UTK
@@ -20,7 +20,6 @@ Anyone is welcome to join this meeting. Here is the info:
 - Seth Shaw
 - Willow Gillingham
 - Yamil Suarez
-- Danny Bernstein
 
 ## Agenda
 
@@ -35,3 +34,36 @@ Anyone is welcome to join this meeting. Here is the info:
 1. ... (feel free to add agenda items)
 
 ## Minutes
+1. Anyone planning to go?
+   * No takers....yet?!
+1. Big assumption being challenged (since Islandora 5) that we are preserving "objects" and each "object" has a single data file. The new use case is to have a single archival description for multiple data files. (Example is multiple files but a single "dataset"). Change is to have a single description (ie. media) and multiple "Original" files linked. Then we need to line up the various derivatives. 
+
+    So could we have multiple file references on a media, like an audio of an interview and the transcript of the interview but avoiding multiple middle entities.
+
+    Problem is linking the various files to their derivatives so we can keep them...in order. Possibly using weights, so `weight: 0` WAV audio file (Original File) matches to `weight: 0` MP3 audio file (Service File). 
+
+    Alan has a module in the works that matches media based on the file names to link them together. (I think that's what it does) 
+
+    Major limitation is that the context is keyed off of fields that are on the media (to do derivatives, etc).
+
+    What about a media referencing another media, so your main file would be the "Original File" media but you could also have a "Thumbnail" media and all of those map to an "aggregation" media that might have common metadata and that links to the node.
+
+    Have a node that is an interview which has two media, one is audio and the other is a transcript. Most share all the same fields, but still have some differences.
+
+    Perhaps have links between files so in Fedora the primary file (like `weight == 0`) would have all the media metadata flushed to its binary description in Fedora and the alternates would end up with a skeleton technical description. Possibly referencing the original files description.
+
+    FITS could be a concern and would have to be aware of file naming conventions (ie. image-1,jpg -> image-1.xml and image-2.jpg -> image-2.xml)
+
+    Extracted text is being persisted as a separate file, but if we are going to have more than one file then we might want that information stored as a field in the media.
+
+    Being able to push the generated (derivative for example) content into a specific field on the media. Instead of as a file, tied to a media, tied to the node.
+
+    One node -> 5 original files, each contains an audio and transcript or one node, with a media with 5 files.
+
+    In the end we are looking at storing multiple files on a single media.
+
+    <p><br/></p>
+
+    maybe
+
+    ![Like a rock](https://i.pinimg.com/originals/b1/99/e6/b199e614d6f4c27ded2f2ed56e3b6b03.jpg)
