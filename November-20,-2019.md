@@ -10,7 +10,7 @@ Anyone is welcome to join this meeting. Here is the info:
 - Aaron Birkland
 - Alan Stanley
 - Alexander O'Neill
-- Carey Gordon
+- Car~e~y Gordon
 - Chris Kellen
 - Debbie Flitner
 - Don Richards UTK
