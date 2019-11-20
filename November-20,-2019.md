@@ -20,6 +20,7 @@ Anyone is welcome to join this meeting. Here is the info:
 - Seth Shaw
 - Willow Gillingham
 - Yamil Suarez
+- Danny Bernstein
 
 ## Agenda
 
