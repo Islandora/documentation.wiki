@@ -12,7 +12,19 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Islandora 8 Update
+1. Documentation Sprint Results: https://docs.google.com/spreadsheets/d/1E-kRw9xE60CKK0qL1-phzeVKjEZu3qBKZ9d3LH1hDEE/edit#gid=0
+1. Continued Content Modeling Discussion
+1. Issue Roundup
+    1. https://github.com/Islandora/documentation/issues/1359
+    1. https://github.com/Islandora/documentation/issues/1360
+    1. https://github.com/Islandora/documentation/issues/1361
+    1. https://github.com/Islandora/documentation/issues/1364
+    1. https://github.com/Islandora/documentation/issues/1366
+    1. https://github.com/Islandora/documentation/issues/1367
+    1. https://github.com/Islandora/documentation/issues/1369
+    1. https://github.com/Islandora/documentation/issues/1372
+    1. https://github.com/Islandora/documentation/issues/1373
+1. 
 1. ... (feel free to add agenda items)
 
 ## Minutes
