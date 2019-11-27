@@ -9,6 +9,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+- Danny Lamb
+- Melissa Anez 🦃 
+- Jared Whiklo
+- Eli Zoller
+- Alexander O'Neill
+- Alan Stanley
+
 
 ## Agenda
 
