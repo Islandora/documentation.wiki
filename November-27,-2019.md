@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Eli Zoller
 - Alexander O'Neill
 - Alan Stanley
+- Mark Jordan
 
 
 ## Agenda
