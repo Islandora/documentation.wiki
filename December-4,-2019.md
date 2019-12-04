@@ -22,6 +22,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Rosie Le Faive
 - Willow Gillingham
 - Yamil Suarez
+- Jared Whiklo
+- Seth Shaw
 
 ## Agenda
 
