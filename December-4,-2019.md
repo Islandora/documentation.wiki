@@ -8,7 +8,20 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #islandora on irc.freenode.net
 
 ## Attendees
-
+- Daniel Lamb
+- Melissa Anez
+- Aaron Birkland
+- Alan Stanley
+- Alex O'Neill
+- Brandon Weigel
+- Cary Gordon
+- Chris Kellen
+- Danny Bernstein
+- Eli Zoller
+- Natkeeran Kanthan
+- Rosie Le Faive
+- Willow Gillingham
+- Yamil Suarez
 
 ## Agenda
 
