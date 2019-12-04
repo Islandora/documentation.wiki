@@ -50,7 +50,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 The above noted document proposes significant changes or extensions to how content is modelled in Islandora 8.  Currently each resource is modelled as one node (or more nodes as in the case of book) that has multiple media and each media will have one file.  All derivatives are separate media.  In fedora the non-binary/file resource will point to the media fields for the file's descriptive metadata. 
 
-The proposal is to allow for one media to contain multiple files.  Files will be additional fields on the media.  All files will point to the same media rdf in fedora.  This supports the use case where the additional file representations are needed, but they don't need to be separate media with metadata.  One of the motivation is to avoid clutter in the media listing.   
+The proposal is to allow for one media to contain multiple files.  Files will be additional fields on the media.  All files will point to the same fcr:metadata in fedora.  This supports the use case where the additional file representations are needed, but they don't need to be separate media with metadata.  One of the motivation is to avoid clutter in the media listing.   
 
 Danny proposed that the media can know about the files via predicates top down, which we seem to avoid due to some RDF best practices!  Making use of Blazegraph for this type bi directional inferencing was also discussed.
 
