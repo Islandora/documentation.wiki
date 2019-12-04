@@ -18,7 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Chris Kellen
 - Danny Bernstein
 - Eli Zoller
-- Natkeeran Kanthan
+- Natkeeran Kanthan :stars:
 - Rosie Le Faive
 - Willow Gillingham
 - Yamil Suarez
