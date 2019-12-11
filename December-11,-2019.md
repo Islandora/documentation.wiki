@@ -12,7 +12,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. Islandora 8 Update
 1. [Proposed Content Modeling Changes Document](https://docs.google.com/document/d/14Dxzz-4U4L_ICqhZge99usp-LvhWJPFsvULp_32e7P4/edit?usp=sharing)
 1. [First steps towards multi-tenancy have been merged!](https://github.com/Islandora/documentation/issues/926)
 1. Issue Roundup
