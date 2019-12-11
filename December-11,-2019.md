@@ -26,9 +26,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora/documentation/issues/1373
     1. https://github.com/Islandora/documentation/issues/1374
     1. https://github.com/Islandora/documentation/issues/1379
-
-
-
+    1. https://github.com/Islandora/documentation/issues/1381
+    1. https://github.com/Islandora/documentation/issues/1382
 1. ... (feel free to add agenda items)
 
 ## Minutes
