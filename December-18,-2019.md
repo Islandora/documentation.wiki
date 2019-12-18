@@ -24,6 +24,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Rosie LeFaive
 - Willow Gillingham
 - Seth Shaw
+- Jonathan Green
 
 ## Agenda
 
