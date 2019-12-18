@@ -40,10 +40,13 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Minutes
 
 1. Testing sprint timing
+
 When is the best time for a testing sprint before we have a release? Don’t want it to overlap too much with Isle’s sprints due to shared developer pool. 
+
 **Decision** January 20th seems best, will revisit if it’s a large problem for people.
 
 1. MODS
+
 Ready for testing - Rosie has been trying to test. Things work but it will fail Travis until Controlled Access Terms PR is merged. 
 
 1. Media Browser in Islandora 8
@@ -65,8 +68,10 @@ Ready for testing - Rosie has been trying to test. Things work but it will fail 
     * PR out for Alpaca and very large files. Danny said a lot of words that I didn’t understand. Wanted to add test to a submodule and discovered that we don’t have many tests running in the submodules. Danny will have fixes for all the tests in a new PR after the meeting. Travis will take a while to run all of the tests once merged.
 
 **Additional discussion:**
+
 Q: Islandora has other out-of-date Drupal modules. Should we have PRs for those to update before the testing sprint as well?
+
 A: Yes let’s get all of that in as much as possible before the code freeze for the testing sprint.
-SOLR search api update has some config changes and it may break some things. Issue is https://github.com/Islandora/documentation/issues/1163
+SOLR search api update has some config changes and it may break some things. Issue is [https://github.com/Islandora/documentation/issues/1163](https://github.com/Islandora/documentation/issues/1163)
 
 Next 2 meetings are Christmas day and New Years day so they are cancelled. Next meeting will be January 8th.
