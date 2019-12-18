@@ -14,6 +14,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Testing Sprint Timing (January 2020)
 1. MODS - https://github.com/Islandora/islandora_defaults/pull/5
+1. Can we use Drupal's Media Browser in Islandora 8?
 1. ... (feel free to add agenda items)
 
 ## Minutes
