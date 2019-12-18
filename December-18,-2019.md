@@ -23,6 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Noella MacIntyre
 - Rosie LeFaive
 - Willow Gillingham
+- Seth Shaw
 
 ## Agenda
 
