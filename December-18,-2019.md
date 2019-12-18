@@ -45,11 +45,11 @@ When is the best time for a testing sprint before we have a release? Don’t wan
 
 **Decision** January 20th seems best, will revisit if it’s a large problem for people.
 
-1. MODS
+2. MODS
 
 Ready for testing - Rosie has been trying to test. Things work but it will fail Travis until Controlled Access Terms PR is merged. 
 
-1. Media Browser in Islandora 8
+3. Media Browser in Islandora 8
   * Can use it or other content browsers. But the direction of the relationships is a problem. Our media references our nodes, media browsers have nodes referencing media.
   * Example: Blog also on Islandora. Can use media browser to use existing media but it won’t be pulling all of the derivatives of the files, just the original files uploaded. Would lose all of the metadata associated with that media and wouldn’t be searchable in the browser by the metadata.
   * If media browser is views based, we can monkey with the view and get the descriptive metadata available. If not, then it might be more effort. Should talk with users and see what they would want to do - find images by title, collection, etc.?
@@ -59,7 +59,7 @@ Ready for testing - Rosie has been trying to test. Things work but it will fail 
     * with paragraphs
     * media attached to non-Islandora nodes
 
-1. Issue roundup
+4. Issue roundup
   * 1386 - adding breadcrumbs to media to show that relationship
   * 1387 - updating core to 8.8. Made a PR. 
     * No formal procedure for Drupal updates - sanity check is ok. Testing sprint will find sneaky issues. 
