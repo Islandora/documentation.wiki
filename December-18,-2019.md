@@ -41,7 +41,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. Testing sprint timing
 
-When is the best time for a testing sprint before we have a release? Don’t want it to overlap too much with Isle’s sprints due to shared developer pool. 
+When is the best time for a testing sprint before we have a release? Don’t want it to overlap too much with ISLE’s sprints due to shared developer pool. 
 
 **Decision** January 20th seems best, will revisit if it’s a large problem for people.
 
