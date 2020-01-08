@@ -10,7 +10,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Daniel Lamb
 * Melissa Anez
 * Alexander O'Neill
-* Carey Gordon
+* Cary Gordon
 * Chris Kellen
 * Danny Bernstein :stars:
 * Eli Zoller
