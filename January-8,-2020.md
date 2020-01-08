@@ -20,6 +20,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Mark Jordan
 * Natkeeran Kanthan
 * Rosie LeFaive
+* Alan Stanley
 
 
 ## Agenda
