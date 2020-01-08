@@ -23,4 +23,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora-Devops/islandora-playbook/pull/129
     1. https://github.com/Islandora-Devops/ansible-role-alpaca/pull/8
 1. [Stale version of islandora on install?](https://github.com/Islandora-Devops/islandora-playbook/pull/148)
+1. How to handle new complex metadata fields (ie. identifier with type or other fields requiring subfields)
 1. _Feel free to add agenda items_
