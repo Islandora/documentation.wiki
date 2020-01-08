@@ -10,4 +10,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. _Feel free to add agenda items..._
+1. [ISLE 8 Service Mapping](https://docs.google.com/spreadsheets/d/1nucm-6jdasdpOlAaNSx8oSzNPxSncmwl4fDoM78hMLo/edit)
+1. https://github.com/Islandora-Devops/islandora-playbook/pull/148
