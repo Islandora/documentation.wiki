@@ -40,3 +40,24 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. [Stale version of islandora on install?](https://github.com/Islandora-Devops/islandora-playbook/pull/148)
 1. How to handle new complex metadata fields (ie. identifier with type or other fields requiring subfields)
 1. _Feel free to add agenda items_
+
+## Notes
+* Come to the Fedora/Islandora Camp at ASU!  Feb 24-26
+* Webinars!  Come:
+   * Seth Shaw will head up the UNLV Jan 21st call
+   * Danny Lamb will host Paged and Complex Content on Feb 4th
+* Isle 8 Service Mapping
+   * Planning process is happening now
+   * Gavin Morris has made a list of services and containers
+   * 2pm Eastern call tomorrow (Thursday)
+   * What’s missing? Come help them
+   * Docker encourages one service per container
+   * Aiming for out of the box support for enterprise level islandora8
+   * Not sure if base platform (Ubuntu vs Centos) will be standardized or not
+   * Firewall configuration will likely be external but folks can expect clear documentation on ports
+* Danny Bernstein’s PRs to decouple the database
+  * We need people to test this PRs
+* Last pieces the FITS puzzle
+     *  One possible improvement - specify fits fields that you want to extract for indexing in SOLR
+     *  We need people to sign-off on them and/or merge them.
+     *  Gavin is wondering about scripts baked into ansible roles and possible implications on a Dockerized services
