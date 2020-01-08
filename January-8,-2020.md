@@ -15,8 +15,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. [Jan 21 - Islandora 8 at UNLV](https://zoom.us/meeting/register/up0kdu2tpjwrq89OFojxpHi-DMg-qkdbOA)
     1. [Feb 4 - Paged and Complex Content in Islandora 8](https://zoom.us/meeting/register/v5YocuGvrDgrTI3XRjHyIaeV9EHQAlhlzw)
 1. [ISLE 8 Service Mapping](https://docs.google.com/spreadsheets/d/1nucm-6jdasdpOlAaNSx8oSzNPxSncmwl4fDoM78hMLo/edit)
-1. Danny Bernstein's Awesome Devops PRs
-    1. 
-1. [Last piece of the FITS puzzle](https://github.com/Islandora-Devops/islandora-playbook/pull/129)
+1. Danny Bernstein's PRs to decouple the database
+    1. https://github.com/Islandora-Devops/ansible-role-crayfish/pull/31
+    1. https://github.com/Islandora-Devops/ansible-role-matomo/pull/6
+    1. https://github.com/Islandora-Devops/ansible-role-fcrepo/pull/9
+1. Last pieces of the FITS puzzle?
+    1. https://github.com/Islandora-Devops/islandora-playbook/pull/129
+    1. https://github.com/Islandora-Devops/ansible-role-alpaca/pull/8
 1. [Stale version of islandora on install?](https://github.com/Islandora-Devops/islandora-playbook/pull/148)
 1. _Feel free to add agenda items_
