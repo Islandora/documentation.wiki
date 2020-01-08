@@ -6,7 +6,21 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
 
 ## Attendees
-* ...
+
+* Daniel Lamb
+* Melissa Anez
+* Alexander O'Neill
+* Carey Gordon
+* Chris Kellen
+* Danny Bernstein :stars:
+* Eli Zoller
+* Gavin Morris
+* Noah Smith
+* Jared Whiklo
+* Mark Jordan
+* Natkeeran Kanthan
+* Rosie LeFaive
+
 
 ## Agenda
 
