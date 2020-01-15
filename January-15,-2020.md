@@ -5,7 +5,25 @@ This meeting is held in Zoom. Anyone is welcome to join. Here is the info:
 * Zoom link: https://zoom.us/j/203396828
 
 ## Attendees
-* ...
+* Alan Stanley
+* Gavin Morris
+* Donald Moses
+* Willow Gillingham
+* Danny Bernstein
+* Seth Shaw
+* Alex O'Neill
+* Betany Seeger
+* Brandon Wiegel
+* Chris Kellen
+* Debbie Flitner
+* Cary Gordon
+* Mark Jordan 🌟 
+* Jared Whiklo
+* Noella MacIntyre
+* Tammy Wolf
+* Eli Zoller
+
+
 
 ## Agenda
 
