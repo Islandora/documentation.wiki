@@ -58,7 +58,7 @@ UNLV webinar will feature their ArchiveSpace integration, among other things.
 Paged content webinar will also demo "all the new stuff". More user oriented than developer oriented.
 
 ### How to handle new complex metadata fields (ie. identifier with type or other fields requiring subfields):
-There appears to be interest in how we can handle complex metadata elements. The Slack thread is the best place to chime in if you're intrested. Seth pointed out that complex fields pose some challenges for mapping to RDF and in indexing/search.
+There appears to be interest in how we can handle complex (with attributes, hierarchical, multipart, etc.) metadata elements. The Slack thread is the best place to chime in if you're intrested. Seth pointed out that complex fields pose some challenges for mapping to RDF and in indexing/search.
 
 ### Proposed Changes to Content Modeling
 
