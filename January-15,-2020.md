@@ -12,6 +12,12 @@ This meeting is held in Zoom. Anyone is welcome to join. Here is the info:
 1. Testing Sprint
     1. [Sign up sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=311132370)
     1. [Test cases](https://docs.google.com/spreadsheets/d/1K0OlrN4xE-jRKX7-zJCFhL980YjQBQZyKqqCGyScyZ8/edit)
+1. Two Camps for 2020:
+    1. [Fedora / Islandora Camp @ ASU](https://wiki.lyrasis.org/display/FF/2020-02+Islandora+and+Fedora+Camp+Arizona)
+    1. [Islandora Camp PEI](https://islandora.ca/camps/icamppei)
+1. Two upcoming webinars!
+    1. [Jan 21 - Islandora 8 at UNLV](https://zoom.us/meeting/register/up0kdu2tpjwrq89OFojxpHi-DMg-qkdbOA)
+    1. [Feb 4 - Paged and Complex Content in Islandora 8]
 1. How to handle new complex metadata fields (ie. identifier with type or other fields requiring subfields) - Carried over from last week.
 1. [Proposed Changes to Content Modeling](https://docs.google.com/document/d/14Dxzz-4U4L_ICqhZge99usp-LvhWJPFsvULp_32e7P4/edit#heading=h.aiz03qh9n0l)
 1. Issue Roundup
