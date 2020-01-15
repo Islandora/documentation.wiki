@@ -43,3 +43,43 @@ This meeting is held in Zoom. Anyone is welcome to join. Here is the info:
     1. https://github.com/Islandora/documentation/issues/1396
     1. https://github.com/Islandora/documentation/issues/1398
 1. _Feel free to add agenda items..._
+
+## Notes
+
+### Testing sprint
+Sign up!
+
+### Camps
+* ASU camp is filling up quickly, so if you're interested, register soon.
+* PEI is beautiful and has excellent seafood, and you can't swing a lobster without hitting an Islandora community member.
+
+### Webinars
+UNLV webinar will feature their ArchiveSpace integration, among other things.
+Paged content webinar will also demo "all the new stuff". More user oriented than developer oriented.
+
+### How to handle new complex metadata fields (ie. identifier with type or other fields requiring subfields):
+There appears to be interest in how we can handle complex metadata elements. The Slack thread is the best place to chime in if you're intrested. Seth pointed out that complex fields pose some challenges for mapping to RDF and in indexing/search.
+
+### Proposed Changes to Content Modeling
+
+* Remove requirements on the Model field
+   * Important to keep in mind that this proposal is about loosening defaults, not major structural changes to what we have now.
+   * The implications of these changes need to be incorporated into our documentation. As Danny says it's a grey area that we need to make less grey.
+* Loosen requirements on the External URI field
+   * Not proposing to get rid of the External URI field on terms.
+   * Proposing that we also support Linked Authority Link fields in the same way.
+   * Some discussion of deployment workflows (dev -> staging -> prod). There are lots of resources in the Drupal world on this but we should document it in terms of how Islandora-specific defaults, etc. might be impact it and how it related to the playbook.
+* Use file mime type in favor of the Display Hints field to control viewers
+   * Does not preclude what people already do.
+   * Rosie: "This would be a change to how Islandora Defaults makes decisions [about which viewer to use]; we are not adding or removing functionality."
+   * Mark had some difficulty articulating his position (which turned out to be what Danny is proposing in the document), but everyone is used to that.
+* Make Collections and Pages separate content types from Repository Item in islandora_defaults
+   * Quite a bit of discussion about adding more content types, in effect multiple 'default' content models that are less bloated than Islandora Defaults and more specific to content models.
+* Allow Media to Hold More than One Type of File
+   * Did not get to.
+* Allow Multiple Original Files for One “Item”
+   * Did not get to.
+
+### Issue roundup
+   * Did not get to.
+
