@@ -17,7 +17,7 @@ This meeting is held in Zoom. Anyone is welcome to join. Here is the info:
     1. [Islandora Camp PEI](https://islandora.ca/camps/icamppei)
 1. Two upcoming webinars!
     1. [Jan 21 - Islandora 8 at UNLV](https://zoom.us/meeting/register/up0kdu2tpjwrq89OFojxpHi-DMg-qkdbOA)
-    1. [Feb 4 - Paged and Complex Content in Islandora 8]
+    1. [Feb 4 - Paged and Complex Content in Islandora 8](https://zoom.us/meeting/register/v5YocuGvrDgrTI3XRjHyIaeV9EHQAlhlzw)
 1. How to handle new complex metadata fields (ie. identifier with type or other fields requiring subfields) - Carried over from last week.
 1. [Proposed Changes to Content Modeling](https://docs.google.com/document/d/14Dxzz-4U4L_ICqhZge99usp-LvhWJPFsvULp_32e7P4/edit#heading=h.aiz03qh9n0l)
 1. Issue Roundup
