@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Danny Bernstein
 * Noella MacIntyre
 * Aaron Birkland
+* Cary Gordon
 
 ## Agenda
 
