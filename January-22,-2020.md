@@ -10,4 +10,12 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. _Feel free to add agenda items..._
+1. [Ok to include patches in drupal-project?](https://github.com/Islandora-Devops/islandora-playbook/pull/147)
+1. [Proposed changes to content modeling doc](https://docs.google.com/document/d/14Dxzz-4U4L_ICqhZge99usp-LvhWJPFsvULp_32e7P4/edit)
+1. Issue Roundup
+    1. https://github.com/Islandora/documentation/issues/1395
+    1. https://github.com/Islandora/documentation/issues/1396
+    1. https://github.com/Islandora/documentation/issues/1398
+    1. https://github.com/Islandora/documentation/issues/1403
+    1. https://github.com/Islandora/documentation/issues/1405
+    1. https://github.com/Islandora/documentation/issues/1407
