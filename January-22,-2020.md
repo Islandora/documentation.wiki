@@ -6,7 +6,20 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
 
 ## Attendees
-* ...
+* Don Richards
+* Chris Kellen
+* Debbie Flitner :stars:
+* Alexander O'Neill
+* Willow Gillingham
+* Melissa Anez
+* Eli Zoller
+* Seth Shaw
+* Bethany Seeger
+* Mark Jorrdan
+* Jared Whiklo
+* Tammy Wolf
+* Danny Bernstein
+* Noella MacIntyre
 
 ## Agenda
 
