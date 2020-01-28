@@ -63,7 +63,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         * No one can remember why we pulled all the composer.lock files from everything so we are going to test it!
 
 3. Proposed changes to content modeling doc:
-    * [UPI has a module](https://github.com/roblib/islandora_rdm_multifile_media) that includes the last 2 items of this doc (Allow media to hold more than one type of file and Allow multiple original files for one "item") which will overlay existing function but not replace it so there is the option to include it or not based on institution’s need. \o/
+    * [UPEI has a module](https://github.com/roblib/islandora_rdm_multifile_media) that includes the last 2 items of this doc (Allow media to hold more than one type of file and Allow multiple original files for one "item") which will overlay existing function but not replace it so there is the option to include it or not based on institution’s need. \o/
     * Adds new endpoint and new family of actions like we currently do with derivatives. Allows you to treat different media differently, based on mime type, bundle, etc. 
     * Would be nice to get this in the release but it might be too massive to cram in with everything else we need to test/update.
     * Entire media and its condition gets sent to Fedora. Can set it so original file goes to Fedora and others are stored in local Drupal or S3.
