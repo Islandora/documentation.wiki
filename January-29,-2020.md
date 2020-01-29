@@ -10,4 +10,53 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. The Testing Sprint Commences
+    1. [Sign up sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=311132370)
+    1. [Test Cases](https://docs.google.com/spreadsheets/d/1K0OlrN4xE-jRKX7-zJCFhL980YjQBQZyKqqCGyScyZ8/edit#gid=0)
+    1. [Testing sandbox](http://138.197.139.139)
+        1. User: admin
+        1. Password: ChickenCacciatore
+1. Triaging Issues:
+    1. https://github.com/Islandora/documentation/issues/1409
+    1. https://github.com/Islandora/documentation/issues/1407
+    1. https://github.com/Islandora/documentation/issues/1403
+    1. https://github.com/Islandora/documentation/issues/1398
+    1. https://github.com/Islandora/documentation/issues/1396
+    1. https://github.com/Islandora/documentation/issues/1395
+    1. https://github.com/Islandora/documentation/issues/1391
+    1. https://github.com/Islandora/documentation/issues/1366
+    1. https://github.com/Islandora/documentation/issues/1361
+    1. https://github.com/Islandora/documentation/issues/1352
+    1. https://github.com/Islandora/documentation/issues/1335
+    1. https://github.com/Islandora/documentation/issues/1325
+    1. https://github.com/Islandora/documentation/issues/1328
+    1. https://github.com/Islandora/documentation/issues/1325
+    1. https://github.com/Islandora/documentation/issues/1322
+    1. https://github.com/Islandora/documentation/issues/1313
+    1. https://github.com/Islandora/documentation/issues/1309
+    1. https://github.com/Islandora/documentation/issues/1308
+    1. https://github.com/Islandora/documentation/issues/1294
+    1. https://github.com/Islandora/documentation/issues/1293
+    1. https://github.com/Islandora/documentation/issues/1291
+    1. https://github.com/Islandora/documentation/issues/1285
+    1. https://github.com/Islandora/documentation/issues/1274
+    1. https://github.com/Islandora/documentation/issues/1269
+    1. https://github.com/Islandora/documentation/issues/1267
+    1. https://github.com/Islandora/documentation/issues/1266
+    1. https://github.com/Islandora/documentation/issues/1260
+    1. https://github.com/Islandora/documentation/issues/1252
+    1. https://github.com/Islandora/documentation/issues/1246
+    1. https://github.com/Islandora/documentation/issues/1243
+    1. https://github.com/Islandora/documentation/issues/1242
+    1. https://github.com/Islandora/documentation/issues/1237
+    1. https://github.com/Islandora/documentation/issues/1228
+    1. https://github.com/Islandora/documentation/issues/1226
+    1. https://github.com/Islandora/documentation/issues/1187
+    1. https://github.com/Islandora/documentation/issues/1181
+    1. https://github.com/Islandora/documentation/issues/1180
+    1. https://github.com/Islandora/documentation/issues/1153
+    1. https://github.com/Islandora/documentation/issues/1149
+    1. https://github.com/Islandora/documentation/issues/1118
+    1. https://github.com/Islandora/documentation/issues/1095
+    1. https://github.com/Islandora/documentation/issues/1076
 1. _Feel free to add agenda items..._
