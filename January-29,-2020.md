@@ -10,6 +10,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Upcoming Islandora/Fedora Camp
+1. Welcoming our newest committer: Alan Stanley! :tada: 
 1. The Testing Sprint Commences
     1. [Sign up sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=311132370)
     1. [Test Cases](https://docs.google.com/spreadsheets/d/1K0OlrN4xE-jRKX7-zJCFhL980YjQBQZyKqqCGyScyZ8/edit#gid=0)
