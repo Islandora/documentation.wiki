@@ -85,6 +85,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. mostly cleaning up things
         1. This ticket is in a grey area - as the installer isn't necessarily frozen. 
     1. https://github.com/Islandora/documentation/issues/1407
+        1. 3GB is hard to run with, as camel and tomcat need a lot.
+        1. Maybe we want a range listed in the docs, versus just saying 4GB
+        1. Maybe do this dynamically via vagrant?
+        1. Framing of discussion: this is for a development environment, should look at what production instances need. 
+        1. Seth described that most are doing a split server setup in production:
+            1. Drupal / Cantalope on one server and            (less robust setup)
+            1. Karaf/Fedora/Microservices on separate machine. (more robust setup)
+        1. Maybe create a matrix of recommendations based on different scenarios (dev vs production)
+        1. Make sure the docs say 4GB in README.md and add more information to the installation document. 
     1. https://github.com/Islandora/documentation/issues/1403
     1. https://github.com/Islandora/documentation/issues/1398
     1. https://github.com/Islandora/documentation/issues/1396
@@ -94,34 +103,4 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora/documentation/issues/1361
     1. https://github.com/Islandora/documentation/issues/1352
     1. https://github.com/Islandora/documentation/issues/1335
-    1. https://github.com/Islandora/documentation/issues/1325
-    1. https://github.com/Islandora/documentation/issues/1328
-    1. https://github.com/Islandora/documentation/issues/1325
-    1. https://github.com/Islandora/documentation/issues/1322
-    1. https://github.com/Islandora/documentation/issues/1313
-    1. https://github.com/Islandora/documentation/issues/1309
-    1. https://github.com/Islandora/documentation/issues/1308
-    1. https://github.com/Islandora/documentation/issues/1294
-    1. https://github.com/Islandora/documentation/issues/1293
-    1. https://github.com/Islandora/documentation/issues/1291
-    1. https://github.com/Islandora/documentation/issues/1285
-    1. https://github.com/Islandora/documentation/issues/1274
-    1. https://github.com/Islandora/documentation/issues/1269
-    1. https://github.com/Islandora/documentation/issues/1267
-    1. https://github.com/Islandora/documentation/issues/1266
-    1. https://github.com/Islandora/documentation/issues/1260
-    1. https://github.com/Islandora/documentation/issues/1252
-    1. https://github.com/Islandora/documentation/issues/1246
-    1. https://github.com/Islandora/documentation/issues/1243
-    1. https://github.com/Islandora/documentation/issues/1242
-    1. https://github.com/Islandora/documentation/issues/1237
-    1. https://github.com/Islandora/documentation/issues/1228
-    1. https://github.com/Islandora/documentation/issues/1226
-    1. https://github.com/Islandora/documentation/issues/1187
-    1. https://github.com/Islandora/documentation/issues/1181
-    1. https://github.com/Islandora/documentation/issues/1180
-    1. https://github.com/Islandora/documentation/issues/1153
-    1. https://github.com/Islandora/documentation/issues/1149
-    1. https://github.com/Islandora/documentation/issues/1118
-    1. https://github.com/Islandora/documentation/issues/1095
-    1. https://github.com/Islandora/documentation/issues/1076
+    
