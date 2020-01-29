@@ -94,13 +94,38 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
             1. Karaf/Fedora/Microservices on separate machine. (more robust setup)
         1. Maybe create a matrix of recommendations based on different scenarios (dev vs production)
         1. Make sure the docs say 4GB in README.md and add more information to the installation document. 
+        1. https://drupal.psu.edu/blog/post/dynamic-memory-allocation-vagrant-virtual-machines-windows-hosts
+        1. An issue will be made to look at what logic might be put into vagrant setup to help with this. 
     1. https://github.com/Islandora/documentation/issues/1403
+        1. Ubuntu uses python3 but then installs python 2 on top of that
+        1. Xenial has python 2, Bionic is python 3
+        1. Keep this one, it should be easy and benign to fix. 
     1. https://github.com/Islandora/documentation/issues/1398
+        1. Needed for Islandora / Fedora workshop to access Fedora directly
+        1. Bethany will test it. 
     1. https://github.com/Islandora/documentation/issues/1396
+        1. Definitely worth fixing now. 
     1. https://github.com/Islandora/documentation/issues/1395
-    1. https://github.com/Islandora/documentation/issues/1391
+        1. Documentation fix - which could include how to have it there and how to remove it (in both jsonld and milliner)
+    1. https://github.com/Islandora/documentation/issues/1391 - CLOSED 
     1. https://github.com/Islandora/documentation/issues/1366
+        1. Pretty important to fix. Tricky issue.  Should fix now
+        1. Need to do some sanitization of file names
+            1. Good to be able to get the original filename back. There is a field, unknown if it's used. Not automatically populated.  It might be hard to do this, possible, but tricky.
+            1. Maybe do this via Ajax to populate the form
+            1. Be aware that folks are doing batch ingests which might take a different path.
+            1. Add examples to ingest csv
     1. https://github.com/Islandora/documentation/issues/1361
+        1. Small change.  Jared will test this. 
     1. https://github.com/Islandora/documentation/issues/1352
+        1. Many of these docs can be deleted. Someone could look through and weed out the old stuff. 
+        1. Purely documentation and easy to include in milestone. 
     1. https://github.com/Islandora/documentation/issues/1335
+        1. Mark will look at this and report back. 
+    1. https://github.com/Islandora/documentation/issues/1325
+        1. Halfway fixed.
+        1. There are other PRs where we repeat this pattern where it's not necessary (you don't need to call $this->isNegated()). 
+        1. Easy fix - removing isNegated from where it's in the condition plugins
+    1. https://github.com/Islandora/documentation/issues/1328
+        1. Be great to fix this. Debbie has the CSS for it. 
     
