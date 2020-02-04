@@ -11,4 +11,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. [Content Type Clone](https://www.drupal.org/project/content_type_clone) replicates user friendly 7.x behavior: cloning an existing content type to make your own version
+1. Post 1.1.0 Next Steps survey: What to ask?
 1. _Feel free to add agenda items..._
