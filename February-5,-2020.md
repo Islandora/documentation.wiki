@@ -18,7 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Alan Stanley
 - Debbie Flitner
 - Jared Whiklo
-- Carey Gordon
+- Cary Gordon
 - Bethany Seeger
 - Gavin Morris :stars:
 - Mark Jordan
