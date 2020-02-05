@@ -44,4 +44,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora/documentation/issues/1256
     1. https://github.com/Islandora/documentation/issues/1420
     1. https://github.com/Islandora/documentation/issues/1352
+1. https://github.com/Islandora-Devops/islandora-playbook/pull/156
+1. https://github.com/Islandora-Devops/islandora-playbook/pull/115
 1. _Feel free to add agenda items..._
