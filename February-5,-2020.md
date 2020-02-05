@@ -12,6 +12,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 1. New Committer: Eli Zoller!
 1. [Testing Sprint](https://docs.google.com/spreadsheets/d/1K0OlrN4xE-jRKX7-zJCFhL980YjQBQZyKqqCGyScyZ8/edit#gid=0) Update
+1. Webinar on Paged Content now available
+    1. [Video](https://youtu.be/lLc5bt9MJ48)
+    1. [Slides](https://docs.google.com/presentation/d/1Q8RIRWF_xCOU2AdQe6fO64H1Lqczp_H2_Y4z_oFPbdo/edit)
 1. [Content Type Clone](https://www.drupal.org/project/content_type_clone) replicates user friendly 7.x behavior: cloning an existing content type to make your own version
 1. Post 1.1.0 Next Steps survey: What to ask?
 1. Testing milestone issues with recent activity
