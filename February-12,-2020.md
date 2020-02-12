@@ -20,6 +20,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Noella MacIntyre
 - Seth Shaw
 - Willow Gillingham
+- Natkeeran Kanthan
+- Danny Bernstein
+- Jared Whiklo
+- Alexander O'Neill
 
 ## Agenda
 
