@@ -10,4 +10,20 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. _Feel free to add agenda items..._
+1. Testing Sprint Outcomes:
+    1. 5 Fails
+        1. #23 Large video files fail to upload: https://github.com/Islandora/documentation/issues/1436
+        1. #49 Media versioning fail - needs clarification
+        1. #52 Openseadragon viewer fail on single image
+        1. #57 FITS and text extraction fail on Paged Content
+        1. #59 Text not extracted from pdfs
+1. Milestone Issues
+    1. Blockers
+        1. [Config page WSOD when Tomcat is down](https://github.com/Islandora/documentation/issues/1396)
+        1. [Commas](https://github.com/Islandora/documentation/issues/1366) and [square brackets](https://github.com/Islandora/documentation/issues/1309) break things
+    1. Low hanging fruit
+        1. [EVA update](https://github.com/Islandora-CLAW/islandora/pull/180)
+        1. [Openseadragon update](https://github.com/Islandora/documentation/issues/1228)
+        1. [Double negated conditions](https://github.com/Islandora/documentation/issues/1325)
+        1. [PNG thumbnails for PDFs](https://github.com/Islandora/documentation/issues/1260)
+        1. [Context Groupings](https://github.com/Islandora/documentation/issues/1313)
