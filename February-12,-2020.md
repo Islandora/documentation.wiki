@@ -27,3 +27,4 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         1. [Double negated conditions](https://github.com/Islandora/documentation/issues/1325)
         1. [PNG thumbnails for PDFs](https://github.com/Islandora/documentation/issues/1260)
         1. [Context Groupings](https://github.com/Islandora/documentation/issues/1313)
+1. Discuss "Soft delete" and enhancement to add an Unpublished Reaction in Islandora (using Workflow and "Content Moderation" to "Soft delete" (Archive) objects and provide configuration for actions triggered when objects are unpublished).
