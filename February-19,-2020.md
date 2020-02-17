@@ -10,5 +10,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. _Feel free to add agenda items..._
+_Feel free to add agenda items..._
 1. Collection management adjustment to handle as a separate content type
