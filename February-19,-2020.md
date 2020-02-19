@@ -15,3 +15,10 @@ _Feel free to add agenda items..._
 1. Ship with an "EDIT me!" version of the default content type
    1. Ship with an "Islandora 7 migration" Content type (the BIG one) and a simpler version for greenfield?
 1. Scholarly (media) content - embargo date field on the media - https://github.com/Islandora/documentation/issues/1161#issuecomment-585321120 and is there functionality in https://www.drupal.org/project/moderation_scheduler that couldn't be handled by additional date fields for example: embargoing, scheduled update or transition dates, etc?  How to handle access control and other node changes related to a given date action.  Views can be made to display all upcoming "Embargoed" items and "Tombstoned" as well.
+1. Milestone Issue Roundup
+    1. [Documentation not linked to menu](https://github.com/Islandora/documentation/issues/1352)
+        1. [PR Here](https://github.com/Islandora/documentation/pull/1421)
+    1. [Imagemagick can't create JP2s on Ubuntu]()
+        1. [PR Here]()
+    1.
+    1.
