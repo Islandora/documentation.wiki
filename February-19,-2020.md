@@ -10,7 +10,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-_Feel free to add agenda items..._
+_Feel free to add agenda items..._](https://github.com/Islandora-Devops/islandora-playbook/tree/iCampAZ)
+1. [iCampAZ branch of the playbook
 1. Collection management adjustment to handle as a separate content type
 1. Ship with an "EDIT me!" version of the default content type
    1. Ship with an "Islandora 7 migration" Content type (the BIG one) and a simpler version for greenfield?
@@ -19,6 +20,10 @@ _Feel free to add agenda items..._
     1. [Documentation not linked to menu](https://github.com/Islandora/documentation/issues/1352)
         1. [PR Here](https://github.com/Islandora/documentation/pull/1421)
     1. [Imagemagick can't create JP2s on Ubuntu]()
-        1. [PR Here]()
-    1.
-    1.
+        1. PRs [here](https://github.com/Islandora-Devops/ansible-role-grok/pull/8) and [here](https://github.com/Islandora-Devops/islandora-playbook/pull/159)
+    1. [File upload fails if user doesn't have fedoraAdmin role assigned](https://github.com/Islandora/documentation/issues/1291)
+        1. [PR Here](https://github.com/Islandora/islandora/pull/730)
+    1. [Can't upload large files](https://github.com/Islandora/documentation/issues/1436)
+        1. Needs another tester with better internets than myself
+    1. [Can't use tomcat manager](https://github.com/Islandora/documentation/issues/1118)
+        1. Potentially resolved [by disabling syn](https://github.com/Islandora-Devops/islandora-playbook/pull/165)?
