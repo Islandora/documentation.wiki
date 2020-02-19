@@ -19,6 +19,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Willow Gillingham
 - Chris Kellen
 - Eli Zoller
+- Jared Whiklo <img src="https://emoji.slack-edge.com/TLL690XEU/likearock/03c9e0ebd3d5ea49.jpg" width="25px" />
 
 ## Agenda
 
@@ -39,3 +40,30 @@ _Feel free to add agenda items..._
         1. Needs another tester with better internets than myself
     1. [Can't use tomcat manager](https://github.com/Islandora/documentation/issues/1118)
         1. Potentially resolved [by disabling syn](https://github.com/Islandora-Devops/islandora-playbook/pull/165)?
+
+## Minutes
+1. Special branch of islandora-playbook for iCampAZ will be available. 
+1. ASU looking at Collections as a separate content type. 
+
+   Is that how the community wants to move that direction.
+
+   We need to make that request to the larger community.
+
+   ASU has been able to make all necessary changes to have Collections as this new content type and everything seems to be working. Community seems to be moving this way but it would be nice to get some clarity on what we want.
+1. What is an islandora object, this discussion seemed to boil down to the member_of field.
+
+    The "model" field (while used in the "Is Islandora Object" Context reaction) is not required.
+
+    Should we define what we expect from an Islandora object instead of what IS an Islandora object.
+
+    UNLV has lots of objects with member_of fields but they are not in Fedora, so this is not even a hard requirement.
+
+    Concerns that if anyone can have anything as "Islandora" then is there the same re-usability between Islandora systems?
+
+    What about adding Islandora to the name of the media types as media has more of an effect on how it is dealt with.
+1. Duplicate the core Repository Item in a quick manageable way or ship with at least 2 copies so people don't worry so much about editing it.
+
+    Perhaps the second type doesn't have ALL THE FIELDS, and is more slim for non-Islandora 7.x users.
+
+    Charlie has been considering doing a DC to DC migration instead of MODS to RDF, as we are pairing down anyways. 
+
