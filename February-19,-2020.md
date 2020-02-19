@@ -10,8 +10,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-_Feel free to add agenda items..._](https://github.com/Islandora-Devops/islandora-playbook/tree/iCampAZ)
-1. [iCampAZ branch of the playbook
+_Feel free to add agenda items..._
+1. [iCampAZ branch of the playbook](https://github.com/Islandora-Devops/islandora-playbook/tree/iCampAZ)
 1. Collection management adjustment to handle as a separate content type
 1. Ship with an "EDIT me!" version of the default content type
    1. Ship with an "Islandora 7 migration" Content type (the BIG one) and a simpler version for greenfield?
