@@ -5,6 +5,7 @@
 | Christchurch City Libraries |  Digital Heritage Repository | October 2019 | [Link](https://canterburystories.nz/)|
 | Johns Hopkins University | Special Collections and Archives | 2020 | No Link|
 | Kent State University | Institutional Repository, Special Collections, public endpoint for Journals and Events | Early 2020 | No Link |
+| Simon Fraser University | Institutional Repository | migrating Summer 2020 | No Link|
 | University of Prince Edward Island | Research Data Management | 2020 | No Link|
 | University of Nevada Las Vegas | Migration of photographs, manuscripts, oral histories, and newspapers from CONTENTdm. Born digital collections to follow.| In production, Public Launch Summer 2020 | No Link| 
 | University of Texas at Austin | Latin American Digital Initiatives (LADI) | November 2019 | [Link](http://ladi.lib.utexas.edu/Home) |
