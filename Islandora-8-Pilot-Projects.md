@@ -2,6 +2,7 @@
 | --------------| --------| ------------|--------------|
 | Archives Central | Digital collections using Records in Contexts | Q2 2020 | No Link |
 | Arizona State University | Institutional Repository, Digital Collections | 2020 | No Link|
+| Carnegie Mellon University | Digital Collections | 2020 | No Link|
 | Centre for Digital Humanities, Eötvös Loránd University | Knowledge Base of Hungarian Philosophy and Research Journals of the Faculty of Humanities | Fall 2019 | No Link |
 | Christchurch City Libraries |  Digital Heritage Repository | October 2019 | [Link](https://canterburystories.nz/)|
 | Johns Hopkins University | Special Collections and Archives | 2020 | No Link|
