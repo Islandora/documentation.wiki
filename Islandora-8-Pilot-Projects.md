@@ -6,7 +6,7 @@
 | Centre for Digital Humanities, Eötvös Loránd University | Knowledge Base of Hungarian Philosophy and Research Journals of the Faculty of Humanities | Fall 2019 | No Link |
 | Christchurch City Libraries |  Digital Heritage Repository | October 2019 | [Link](https://canterburystories.nz/)|
 | Johns Hopkins University | Special Collections and Archives | 2020 | No Link|
-| Kent State University | Institutional Repository, Special Collections, public endpoint for Journals and Events | Early 2020 | No Link |
+| Kent State University | Institutional Repository, Special Collections, public endpoint for Journals and Events | Early 2020 | [Link](https://oaks.kent.edu) |
 | Simon Fraser University | Institutional Repository | migrating  2020 | No Link|
 | University of Prince Edward Island | Research Data Management | 2020 | No Link|
 | University of Nevada Las Vegas | Migration of photographs, manuscripts, oral histories, and newspapers from CONTENTdm. Born digital collections to follow.| In production, Public Launch Summer 2020 | No Link| 
