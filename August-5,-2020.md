@@ -6,7 +6,23 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
 
 ## Attendees
-* ...
+
+- Daniel Lamb
+- Melissa Anez
+- Don Richards
+- Seth Shaw
+- Alan Stanley
+- Cary Gordon
+- Willow Gillingham
+- Eli Zoller
+- Debbie Flitner
+- Rosie Le Faive :star2: :muscle: 
+- Jared Whiklo
+- Jordan Dukart
+- Jonathan Green
+- Yamil Suarez
+- Adam Vessey
+- Alexander O'Neill
 
 ## Agenda
 
