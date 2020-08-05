@@ -42,3 +42,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. https://github.com/Islandora/openseadragon/pull/26
     1. https://github.com/Islandora/controlled_access_terms/pull/50
 1. _Feel free to add agenda items..._
+
+## Minutes
+
+1. Fill out the community survey. 
+    1. Really, go fill it out. It'll determine what should we do next. Feel free to do multiple entries per organization.
+1. Final Islandora Online - Institutional Repo's - next Tuesday! 
+    1. Still lots of spots! Bring your friends. 
+    1. The time's easier than last week, if last week was too early for you.
+1. Issue Roundup
+    1. 1572 - use case of compound objects, with a slider to go between different PDF viewers (not a multipage, from different 'child' objects). Using this allows for a nicer UI experience. instead of different-sized openseadragon's you just get one size. S. Shaw demo'ed a view including pictures and pdf's about neon signs, from dams.library.unlv.edu.  (used a cool custom flexslider that showed openseadragon or pdfjs, depending on the child's type!)
+    1. 1571 - PDFs aren't working, in ISLE or otherwise. Might be related to cross-origin things being detected??
+    1. 1570 - gif's get turned into jpg service files, and we lose out on the gif fun. Most modern web animations aren't gifs anymore, so we should consider alternate types as a service file. It looks like MP4 might be the best, while WebP isn't supported in Safari yet https://www.macrumors.com/2020/06/22/webp-safari-14/
+    1. 1565 - how to loslessly do MODS migration. Ugh. Part of it is 'done' in the 7x migration defaults, part of it is a huge scoping project.
