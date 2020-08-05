@@ -55,3 +55,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     1. 1571 - PDFs aren't working, in ISLE or otherwise. Might be related to cross-origin things being detected??
     1. 1570 - gif's get turned into jpg service files, and we lose out on the gif fun. Most modern web animations aren't gifs anymore, so we should consider alternate types as a service file. It looks like MP4 might be the best, while WebP isn't supported in Safari yet https://www.macrumors.com/2020/06/22/webp-safari-14/
     1. 1565 - how to loslessly do MODS migration. Ugh. Part of it is 'done' in the 7x migration defaults, part of it is a huge scoping project.
+1. Open PRs
+    1. Merged!
+    1. Much discussion ensued! Including renaming the 'file' column in the CSV, adding migrations of 'collections', and bringing in 'subjects' (since migrating subjects with terms and URI's isn't intuitive, and would be a more advanced migration...) 
