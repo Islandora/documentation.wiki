@@ -58,3 +58,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. Open PRs
     1. Merged!
     1. Much discussion ensued! Including renaming the 'file' column in the CSV, adding migrations of 'collections', and bringing in 'subjects' (since migrating subjects with terms and URI's isn't intuitive, and would be a more advanced migration...) 
+    1. Can be pulled!
+    1. Can also be pulled!
+    1. Seems the best way to 'ship with seadragon'. 
