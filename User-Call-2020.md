@@ -1,0 +1,3 @@
+- [[August 20, 2020]]
+- [[September 3, 2020]]
+- [[September 17,2020]]
