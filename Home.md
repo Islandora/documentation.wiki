@@ -28,6 +28,9 @@
 - [[2019]]
 - [[2020]]
 
+### Islandora 8 User Calls
+- [2020](https://github.com/Islandora/documentation/wiki/User-Call-2020)
+
 ### Developer Resources
 - http://composer.json.jolicode.com/
 - http://befused.com/drupal/first-drupal8-module
