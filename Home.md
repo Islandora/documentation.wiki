@@ -5,10 +5,8 @@
   * http://groups.google.com/group/islandora  
 * Islandora Development Mailing List:  
   * http://groups.google.com/group/islandora-dev 
-* Islandora IRC Channel:
-  * _(deprecated)Join the #islandora chat room via [Freenode Web IRC](http://webchat.freenode.net/) (enter a unique nick)_
-  * _(deprecated)Or point your IRC client to #islandora on irc.freenode.net_
-  * Join the #islandora8 chat room via [Slack](https://islandora.slack.com) channel. Use the [signup form](https://docs.google.com/forms/d/1oV38f6yLEc7MkbQPjHxtjEV6QOTLSZE_R3S702L-_2E) to join.
+* Islandora Slack:
+    * Join the #islandora8 or #support chat rooms via [Slack](https://islandora.slack.com) channel. Use the [signup form](https://docs.google.com/forms/d/1oV38f6yLEc7MkbQPjHxtjEV6QOTLSZE_R3S702L-_2E) to join.
 * Islandora Homepage:  
   * https://islandora.ca/islandora8
 * Islandora 8 Documentation 
@@ -20,7 +18,14 @@
 * [Pilot Projects](https://github.com/Islandora/documentation/wiki/Islandora-8-Pilot-Projects)
 
 ***
-### Islandora 8 Tech Calls
+
+### Community Calls
+
+We hold regular virtual meetings to come together to discuss Islandora 8. The Tech Call is focussed more on the development of Islandora 8 and the User call is focussed more on using and working with the platform, but both calls are open for anyone to join and welcome to technical and non-technical users alike. 
+
+Calendar Invitations: Contact community@islandora.ca to receive a recurring calendar invitation to these meetings.
+
+#### Islandora 8 Tech Calls
 - [[2015]]
 - [[2016]]
 - [[2017]]
@@ -28,7 +33,7 @@
 - [[2019]]
 - [[2020]]
 
-### Islandora 8 User Calls
+#### Islandora 8 User Calls
 - [2020](https://github.com/Islandora/documentation/wiki/User-Call-2020)
 
 ### Developer Resources
