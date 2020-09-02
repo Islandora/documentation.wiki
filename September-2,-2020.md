@@ -60,8 +60,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
    1. https://github.com/Islandora/documentation/pull/1603 - More reviews welcome on this one to make sure it's clear. Yamil credits Danny for writing the text.
    2. https://github.com/Islandora/documentation/pull/1598 - Melissa will ask at the Users Call if anyone is interested in testing.
    3. https://github.com/Islandora/drupal-project/pull/38 - Seth will squash and merge.
-   4. https://github.com/Islandora/documentation/pull/50 - Been sitting for a while. Jordan will review.
-   5. https://github.com/Islandora/documentation/pull/54 - Been sitting for a while. Mark will review and test.
+   4. https://github.com/Islandora/controlled_access_terms/pull/50 - Been sitting for a while. Jordan will review.
+   5. https://github.com/Islandora/controlled_access_terms/pull/54 - Been sitting for a while. Mark will review and test.
    6. media versioning: didn't get to
 1. Other business
    1. "What is an Islandora object?" dicsussion
