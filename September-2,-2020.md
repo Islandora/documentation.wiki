@@ -11,7 +11,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Alan Stanley
 * Jordan Dukart
 * Alexander O'Neill
-* Elliot Metzger
+* Elliot Metsger
 * Seth Shaw
 * Bethany Seeger
 * Daniel Aitken
