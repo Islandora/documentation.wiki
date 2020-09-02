@@ -64,7 +64,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
    5. https://github.com/Islandora/controlled_access_terms/pull/54 - Been sitting for a while. Mark will review and test.
    6. media versioning: didn't get to
 1. Other business
-   1. "What is an Islandora object?" dicsussion
+   1. "What is an Islandora object?" discussion
       * [Document](https://docs.google.com/document/d/1T-m10EERGvJNHME_J_iC_zPWeFQL2u1uK5JuH8Vikds/edit)
       * [Doodle poll](https://www.doodle.com/poll/9iqfu58nzwwaudai) - please complete ASAP
    1. Dan asked about an improvement/fix to how EDTF handling. Seth says go for it, he'll assist and review.
