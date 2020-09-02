@@ -11,5 +11,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. Check-in/Open Questions
 1. ...Feel free to add items...
