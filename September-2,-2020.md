@@ -42,4 +42,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
    1. https://github.com/Islandora/documentation/pull/1603
    2. https://github.com/Islandora/documentation/pull/1598
    3. https://github.com/Islandora/drupal-project/pull/38
+   4. media versioning...
 1. _Feel free to add agenda items..._
