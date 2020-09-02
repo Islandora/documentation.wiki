@@ -67,4 +67,4 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
    1. "What is an Islandora object?" dicsussion
       * [Document](https://docs.google.com/document/d/1T-m10EERGvJNHME_J_iC_zPWeFQL2u1uK5JuH8Vikds/edit)
       * [Doodle poll](https://www.doodle.com/poll/9iqfu58nzwwaudai) - please complete ASAP
-   1. Dan asked about an improvement/fix to how ETDF handling. Seth says go for it, he'll assist and review.
+   1. Dan asked about an improvement/fix to how EDTF handling. Seth says go for it, he'll assist and review.
