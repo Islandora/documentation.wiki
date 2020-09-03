@@ -14,7 +14,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Check-in/Open Questions
 1. Revive DIG
 1. Review user-oriented pull requests? (documentation, UI, front-end features, etc)
-1. Islandora Object vs not? https://docs.google.com/document/d/1T-m10EERGvJNHME_J_iC_zPWeFQL2u1uK5JuH8Vikds/edit and doodle poll: 
+1. Islandora Object vs not? https://docs.google.com/document/d/1T-m10EERGvJNHME_J_iC_zPWeFQL2u1uK5JuH8Vikds/edit and doodle poll: https://www.doodle.com/poll/9iqfu58nzwwaudai
 1. Documentation PRs:
     1. https://github.com/Islandora/documentation/pull/1603
 1. ...Feel free to add items...
