@@ -12,5 +12,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Check-in/Open Questions
+1. Revive DIG
 1. Review user-oriented pull requests? (documentation, UI, front-end features, etc)
 1. ...Feel free to add items...
