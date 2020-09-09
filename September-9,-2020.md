@@ -19,5 +19,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. [Extracted Text Media Type missing a few fields?](https://github.com/Islandora/documentation/issues/1609)
     1. ["isNewVersion" is in the wrong spot in event messages](https://github.com/Islandora/documentation/issues/1610)
 1. Open PRs
-    1. 
+    1. _Please add any PRs you'd like to get addressed_
 1. _Feel free to add agenda items..._
