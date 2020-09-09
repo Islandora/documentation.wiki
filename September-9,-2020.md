@@ -11,4 +11,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. 
+1. Issue Roundup
+    1. [JSON-LD does not invalidate cache effectively.](https://github.com/Islandora/documentation/issues/1605)
+    1. [Test needed in JsonldTypeAlterReaction for using taxonomy term](https://github.com/Islandora/documentation/issues/1606)
+    1. ["Mirador" tag is added independently of Islandora Mirador being enabled](https://github.com/Islandora/documentation/issues/1608)
+    1. [Extracted Text Media Type missing a few fields?](https://github.com/Islandora/documentation/issues/1609)
+    1. ["isNewVersion" is in the wrong spot in event messages](https://github.com/Islandora/documentation/issues/1610)
 1. _Feel free to add agenda items..._
