@@ -11,8 +11,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Doodle poll for continuing discussion on our google doc: https://doodle.com/poll/qfmvuc648ztxntvg
-1. Cantaloupe permissions for restricted objects issue https://github.com/asulibraries/islandora-repo/issues/140 (ASU)
-1. SSL for all of the Islandora services that go over the web (ASU)
 1. `advancedqueue` for background job feedback?
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1619
