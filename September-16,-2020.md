@@ -17,10 +17,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Nguyen Huynh
 * Seth Shaw
 * Cary Gordon
+* Alexander O'Neill :star: :muscle: 
 
 
 ## Agenda
 
+1. Welcome new committer Bryan Brown :rocket: :cake: 
 1. Doodle poll for continuing discussion on our google doc: https://doodle.com/poll/qfmvuc648ztxntvg
 1. `advancedqueue` for background job feedback?
 1. Issue Roundup
