@@ -1,5 +1,7 @@
 ## Welcome to the Islandora 8 (previously CLAW) wiki!
 
+This wiki contains agendas and notes from the Islandora 8 community calls. Documentation for the Islandora 8 project, and the agendas and notes from interest group calls, can be found under "Resources".
+
 ### Resources 
 * Islandora Mailing List:  
   * http://groups.google.com/group/islandora  
@@ -11,6 +13,8 @@
   * https://islandora.ca/islandora8
 * Islandora 8 Documentation 
   * https://islandora.github.io/documentation/
+* Islandora Interest Groups
+  * https://github.com/islandora-interest-groups/
 * Use Case Template
   * https://github.com/Islandora/documentation/wiki/Use-Case-template
 * [Proposed Technical Roadmap](https://github.com/Islandora/documentation/wiki/Proposed-Technical-Roadmap)
@@ -21,7 +25,7 @@
 
 ### Community Calls
 
-We hold regular virtual meetings to come together to discuss Islandora 8. The Tech Call is focussed more on the development of Islandora 8 and the User call is focussed more on using and working with the platform, but both calls are open for anyone to join and welcome to technical and non-technical users alike. 
+We hold regular virtual meetings to come together to discuss Islandora 8. The Tech Call is focused more on the development of Islandora 8 and the User call is focused more on using and working with the platform, but both calls are open for anyone to join and welcome to technical and non-technical users alike. 
 
 Calendar Invitations: Contact community@islandora.ca to receive a recurring calendar invitation to these meetings.
 
