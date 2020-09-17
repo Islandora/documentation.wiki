@@ -13,6 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Check-in/Open Questions
+1. The [DIG is back!](https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group) - [Poll for first meeting](https://doodle.com/poll/264w9etknbc79ycp)
 1. Islandora Features survey results
 1. End-user oriented pull requests (documentation review, testing UI, etc)
 1. ...Feel free to add items...
