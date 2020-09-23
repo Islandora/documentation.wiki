@@ -13,7 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Multi-file media is in!
 1. Cantaloupe permissions for restricted objects issue https://github.com/asulibraries/islandora-repo/issues/140 (ASU)
 1. SSL for all of the Islandora services that go over the web (ASU)
-1. Islandora Object Typification Determination Conclusion: https://github.com/Islandora/documentation/issues/1625
+1. Islandora Object Typification Determination next steps: https://github.com/Islandora/documentation/issues/1625
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1620
     1. https://github.com/Islandora/documentation/issues/1623
