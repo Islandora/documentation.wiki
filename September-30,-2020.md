@@ -26,6 +26,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Welcoming new committer Debbie Flitner! 
+1. Welcoming new committer Alexander O'Neill
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1631
     1. https://github.com/Islandora/documentation/issues/1632
