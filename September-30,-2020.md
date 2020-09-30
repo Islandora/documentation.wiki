@@ -6,10 +6,26 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
 
 ## Attendees
-* ...
+* Danny Lamb
+* Melissa Anez
+* Alan Stanley
+* Nguyen Huynh
+* Seth Shaw
+* Jordan Dukart
+* Mark Jordan
+* Natkeeran
+* Willow Gillingham
+* Eli Zoller
+* Aaron Birkland
+* Jared Whiklo
+* Alexander O'Neill
+* Hertzel Armengol
+* Debbie Flitner
+* Adam Vessey
 
 ## Agenda
 
+1. Welcoming new committer Debbie Flitner! 
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1631
     1. https://github.com/Islandora/documentation/issues/1632
