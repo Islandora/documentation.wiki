@@ -17,7 +17,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Willow Gillingham
 * Eli Zoller
 * Aaron Birkland
-* Jared Whiklo
+* Jared Whiklo :star: :muscle: 
 * Alexander O'Neill
 * Hertzel Armengol
 * Debbie Flitner
