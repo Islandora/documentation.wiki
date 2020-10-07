@@ -10,7 +10,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Melissa Anez
 * Alan Stanley
 * Jordan Dukart
-* Eli Zoller
+* Eli Zoller :star: :muscle:
 * Don Richards
 * Willow Gillingham
 * Alexander O'Neill
@@ -19,6 +19,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Rosie Le Faive
 * Seth Shaw
 * Hertzel Armengol
+* Nguyen Huynh
+* Mark Jordan
 
 ## Agenda
 
