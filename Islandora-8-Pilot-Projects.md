@@ -11,4 +11,4 @@
 | University of Prince Edward Island | Research Data Management | 2020 | No Link|
 | University of Nevada Las Vegas | Migration of photographs, manuscripts, oral histories, and newspapers from CONTENTdm. Born digital collections to follow.| In production, Public Launch Summer 2020 | No Link| 
 | University of Texas at Austin | Latin American Digital Initiatives (LADI) | November 2019 | [Link](http://ladi.lib.utexas.edu/Home) |
-| University of Toronto Scarborough | Dragoman Renaissance Research Platform | 2020 | [Beta](https://dragomans.digitalscholarship.utsc.utoronto.ca/home)|
+| University of Toronto Scarborough | Dragoman Renaissance Research Platform | 2020 | [Beta](http://dragomans-beta.digitalscholarship.utsc.utoronto.ca|
