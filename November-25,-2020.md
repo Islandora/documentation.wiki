@@ -10,5 +10,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. 🦃 
+1.
 1. _Feel free to add agenda items..._
