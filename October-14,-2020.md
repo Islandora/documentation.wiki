@@ -10,5 +10,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. More Eyeballs: Let's get Travis passing. https://github.com/Islandora/islandora/pull/799 
 1. _Feel free to add agenda items..._
