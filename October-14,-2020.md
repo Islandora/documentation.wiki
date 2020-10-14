@@ -34,7 +34,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Notes
 
-1. Upcoming Sprint on ISLE: https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=1573414855 - Heavy doc component, and opportunities for new and curious users to learn more, but we do need devs and sys-admins for this kind of work. Please sign up!
+1. Upcoming Sprint on ISLE - Heavy doc component, and opportunities for new and curious users to learn more, but we do need devs and sys-admins for this kind of work. Please sign up!
 1. More Eyeballs: Let's get Travis passing. https://github.com/Islandora/islandora/pull/799 - Tests are failing Travis for a weird reason. Our environments were out so sync from Travis. We've done most of the work to fix it, but now Travis simply cannot run fast enough to finish our tests before timing out. Spinning up the environment itself takes a lot of time (about half the build time; the other half is actually running the tests). No good options. Here are the bad ones:
    - Don't use Travis anymore. Migrate to something else, like GitHub actions. 
    - Refactor. Pull things out. the Islandora module is too big and needs to be broken out into sub-modules in separate repos so that Travis can handle it all. 
