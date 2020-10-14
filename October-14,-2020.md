@@ -10,5 +10,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
+1. Upcoming Sprint on ISLE: https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=1573414855
 1. More Eyeballs: Let's get Travis passing. https://github.com/Islandora/islandora/pull/799 
+1. Issue Roundup:
+    1. https://github.com/Islandora/documentation/issues/1637
+    1. https://github.com/Islandora/documentation/issues/1638
+1. PR Roundup:
+    1. https://github.com/Islandora/documentation/pull/1635
+    1. 
 1. _Feel free to add agenda items..._
