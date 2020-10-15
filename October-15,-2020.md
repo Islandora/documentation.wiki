@@ -14,6 +14,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Check-in/Open Questions
 1. [ISLE Sprint](https://islandora.ca/content/isle-sprint-november-2nd-13th) coming up. This group could really help with testing and reviewing docs.
+   - Short overview: What is ISLE and why would you want to use it?
 1. End-user oriented pull requests (documentation review, testing UI, etc)
     - https://github.com/Islandora/documentation/pull/1635
     - https://github.com/Islandora/documentation/pull/1639
