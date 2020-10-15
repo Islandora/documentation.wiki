@@ -18,4 +18,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. End-user oriented pull requests (documentation review, testing UI, etc)
     - https://github.com/Islandora/documentation/pull/1635
     - https://github.com/Islandora/documentation/pull/1639
+1. End-user oriented issues
+    - Clone+edit a form? Related: clone+edit a content type https://github.com/Islandora/documentation/issues/1442 
 1. ...Feel free to add items...
