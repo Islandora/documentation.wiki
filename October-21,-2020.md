@@ -6,7 +6,18 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
 
 ## Attendees
-* ...
+* Danny Lamb
+* Melissa Anez
+* Adam Vessey
+* Alexander O'Neill
+* Debbie Flitner
+* Eli Zoller
+* Jordan Dukart
+* Mandy Ryan
+* Nat Kanthan
+* Nguyen Huynh
+* Rosie Le Faive
+* Willow Gillingham :star: :muscle: 
 
 ## Agenda
 
