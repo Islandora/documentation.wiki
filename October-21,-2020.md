@@ -10,5 +10,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. ISLE Sprint
+    1. Sign Up Sheet: 
+    1. Doodle poll: 
+1. Loosening push access to https://github.com/Islandora/documentation
+1. Issue Roundup:
+1. PR Roundup:
 1. _Feel free to add agenda items..._
