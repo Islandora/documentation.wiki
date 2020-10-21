@@ -16,5 +16,11 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Loosening push access to https://github.com/Islandora/documentation
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1640
-1. PR Roundup:
+1. PR Roundup
+    1. https://github.com/Islandora/documentation/pull/1648
+    1. https://github.com/Islandora/documentation/pull/1643
+    1. Secrets for ISLE
+        1. https://github.com/Islandora-Devops/isle-dc/pull/123
+        1. https://github.com/Islandora-Devops/isle-buildkit/pull/80
+
 1. _Feel free to add agenda items..._
