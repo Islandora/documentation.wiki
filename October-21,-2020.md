@@ -18,6 +18,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Nguyen Huynh
 * Rosie Le Faive
 * Willow Gillingham :star: :muscle: 
+* Seth Shaw
 
 ## Agenda
 
