@@ -41,17 +41,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Notes
 1. ISLE Sprint -- November 2nd to 13th with the goal of getting the ISLE out there. This can currently make demo, dev, and the prod. Encouraging community members to sign up to help with the various tasks. The doodle poll for the planning meeting - to set up the scope that the developers are going to have to do. It is challenging to select which changes should be developed. The google document for this is "ISLE-8 Project Report" https://docs.google.com/document/d/1GLi6DzgjC_RMVuyIhZHjt1FyTCae8vaw8eZx8DBYrbc/edit
-
 * Sign Up Sheet: https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit?usp=sharing
 * Doodle poll for planning meeting: https://doodle.com/poll/k5t98vr8dw9eug5c
-
 1. Any updates on Travis? Rosie asked does Travis work? https://travis-ci.org/github/rosiel/islandora/builds/737786622 fingers-crossed. There are some pull requests from Danny and Jared and these could break Travis again. As long as Travis comes up with a big red "X", it is more difficult to get contributions committed. Big thanks for Rosie, Adam and others for their work on this.
-
 1. Loosening push access to https://github.com/Islandora/documentation --  The goal is to make it easier for non-committers to push documentation. A separate git repository that has push access would make this easier. The old way that I7 WIKI was editable made it pretty easy. It seems prohibitive that a change to documentation on the actual code would require a rebuild of the repo with Travis. The repo would require a policy change that would need approved by the ICC.
-
 1. Issue Roundup
 * https://github.com/Islandora/documentation/issues/1640 "What are the most basic requirements for running ISLE? #1640". We need more eyes on this since there are a lot of requirements and some may be already installed on our current development machines -- without a clean machine, it is hard to separate out whether or not it works because of the previously installed libraries and software.
-
 1. PR Roundup
 * https://github.com/Islandora/documentation/pull/1648 "Update docker-compose.md #1648" - documentation change to recommend more than 4GB for a development environment. Merged during the meeting! Yay!
 * https://github.com/Islandora/documentation/pull/1643 "Update iiif.md #1643" -- another documentation change to remove just a single space from the iiif.md file.
