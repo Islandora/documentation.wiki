@@ -23,5 +23,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. Secrets for ISLE
         1. https://github.com/Islandora-Devops/isle-dc/pull/123
         1. https://github.com/Islandora-Devops/isle-buildkit/pull/80
+    1. https://github.com/Islandora-Devops/ansible-role-fits/pull/7
 
 1. _Feel free to add agenda items..._
