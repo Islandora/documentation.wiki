@@ -14,6 +14,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. Sign Up Sheet: https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit?usp=sharing
     1. Doodle poll for planning meeting: https://doodle.com/poll/k5t98vr8dw9eug5c
 1. Loosening push access to https://github.com/Islandora/documentation
-1. Issue Roundup:
+1. Issue Roundup
+    1. https://github.com/Islandora/documentation/issues/1640
 1. PR Roundup:
 1. _Feel free to add agenda items..._
