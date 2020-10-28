@@ -18,11 +18,16 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1659
     1. https://github.com/Islandora/documentation/issues/1660
-    1. https://github.com/Islandora/documentation/issues/1658 (We should reach out to this person again with improved ISLE docs)
-    1. https://github.com/Islandora/documentation/issues/1652
+    1. https://github.com/Islandora/documentation/issues/1658
+    1. https://github.com/Islandora/documentation/issues/1652 (We should reach out to this person again with improved ISLE docs)
 1. PR Roundup
   - Ceremonious PRs
     - https://github.com/Islandora/documentation/pull/1662
     - https://github.com/Islandora/documentation/pull/1661
   - https://github.com/Islandora/Crayfish/pull/97
+  - https://github.com/Islandora/documentation/pull/1656
+  - Islandora PRs That Need to Be Updated From `8.x-1.x` Now That Travis Is Fixed
+    - https://github.com/Islandora/islandora/pull/803
+    - https://github.com/Islandora/islandora/pull/800
+    - https://github.com/Islandora/islandora/pull/791
 1. _Feel free to add agenda items..._
