@@ -96,7 +96,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
         1. What needs to be done on these so that they go forward?
         1. Might need to be rebased on 8.x-1.x branch so that the Travis changes are in these.
         1. Rosie will ping Nigel to do this. Danny has pinged Dan.
-    1. ArchivesSpace module - Seth is maintainer and gives details:
+    1. ASU has questions about the [ArchivesSpace module](https://www.drupal.org/project/archivesspace) - Seth is maintainer and gives details:
         1. UNLV discussed two models for integrating an ArchivesSpace object with an Islandora object
         1. Added entity reference field to Islandora object called "Source" that references the node for the archival object that the thing was digitized from.
             1. Use views to do stuff with it
