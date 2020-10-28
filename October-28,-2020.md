@@ -11,6 +11,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Welcome new committers: Willow Gillingham and Don Richards 🥳 
+1. [Islandora 8 Open Meeting](https://islandora.ca/content/open-meeting-islandora-8-sandbox-time) coming up in November. It'd be great to have some early adopters there who might like to demo 😄 
 1. ISLE Sprint on Monday
     1. Prep meeting on Friday at 2:00 Eastern: https://calendar.google.com/event?action=TEMPLATE&tmeid=MTkybTQ0M2hoYjR1MjNxdG5hOW9tdTVibTUgOTZzNnY3MDluNzE5aGFwcXR0OW04dmo1ODhAZw&tmsrc=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com
     1. Kickoff meeting on Monday at 1:00 Eastern: https://calendar.google.com/event?action=TEMPLATE&tmeid=bGtjYWE4MTdiMTZwaXRrMDk4ZHRuaDFuNXMgOTZzNnY3MDluNzE5aGFwcXR0OW04dmo1ODhAZw&tmsrc=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com
