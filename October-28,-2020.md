@@ -16,6 +16,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. Prep meeting on Friday at 2:00 Eastern: https://calendar.google.com/event?action=TEMPLATE&tmeid=MTkybTQ0M2hoYjR1MjNxdG5hOW9tdTVibTUgOTZzNnY3MDluNzE5aGFwcXR0OW04dmo1ODhAZw&tmsrc=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com
     1. Kickoff meeting on Monday at 1:00 Eastern: https://calendar.google.com/event?action=TEMPLATE&tmeid=bGtjYWE4MTdiMTZwaXRrMDk4ZHRuaDFuNXMgOTZzNnY3MDluNzE5aGFwcXR0OW04dmo1ODhAZw&tmsrc=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com
 1. Issue Roundup
+    1. https://github.com/Islandora/documentation/issues/1659
+    1. https://github.com/Islandora/documentation/issues/1660
+    1. https://github.com/Islandora/documentation/issues/1658 (We should reach out to this person again with improved ISLE docs)
+    1. https://github.com/Islandora/documentation/issues/1652
 1. PR Roundup
   - https://github.com/Islandora/Crayfish/pull/97
 1. _Feel free to add agenda items..._
