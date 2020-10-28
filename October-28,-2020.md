@@ -21,5 +21,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/documentation/issues/1658 (We should reach out to this person again with improved ISLE docs)
     1. https://github.com/Islandora/documentation/issues/1652
 1. PR Roundup
+  - Ceremonious PRs
+    - https://github.com/Islandora/documentation/pull/1662
+    - https://github.com/Islandora/documentation/pull/1661
   - https://github.com/Islandora/Crayfish/pull/97
 1. _Feel free to add agenda items..._
