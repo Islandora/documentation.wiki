@@ -12,6 +12,9 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
+1. Islandora 8 has two new committers: Willow Gillingham and Don Richards
 1. Check-in/Open Questions
+1. [Sandbox Time](https://islandora.ca/content/open-meeting-islandora-8-sandbox-time) open meeting coming up November 17th
 1. End-user oriented pull requests (documentation review, testing UI, etc)
+    - https://github.com/Islandora/documentation/pull/1656
 1. ...Feel free to add items...
