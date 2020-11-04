@@ -11,4 +11,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. How are you doing?
+1. Merging two different "islandora_tokens" modules with J Hunt 
 1. _Feel free to add agenda items..._
