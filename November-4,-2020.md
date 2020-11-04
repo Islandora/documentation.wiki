@@ -59,3 +59,39 @@ Tickets assigned already.
 Dedicated GitHub project, integrated with Github Actions.
 
 Danny working on making Gemini URLs portable.
+
+
+### Issue Roundup
+
+1. https://github.com/Islandora/documentation/issues/1675
+
+Fedora URIs require a cache clear when node first created.
+
+Alan to look at it.
+
+2. https://github.com/Islandora/documentation/issues/1660
+
+Agreement that this is an issue that should be solved.
+
+A form alter hook can be used for this.
+
+This will lead to more formalization of the content modelling.
+
+1. cantaloupe behind SSL
+
+Canteloupe 3.3 behind SSL with an HTTPS base URI, it's not passing the right headers. Known issue with Canteloupe.
+
+Fix is to update to Canteloupe 4.1.
+
+Also an issue with ISLE
+
+Seth says: We are running cantaloupe 4.1.6; although we haven’t done SSL yet. 
+
+1. https://github.com/Islandora/documentation/issues/1677
+
+Updates to style guide as per DIG meeting.
+
+Propsoal to add last edit date to pages.
+
+1. https://github.com/Islandora/documentation/issues/1678
+
