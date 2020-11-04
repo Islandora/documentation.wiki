@@ -33,3 +33,29 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. PR Roundup
     1. https://github.com/Islandora-Devops/islandora-playbook/pull/193
 1. _Feel free to add agenda items..._
+
+### Notes
+
+## Islandora tokens 
+
+Existing module: https://github.com/kayakr/islandora_tokens 
+
+Linked agent token: ASU: https://github.com/asulibraries/islandora-repo/tree/develop/web/modules/custom/islandora_t
+
+Failed on Travis and hasn't been looked at in a while.
+
+Seth will re-trigger build.
+
+Patch for custom delimiter in Schema Metatag: https://www.drupal.org/project/metatag/issues/3067803
+
+Jonathan Hunt's token modules are to do with finding derivatives.
+
+There are issues with Jonathan Hunt's PR so Willow will incorporate changes.
+
+### ISLE Sprint
+
+Tickets assigned already. 
+
+Dedicated GitHub project, integrated with Github Actions.
+
+Danny working on making Gemini URLs portable.
