@@ -19,6 +19,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/documentation/issues/1660
     1. cantaloupe behind SSL
     1. https://github.com/Islandora/documentation/issues/1677
+    1. https://github.com/Islandora/documentation/issues/1678
 1. PR Roundup
     1. https://github.com/Islandora-Devops/islandora-playbook/pull/193
 1. _Feel free to add agenda items..._
