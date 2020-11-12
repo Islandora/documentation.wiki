@@ -39,6 +39,7 @@ Calendar Invitations: Contact community@islandora.ca to receive a recurring cale
 
 #### Islandora 8 User Calls
 - [2020](https://github.com/Islandora/documentation/wiki/User-Call-2020)
+- [2021](https://github.com/Islandora/documentation/wiki/User-Call-2021)
 
 ### Developer Resources
 - http://composer.json.jolicode.com/
