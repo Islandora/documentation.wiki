@@ -14,4 +14,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Check-in/Open Questions
 1. End-user oriented pull requests (documentation review, testing UI, etc)
+    - https://github.com/Islandora/documentation/pull/1673
+    - https://github.com/Islandora/documentation/pull/1682
+    - https://github.com/Islandora/documentation/pull/1683
+    - https://github.com/Islandora/documentation/pull/1684
 1. ...Feel free to add items...
