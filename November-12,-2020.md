@@ -13,6 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Check-in/Open Questions
+    - Checksums - when and where do they happen and get stored?
 1. [Sandbox Time](https://islandora.ca/content/open-meeting-islandora-8-sandbox-time) open meeting coming up next week: Nov 17
 1. ISLE sprint underway - what does this mean for end users?
 1. End-user oriented pull requests (documentation review, testing UI, etc)
