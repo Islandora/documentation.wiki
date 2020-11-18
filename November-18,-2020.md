@@ -10,7 +10,16 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
-1. _Feel free to add agenda items..._
-1. PRs
+1. ISLE Sprint Wrapup
+    1.
+1. Issue Roundup
+    1. https://github.com/Islandora/documentation/issues/1678
+    1. https://github.com/Islandora/documentation/issues/1680
+    1. https://github.com/Islandora/documentation/issues/1681
+    1. https://github.com/Islandora/documentation/issues/1685
+    1. https://github.com/Islandora/documentation/issues/1690
+    1. https://github.com/Islandora/documentation/issues/1700
+    1. https://github.com/Islandora/documentation/issues/1701
+1. PR Roundup
 - https://github.com/Islandora-Devops/ansible-role-alpaca/pull/9
+1. _Feel free to add agenda items..._
