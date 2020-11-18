@@ -10,8 +10,13 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. ISLE Sprint Wrapup
-    1.
+1. ISLE Sprint Update
+1. Travis and Composer 2
+    1. https://github.com/Islandora/controlled_access_terms/pull/57
+    1. https://github.com/Islandora/islandora_defaults/pull/38
+    1. https://github.com/Islandora/carapace/pull/23
+    1. https://github.com/Islandora/jsonld/pull/48
+    1. https://github.com/Islandora/openseadragon/pull/32
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1678
     1. https://github.com/Islandora/documentation/issues/1680
@@ -21,5 +26,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/documentation/issues/1700
     1. https://github.com/Islandora/documentation/issues/1701
 1. PR Roundup
-- https://github.com/Islandora-Devops/ansible-role-alpaca/pull/9
+    1. https://github.com/Islandora-Devops/ansible-role-alpaca/pull/9
+    1. https://github.com/Islandora/Crayfish/pull/109
+    1. 
 1. _Feel free to add agenda items..._
