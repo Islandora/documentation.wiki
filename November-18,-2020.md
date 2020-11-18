@@ -10,6 +10,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
+1. New committers!
 1. ISLE Sprint Update
 1. Travis and Composer 2
     1. https://github.com/Islandora/controlled_access_terms/pull/57
