@@ -13,5 +13,4 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. 
 1. _Feel free to add agenda items..._
 1. PRs
-- https://github.com/Islandora-Devops/ansible-role-cantaloupe/pull/5 and https://github.com/Islandora-Devops/islandora-playbook/pull/194
 - https://github.com/Islandora-Devops/ansible-role-alpaca/pull/9
