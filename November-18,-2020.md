@@ -28,5 +28,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. PR Roundup
     1. https://github.com/Islandora-Devops/ansible-role-alpaca/pull/9
     1. https://github.com/Islandora/Crayfish/pull/109
-    1. 
+    1. https://github.com/Islandora-Devops/isle-buildkit/pull/85
+    1. _Feel free to add an PRs you would like to see addressed..._
 1. _Feel free to add agenda items..._
