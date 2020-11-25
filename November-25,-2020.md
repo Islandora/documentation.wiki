@@ -24,4 +24,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/documentation/issues/1713
     1. https://github.com/Islandora/documentation/issues/1715
 1. PRs
-- https://github.com/Islandora/islandora/pull/809
+    1. https://github.com/Islandora/islandora/pull/809
+    1. https://github.com/Islandora/documentation/pull/1672
