@@ -30,7 +30,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. [Drupal 9 sprint](https://islandora.ca/content/upcoming-sprint-drupal-9-compatibility). [Sign up](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=2024612144) to join in.
 1. Travis update
 1. Issue Roundup
-    1. No new issues, I blame :turkey: 
+    1. https://github.com/Islandora/documentation/issues/1718 
 1. Open PRs
     1. https://github.com/Islandora/islandora/pull/809
     1. https://github.com/Islandora/islandora/pull/808
