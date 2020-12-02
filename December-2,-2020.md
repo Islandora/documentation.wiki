@@ -6,7 +6,22 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
 
 ## Attendees
-* ...
+* Daniel Lamb
+* Melissa Anez
+* Daniel Aitken
+* Alan Stanley
+* Eli Zoller
+* Kristina Spurgin
+* Gavin Morris
+* Jordan Dukart
+* Alexander O'Neill
+* Mark Jordan :star: :muscle: 
+* Seth Shaw
+* Nat Kanthan
+* Rosie Le Faive
+* Willow Gillingham
+* Jared Whiklo
+* Jonathan Green
 
 ## Agenda
 
