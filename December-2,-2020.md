@@ -58,7 +58,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
    * Danny: once the Islandora modules are D9-ready, we should tag them as a release. Maybe early in the new year?
    * Post Isladnora 8, Islandora will be called.... Islandora 9.
 1. Travis update
-  * Danny is negotiating with Travis to let us continue to use travis-ci gratis. He thinks that that the queuing we're seeing is probably not going to be eliminated by that however. If this become a major issue, we can consider moving to GitHub Actions. Gavin asked if we should consider moving sooner rather than later. Let's wait to see what comes of Danny's negotiation with Travis.
+   * Danny is negotiating with Travis to let us continue to use travis-ci gratis. He thinks that that the queuing we're seeing is probably not going to be eliminated by that however. If this become a major issue, we can consider moving to GitHub Actions. Gavin asked if we should consider moving sooner rather than later. Let's wait to see what comes of Danny's negotiation with Travis.
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1718
        * Could be related to the theme we use for our docs? Eli tested and thinks that's the case. PRs to address are welcome.
