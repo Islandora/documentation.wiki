@@ -10,5 +10,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. New Committers!
+1. Another [open meeting](https://docs.google.com/document/d/17edM93vSwFfooehVhwB3IB14S8GuwjUjYn9h_FNhjiQ/edit?usp=sharing) coming up. Any demos?
+1. [Drupal 9 sprint](https://islandora.ca/content/upcoming-sprint-drupal-9-compatibility). [Sign up](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=2024612144) to join in.
 1. _Feel free to add agenda items..._
