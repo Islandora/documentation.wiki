@@ -10,5 +10,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. [Open Meeting](https://islandora.ca/content/islandora-8-open-meeting-december-15th-2020) still coming up next week on Tuesday
 1. _Feel free to add agenda items..._
