@@ -11,7 +11,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Willow Gillingham
 * Kristina Spurgin
 * Melissa Anez
-* Debbie Flitner
+* Debbie Flitner :star: :muscle:
 * Eli Zoller
 * Alan Stanley
 * Jordan Dukart
