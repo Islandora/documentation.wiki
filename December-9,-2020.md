@@ -81,7 +81,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
             1. Would that resolve these issues?
             1. Refactoring effort?
         1. Expecting different things coming back from microservices, need some additional parameters to be passed. Might be able to add some config to make it more general.
-        1. Mark suggests he make the change in Workbench to use the Drupal controller and keep the existing customized code in Islandora since there are so many things that depend on it.
+        1. Mark suggests he make the change in Workbench to use the Drupal controller and keep the existing customized code in Islandora since there are so many things that depend on it. (Update: here's the Workbench [issue](https://github.com/mjordan/islandora_workbench/issues/171) to do this.)
             1. Nat will help
         1. There are basically 3 use cases for creating derivatives - if we formalize these then we can create code for each rather than having 1 chunk do everything
 1. PR Roundup - some PRs are happening due to the sprint but no one has anything in particular they want to push.
