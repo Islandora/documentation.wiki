@@ -11,8 +11,9 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. [Open Meeting](https://islandora.ca/content/islandora-8-open-meeting-december-15th-2020) still coming up next week on Tuesday
-1. Drupal 9 Sprint Update
-    1. https://github.com/orgs/Islandora/projects/3
+1. Drupal 9 Sprint Update: https://github.com/orgs/Islandora/projects/3
+    1. `hook_post_action`, `libraries`, and `carapace` can't come along for the ride
+    1. We can get rid of `drupal-project`!
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1728
     1. https://github.com/Islandora/documentation/issues/1736
