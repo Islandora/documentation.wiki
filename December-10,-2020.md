@@ -13,6 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Check-in/Open Questions
+1. Another [open meeting](https://islandora.ca/content/islandora-8-open-meeting-december-15th-2020) next week, December 15
 1. End-user oriented pull requests (documentation review, testing UI, etc)
     1. https://github.com/Islandora/documentation/pull/1721
     1. https://github.com/Islandora/documentation/pull/1722
