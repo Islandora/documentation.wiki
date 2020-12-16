@@ -12,6 +12,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Dropping support for PHP 7.2 and adding support for 7.3
 1. Dropping support for versions of drupal 8.7 and under (due to context definitions)?
+1. Adding version at the tops of readmes
 1. _Feel free to add agenda items..._
 
 ## Notes
