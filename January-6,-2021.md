@@ -10,7 +10,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. Drupal 9 Sprint Debrief
+1. I burned Gemini to the ground :fire: :fire: :fire:
+1. Issue Roundup
+    1.
+1. PR Roundup
+    1.  
 1. _Feel free to add agenda items..._
 
 ## Notes
