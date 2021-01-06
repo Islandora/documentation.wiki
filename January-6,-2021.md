@@ -42,6 +42,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/islandora_defaults/pull/43
     1. https://github.com/Islandora/islandora_ci/pull/2 
     1. https://github.com/Islandora/Crayfish/pull/102
+    1. https://github.com/Islandora-Devops/islandora-playbook/pull/196
 1. _Feel free to add agenda items..._
 
 ## Notes
