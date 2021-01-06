@@ -20,7 +20,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1741
 1. PR Roundup
-    1.  
+    1. https://github.com/Islandora/islandora/pull/819
+    1. https://github.com/Islandora/islandora/pull/818
+    1. https://github.com/Islandora/islandora_defaults/pull/43
+    1. https://github.com/Islandora/islandora_ci/pull/2 
 1. _Feel free to add agenda items..._
 
 ## Notes
