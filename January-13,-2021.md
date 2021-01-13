@@ -10,7 +10,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. Upcoming Open Meeting: Jan 28th
+1. Upcoming Open Meeting: [Jan 28th](https://docs.google.com/document/d/1IqUAxFq59HQPFjp4pAuZB80-bLqLZ2XIksopu4uzsL8/edit?usp=sharing)
 1. ISLE Updates
 1. Moving from Travis to Github Actions
     1. https://github.com/Islandora/islandora/pull/823
