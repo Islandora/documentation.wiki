@@ -10,7 +10,11 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. Upcoming Open Meeting: Jan 28th
+1. Moving from Travis to Github Actions
+    1. https://github.com/Islandora/islandora/pull/823
+1. Captions
+    1. https://github.com/Islandora/islandora_defaults/pull/44
 1. _Feel free to add agenda items..._
 
 (Last 10 Minutes): Roundtable
