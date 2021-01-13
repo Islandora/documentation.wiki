@@ -13,6 +13,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Alexander O'Neill :star: :muscle:
 * Seth Shaw
 * Kyle Huynh
+* Debbie Flitner
+* Adam
 
 ## Agenda
 
