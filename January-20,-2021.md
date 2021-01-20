@@ -10,7 +10,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. Islandora Open Meeting - Jan 28th
+1. Updating to Fcrepo 6
+1. Issue Roundup - No new issues
+    1. _Feel free to add an issue you would like to discuss_
+1. PR Roundup
+    1. _Feel free to add a pull request you would like to discuss_
 1. _Feel free to add agenda items..._
 
 (Last 10 Minutes): Roundtable
