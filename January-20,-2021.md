@@ -16,7 +16,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. _Feel free to add an issue you would like to discuss_
 1. PR Roundup
     1. _Feel free to add a pull request you would like to discuss_
-1. _Feel free to add agenda items..._
+1. Captions test update?
 
 (Last 10 Minutes): Roundtable
 
