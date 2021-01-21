@@ -12,6 +12,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
+1. [Open Meeting](https://docs.google.com/document/d/1IqUAxFq59HQPFjp4pAuZB80-bLqLZ2XIksopu4uzsL8/edit?usp=sharing) January 28
 1. Check-in/Open Questions
 1. End-user oriented pull requests (documentation review, testing UI, etc)
 1. ...Feel free to add items...
