@@ -91,11 +91,11 @@ Danny has it integrated with Islandora 8 right now. Not bad to do.
 
 ### PR Roundup:
  * https://github.com/Islandora/islandora_defaults/pull/46/
-  * this PR is trying to make it more complete
-  * there are a lot of deleted files
-  * Danny will ask Rosie about this
+   * this PR is trying to make it more complete
+   * there are a lot of deleted files
+   * Danny will ask Rosie about this
 
-Bethany asked a question about using features vs. config-import/export to manage config changes: 
+Bethany asked a general question about using features vs. config-import/export to manage config changes: 
  * config-import/export better for site maintenance
  * features - now mostly for providing new features, versus maintaining configuration now. 
  * features - putting features.yml file in module to help pull in new things w/o reinstalling. 
