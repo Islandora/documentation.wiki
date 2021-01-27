@@ -21,6 +21,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/islandora_defaults/pull/45
     1. https://github.com/Islandora/islandora/pull/791
 1. _Feel free to add agenda items..._
+1. Advance Queue + Triplestore indexing demo
 
 (Last 10 Minutes): Roundtable
 
