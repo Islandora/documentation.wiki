@@ -19,6 +19,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Nat Kanthan
 * Adam Vessey
 * Kyle Huynh
+* Bethany Seeger :star: :muscle: 
 
 ## Agenda
 
