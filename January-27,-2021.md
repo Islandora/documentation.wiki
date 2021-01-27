@@ -6,7 +6,19 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
 
 ## Attendees
-* ...
+* Danny Lamb
+* Melissa Anez
+* Don Richards
+* Kristina Spurgin
+* Alexander O'Neill
+* Jordan Dukart
+* Brandon Weigel
+* Alan Stanley
+* Willow Gillingham
+* Seth Shaw
+* Nat Kanthan
+* Adam Vessey
+* Kyle Huynh
 
 ## Agenda
 
@@ -14,6 +26,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Fedora 6 Updates
     1. [Not using Etags](https://github.com/Islandora/Crayfish/blob/no-gemini/Milliner/src/Service/MillinerService.php#L214), but "State Tokens"
     1. https://jira.lyrasis.org/browse/FCREPO-3613
+1. [Triplestore Indexer](https://www.drupal.org/project/triplestore_indexer)
 1. Issue Roundup:
     1. https://github.com/Islandora/documentation/issues/1744
 1. PR Roundup:
