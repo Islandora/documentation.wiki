@@ -10,7 +10,16 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. Open Meeting Tomorrow
+1. Fedora 6 Updates
+    1. [Not using Etags](https://github.com/Islandora/Crayfish/blob/no-gemini/Milliner/src/Service/MillinerService.php#L214), but "State Tokens"
+    1. https://jira.lyrasis.org/browse/FCREPO-3613
+1. Issue Roundup:
+    1. https://github.com/Islandora/documentation/issues/1744
+1. PR Roundup:
+    1. https://github.com/Islandora/islandora_defaults/pull/46
+    1. https://github.com/Islandora/islandora_defaults/pull/45
+    1. https://github.com/Islandora/islandora/pull/791
 1. _Feel free to add agenda items..._
 
 (Last 10 Minutes): Roundtable
