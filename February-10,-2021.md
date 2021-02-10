@@ -53,7 +53,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Notes
 
 1. Next Open Meeting: Feb 23rd
-   Seth might do a [Permissions by Term](https://www.drupal.org/project/permissions_by_term) demo; Rosie might demo the [Group](https://www.drupal.org/project/group) module.
+   Seth might present on [Permissions by Term](https://www.drupal.org/project/permissions_by_term) scalability issues and the alternatives he reviewed; Rosie might demo the [Group](https://www.drupal.org/project/group) module.
 1. My no-gemini PRs are ready:
     1. https://github.com/Islandora/islandora/pull/822
     1. https://github.com/Islandora/Crayfish/pull/111
