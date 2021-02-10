@@ -13,5 +13,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Check-in/Open Questions
+1. Locked sandbox to share/test/document configuration improvements for Islandora defaults
 1. End-user oriented pull requests (documentation review, testing UI, etc)
 1. ...Feel free to add items...
