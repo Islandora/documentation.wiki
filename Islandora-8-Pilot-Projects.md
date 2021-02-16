@@ -1,7 +1,7 @@
 | Organization | Project | Launch Date | Link |
 | --------------| --------| ------------|--------------|
 | Archives Central | Archival collections using [Records in Contexts](https://www.ica.org/standards/RiC/ontology.html) | June 2020 | [Link](https://archivescentral.org.nz/) |
-| Arizona State University | Institutional Repository, Digital Collections. Drupal 9 running in production. | 2020 | [Link](https://keep.lib.asu.edu/)|
+| Arizona State University | Institutional Repository, Digital Collections. Drupal 9 running in production. | 2020 | [IR Link](https://keep.lib.asu.edu/) [Digital Collections link](https://prism.lib.asu.edu)|
 | Boise State University |   | early 2021| No Link |
 | Canada Writing Research Collaboratory (CWRC) | Digital Humanities | 2021 | No Link|
 | Carnegie Mellon University | Digital Collections | 2020 | No Link|
