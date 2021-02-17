@@ -32,5 +32,21 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. _Feel free to add agenda items..._
 
 (Last 10 Minutes): Roundtable
-
 ## Notes
+* Open Meeting: Feb 23rd 10 Eastern - All welcomed 
+* [Release Document](https://docs.google.com/document/d/1ueFohEjuXzpOvKW2u5WZnrZzGZtnHT_FKljZ1iUg3XQ/edit)
+    * Semantic versioning 
+    * Aiming to support multiple Drupal versions
+    * Not all modules need to be released each time!
+    * Open for comment
+* [Islandora link headers grow unbounded](https://github.com/Islandora/documentation/issues/1764)
+    * Currently, Islandora tries to expose entity relations through link headers, this is causing header buffer size limit related issues
+    * Options: remove unnecessary link headers; push it to body of the request; make it optional 
+    * We should definitely de duplicate link headers 
+    * No known clients are using headers the entity relations link headers
+    * Most clients would look up the json/jsonld to traverse additional info
+* Round-table (people are working on several areas)
+    * Melissa is leaving :(
+    * theming
+    * archivespace integration
+    * Advanced Access and Roles Access Control
