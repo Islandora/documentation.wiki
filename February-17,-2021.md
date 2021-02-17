@@ -10,7 +10,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. Open Meeting: Feb 23rd 10 Eastern
+1. [Release Document](https://docs.google.com/document/d/1ueFohEjuXzpOvKW2u5WZnrZzGZtnHT_FKljZ1iUg3XQ/edit)
+1. Issue Roundup
+    1. https://github.com/Islandora/documentation/issues/1764
+1. PR Roundup
+    1. _Feel free to add any PRs you'd like to have addressed_
 1. _Feel free to add agenda items..._
 
 (Last 10 Minutes): Roundtable
