@@ -11,7 +11,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Annie Oelschlager
 * Alexander O'Neill
 * Don Richards
-* Eli Zoller
 * Cary Gordon
 * Eli Zoller
 * Jared Whiklo
