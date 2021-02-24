@@ -12,6 +12,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. It's Melissa's Last Meeting :cry: :cake: :tada: :cry: 
 1. Upcoming MIG Sprint: March 8th - 19th
+    1. Sign up sheet: https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=48533286
+    1. Task List: https://docs.google.com/spreadsheets/d/1-L_eAaNBvnVWb05HFrnNHKM6Bn2ULDKxurB9ZXRYCpU/edit#gid=0
 1. Issue Roundup
     1. https://github.com/Islandora/documentation/issues/1764
     1. https://github.com/Islandora/documentation/issues/1765
