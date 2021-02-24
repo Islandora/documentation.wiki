@@ -10,7 +10,15 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 
+1. It's Melissa's Last Meeting :cry: :cake: :tada: :cry: 
+1. Upcoming MIG Sprint: March 8th - 19th
+1. Issue Roundup
+    1. https://github.com/Islandora/documentation/issues/1764
+    1. https://github.com/Islandora/documentation/issues/1765
+    1. https://github.com/Islandora/documentation/issues/1766
+1. PR Roundup
+    1. https://github.com/Islandora/islandora_defaults/pull/46
+    1. https://github.com/Islandora/islandora/pull/824
 1. _Feel free to add agenda items..._
 
 (Last 10 Minutes): Roundtable
