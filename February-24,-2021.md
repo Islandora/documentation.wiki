@@ -40,3 +40,22 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 (Last 10 Minutes): Roundtable
 
 ## Notes
+
+## Notes
+
+1. Yup 👋 
+
+1. The MIG is running a sprint. This is the first time an IG has initiated a sprint all on their own, which is a great model for the community. The goal for this one is to audit/explore/verify metadata mapping and look for gaps. CLAs not needed to sign up for this one. 
+
+1. Issue Roundup:
+     1. Islandora link headers grow unbounded - the underlying cause is a feature that no one seems to want, so Danny is leaning toward burning it down. Cud be repackaged as a separate module instead?
+     1. migrate_7x_claw updates - Drupal 9 updates. Nothing very significant. Danny will test but would like some others to try it out too. 
+     1. Linked agent URIs have format=jsonld query param appended in fedora/triplestore -  This appears to be a real live bug! Kristina will test and verify if this happens in her Islandora too.
+
+1. PRs
+     1. Clean up islandora_defaults so it's "clean" after install - pulls out the cruft that hitches alng for a ride with defaults when exporting. There are also issues with submodules not being caught by the export process. Maybe take the submodules out and put them in their own repos? Or throw everything into defaults. All, or nothing? Either way, make it easier for non-tech people to use the UI to export config and make PRs. This is difficult work, but important. Maybe this should be the subject of an upcoming sprint. 
+     1. Added islandora_advanced_search module - Alan has tested. Greats module, one small suggestion about where to put config. Does this need to be a submodule as Islandora, or can it stand alone?
+
+1. Roundtable:
+    - Danny has been working on deployment. Once you have ISLE, pretty much every major hosting vendor has some kind of one-click launch (Digital Ocean, Azure, AWS, etc) that's compatible. It takes eight lines of code to build and launch a sandbox. 
+    - Mark & Don: Don has open a PR on Islandora Workbench to dockerize it 😃 
