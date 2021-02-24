@@ -19,6 +19,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Mark Jordan 
 * Willow Gillingham
 * Abhishek Kamble
+* Rachana Bandapalle
+* Abhishek Kamble
 
 ## Agenda
 
