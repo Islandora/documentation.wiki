@@ -20,7 +20,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Willow Gillingham
 * Abhishek Kamble
 * Rachana Bandapalle
-* Abhishek Kamble
+* Bethany Seeger
 
 ## Agenda
 
