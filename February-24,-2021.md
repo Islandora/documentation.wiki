@@ -7,7 +7,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Attendees
 * Danny Lamb
-* Melissa Anez
+* Melissa Anez :star: :muscle:
 * Don Richards
 * Alan Stanley
 * Adam Vessey
