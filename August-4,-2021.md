@@ -13,7 +13,17 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Eli
 
 ## Attendees
-* 
+* Alexander 🦸‍♂️ 
+* Rosie
+* Don
+* Kristina
+* Willow
+* Mark
+* Seth
+* Jordan
+* Brandon
+* Kyle
+* Nat
 
 ## Agenda
 
