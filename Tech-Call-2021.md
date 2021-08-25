@@ -45,7 +45,6 @@
 - [[November 10, 2021]]
 - [[November 17, 2021]]
 - [[November 24, 2021]]
-- [[November 3, 2021]]
 - [[December 1, 2021]]
 - [[December 8, 2021]]
 - [[December 15, 2021]]
