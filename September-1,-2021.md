@@ -25,6 +25,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. [Feature Parity Document](https://docs.google.com/spreadsheets/d/1jE19AZgwceTo9-eccCRfseiO-4q4iVGPsMWxC5JZrL4/) - Let's do a few more rows together!
 1.  Renaming branches - https://docs.google.com/spreadsheets/d/1rC9EVXIxZQIUxGgquCytlDFUoZgCnow0uuxfBiRGC5s/edit#gid=0
 1. Rosie's wiki project - https://docs.lefaive.ca/w/index.php/Rosie_Le_Faive%27s_Islandora_Wiki
+1. Performance issues with islandora utils getTermWithUri
 1. ... Please feel free to add more...
 
 (Last 10 Minutes): Roundtable
