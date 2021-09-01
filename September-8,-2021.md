@@ -18,6 +18,11 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Issue Roundup 
+    1. https://github.com/Islandora/documentation/issues/37
+    1. https://github.com/Islandora/documentation/issues/273
+    1. https://github.com/Islandora/documentation/issues/30
+    1. https://github.com/Islandora/documentation/issues/352
+    1. https://github.com/Islandora/documentation/issues/385
 1. PR Roundup
 1. [Feature Parity Document](https://docs.google.com/spreadsheets/d/1jE19AZgwceTo9-eccCRfseiO-4q4iVGPsMWxC5JZrL4/) - Lets do a few more rows together!
 1. ... Please feel free to add more...
