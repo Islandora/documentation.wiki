@@ -74,7 +74,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ### Performance issues with islandora utils getTermWithUri
 * Eli is experiencing issues with islandora utils getTermWithUri, when there is a large number of taxonomies. One possible solution is to avoid using the getTermWithUri and rather use the taxonomy id.
-* Seth suggested that he has not seen performance issue, perhaps because they are using Memcache.  Seth installation has ~400,000 nodes with 10000s of taxonomies.
+* Seth suggested that he has not seen performance issue, perhaps because they are using Memcache.  Seth installation has ~400,000 nodes with 10,000s of taxonomy terms. (Update: we have 537,728 nodes and 20,934 taxonomy terms in production as of this afternoon.)
 * Jordan Dukart suggested the Drupal caching methods can potentially be used to addressed this.  He has ingested ~250,000 objects without notable performance issues.
 
 ### Issues need to be cleaned up
