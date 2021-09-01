@@ -18,9 +18,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Issue Roundup
-   1. 
+   1. No new issues 
 1. PR Roundup
-1. [Feature Parity Document](https://docs.google.com/spreadsheets/d/1jE19AZgwceTo9-eccCRfseiO-4q4iVGPsMWxC5JZrL4/) - Lets do a few more rows together!
+   1. No new PRs
+1. [Feature Parity Document](https://docs.google.com/spreadsheets/d/1jE19AZgwceTo9-eccCRfseiO-4q4iVGPsMWxC5JZrL4/) - Let's do a few more rows together!
 1. ... Please feel free to add more...
 
 (Last 10 Minutes): Roundtable
