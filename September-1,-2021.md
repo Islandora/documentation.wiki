@@ -77,7 +77,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Seth suggested that he has not seen performance issue, perhaps because they are using Memcache.  Seth installation has ~400,000 nodes with 10000s of taxonomies.
 * Jordan Dukart suggested the Drupal caching methods can potentially be used to addressed this.  He has ingested ~250,000 objects without notable performance issues.
 
-### Issues needs to be cleaned up
+### Issues need to be cleaned up
 * Having too many un addressed issues https://github.com/Islandora/documentation/issues leaves a bad impression on people evaluating the project.  There are many stale issues that needs to be closed.  Some issues are use cases.
 * Old issues review to become a standing meeting item (oldest issues).
 
