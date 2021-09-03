@@ -18,6 +18,13 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Sprint planning
+    1. UPEI, UTSC, DGI, Born-Digital have committed resources 👍 
+    1. process for prioritizing goals
+        1. Issue queue
+        1. [Features survey from last fall](https://islandora.ca/content/latest-survey-results-are) 
+        1. [7.x/2.0.0 feature parity list](https://docs.google.com/spreadsheets/d/1jE19AZgwceTo9-eccCRfseiO-4q4iVGPsMWxC5JZrL4/edit?usp=sharing)
+        1. ICG report
+    1. determining sprint leader, timeframe, roles, etc.
 1. Issue Roundup 
     1. https://github.com/Islandora/documentation/issues/37
     1. https://github.com/Islandora/documentation/issues/273
