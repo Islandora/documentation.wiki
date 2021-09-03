@@ -17,6 +17,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
+1. Sprint planning
 1. Issue Roundup 
     1. https://github.com/Islandora/documentation/issues/37
     1. https://github.com/Islandora/documentation/issues/273
