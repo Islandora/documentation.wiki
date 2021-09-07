@@ -31,7 +31,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/documentation/issues/30
     1. https://github.com/Islandora/documentation/issues/352
     1. https://github.com/Islandora/documentation/issues/385
+    1. https://github.com/Islandora/documentation/issues/1893
 1. PR Roundup
+   1. https://github.com/Islandora/islandora_pdfjs/pull/39
+   1. https://github.com/Islandora/islandora_pdfjs/pull/40
+   1. https://github.com/Islandora-Devops/islandora_install_profile_demo/pull/2
+
 1. [Feature Parity Document](https://docs.google.com/spreadsheets/d/1jE19AZgwceTo9-eccCRfseiO-4q4iVGPsMWxC5JZrL4/) - Lets do a few more rows together!
 1. ... Please feel free to add more...
 
