@@ -19,6 +19,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Issue Roundup 
 1. PR Roundup
+1. The DIG asks: is [this](https://github.com/Islandora/documentation/pull/1789) ready to go?
 1. ... Please feel free to add more...
 
 (Last 10 Minutes): Roundtable
