@@ -23,7 +23,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
         1. Issue queue
         1. [Features survey from last fall](https://islandora.ca/content/latest-survey-results-are) 
         1. [7.x/2.0.0 feature parity list](https://docs.google.com/spreadsheets/d/1jE19AZgwceTo9-eccCRfseiO-4q4iVGPsMWxC5JZrL4/edit?usp=sharing)
-        1. ICG report
+        1. [Islandora Collaboration Group: Report](https://docs.google.com/document/d/1oKwWs1QAjU7v3ZoMkrBtUK28Ip5_GtGF8ZVA3TYuHTQ/edit#heading=h.yjsysq31xd0y)
     1. determining sprint leader, timeframe, roles, etc.
 1. Issue Roundup 
     1. https://github.com/Islandora/documentation/issues/37
