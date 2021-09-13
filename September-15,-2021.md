@@ -17,7 +17,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. Issue Roundup (Note: [Backlog Sorting](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit#heading=h.o5jl4nbkbc8m))
+1. [Backlog Sorting](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit#heading=h.o5jl4nbkbc8m)
+1. Issue Roundup
 1. PR Roundup
 1. The DIG asks: is [this](https://github.com/Islandora/documentation/pull/1789) ready to go?
 1. The ICC/Leadership group asks: would you support [this proposal for resourcing the short-term Roadmap and sprint development](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit#heading=h.bzejmxquvxcn)?
