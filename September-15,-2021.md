@@ -2,7 +2,8 @@
 
 This meeting is held virtually via Zoom, with an open channel for chatter on Slack. Anyone is welcome to join. Here is the info:
 * Time: 1:00pm Eastern Time US (UTC-5)
-* Zoom link: https://zoom.us/j/97345581392
+* Zoom link: https://sfu.zoom.us/j/67637577881?pwd=LzFrNHQ4TFZxQVJvazd2WmZRclBQZz09
+    - Note this is not the regular Tech Call link, it's a one-time link created by mjordan
 * Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
    * Chair rota
       * Mark 
