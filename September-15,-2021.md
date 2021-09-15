@@ -14,7 +14,23 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Eli 
 
 ## Attendees
-* 
+
+* Melissa Anez
+* Mark Jordan
+* Seth Shaw
+* Alan Stanley
+* Kirsta Stapelfeldt
+* Jordan Dukart
+* Nat Ledchumykanthan 
+* Adam Vessey
+* Eli Zoller
+* Alexander O'Neil
+* Kyle Huynh
+* Kristina Spurgin
+* Drew Hales
+* Rosie Le Faive
+* Sarah Walden McGowan
+* Willow Gillingham
 
 ## Agenda
 
@@ -34,3 +50,28 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 (Last 10 Minutes): Roundtable
 
 ## Minutes
+
+Attendees
+
+1. [Islandora Issue Cleaning and Roadmap Development](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit#heading=h.o5jl4nbkbc8m)
+1. Issue Roundup
+   1. https://github.com/Islandora/documentation/issues/1896
+      - This will impact ISLE
+1. PR Roundup
+   1. https://github.com/Islandora/documentation/pull/1895
+   1. https://github.com/Islandora/documentation/pull/1897
+      - Eli will take a look.
+   1. https://github.com/Islandora/islandora_videojs/pull/53
+      - Needs to be tested and merged under 7.x workflow
+   1. https://github.com/Islandora/islandora/pull/849
+      - Mark will smoke test
+   1. https://github.com/Islandora/openseadragon/pull/37
+1. The DIG asks: is [this](https://github.com/Islandora/documentation/pull/1789) ready to go?
+   - DIG will discuss whether we want "actual release notes" and we'll go from there.
+1. The ICC/Leadership group asks: would you support [this proposal for resourcing the short-term Roadmap and sprint development](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit#heading=h.bzejmxquvxcn)?
+   - Question before the group: Is the group OK with Kirsta and Rosie spearheading the Github issue cleanup/grouping in prep for a sprint? Consensus was that this is an excellent way forward. Will also go before the TAG and other groups to get their feedback. Kirsta will circulate the document outlining how/why to close issues, and will coordinate with Jenna about using part of the upcoming Open Meeting. 
+1. Round table
+   - Adam reminded us that https://github.com/Islandora/islandora/pull/839 and https://github.com/Islandora/islandora/pull/840 are still open.
+   - Alan is doing a bunch of migrations and is hitting some interesting issues with scale.
+   - Alexander has been testing UTSC's Islandora Lite.
+   - Eli has been spending time with Fedora 5, around scaling F5. Is working with Fedora community to address.
