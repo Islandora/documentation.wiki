@@ -1,4 +1,4 @@
-If your bug report doesn’t include enough information, we may need to follow up with you, so take time to ensure that we can understand the issue you are experiencing. 
+The following info can help the community replicate and diagnose your issue better. 
 
 | Title (Goal)  | A short title                        |
 --------------- |------------------------------------                           |
