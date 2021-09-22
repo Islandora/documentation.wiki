@@ -43,6 +43,6 @@ https://github.com/Islandora/islandora/pull/839 - influence STOMP header message
 
 https://github.com/Islandora/islandora/pull/840 - makes use of 839 to add the header. Should be tested with 839. 840 contains 839. Jared will review 839 & 40.
 
-https://github.com/Islandora/islandora/pull/850
+https://github.com/Islandora/islandora/pull/850 - 
 https://github.com/Islandora/controlled_access_terms/pull/72
 https://github.com/Islandora/Alpaca/pull/80
