@@ -56,5 +56,5 @@ https://github.com/Islandora/Alpaca/pull/80 - name change. Failing a on PR (not 
 
 ### Proposal for Semantic Versioning
 
-[Proposal for Semantic Versioning from TAG](https://docs.google.com/document/d/1-QspwND2l-XsxLPUrAddpaqFcaTwBFiThZnliXnp0t0/edit) - Seth will send it out to community and review any feedback in this meeting next week. 
+[Proposal for Semantic Versioning from TAG](https://docs.google.com/document/d/1-QspwND2l-XsxLPUrAddpaqFcaTwBFiThZnliXnp0t0/edit) - Seth will send it out to community and review any feedback in this meeting next week. https://github.com/Islandora/controlled_access_terms/pull/72 needs to be on next week.
 
