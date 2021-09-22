@@ -41,7 +41,7 @@ Rosie will update new tickets with notes from the discussion - adding seems like
 
 https://github.com/Islandora/islandora/pull/839 - influence STOMP header messages. The only change to tokens is that they will have audience claim added to them. To test: pull down the PR, generate derivatives and index things in Fedora and Triplestore and ensure propagation is not broken. Shouldn't be any difference except for audience claim. 
 
-https://github.com/Islandora/islandora/pull/840 - makes use of 839 to add the header. Should be tested with 839. 
+https://github.com/Islandora/islandora/pull/840 - makes use of 839 to add the header. Should be tested with 839. 840 contains 839. Jared will review 839 & 40.
 
 https://github.com/Islandora/islandora/pull/850
 https://github.com/Islandora/controlled_access_terms/pull/72
