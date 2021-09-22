@@ -38,7 +38,11 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Minutes
 
+### Issue roundup
+
 Rosie will update new tickets with notes from the discussion - adding seems like a good idea, with warnings re: the stuff that doesn't work. We'd take this over rather than building the functionality from scratch. 
+
+### Pull request roundup
 
 https://github.com/Islandora/islandora/pull/839 - influence STOMP header messages. The only change to tokens is that they will have audience claim added to them. To test: pull down the PR, generate derivatives and index things in Fedora and Triplestore and ensure propagation is not broken. Shouldn't be any difference except for audience claim. 
 
@@ -50,4 +54,6 @@ https://github.com/Islandora/controlled_access_terms/pull/72 - from Jared per Se
 
 https://github.com/Islandora/Alpaca/pull/80 - name change. Failing a on PR (not push). Jared will look at it. 
 
-1. [Proposal for Semantic Versioning from TAG](https://docs.google.com/document/d/1-QspwND2l-XsxLPUrAddpaqFcaTwBFiThZnliXnp0t0/edit)
+### Proposal for Semantic Versioning
+
+[Proposal for Semantic Versioning from TAG](https://docs.google.com/document/d/1-QspwND2l-XsxLPUrAddpaqFcaTwBFiThZnliXnp0t0/edit)
