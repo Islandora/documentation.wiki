@@ -28,10 +28,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/controlled_access_terms/pull/72
     1. https://github.com/Islandora/Alpaca/pull/80
 
-1. Spring Planning!
+1. Sprint Planning!
     1. [Islandora Steps to Sprint](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit?usp=sharing)
-    2. [Revised Github Management Procedure](https://docs.google.com/document/d/1GJVl1VCm6opRtfWV5bc2Ii2MNapNFexpFqw1X0Ui0wE/edit?usp=sharing)
-
+    1. [Revised Github Management Procedure](https://docs.google.com/document/d/1GJVl1VCm6opRtfWV5bc2Ii2MNapNFexpFqw1X0Ui0wE/edit?usp=sharing)
+    1. [Proposal for Semantic Versioning from TAG](https://docs.google.com/document/d/1-QspwND2l-XsxLPUrAddpaqFcaTwBFiThZnliXnp0t0/edit)
 
 (Last 10 Minutes): Roundtable
 
@@ -43,6 +43,6 @@ https://github.com/Islandora/islandora/pull/839 - influence STOMP header message
 
 https://github.com/Islandora/islandora/pull/840 - makes use of 839 to add the header. Should be tested with 839. 840 contains 839. Jared will review 839 & 40.
 
-https://github.com/Islandora/islandora/pull/850 - 
+https://github.com/Islandora/islandora/pull/850 - fixes broken. Eli will test. 
 https://github.com/Islandora/controlled_access_terms/pull/72
 https://github.com/Islandora/Alpaca/pull/80
