@@ -36,3 +36,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 (Last 10 Minutes): Roundtable
 
 ## Minutes
+
+Updates in tickets.
