@@ -28,10 +28,11 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/controlled_access_terms/pull/72
     1. https://github.com/Islandora/Alpaca/pull/80
 
+1. [Proposal for Semantic Versioning from TAG](https://docs.google.com/document/d/1-QspwND2l-XsxLPUrAddpaqFcaTwBFiThZnliXnp0t0/edit)
 1. Sprint Planning!
     1. [Islandora Steps to Sprint](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit?usp=sharing)
     1. [Revised Github Management Procedure](https://docs.google.com/document/d/1GJVl1VCm6opRtfWV5bc2Ii2MNapNFexpFqw1X0Ui0wE/edit?usp=sharing)
-    1. [Proposal for Semantic Versioning from TAG](https://docs.google.com/document/d/1-QspwND2l-XsxLPUrAddpaqFcaTwBFiThZnliXnp0t0/edit)
+   
 
 (Last 10 Minutes): Roundtable
 
