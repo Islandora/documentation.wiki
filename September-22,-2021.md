@@ -7,10 +7,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
    * Chair rota
       * Mark 
       * Melissa 
-      * Danny 🪑
+      * Eli 🪑
+      * Danny 
       * Rosie
       * Seth 
-      * Eli 
 
 ## Attendees
 * Seth, Kirsta, Willow, Eli, Drew, Alex, Jordan, Melissa, Nat, Adam
