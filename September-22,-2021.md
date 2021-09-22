@@ -38,3 +38,11 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Minutes
 
 Rosie will update new tickets with notes from the discussion - adding seems like a good idea, with warnings re: the stuff that doesn't work. We'd take this over rather than building the functionality from scratch. 
+
+https://github.com/Islandora/islandora/pull/839 - influence STOMP header messages. The only change to tokens is that they will have audience claim added to them. To test: pull down the PR, generate derivatives and index things in Fedora and Triplestore and ensure propagation is not broken. Shouldn't be any difference except for audience claim. 
+
+https://github.com/Islandora/islandora/pull/840 - makes use of 839 to add the header. Should be tested with 839. 
+
+https://github.com/Islandora/islandora/pull/850
+https://github.com/Islandora/controlled_access_terms/pull/72
+https://github.com/Islandora/Alpaca/pull/80
