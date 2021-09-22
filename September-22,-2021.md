@@ -37,4 +37,4 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Minutes
 
-Updates in tickets.
+Rosie will update new tickets with notes from the discussion - adding seems like a good idea, with warnings re: the stuff that doesn't work. We'd take this over rather than building the functionality from scratch. 
