@@ -48,4 +48,4 @@ https://github.com/Islandora/islandora/pull/850 - fixes broken thing. Eli will t
 
 https://github.com/Islandora/controlled_access_terms/pull/72 - from Jared per Seth's request. Can't use with older version with JSON-LD. Implicates semantic versioning document. (format is Major.Minor.Bugfix)
 
-https://github.com/Islandora/Alpaca/pull/80
+https://github.com/Islandora/Alpaca/pull/80 - name change. Failing a on PR (not push). Jared will look at it. 
