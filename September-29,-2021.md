@@ -61,7 +61,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * https://github.com/Islandora/documentation/issues/1225 
 * https://github.com/Islandora/documentation/issues/1219 
 * https://github.com/Islandora/documentation/issues/1213 
-* https://github.com/Islandora/documentation/issues/1209 
 * https://github.com/Islandora/documentation/issues/1317 
 * https://github.com/Islandora/documentation/issues/1427 
 
