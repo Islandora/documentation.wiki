@@ -5,6 +5,8 @@
 | Story         | "As a [xxx] I want to [xxx] because/so that [xxxx]. (Read more about user stories from [Wikipedia](http://en.wikipedia.org/wiki/User_story).)
 
 Here is a [sample use case from the Islandora Github Repository](https://github.com/Islandora/documentation/issues/769)
+Here is a [link you can use to view all active use cases in the Islandora Github Documentation Repository[(https://github.com/Islandora/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22use+case%22)
+When you're ready you can [submit your use case to the repository](https://github.com/Islandora/documentation/issues/new)
 
 ***
 
