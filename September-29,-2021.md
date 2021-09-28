@@ -23,6 +23,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Status of Repository cleanup based on [Revised Github Issue Management](https://docs.google.com/document/d/1GJVl1VCm6opRtfWV5bc2Ii2MNapNFexpFqw1X0Ui0wE/edit)document (KS: Complete)
 1. Continuing with repository cleanup (picking up from the Islandora Open Meeting [the sprint proposal document](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit?usp=sharing))
 1. Terms of reference review - adding a role for somebody to update SSL certificates every six months on future.islandora.ca?
+1. Update this [newly visible page](https://islandora.github.io/documentation/contributing/releasing-islandora/)given the move to semantic versioning.
 
 (Last 10 Minutes): Roundtable
 
