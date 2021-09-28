@@ -21,7 +21,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. PR Roundup
 1. Feedback on [Semantic Versioning Proposal](https://docs.google.com/document/d/1-QspwND2l-XsxLPUrAddpaqFcaTwBFiThZnliXnp0t0/edit) & addressing [Pull 72 from last week](https://github.com/Islandora/controlled_access_terms/pull/72)
 1. Status of Repository cleanup based on [Revised Github Issue Management](https://docs.google.com/document/d/1GJVl1VCm6opRtfWV5bc2Ii2MNapNFexpFqw1X0Ui0wE/edit)document (KS: Complete)
-1. Continuing with repository cleanup (picking up from the Islandora Open Meeting [the sprint proposal document](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit?usp=sharing))
+1. Continuing with repository cleanup (can we label [unlabelled issues](https://github.com/Islandora/documentation/issues?q=is%3Aopen+is%3Aissue+no%3Alabel))? 
+1. Moving forward with issue cleanup - best approach?
 1. Terms of reference review - adding a role for somebody to update SSL certificates every six months on future.islandora.ca?
 1. Update this [newly visible page](https://islandora.github.io/documentation/contributing/releasing-islandora/)given the move to semantic versioning.
 
