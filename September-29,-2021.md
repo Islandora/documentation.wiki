@@ -17,8 +17,13 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. Issue Roundup 
+1. Issue Roundup
+   1. https://github.com/Islandora-Devops/islandora-playbook/pull/201
+   1. https://github.com/Islandora/documentation/issues/1902
+   1. https://github.com/Islandora/documentation/issues/1903
 1. PR Roundup
+   1. https://github.com/Islandora/documentation/issues/1900
+   1. https://github.com/Islandora-Devops/islandora-playbook/pull/201
 1. Feedback on [Semantic Versioning Proposal](https://docs.google.com/document/d/1-QspwND2l-XsxLPUrAddpaqFcaTwBFiThZnliXnp0t0/edit) & addressing [Pull 72 from last week](https://github.com/Islandora/controlled_access_terms/pull/72)
 1. Status of Repository cleanup based on [Revised Github Issue Management](https://docs.google.com/document/d/1GJVl1VCm6opRtfWV5bc2Ii2MNapNFexpFqw1X0Ui0wE/edit)document (KS: Complete)
 1. Continuing with repository cleanup (can we label [unlabelled issues](https://github.com/Islandora/documentation/issues?q=is%3Aopen+is%3Aissue+no%3Alabel))? 
