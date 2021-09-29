@@ -30,6 +30,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Moving forward with issue cleanup - best approach?
 1. Terms of reference review - adding a role for somebody to update SSL certificates every six months on future.islandora.ca?
 1. Update this [newly visible page](https://islandora.github.io/documentation/contributing/releasing-islandora/)given the move to semantic versioning.
+1. Islandora 7.x JIRA needs move. Volunteers for set-up and maintenance tasks?
 
 (Last 10 Minutes): Roundtable
 
