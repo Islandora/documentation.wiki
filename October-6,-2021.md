@@ -17,6 +17,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
+1. Update on Branches/Versioning changes
+    1. New branches cut for all github.com/Islandora code (not including islandora_ci, documentation)
+    1. How to update playbook and ISLE
+    1. How to version things in Islandora-Devops
 1. Issue Roundup 
     1. Do we need `composer.lock` files in our code repos? https://github.com/Islandora/Crayfish/pull/129
     1. Rogue issue on islandora-sandbox: https://github.com/Islandora-Devops/islandora-sandbox/issues/3
