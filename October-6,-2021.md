@@ -18,6 +18,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Agenda
 
 1. Issue Roundup 
+    1. Do we need `composer.lock` files in our code repos? https://github.com/Islandora/Crayfish/pull/129
 1. PR Roundup
 1. [Historical Issue Cleanup](https://github.com/Islandora/documentation/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
 
