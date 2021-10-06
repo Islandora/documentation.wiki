@@ -69,7 +69,7 @@ This is also an installation profile, but it is not being used. Should be moved 
 
 Movement towards looking at Islandora as something that can be installed in any Drupal site without this building up of dependencies. Supporting this use case is important. 
 
-1. How to version things in Islandora-Devops
+1. How to version things in Islandora-Devops/Playbook/ISLE
 
 We don't need to bump things to 2.0 because they are not Drupal modules. Seth assumes that we want to use the same semantic versioning approach. Alex points to the fact that some release tags already exist. Rosie points out that semantic versioning's goals may not map accurately to the goals of Islandora-Devops. For microservices, semver makes sense. How do we translate the concept of an API to this context. What is the best practice for how we go about making changes, and when that happens?
 
@@ -77,8 +77,8 @@ Should we tag with the same version as the 'core Islandora modules' - Islandora 
 
 Jordan offers the following white paper on the subject: https://conferences.computer.org/icsme/pdfs/SCAM2020-CdP3rS7mSlqVWzF3cXW7H/924800a227/924800a227.pdf 
 
-1. New branches cut for all github.com/Islandora code (not including islandora_ci, documentation)
-    1. How to update playbook and ISLE
+
+
 
 1. Issue Roundup 
     1. Do we need `composer.lock` files in our code repos? https://github.com/Islandora/documentation/issues/1908 & https://github.com/Islandora/Crayfish/pull/129
