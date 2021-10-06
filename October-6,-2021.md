@@ -114,6 +114,7 @@ Not controversial, but somebody should test and merge. Any volunteers? Mark Jord
 1. [Historical Issue Cleanup](https://github.com/Islandora/documentation/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
 
 #30 - good research in the ticket. Should we leave with help wanted tag? Discussion on the ticket. 
+#37 - Need a use case. It does not get the alias in the JSON-LD.
 
 1. [Islandora Awesome List](https://github.com/digitalutsc/islandora_awesome/blob/master/README.md) - deferred to next week as there is limited time. 
 
