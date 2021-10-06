@@ -71,7 +71,7 @@ Movement towards looking at Islandora as something that can be installed in any 
 
 1. How to version things in Islandora-Devops
 
-We don't need to bump things to 2.0 because they are not Drupal modules. Seth assumes that we want to use the same semantic versioning approach. Alex points to the fact that some release tags already exist. 
+We don't need to bump things to 2.0 because they are not Drupal modules. Seth assumes that we want to use the same semantic versioning approach. Alex points to the fact that some release tags already exist. Rosie points out that semantic versioning's goals may not map accurately to the goals of Islandora-Devops. For microservices, semver makes sense. How do we translate the concept of an API to this context. What is the best practice for how we go about making changes, and when that happens?
 
 1. New branches cut for all github.com/Islandora code (not including islandora_ci, documentation)
     1. How to update playbook and ISLE
