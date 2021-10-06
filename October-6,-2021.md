@@ -24,7 +24,13 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Issue Roundup 
     1. Do we need `composer.lock` files in our code repos? https://github.com/Islandora/Crayfish/pull/129
     1. Rogue issue on islandora-sandbox: https://github.com/Islandora-Devops/islandora-sandbox/issues/3
+    1. https://github.com/Islandora/documentation/issues/1906
+    1. https://github.com/Islandora/documentation/issues/1907
+    1. https://github.com/Islandora/documentation/issues/1908
+    1. https://github.com/Islandora/documentation/issues/1909
 1. PR Roundup
+    1. https://github.com/Islandora/islandora_defaults/pull/55
+    1. https://github.com/Islandora/islandora_defaults/pull/56
 1. [Historical Issue Cleanup](https://github.com/Islandora/documentation/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
 
 (Last 10 Minutes): Roundtable
