@@ -67,7 +67,11 @@ Seems to be Alex and Danny - try to have a general composer that would accept an
 
 This is also an installation profile, but it is not being used. Should be moved to deprecated for now (same as above).
 
+Movement towards looking at Islandora as something that can be installed in any Drupal site without this building up of dependencies. Supporting this use case is important. 
+
 1. How to version things in Islandora-Devops
+
+We don't need to bump things to 2.0 because they are not Drupal modules. Seth assumes that we want to use the same semantic versioning approach. Alex points to the fact that some release tags already exist. 
 
 1. New branches cut for all github.com/Islandora code (not including islandora_ci, documentation)
     1. How to update playbook and ISLE
