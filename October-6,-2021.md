@@ -52,8 +52,17 @@ You can [review the spreadsheet to see the status on this work](https://docs.goo
 Possibly used in some deployments, unclear if it was a replacement for Carapace. Review who has committed to it. Danny and Don. Discussion here of how we ask questions about what we should be doing. 
 
 - https://github.com/Islandora-Devops/islandora_install_profile_demo
+
+Also Danny and Don work. 
+
 - https://github.com/Islandora-Devops/islandora_base_theme
+
+Also Danny and Don. Alex made a commit in May, but doesn't recall. Discuss about how to handle this when it is incomplete. State of the work is unclear.
+
 - https://github.com/Islandora-Devops/islandora-project
+
+Seems to be Alex and Danny - try to have a general composer that would accept an installation profile, but relies on unsupported technologies. We should move this to deprecated. 
+
 - https://github.com/Islandora-Devops/islandora_profile
 
 1. How to version things in Islandora-Devops
