@@ -61,9 +61,11 @@ Also Danny and Don. Alex made a commit in May, but doesn't recall. Discuss about
 
 - https://github.com/Islandora-Devops/islandora-project
 
-Seems to be Alex and Danny - try to have a general composer that would accept an installation profile, but relies on unsupported technologies. We should move this to deprecated. 
+Seems to be Alex and Danny - try to have a general composer that would accept an installation profile, but relies on unsupported technologies. We should move this to deprecated for now, and then a unified composer project could be started anew later on. 
 
 - https://github.com/Islandora-Devops/islandora_profile
+
+This is also an installation profile, but it is not being used. Should be moved to deprecated for now (same as above).
 
 1. How to version things in Islandora-Devops
 
