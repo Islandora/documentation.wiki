@@ -21,6 +21,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. New branches cut for all github.com/Islandora code (not including islandora_ci, documentation)
     1. How to update playbook and ISLE
     1. How to version things in Islandora-Devops
+        1. Are all of these still in use, or do some need to be deprecated?
+            - https://github.com/Islandora-Devops/islandora_starter_theme
+            - https://github.com/Islandora-Devops/islandora_install_profile_demo
+            - https://github.com/Islandora-Devops/islandora_base_theme
+            - https://github.com/Islandora-Devops/islandora-project
+            - https://github.com/Islandora-Devops/islandora_profile
 1. Issue Roundup 
     1. Do we need `composer.lock` files in our code repos? https://github.com/Islandora/Crayfish/pull/129
     1. Rogue issue on islandora-sandbox: https://github.com/Islandora-Devops/islandora-sandbox/issues/3
