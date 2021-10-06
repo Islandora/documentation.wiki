@@ -43,16 +43,24 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Update on Branches/Versioning changes (https://github.com/Islandora/documentation/issues/1907)
 Rosie, Seth, and Bethany made a strong start to operationalize the plan for Semantic versioning, but there are a few ongoing questions.
+You can [review the spreadsheet to see the status on this work](https://docs.google.com/spreadsheets/d/1rC9EVXIxZQIUxGgquCytlDFUoZgCnow0uuxfBiRGC5s/edit#gid=0)
     
+1. Are all of these still in use, or do some need to be deprecated?
+
+- https://github.com/Islandora-Devops/islandora_starter_theme
+
+Possibly used in some deployments, unclear if it was a replacement for Carapace. Review who has committed to it. Danny and Don. Discussion here of how we ask questions about what we should be doing. 
+
+- https://github.com/Islandora-Devops/islandora_install_profile_demo
+- https://github.com/Islandora-Devops/islandora_base_theme
+- https://github.com/Islandora-Devops/islandora-project
+- https://github.com/Islandora-Devops/islandora_profile
+
+1. How to version things in Islandora-Devops
+
 1. New branches cut for all github.com/Islandora code (not including islandora_ci, documentation)
     1. How to update playbook and ISLE
-        1. Are all of these still in use, or do some need to be deprecated?
-            - https://github.com/Islandora-Devops/islandora_starter_theme
-            - https://github.com/Islandora-Devops/islandora_install_profile_demo
-            - https://github.com/Islandora-Devops/islandora_base_theme
-            - https://github.com/Islandora-Devops/islandora-project
-            - https://github.com/Islandora-Devops/islandora_profile
-    1. How to version things in Islandora-Devops
+
 1. Issue Roundup 
     1. Do we need `composer.lock` files in our code repos? https://github.com/Islandora/documentation/issues/1908 & https://github.com/Islandora/Crayfish/pull/129
     1. Rogue issue on islandora-sandbox: https://github.com/Islandora-Devops/islandora-sandbox/issues/3
