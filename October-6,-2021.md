@@ -32,6 +32,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/islandora_defaults/pull/55
     1. https://github.com/Islandora/islandora_defaults/pull/56
 1. [Historical Issue Cleanup](https://github.com/Islandora/documentation/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
+1. [Islandora Awesome List (and repo)](https://github.com/digitalutsc/islandora_awesome/blob/master/README.md)
 
 (Last 10 Minutes): Roundtable
 
