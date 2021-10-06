@@ -112,6 +112,6 @@ A lot of these branches have requirements for what allows things to be pushed an
 Not controversial, but somebody should test and merge. Any volunteers? Mark Jordan will test.  
 
 1. [Historical Issue Cleanup](https://github.com/Islandora/documentation/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
-1. [Islandora Awesome List](https://github.com/digitalutsc/islandora_awesome/blob/master/README.md)
+1. [Islandora Awesome List](https://github.com/digitalutsc/islandora_awesome/blob/master/README.md) - deferred to next week as there is limited time. 
 
 (Last 10 Minutes): Roundtable
