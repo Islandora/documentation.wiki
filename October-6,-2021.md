@@ -77,7 +77,9 @@ Should we tag with the same version as the 'core Islandora modules' - Islandora 
 
 Jordan offers the following white paper on the subject: https://conferences.computer.org/icsme/pdfs/SCAM2020-CdP3rS7mSlqVWzF3cXW7H/924800a227/924800a227.pdf 
 
+We need pull requests to bump versions in DevOps - we are not doing branch changes, but we are doing PRs to point things to the correct new branch of the code. 
 
+Add to Agenda Next Week - **continue discussion about how to version Devops/ISLE/Playbook. For now, we are not doing branch management until this is sorted. **
 
 
 1. Issue Roundup 
