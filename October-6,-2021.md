@@ -13,7 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Danny
 
 ## Attendees
-* Seth Shaw, Kirsta Stapelfeldt, Drew Heles, Jared Whiklo, Jordan Dukart, Kristina Spurgin, Melissa Anez, Mark Jordan, Nat Kanthan, Rosie Le Faive. 
+* Seth Shaw, Kirsta Stapelfeldt (Notes), Drew Heles, Jared Whiklo, Jordan Dukart, Kristina Spurgin, Melissa Anez, Mark Jordan, Nat Kanthan, Rosie Le Faive, Adam, Alex O'Neill
 
 ## Agenda
 
@@ -40,3 +40,25 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 (Last 10 Minutes): Roundtable
 
 ## Minutes
+
+1. Update on Branches/Versioning changes (https://github.com/Islandora/documentation/issues/1907)
+    1. New branches cut for all github.com/Islandora code (not including islandora_ci, documentation)
+    1. How to update playbook and ISLE
+        1. Are all of these still in use, or do some need to be deprecated?
+            - https://github.com/Islandora-Devops/islandora_starter_theme
+            - https://github.com/Islandora-Devops/islandora_install_profile_demo
+            - https://github.com/Islandora-Devops/islandora_base_theme
+            - https://github.com/Islandora-Devops/islandora-project
+            - https://github.com/Islandora-Devops/islandora_profile
+    1. How to version things in Islandora-Devops
+1. Issue Roundup 
+    1. Do we need `composer.lock` files in our code repos? https://github.com/Islandora/documentation/issues/1908 & https://github.com/Islandora/Crayfish/pull/129
+    1. Rogue issue on islandora-sandbox: https://github.com/Islandora-Devops/islandora-sandbox/issues/3
+    1. FITS Media Type RDF Mappings: https://github.com/Islandora/documentation/issues/1906 (https://github.com/Islandora/islandora_defaults/pull/55)
+    1. Github config: Require checks on chullo? https://github.com/Islandora/documentation/issues/1909
+1. PR Roundup
+    1. Add taxonomy manager as required module for OOTB experience: https://github.com/Islandora/islandora_defaults/pull/56
+1. [Historical Issue Cleanup](https://github.com/Islandora/documentation/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
+1. [Islandora Awesome List](https://github.com/digitalutsc/islandora_awesome/blob/master/README.md)
+
+(Last 10 Minutes): Roundtable
