@@ -79,7 +79,7 @@ Jordan offers the following white paper on the subject: https://conferences.comp
 
 We need pull requests to bump versions in DevOps - we are not doing branch changes, but we are doing PRs to point things to the correct new branch of the code. 
 
-Add to Agenda Next Week - **continue discussion about how to version Devops/ISLE/Playbook. For now, we are not doing branch management until this is sorted. **
+**Add to Agenda Next Week** - continue discussion about how to version Devops/ISLE/Playbook. For now, we are not doing branch management until this is sorted. 
 
 
 1. Issue Roundup 
