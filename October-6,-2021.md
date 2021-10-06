@@ -13,7 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Danny
 
 ## Attendees
-* 
+* Seth Shaw, Kirsta Stapelfeldt, Drew Heles, Jared Whiklo, Jordan Dukart, Kristina Spurgin, Melissa Anez, Mark Jordan, Nat Kanthan, Rosie Le Faive. 
 
 ## Agenda
 
