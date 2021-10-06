@@ -83,7 +83,6 @@ Kristina: People seem to disagree how to handle semver when changes are test, do
 
 **Add to Agenda Next Week** - continue discussion about how to version Devops/ISLE/Playbook. For now, we are not doing branch management until this is sorted. 
 
-
 1. Issue Roundup 
     1. Do we need `composer.lock` files in our code repos? https://github.com/Islandora/documentation/issues/1908 & https://github.com/Islandora/Crayfish/pull/129
 
@@ -100,9 +99,18 @@ Local sandbox has an issue on it. Nobody who uses the sandbox is on the call. Ma
 We need readme descriptions that will put deployment methods into context. Mark Jordan or Rosie will write back on the issue to clarify what it is supposed to be for.
 
     1. FITS Media Type RDF Mappings: https://github.com/Islandora/documentation/issues/1906 (https://github.com/Islandora/islandora_defaults/pull/55)
-    1. Github config: Require checks on chullo? https://github.com/Islandora/documentation/issues/1909
+
+There are no FITS Media Type RDF Mappings which slows down queue processing and doesn't put RDF in Fedora for FITS. There is a PR to fix it, but there is an issue (Seth put a comment). This PR presumes that we require RobLib Islandora FITS module, which we currently do not require for Islandora Defaults. Waiting to hear a reply from Danny. **Should be added to agenda next week.**
+
+1. Github config: Require checks on chullo? https://github.com/Islandora/documentation/issues/1909
+
+A lot of these branches have requirements for what allows things to be pushed and whether we can push a PR on a branch. Chullo requires status checks in the past, but doesn't say what checks we need to do. It's turned on, but ineffective, as we're not listing things that need to be checked. Were these intentionally removed, or just not added? Rosie will ping Danny on ticket. We suspect it was just missed, but it might also be known to be broken. 
+
 1. PR Roundup
     1. Add taxonomy manager as required module for OOTB experience: https://github.com/Islandora/islandora_defaults/pull/56
+
+Not controversial, but somebody should test and merge. Any volunteers? Mark Jordan will test.  
+
 1. [Historical Issue Cleanup](https://github.com/Islandora/documentation/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
 1. [Islandora Awesome List](https://github.com/digitalutsc/islandora_awesome/blob/master/README.md)
 
