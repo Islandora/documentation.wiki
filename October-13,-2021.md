@@ -19,7 +19,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Issue Roundup 
 1. PR Roundup
-1. [Islandora Awesome List (and repo)](https://github.com/digitalutsc/islandora_awesome/blob/master/README.md)
+1. 
 
 (Last 10 Minutes): Roundtable
 
