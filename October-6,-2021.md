@@ -13,7 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Danny
 
 ## Attendees
-* Seth Shaw, Kirsta Stapelfeldt (Notes), Drew Heles, Jared Whiklo, Jordan Dukart, Kristina Spurgin, Melissa Anez, Mark Jordan, Nat Kanthan, Rosie Le Faive, Adam, Alex O'Neill, Brandon Weigel
+* Seth Shaw, Kirsta Stapelfeldt (Notes), Drew Heles, Jared Whiklo, Jordan Dukart, Kristina Spurgin, Melissa Anez, Mark Jordan, Nat Kanthan, Rosie Le Faive, Adam V., Alex O'Neill, Brandon Weigel, Kyle Huynh
 
 ## Agenda
 
@@ -42,7 +42,9 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 ## Minutes
 
 1. Update on Branches/Versioning changes (https://github.com/Islandora/documentation/issues/1907)
-    1. New branches cut for all github.com/Islandora code (not including islandora_ci, documentation)
+Rosie, Seth, and Bethany made a strong start to operationalize the plan for Semantic versioning, but there are a few ongoing questions.
+    
+1. New branches cut for all github.com/Islandora code (not including islandora_ci, documentation)
     1. How to update playbook and ISLE
         1. Are all of these still in use, or do some need to be deprecated?
             - https://github.com/Islandora-Devops/islandora_starter_theme
