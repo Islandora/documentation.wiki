@@ -89,9 +89,16 @@ Kristina: People seem to disagree how to handle semver when changes are test, do
 
 There are ways of automatically bumping the composer.lock files, notes Adam. Crayfish is required by Crayfish, or Crayfish-commons. Seth agrees that we keep composer.lock with Crayfish specifically. Crayfish Commons needs to live alongside a Drupal installation, so would prefer not to have to rely on composer.lock on Crayfish commons. Crayfish is a collection of things. The installation process installs multiple things (Homarus, etc.) and they are all separate. If you go into the individual vendor directories, they all install Crayfish, but we need to install different versions since some are on Symphony, and some are on Silex. 
 
-Rosie asks if the pull request as authored is the 'right' way of doing this. Rosie asks: Can I modify the composer.lock file in order to modify it to point to semantic versioning. Need to find composer flags. DGI has had this problem, and is willing to work through this on Slack. 
+Rosie asks if the pull request as authored is the 'right' way of doing this. Rosie asks: Can I modify the composer.lock file in order to modify it to point to semantic versioning. Need to find correct composer flags. DGI has had this problem, and is willing to work through this on Slack. Should we look at the APIs for microservices and identify testing gaps? Trade off - It's fine until a minor version release version breaks things. It's potentially a larger problem depending on where other lock files exist. What should we do with this proposal?
+
+Seth: Because tests pass, he would do it. Could somebody second it or smoke test it? (Pull these changes and make sure the derivatives get made). Jordan suggests we accept automatic bumps and push off this issue - he will work with Rosie over slack. 
 
     1. Rogue issue on islandora-sandbox: https://github.com/Islandora-Devops/islandora-sandbox/issues/3
+
+Local sandbox has an issue on it. Nobody who uses the sandbox is on the call. May want to open this issue on the official issues list so it gets more eyes on it. 
+
+We need readme descriptions that will put deployment methods into context. Mark Jordan or Rosie will write back on the issue to clarify what it is supposed to be for.
+
     1. FITS Media Type RDF Mappings: https://github.com/Islandora/documentation/issues/1906 (https://github.com/Islandora/islandora_defaults/pull/55)
     1. Github config: Require checks on chullo? https://github.com/Islandora/documentation/issues/1909
 1. PR Roundup
