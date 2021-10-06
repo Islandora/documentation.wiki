@@ -77,13 +77,18 @@ Should we tag with the same version as the 'core Islandora modules' - Islandora 
 
 Jordan offers the following white paper on the subject: https://conferences.computer.org/icsme/pdfs/SCAM2020-CdP3rS7mSlqVWzF3cXW7H/924800a227/924800a227.pdf 
 
-We need pull requests to bump versions in DevOps - we are not doing branch changes, but we are doing PRs to point things to the correct new branch of the code. 
+**Decision:** We need pull requests to bump versions in DevOps - we are not doing branch changes, but we are doing PRs to point things to the correct new branch of the code. 
+
+Kristina: People seem to disagree how to handle semver when changes are test, documentation (build from code), or refactoring only. Not sure if that's really relevant here, but it's a tangle I've ventured into trying to understand best practices on (still not clear to me)
 
 **Add to Agenda Next Week** - continue discussion about how to version Devops/ISLE/Playbook. For now, we are not doing branch management until this is sorted. 
 
 
 1. Issue Roundup 
     1. Do we need `composer.lock` files in our code repos? https://github.com/Islandora/documentation/issues/1908 & https://github.com/Islandora/Crayfish/pull/129
+
+As it stands, the composer lock file 
+
     1. Rogue issue on islandora-sandbox: https://github.com/Islandora-Devops/islandora-sandbox/issues/3
     1. FITS Media Type RDF Mappings: https://github.com/Islandora/documentation/issues/1906 (https://github.com/Islandora/islandora_defaults/pull/55)
     1. Github config: Require checks on chullo? https://github.com/Islandora/documentation/issues/1909
