@@ -19,6 +19,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Announcement: Ansible roles are in [Islandora Deprecated](https://github.com/orgs/islandora-deprecated/repositories?q=ansible&type=&language=&sort=). 
 1. Proofread: https://docs.google.com/document/d/1E7jf-MuKo_z4GLKxC25idS9qB8nlCo3DmZ2LZGAxw5o/edit
+1. Semantic versioning Islandora releases when, why & how.
 1. Issue Roundup 
 1. PR Roundup
 1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0)
