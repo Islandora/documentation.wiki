@@ -66,6 +66,9 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 
 1. Proofread: https://docs.google.com/document/d/1E7jf-MuKo_z4GLKxC25idS9qB8nlCo3DmZ2LZGAxw5o/edit
+
+* Thanks to Rosie for putting together. All will comment. What do we do re: ISLE? We need to test on ISLE. Rosie will send it out with an acknowledgement that installation instructions will be forthcoming. 
+
 1. Semantic versioning Islandora releases when, why & how.
 1. Issue Roundup 
    no new
