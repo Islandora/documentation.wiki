@@ -80,19 +80,14 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. What are workflows around releases that ensure testing, RCs, documentation, etc.
 1. Drupal.org - when and how?
 
-1. PR Roundup
+### Pull Requests
 
-   i. https://github.com/Islandora/documentation/pull/1911
-
-   ii. https://github.com/Islandora/documentation/pull/1912
-
-   iii. https://github.com/Islandora-Devops/isle-dc/pull/185
-
-   iv. https://github.com/Islandora-Devops/islandora-playbook/pull/203
-
-   v. https://github.com/Islandora-Devops/islandora-playbook/pull/204
-
-   vi. https://github.com/Islandora-Devops/isle-dc/pull/186
+i. https://github.com/Islandora/documentation/pull/1911
+ii. https://github.com/Islandora/documentation/pull/1912
+iii. https://github.com/Islandora-Devops/isle-dc/pull/185
+iv. https://github.com/Islandora-Devops/islandora-playbook/pull/203
+v. https://github.com/Islandora-Devops/islandora-playbook/pull/204
+vi. https://github.com/Islandora-Devops/isle-dc/pull/186
 
 
-1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0)
+Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0)
