@@ -42,3 +42,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 (Last 10 Minutes): Roundtable
 
 ## Minutes
+
+1. Announcement: Ansible roles are in [Islandora Deprecated](https://github.com/orgs/islandora-deprecated/repositories?q=ansible&type=&language=&sort=). 
+
+* Feedback that we should provide better announcements to the community over changes like this. 
+* Nick Ruest concerned about open pull requests and the Git history, but unclear about whether or not this actually happens in deprecated.  
