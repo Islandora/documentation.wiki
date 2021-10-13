@@ -86,13 +86,14 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * https://github.com/Islandora/documentation/pull/1912 - Seth provided a review and feedback. Some of what we discussed could feed into making this document even better. We can have some discussion on how to release in this PR, or it could be a new PR.
 
-* https://github.com/Islandora-Devops/isle-dc/pull/185 - no hands up for review on this? Seth has done manual updates of this kind, so he knows it would be useful in production. Bethany notes that having 'how to test' would be useful in the PR. Seth will comment back asking for steps to test. 
+* https://github.com/Islandora-Devops/isle-dc/pull/185 - no hands up for review on this? Seth has done manual updates of this kind, so he knows it would be useful in production. Bethany notes that having 'how to test' would be useful in the PR. Seth will comment back asking for steps to test. Do we have the PR template on ISLE-DC? Bethany will make sure the PR template gets to this repo. 
+
+* https://github.com/Islandora-Devops/isle-dc/pull/186 - Don fixed some warnings that appear, but unclear how to reproduce the errors (and confirm that they are no longer there). Seth is asking for testing instructions. 
 
 * https://github.com/Islandora-Devops/islandora-playbook/pull/203
 
 * https://github.com/Islandora-Devops/islandora-playbook/pull/204
 
-* https://github.com/Islandora-Devops/isle-dc/pull/186
 
 
 Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0)
