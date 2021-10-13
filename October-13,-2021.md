@@ -86,9 +86,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * https://github.com/Islandora/documentation/pull/1912 - Seth provided a review and feedback. Some of what we discussed could feed into making this document even better. We can have some discussion on how to release in this PR, or it could be a new PR.
 
-* https://github.com/Islandora-Devops/isle-dc/pull/185
+* https://github.com/Islandora-Devops/isle-dc/pull/185 - no hands up for review on this? Seth has done manual updates of this kind, so he knows it would be useful in production. Bethany notes that having 'how to test' would be useful in the PR. Seth will comment back asking for steps to test. 
+
 * https://github.com/Islandora-Devops/islandora-playbook/pull/203
+
 * https://github.com/Islandora-Devops/islandora-playbook/pull/204
+
 * https://github.com/Islandora-Devops/isle-dc/pull/186
 
 
