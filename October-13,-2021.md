@@ -90,7 +90,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * https://github.com/Islandora-Devops/isle-dc/pull/186 - Don fixed some warnings that appear, but unclear how to reproduce the errors (and confirm that they are no longer there). Seth is asking for testing instructions. 
 
-* https://github.com/Islandora-Devops/islandora-playbook/pull/203
+* https://github.com/Islandora-Devops/islandora-playbook/pull/203 - documentation of the deprecation of the Islandora 8 box. Eli just merged. 
 
 * https://github.com/Islandora-Devops/islandora-playbook/pull/204
 
