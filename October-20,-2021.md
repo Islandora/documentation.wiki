@@ -19,8 +19,14 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Issue Roundup 
 1. PR Roundup
-1. ... Please feel free to add more...
+1. Proposal for new section of the agenda "Topics Roster" (see below) - select topic for today? populate with additional topics? 
+1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 
-(Last 10 Minutes): Roundtable
+## Topics Roster
+
+* Who are current maintainers
+* What are workflows around releases that ensure testing, RCs, documentation, etc.
+* Drupal.org - when and how?
+* From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
 
 ## Minutes
