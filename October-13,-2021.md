@@ -95,6 +95,4 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * https://github.com/Islandora-Devops/islandora-playbook/pull/204 - Jared will review. Fixes the large pull. Rosie tested it but can't merge it. 
 
-
-
-Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0)
+* For next time: Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
