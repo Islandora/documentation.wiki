@@ -84,7 +84,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * https://github.com/Islandora/documentation/pull/1911 - are we no longer doing base box? Does anybody want to maintain it? Eli says it's not hard to do. What are we going to provide people? If we are going to say to people you can spin up an Islandora out-of-the box with playbook then we need to do this, but we're in a quandary because Danny is the only one with access. Are we committing to maintaining it into the future? Put this on hold until we've had these discussions. Jared says that ISLE is where this shines, and where Ansible is harder. ISLE works on Windows. Alex says it's correct to not have the default behaviour of Ansible should not require a virtual box. If we did want to distribute a base box, we could distribute is as a Virtual Box image instead of making people use vagrant, meaning that Rosie's PR still holds water. Eli will review. 
 
-* https://github.com/Islandora/documentation/pull/1912 - Seth provided a review and feedback. Some of what we discussed could feed into making this document even better. 
+* https://github.com/Islandora/documentation/pull/1912 - Seth provided a review and feedback. Some of what we discussed could feed into making this document even better. We can have some discussion on how to release in this PR, or it could be a new PR.
 
 * https://github.com/Islandora-Devops/isle-dc/pull/185
 * https://github.com/Islandora-Devops/islandora-playbook/pull/203
