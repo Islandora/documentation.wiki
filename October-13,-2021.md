@@ -79,6 +79,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Who are current maintainers
 1. What are workflows around releases that ensure testing, RCs, documentation, etc.
 1. Drupal.org - when and how?
+1. From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102 
 
 ### Pull Requests
 
@@ -92,7 +93,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * https://github.com/Islandora-Devops/islandora-playbook/pull/203 - documentation of the deprecation of the Islandora 8 box. Eli just merged. 
 
-* https://github.com/Islandora-Devops/islandora-playbook/pull/204
+* https://github.com/Islandora-Devops/islandora-playbook/pull/204 - Jared will review. Fixes the large pull. Rosie tested it but can't merge it. 
 
 
 
