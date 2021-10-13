@@ -25,11 +25,17 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. PR Roundup
 
    i. https://github.com/Islandora/documentation/pull/1911
+
    i. https://github.com/Islandora/documentation/pull/1912
+
    i. https://github.com/Islandora-Devops/isle-dc/pull/185
+
    i. https://github.com/Islandora-Devops/islandora-playbook/pull/203
+
    i. https://github.com/Islandora-Devops/islandora-playbook/pull/204
+
    i. https://github.com/Islandora-Devops/isle-dc/pull/186
+
 1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0)
 
 (Last 10 Minutes): Roundtable
