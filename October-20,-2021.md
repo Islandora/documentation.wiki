@@ -21,6 +21,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora)
 1. Proposal for new section of the agenda "Topics Roster" (see below) - select topic for today? populate with additional topics? 
 1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
+1. Test deployment survey: what edits? (https://forms.gle/bvGtZUrqs5DAi5Ux5)
 
 ## Topics Roster
 
