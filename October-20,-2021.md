@@ -13,7 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Eli 
 
 ## Attendees
-* 
+* Rosie LeFaive, Seth Shaw, Adam Vessey, Drew Heles, Eli Zoller, Jared Whiklo, Kyle Huynh, Lara Gomez, Melissa Anez
 
 ## Agenda
 
