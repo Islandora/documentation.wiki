@@ -53,9 +53,20 @@ Bethany: I’m guessing what Adam said is the goal. That this profile was a step
 
 Eli: Maybe someone from Born digital could start coming to the tech calls? It would really help from us guessing what they are doing/thinking
 
-Nat/Alex: We can support more flexible arrangements (options for both customizations and pre-made defaults)
+Nat/Alex: We can support more flexible arrangements (options for both customizations and pre-made defaults).
+
+Adam: Being able to point to a base project is valuable, but it would be useful to be able to point to various things/branches.
+
+Alex: Tried to make something that would allow injection of an install profile, but it didn't work. Would be easier to have a composer that could give you everything. 
+
+### Proposal going forward
+
+Distribute Islandora “vanilla” and “demo” as a directory structure that includes a composer file and the install profile itself. It could then be specified when you run a playbook. People could use these pre-existing profiles or roll their own.
 
 1. Proposal for new section of the agenda "Topics Roster" (see below) - select topic for today? populate with additional topics? 
+
+No complaints I guess
+
 1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 1. Test deployment survey: what edits? (https://forms.gle/bvGtZUrqs5DAi5Ux5)
 1. UTSC - Demo citation functions
