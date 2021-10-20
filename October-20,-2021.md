@@ -61,7 +61,9 @@ Alex: Tried to make something that would allow injection of an install profile, 
 
 ### Proposal going forward
 
-Distribute Islandora “vanilla” and “demo” as a directory structure that includes a composer file and the install profile itself. It could then be specified when you run a playbook. People could use these pre-existing profiles or roll their own.
+Distribute Islandora “vanilla” and “demo” as a directory structure that includes a composer file and the install profile itself. It could then be specified when you run a playbook. People could use these pre-existing profiles or use their own. This would support both ansible and docker use cases. 
+
+Next step: Repository with Islandora install demo needs to be restructured to look more like a drupal recommended project but contains the install profile itself. 
 
 1. Proposal for new section of the agenda "Topics Roster" (see below) - select topic for today? populate with additional topics? 
 
