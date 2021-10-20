@@ -41,6 +41,20 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * Last test it worked but not completely (by Seth), feedback was provided and not addressed. Kirsta wrote Noah to let him know that additional work needs to be completed: merge conflicts, 404 home page, code to provide this as an 'option' and then also documentation. Had a discussion about the single deployment strategy again. 
 
+Alex: Also I’d like to add that it would be very helpful if the install profile  was available in its own repository that could be pulled in from outside ISLE
+
+Adam: The profile proper is over in https://github.com/Islandora-Devops/islandora_install_profile_demo ?
+
+Eli: That could be it but that’s not what appears to be being used by that PR https://github.com/Islandora-Devops/isle-dc/pull/160/files#diff-76ed074a9305c04054cdebb9e9aad2d818052b07091de1f20cad0bbac34ffb52L346 ?
+
+Adam: Seems… unnecessarily indirect to have the Islandora-sandbox project just point at it? As in: Could make use of the drupal/recommended-project and then require the profile, programmatically? https://github.com/Islandora-Devops/islandora-sandbox/blob/a920f36ea87f24e0583c3d351bb7af0c89dad34c/composer.json#L69-L71
+
+Bethany: I’m guessing what Adam said is the goal. That this profile was a step to make customization easier. And getting rid of islandora_defaults
+
+Eli: Maybe someone from Born digital could start coming to the tech calls? It would really help from us guessing what they are doing/thinking
+
+Nat/Alex: We can support more flexible arrangements (options for both customizations and pre-made defaults)
+
 1. Proposal for new section of the agenda "Topics Roster" (see below) - select topic for today? populate with additional topics? 
 1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 1. Test deployment survey: what edits? (https://forms.gle/bvGtZUrqs5DAi5Ux5)
