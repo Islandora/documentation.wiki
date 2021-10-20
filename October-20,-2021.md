@@ -19,7 +19,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Sprint dates - what if we go November 29th - December 15th?
 1. [Issue Roundup](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+) 
-1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora) - especially https://github.com/Islandora-Devops/isle-dc/pull/160! Can we add another profile view?
+1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr) - especially https://github.com/Islandora-Devops/isle-dc/pull/160! Can we add another profile view?
 1. Proposal for new section of the agenda "Topics Roster" (see below) - select topic for today? populate with additional topics? 
 1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 1. Test deployment survey: what edits? (https://forms.gle/bvGtZUrqs5DAi5Ux5)
