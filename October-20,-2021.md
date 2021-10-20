@@ -76,4 +76,11 @@ Can you get a new Islandora container without turfing your site setup? Discussio
 No complaints I guess so I expect we will keep going with this approach. 
 
 1. Test deployment survey: what edits? (https://forms.gle/bvGtZUrqs5DAi5Ux5)
+
+Kirsta will send tomorrow pending feedback from the group received today.
+
 1. UTSC - Demo citation functions
+
+Nat and Lara will attend the IR meeting tomorrow to demo. See also: https://github.com/digitalutsc/islandora_lite_docs/issues/33
+
+Discussed two new PRs around removing Karaf. Didn't capture this conversation as I had to go.
