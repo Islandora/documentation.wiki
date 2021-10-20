@@ -23,6 +23,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 1. Test deployment survey: what edits? (https://forms.gle/bvGtZUrqs5DAi5Ux5)
 1. UTSC - Demo citation functions
+1. Sprint dates - what if we go November 29th - December 15th?
 
 ## Topics Roster
 
