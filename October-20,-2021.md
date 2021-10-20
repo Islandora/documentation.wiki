@@ -25,7 +25,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. UTSC - Demo citation functions
 1. Sprint dates - what if we go November 29th - December 15th?
 
-## Topics Roster
+## Topics Roster (Backlog of issues to discuss)
 
 * Who are current maintainers
 * What are workflows around releases that ensure testing, RCs, documentation, etc.
