@@ -17,6 +17,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
+1. Reviewing feedback on use cases in Islandora
 1. Issue Roundup 
 1. PR Roundup
 1. ... Please feel free to add more...
