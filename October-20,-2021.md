@@ -31,6 +31,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * What are workflows around releases that ensure testing, RCs, documentation, etc.
 * Drupal.org - when and how?
 * From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
+* Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 
 ## Minutes
 
@@ -66,10 +67,13 @@ Next step: Repository with Islandora install demo needs to be restructured to lo
 
 Notes link added to PR and notes sent to Noah.
 
+Discussion about open source software and community support, and deployment. 
+
+Can you get a new Islandora container without turfing your site setup? Discussion of this. 
+
 1. Proposal for new section of the agenda "Topics Roster" (see below) - select topic for today? populate with additional topics? 
 
-No complaints I guess so I expect we will keep going. 
+No complaints I guess so I expect we will keep going with this approach. 
 
-1. Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 1. Test deployment survey: what edits? (https://forms.gle/bvGtZUrqs5DAi5Ux5)
 1. UTSC - Demo citation functions
