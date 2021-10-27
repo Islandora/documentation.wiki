@@ -106,6 +106,9 @@ Danny: We should merge the profiles to start, and then determine whether or not 
 David KC: Are you going to come back next week with the result of that discussion? Danny: Yes. But I'm busy. Alex: Can I do this? Danny: Yes. David KC and Kirsta will take this as an issue to Leadership next week. 
 
     1. https://github.com/Islandora-Devops/islandora-playbook/pull/205
+
+Apple updates break VirtualBox. Don't run it in Headless mode so you'll see the console, and it works. If Oracle VirtualBox gets updated, this might not be required, but for not this is what makes it work. Jordan says it's just a readme change, let's merge it. 
+
     1. https://github.com/Islandora/islandora/pull/853/files
 1. [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - what next?
 1. [Sprint Signup Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277)
