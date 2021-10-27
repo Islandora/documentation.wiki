@@ -101,7 +101,9 @@ Jordan: No skin in game, but install-profile demo is relying on Drupal 8 which i
 
 Rosie: Would love to see this in. Who owns the install profile? Would the community be managing what gets installed out of the box, or would that be BD? Or would we work together?
 
-Danny: We should merge the profiles to start, and then determine whether or not we should accept BD profile and what relationships we have with people. If we can keep code branded as BD that will make contributions easier. 
+Danny: We should merge the profiles to start, and then determine whether or not we should accept BD profile and what relationships we have with people. If we can keep code branded as BD that will make contributions easier. For the purposes of not hijacking entire meeting over this, let me talk to Noah, we'll see what we need to do to make this PR mergable. 
+
+David KC: Are you going to come back next week with the result of that discussion? Danny: Yes. 
 
     1. https://github.com/Islandora-Devops/islandora-playbook/pull/205
     1. https://github.com/Islandora/islandora/pull/853/files
