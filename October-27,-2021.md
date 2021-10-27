@@ -22,6 +22,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/Alpaca/pull/82
 1. ... Please feel free to add more...
 
-(Last 10 Minutes): Roundtable
+## Topics Roster (Backlog of issues to discuss)
+
+* Who are current maintainers
+* What are workflows around releases that ensure testing, RCs, documentation, etc.
+* Drupal.org - when and how?
+* From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
+* Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 
 ## Minutes
