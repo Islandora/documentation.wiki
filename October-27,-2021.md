@@ -13,7 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Eli 
 
 ## Attendees
-* Melissa Anez, Kirsta Stapelfeldt, Seth Shaw, Rosie LeFaive, Danny Lamb, Sarah Goldstein, Alex O Neill, Adam Vessey, Jordan Dukart, Drew Heles, Kristina Spurgin, David Keiser-Clark, Nat Kanthan, Kyle Huynh, Alan Stanley, Jared Whiklo
+* Melissa Anez, Kirsta Stapelfeldt, Seth Shaw, Rosie LeFaive, Danny Lamb, Sarah Goldstein, Alex O Neill, Adam Vessey, Jordan Dukart, Drew Heles, Kristina Spurgin, David Keiser-Clark, Nat Kanthan, Kyle Huynh, Alan Stanley, Jared Whiklo, Don Richards
 
 ## Agenda
 
@@ -62,8 +62,20 @@ If we leave CDN as the default option and then provide this option for those who
 Alex: Sometimes when trying to debug things, I launch Karaf Console and check bugs. What will be the replacement? 
 Jared: It just logs to console now. I could set it up to log to a file if you prefer. There are options for logging, and Jared is open to adding more features. 
 Alex: Question of Deployment again.  
+Jared: This is a single Jar file, and are people okay with people not having services as separate? I think you could run it on multiple servers, and just enable the service you want on each service. That's another configuration question.
+Seth: I think that's what we'd do for ISLE. 
+Danny: I wouldn't worry about it if you can run separately and not have listeners running to non-existent queues. Given that a jar is small, it won't be an issue. 
+Adam: Not the jar but the JVN to run it, which would be heavier. 
+Alan: Can that run off the same queue or do we have to configure all our actions?
+Jared: It will run on the same configuration. The defaults are the same defaults, but I have removed broker (an internal Camel thing). Look at your karaf config files and make sure they line up.
+Alan: Do we still get Blueprint.xml files?
+Jared: For the dynamic ones, you have a setup where you define names for services and that dynamically looks for properties derivitive.stream.name.xxxx (or something) and it will deploy routes for each one. There's an example in the read me and an example.properties file in the PR that has a config for a default setup.
+
+Should this be a major version of Alpaca?
 
     1. https://github.com/Islandora-Devops/isle-dc/pull/160 
+
+
     1. https://github.com/Islandora-Devops/islandora-playbook/pull/205
     1. https://github.com/Islandora/islandora/pull/853/files
 1. [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - what next?
