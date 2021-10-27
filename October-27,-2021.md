@@ -70,8 +70,9 @@ Alan: Can that run off the same queue or do we have to configure all our actions
 Jared: It will run on the same configuration. The defaults are the same defaults, but I have removed broker (an internal Camel thing). Look at your karaf config files and make sure they line up.
 Alan: Do we still get Blueprint.xml files?
 Jared: For the dynamic ones, you have a setup where you define names for services and that dynamically looks for properties derivitive.stream.name.xxxx (or something) and it will deploy routes for each one. There's an example in the read me and an example.properties file in the PR that has a config for a default setup.
-
-Should this be a major version of Alpaca?
+Adam: Should this be a major version of Alpaca? It's going against 1x branch. 
+Jared: It is a major version - do I start a new branch?
+Rosie: Yes. It needs a tag too as it would be a new version. And then when we deprecate 1x we stop using it. Queue renaming needs to be documented and dealt with as part of this versioning. 
 
     1. https://github.com/Islandora-Devops/isle-dc/pull/160 
 
