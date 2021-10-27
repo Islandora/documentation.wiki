@@ -72,10 +72,23 @@ Alan: Do we still get Blueprint.xml files?
 Jared: For the dynamic ones, you have a setup where you define names for services and that dynamically looks for properties derivitive.stream.name.xxxx (or something) and it will deploy routes for each one. There's an example in the read me and an example.properties file in the PR that has a config for a default setup.
 Adam: Should this be a major version of Alpaca? It's going against 1x branch. 
 Jared: It is a major version - do I start a new branch?
-Rosie: Yes. It needs a tag too as it would be a new version. And then when we deprecate 1x we stop using it. Queue renaming needs to be documented and dealt with as part of this versioning. 
+Rosie: Yes. It needs a tag too as it would be a new version. And then when we deprecate 1x we stop using it. Queue renaming needs to be documented and dealt with as part of this versioning. 2x branch has been made.
 
     1. https://github.com/Islandora-Devops/isle-dc/pull/160 
 
+There's a comment from Alexander that looks like it's still waiting on a response. Seth: We're not sure what the status is because there were comments and no activity. Noah recently dropped activity on this, but it needs to be re-reviewed.
+
+Danny: What born-digital is working on is very actively being developed. This is a dump of it at a certain point that Don provided to Danny at some time. They went through some stuff to "Islandora-ize" it there was a lot of config etc that needed to be done. That has now introduced this new issue. Born-digital needs to talk about what to do as the changes Danny made when he was at the Foundation makes it impossible for BD to push changes back. What naming convention is palatable. How can we do this in such a way that updates will be deliverable? However, people need to look at it and see it, so chicken/egg problem. 
+
+Alex: I tried this (see his comment on PR).Can you fix the branch in the composer.json file and that prevents me for trying to run this in Playbook? 
+
+Danny: To install it you use the composer file, the composer file requires the profile. Alex: It's cloning, not requiring it, which is why the composer versions are off. Danny will fix that. 
+
+Jordan: No skin in game, but install-profile demo is relying on Drupal 8 which is EOL in like four days, and Islandora 1.
+ 
+
+
+Danny: There are two things: 1. a theme and 2. a module that goes with the theme. The updates that need to go to those things will be tricky to do 
 
     1. https://github.com/Islandora-Devops/islandora-playbook/pull/205
     1. https://github.com/Islandora/islandora/pull/853/files
