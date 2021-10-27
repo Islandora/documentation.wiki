@@ -113,5 +113,6 @@ Apple updates break VirtualBox. Don't run it in Headless mode so you'll see the 
 
 Jordan: Eli's not here, but can somebody test it?
 
-1. [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - what next?
+1. [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - what next? - didn't catch all the discussion here, sorry, but lots of appetite for greater modularity and a well-documented basic installation.
+
 1. [Sprint Signup Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277)
