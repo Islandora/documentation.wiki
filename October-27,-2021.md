@@ -57,8 +57,13 @@ Jordan: There is precedent. I will do this if there is an appetite for doing thi
 If we leave CDN as the default option and then provide this option for those who don't want to break Bigpipe. Rosie: Can we link to the readme to describe the interaction to BigPipe and the issue it's happening? No objections and gratitude to Jordan for considering making this contribution. 
 
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
-    1. https://github.com/Islandora/Alpaca/pull/82 - Seth, Eli and Adam all looked at it and made suggestions. Jared will be doing more work on this. There is an updated readme file. Other reviewers are welcomed. What isn't there: There is no distribution, so it would require changes to ISLE framework as well as changes to Playbook if you use that. No work to set it up as a service. Danny is happy to try to work it into ISLE, but doesn't think there's any time in the next couple of months for that. 
-    1. https://github.com/Islandora-Devops/isle-dc/pull/160 (I think Danny is going to be here?)
+    1. https://github.com/Islandora/Alpaca/pull/82 - Seth, Eli and Adam all looked at it and made suggestions. Jared will be doing more work on this. There is an updated readme file. Other reviewers are welcomed. What isn't there: There is no distribution, so it would require changes to ISLE framework as well as changes to Playbook if you use that. No work to set it up as a service/deployment. Danny is happy to try to work it into ISLE, but doesn't think there's any time in the next couple of months for that. At some point Jared will update playbook, but is currently working on Crayfish. For ISLE somebody else would have to do that. 
+
+Alex: Sometimes when trying to debug things, I launch Karaf Console and check bugs. What will be the replacement? 
+Jared: It just logs to console now. I could set it up to log to a file if you prefer. There are options for logging, and Jared is open to adding more features. 
+Alex: Question of Deployment again.  
+
+    1. https://github.com/Islandora-Devops/isle-dc/pull/160 
     1. https://github.com/Islandora-Devops/islandora-playbook/pull/205
     1. https://github.com/Islandora/islandora/pull/853/files
 1. [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - what next?
