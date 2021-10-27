@@ -22,6 +22,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
     1. https://github.com/Islandora/Alpaca/pull/82
     1. https://github.com/Islandora-Devops/isle-dc/pull/160 (I think Danny is going to be here?)
     1. https://github.com/Islandora-Devops/islandora-playbook/pull/205
+    1. https://github.com/Islandora/islandora/pull/853/files
 1. [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - what next?
 1. [Sprint Signup Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277)
 
