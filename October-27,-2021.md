@@ -44,7 +44,15 @@ https://github.com/Islandora/documentation/issues/1974
 
 Jordan suggests we should provide users with the option to choose what they select. Long term, we will have to talk about whether or not we want to support this and the best way to do this (and admin toggle or something else)
 
-Seth: Related to discussion on a different ticket about deployment stuff (how do we handle Javascript assets). Are we using CDN or something else. Jordan: It would be an interesting thing to talk about, but not sure if all interested parties are there. 
+Seth: Related to discussion on a different ticket about deployment stuff (how do we handle Javascript assets). Are we using CDN or something else. Jordan: It would be an interesting thing to talk about, but not sure if all interested parties are there. Should be fixed long term if possible. 
+
+Danny: Suggests we put it back (undo the thing that uses CDN) as the easiest path to giving people a choice. 
+
+Jordan: I think the toggle is a way to go.
+
+Seth: A lot of Drupal modules require dependencies (usually to composer). This again, points towards how we're managing our dependencies. 
+
+Jordan: There is precedent. I will do this if there is an appetite for doing this, but don't want to do this work if it wouldn't be accepted. 
 
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
     1. https://github.com/Islandora/Alpaca/pull/82
