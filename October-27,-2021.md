@@ -13,7 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Eli 
 
 ## Attendees
-* Melissa Anez, Kirsta Stapelfeldt, Seth Shaw, Rosie LeFaive, Danny Lamb, Sarah Goldstein, Alex O Neill, Adam Vessey, Jordan Dukart, Drew Heles, Kristina Spurgin, David Keiser-Clark, Nat Kanthan, Kyle Huynh, Alan Stanley
+* Melissa Anez, Kirsta Stapelfeldt, Seth Shaw, Rosie LeFaive, Danny Lamb, Sarah Goldstein, Alex O Neill, Adam Vessey, Jordan Dukart, Drew Heles, Kristina Spurgin, David Keiser-Clark, Nat Kanthan, Kyle Huynh, Alan Stanley, Jared Whiklo
 
 ## Agenda
 
@@ -36,3 +36,20 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 
 ## Minutes
+
+1. [Issue Roundup](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+) 
+
+Reminder to those who have a particular interest in a use case should apply a "heart" reaction to the use case. One ticket was discussed: 
+https://github.com/Islandora/documentation/issues/1974 
+
+Jordan suggests we should provide users with the option to choose what they select. Long term, we will have to talk about whether or not we want to support this and the best way to do this (and admin toggle or something else)
+
+Seth: Related to discussion on a different ticket about deployment stuff (how do we handle Javascript assets). Are we using CDN or something else. Jordan: It would be an interesting thing to talk about, but not sure if all interested parties are there. 
+
+1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
+    1. https://github.com/Islandora/Alpaca/pull/82
+    1. https://github.com/Islandora-Devops/isle-dc/pull/160 (I think Danny is going to be here?)
+    1. https://github.com/Islandora-Devops/islandora-playbook/pull/205
+    1. https://github.com/Islandora/islandora/pull/853/files
+1. [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - what next?
+1. [Sprint Signup Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277)
