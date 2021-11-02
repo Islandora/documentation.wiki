@@ -19,8 +19,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Issue Roundup 
 1. PR Roundup
-1. ... Please feel free to add more...
+1. [Islandora Governance Proposal for Feedback](https://docs.google.com/document/d/16N9zgNKPDeoLCj1xVxII48c8SeynV74OXhNVP-woQwk/edit?usp=sharing)
 
-(Last 10 Minutes): Roundtable
 
 ## Minutes
