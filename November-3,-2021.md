@@ -45,7 +45,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. [Issue Roundup](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
 * https://github.com/Islandora/documentation/issues/1977 - will deal with during PRs
-* https://github.com/Islandora-Labs/islandora_vagrant/issues/167 - Against Fedora 3. MJ will respond. 
+* https://github.com/Islandora-Labs/islandora_vagrant/issues/167 - Against Fedora 3. MJ will respond. Admin client hasn't worked in a year. 
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
 * https://github.com/Islandora-Devops/islandora_install_profile_demo/pull/3
 * https://github.com/Islandora-Devops/islandora-playbook/pull/206
@@ -66,4 +66,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Drupal.org - when and how?
 * From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
 * Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
+* Islandora Labs needs cleaning 
 
