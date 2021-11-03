@@ -23,7 +23,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
 * https://github.com/Islandora-Devops/islandora_install_profile_demo/pull/3
 * https://github.com/Islandora-Devops/islandora-playbook/pull/206
-* https://github.com/Islandora-Devops/islandora_install_profile_demo/pull/3
 * https://github.com/Islandora/islandora_defaults/pull/58
 * https://github.com/Islandora-Devops/isle-dc/pull/193
 
