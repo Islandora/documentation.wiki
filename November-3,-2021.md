@@ -94,7 +94,13 @@ Kristina: that sounds like more than what we need. Sounds like what Acquia found
 
 Adam suggests: https://www.drupal.org/project/config_update
 
+Moved to Issues backlog for further discussion. May deserve further meeting. 
+
 * https://github.com/Islandora-Devops/isle-dc/pull/193
+Question from Mark: Should we include?
+Seth: Doesn't hurt. Minor savings. 
+Noah: Could be changed in "secrets" 
+Don: Simple change and he can make it. 
 
 1. [Islandora Governance Proposal for Feedback](https://docs.google.com/document/d/16N9zgNKPDeoLCj1xVxII48c8SeynV74OXhNVP-woQwk/edit?usp=sharing)
 1. [Sprint Signup Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277) - [Sprint issues voting progress](https://github.com/Islandora/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+use+case%22+sort%3Areactions-heart-desc)
