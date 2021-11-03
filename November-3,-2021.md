@@ -50,7 +50,27 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
 * https://github.com/Islandora-Devops/islandora_install_profile_demo/pull/3
 * https://github.com/Islandora-Devops/islandora-playbook/pull/206
+
+3 & 206 can go together. Ready for testing but another profile is coming. 
+
+Jordan: If our goal is to define a base profile, what is the intent?
+Alex: This is like the Drupal restaurant demo - pre-configured behaviours to copy. We don't want to say that you have to take all of this as official Islandora, but it's demo.  Nat will test. Alex says that we could suggest Islandora Lite as one of these as well.
+
 * https://github.com/Islandora/islandora_defaults/pull/58
+
+Seth: Anything on Islandora/Islandora needs update hooks. If it's on defaults, it doesn't, because we presume you use defaults and then keep moving. Only new installations will get this and anybody else will need to do their own if they want. 
+
+Jordan: Suggest we document this in case people think they will get this automatically. 2.0 would be the next release. 
+
+Mark: Do people have an understanding of how defaults work? In case they don't, this is a good suggestion.
+
+Seth: General note on Readme that says "we don't do updates for fields"? Jordan: Yes, and then if we do a 2.0 it will show up as a note for the release. Jordan will put in a little PR for that.
+
+Adam: Does semantic versioning really belong there then? 
+
+Seth: How does Solr search API defaults (they have a default config that you then own and don't do default hooks.)
+
+
 * https://github.com/Islandora-Devops/isle-dc/pull/193
 
 1. [Islandora Governance Proposal for Feedback](https://docs.google.com/document/d/16N9zgNKPDeoLCj1xVxII48c8SeynV74OXhNVP-woQwk/edit?usp=sharing)
