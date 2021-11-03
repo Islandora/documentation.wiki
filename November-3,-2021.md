@@ -43,6 +43,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 * Islandora Labs needs cleaning
 * Purpose and future of Islandora_Defaults - what is its role in the Islandora 2.0 ecosystem (managing updates)
+* [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - should Kirsta post to website? Any movement here?
 
 ## Minutes
 
@@ -103,8 +104,13 @@ Noah: Could be changed in "secrets"
 Don: Simple change and he can make it. 
 
 1. [Islandora Governance Proposal for Feedback](https://docs.google.com/document/d/16N9zgNKPDeoLCj1xVxII48c8SeynV74OXhNVP-woQwk/edit?usp=sharing)
+
+* Kirsta will make change re: committers to preserve committers as currently defined and widen the definition to include any tech call contributor as possible TAG members. 
+
 1. [Sprint Signup Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277) - [Sprint issues voting progress](https://github.com/Islandora/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+use+case%22+sort%3Areactions-heart-desc)
-1. [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - should Kirsta post to website? Any movement here?
+
+* Added as an FYI item
+
 1. Protecting default/main branches
    - [Github's docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches)
 
