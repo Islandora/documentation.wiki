@@ -105,7 +105,7 @@ Don: Simple change and he can make it.
 
 1. [Islandora Governance Proposal for Feedback](https://docs.google.com/document/d/16N9zgNKPDeoLCj1xVxII48c8SeynV74OXhNVP-woQwk/edit?usp=sharing)
 
-* Kirsta will make change re: committers to preserve committers as currently defined and widen the definition to include any tech call contributor as possible TAG members. 
+* Kirsta will make change re: committers to preserve committers as currently defined and widen the definition to include any tech call contributor as possible TAG members. This will come back to this group next week for any additional feedback.
 
 1. [Sprint Signup Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277) - [Sprint issues voting progress](https://github.com/Islandora/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+use+case%22+sort%3Areactions-heart-desc)
 
