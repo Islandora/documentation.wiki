@@ -41,6 +41,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Drupal.org - when and how?
 * From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
 * Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
+* Islandora Labs needs cleaning
+* Purpose and future of Islandora_Defaults - what is its role in the Islandora 2.0 ecosystem (managing updates)
 
 ## Minutes
 
@@ -90,6 +92,7 @@ Noah: Islandora 7 had the required objects page - would a dashboard like this wo
 
 Kristina: that sounds like more than what we need. Sounds like what Acquia found untenable. 
 
+Adam suggests: https://www.drupal.org/project/config_update
 
 * https://github.com/Islandora-Devops/isle-dc/pull/193
 
@@ -98,14 +101,4 @@ Kristina: that sounds like more than what we need. Sounds like what Acquia found
 1. [Deployment Survey results](https://docs.google.com/forms/d/1gOZDq21AdtOssI3gdXQkxsIvP0AcoOVHb5nW_-JRD0c/viewanalytics) - should Kirsta post to website? Any movement here?
 1. Protecting default/main branches
    - [Github's docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches)
-
-## Topics Roster (Backlog of issues to discuss)
-
-* Who are current maintainers
-* Fix Chair Rota?
-* What are workflows around releases that ensure testing, RCs, documentation, etc.
-* Drupal.org - when and how?
-* From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
-* Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
-* Islandora Labs needs cleaning 
 
