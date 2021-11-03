@@ -14,7 +14,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Attendees
 
-* Willow's last day! (sniff), Kirsta, Alan Stanley, Mark Jordan, Alex O'Neill, Mark Jordan, Adam Vessey, Brandon Weigel, Don Richards, Drew Heles, Eli Zoller, Jared Whiklo, Jordan Dukart, Kristina Spurgin, Kyle Huynh, Melissa Anez, Nat Kanthan, Seth Shaw, Yamil
+* Willow's last day! (sniff), Kirsta, Alan Stanley, Mark Jordan, Alex O'Neill, Mark Jordan, Adam Vessey, Brandon Weigel, Don Richards, Drew Heles, Eli Zoller, Jared Whiklo, Jordan Dukart, Kristina Spurgin, Kyle Huynh, Melissa Anez, Nat Kanthan, Seth Shaw, Yamil, Noah Smith
 
 ## Agenda
 
