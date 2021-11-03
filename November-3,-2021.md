@@ -70,6 +70,26 @@ Adam: Does semantic versioning really belong there then?
 
 Seth: How does Solr search API defaults (they have a default config that you then own and don't do default hooks.)
 
+Alex: If you install Islandora defaults does it do the same thing? Are there hooks in there that we should be aware of and move into Islandora?
+
+Seth: We were trying to move in that direction but there was never a full audit on that. 
+
+Nat: Are we expected to keep Islandora Defaults up to date, or is it ours to maintain? 
+
+Seth: Danny has been saying this for a long time. 
+
+Nat: The challenge with this approach. If we add new display stuff, how does the user get that feature? There have been some recent changes recently to taxonomy, for example.
+
+Alex: Aquia lightning tried this for a while - their approach was to have a secondary update task where you would do DB updates and then run update:lightning and then it would go through and ask the user "would you like to update this display" etc. but they have abandoned because of diminishing returns. Hard and too easy to damage existing data. 
+
+Seth: Tried something similar using features, but it didn't scale. Became a mess really quickly so we walked back. 
+
+Kristina: Remembers this discussion with metadata and recalls that we need clear documentation that a metadata person can understand and pull in if you want or need htem. 
+
+Noah: Islandora 7 had the required objects page - would a dashboard like this work for this?
+
+Kristina: that sounds like more than what we need. Sounds like what Acquia found untenable. 
+
 
 * https://github.com/Islandora-Devops/isle-dc/pull/193
 
