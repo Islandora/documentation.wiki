@@ -19,6 +19,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Issue Roundup 
 1. PR Roundup
+1. Issue Templates (DIG has ideas)
 1. ... Please feel free to add more...
 
 (Last 10 Minutes): Roundtable
