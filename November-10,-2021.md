@@ -13,7 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Eli 
 
 ## Attendees
-* 
+* Seth Shaw (Chaired), Adam Vessey, Alexander O'Neill, Annie Oelschlager, Danny Lamb, Don, Drew Heles, Eli Zoller, Jared Whiklo, Jordan Dukart, Kristina Spurgin, Kyle Huynh, Marcia Johnson, Nat Kanthan, Sarah Goldstein
 
 ## Agenda
 
