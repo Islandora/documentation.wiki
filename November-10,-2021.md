@@ -41,7 +41,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. [Issue Roundup](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
 
-https://github.com/Islandora/documentation/issues/1980 <-- need to tweak some configs as field names changed. 
+https://github.com/Islandora/documentation/issues/1980 <-- need to tweak some configs as field names changed. Doesn't hurt anything (isn't damaging). One exception might be in Mirador (where some of the references are). Might explode Mirador. Could be rolled into other changes.  
 
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
 1. [Islandora Governance Proposal for Feedback](https://docs.google.com/document/d/16N9zgNKPDeoLCj1xVxII48c8SeynV74OXhNVP-woQwk/edit?usp=sharing) - any additional comments before this goes to Leadership?
