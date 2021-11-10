@@ -23,6 +23,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. [Sprint Signup Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277) - [Sprint issues voting progress](https://github.com/Islandora/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+use+case%22+sort%3Areactions-heart-desc) - emerging topics from sprint sign up sheet are default experience/Isle DC changes/Access Control - UTSC would like to give an Access control presentation next week. We should make some decisions about the purpose and future of Islandora_Defaults - what is its role in the Islandora 2.0 ecosystem (managing updates) before the sprint if possible
 1. Protecting default/main branches
    - [Github's docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches)
+1. Kirsta - can I move Github issues to separate repositories during the sprint and create a Github project to bring them together? 
 
 ## Topics Roster (Backlog of issues to discuss)
 
