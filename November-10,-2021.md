@@ -36,6 +36,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 * Islandora Labs needs cleaning
 * Clarify function/use of [Islandora Defaults](https://github.com/Islandora/islandora_defaults/)
+* Protecting default/main branches
+   - [Github's docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches)
 
 ## Minutes
 
@@ -57,8 +59,16 @@ Everything discussed last week
 
 1. [Sprint Signup Sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277) - [Sprint issues voting progress](https://github.com/Islandora/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+use+case%22+sort%3Areactions-heart-desc) - emerging topics from sprint sign up sheet are default experience/Isle DC changes/Access Control 
 
+Decisions:
+
+* We will talk Access Control next week - bring your research and concerns. Kirsta will send a message out on the listserv so that people who are interested will come.
+
+* As part of this message, Kirsta will announce the three emerging threads for the sprint, and introduce the first sprint meeting on November 29th, when groups will break up, nominate issues, and we will use these issues to build the sprint board. No sprint discussion on American Thanksgiving, so after next Wednesday we won't discuss again until the start of the sprint. 
+
+1. Kirsta - can I move Github issues to separate repositories during the sprint and create a Github project to bring them together? 
+
+People don't seem like they are in objection to this. Kirsta will send out a message on the listserv for feedback and leave it open for comments on November 29th.
 
 1. Could we make some decisions about the purpose and future of Islandora_Defaults - what is its role in the Islandora 2.0 ecosystem (managing updates) before the sprint?
-1. Protecting default/main branches
-   - [Github's docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches)
-1. Kirsta - can I move Github issues to separate repositories during the sprint and create a Github project to bring them together? 
+
+Danny - Drupal Profile does this. Let's consider dropping Islandora_Defaults. 
