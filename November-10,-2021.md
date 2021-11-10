@@ -35,6 +35,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
 * Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 * Islandora Labs needs cleaning
-* Clarify function/use of Islandora Defaults
+* Clarify function/use of [Islandora Defaults](https://github.com/Islandora/islandora_defaults/)
 
 ## Minutes
