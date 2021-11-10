@@ -124,3 +124,9 @@ Adam - it would work with plain fields but once we get into entity relationships
 
 Kristina - if you want all the details on your taxonomy, you should be able to click a button and get everything out. 
 
+Sarah: Does the Islandora Defaults discussion exist in some place? (The discussions that have happened in the past). Should we draw up use cases around some of the things we've discussed. Does this go out for further discussion? 
+
+Danny: was there a google doc? We do that a lot? 
+
+Jordan found the doc: https://docs.google.com/document/d/1ilcAqFJmV1tJeLbwUkajdr9I6OBlQ-6JVFMzcPpFPNA/edit
+
