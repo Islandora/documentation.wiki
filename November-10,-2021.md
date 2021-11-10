@@ -8,8 +8,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Mark 
       * Melissa 
       * Danny 
-      * Rosie 🪑
-      * Seth 
+      * Rosie 
+      * Seth 🪑
       * Eli 
 
 ## Attendees
