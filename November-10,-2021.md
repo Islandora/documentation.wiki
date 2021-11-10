@@ -118,5 +118,9 @@ Jordan Dukart - that goes for indexing as well.
 
 Kristina - One thing we need as metadata people is a way to share our metadata configurations so we can learn from each other. One thing that Drupal/Islandora could do to help would be to generate a .csv. What if you could push a button and get your YAML in a machine readable format to get an overview of settings. What about using something like this. Field definition APIs. Maybe if you could see other folks update field configs and you could edit that .csv and import the .csv then it would automatically add a field. 
 
-Danny - I've pitched that too, it makes sense. 
+Danny - I've pitched that too, it makes sense.
+
+Adam - it would work with plain fields but once we get into entity relationships things get nested and hard to write into a .csv. 
+
+Kristina - if you want all the details on your taxonomy, you should be able to click a button and get everything out. 
 
