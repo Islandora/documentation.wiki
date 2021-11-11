@@ -11,3 +11,4 @@
 - [[August 12, 2021]]
 - [[September 16, 2021]]
 - [[October 14, 2021]]
+- November's User Meeting is cancelled. Please contact community - at - islandora.ca if you would like to reschedule.
