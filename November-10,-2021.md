@@ -67,7 +67,7 @@ Decisions:
 
 1. Kirsta - can I move Github issues to separate repositories during the sprint and create a Github project to bring them together? 
 
-People don't seem like they are in objection to this. Kirsta will send out a message on the listserv for feedback and leave it open for comments on November 29th.
+People don't seem like they are in objection to this. Kirsta will send out a message on the listserv for feedback and leave it open for comments until November 29th.
 
 1. Could we make some decisions about the purpose and future of Islandora_Defaults - what is its role in the Islandora 2.0 ecosystem (managing updates) before the sprint?
 
