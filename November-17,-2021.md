@@ -17,7 +17,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. Special Sprint Topic: Access Control!
+1. Special Sprint Topic: Access Control! (Danny talking about Groups)
 1. [Please register for an invitation](https://utoronto.zoom.us/meeting/register/tZcvdu6rrTgiHNVQrSaQeMMCnZUmR4gCu1AN) to the first sprint meeting on November 29th, where we will be building the backlog for the sprint. Also, [please sign up for the sprint and indicate your area of interest if you have not done so](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit#gid=171017277)
 
 
