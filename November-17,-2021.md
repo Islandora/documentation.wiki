@@ -13,7 +13,18 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Eli 
 
 ## Attendees
-* 
+* Sarah
+* Don Richards
+* Rosie Lefaive
+* Alexander O'Neill
+* Seth Shaw
+* Eli Zoller
+* Natkeeran Kanthan
+* Melissa Anez
+* Annie Oelschlager
+* Adam Vessey
+* Kristina Spurgin
+* Kyle Huynh
 
 ## Agenda
 
