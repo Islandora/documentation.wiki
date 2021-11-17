@@ -25,6 +25,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Adam Vessey
 * Kristina Spurgin
 * Kyle Huynh
+* Bethany Seeger
 
 ## Agenda
 
