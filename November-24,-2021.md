@@ -44,7 +44,7 @@ No new issues.
 Pull requests:
 
 * https://github.com/Islandora/controlled_access_terms/pull/75 (Danny will review but somebody else needs to merge)
-* https://github.com/Islandora/islandora/pull/854 (Issue may be related to https://www.drupal.org/project/drupal/issues/2949017 - you can't delete a file entity unless you own it. One way to approach this differently is to remove usages and let Drupal take care of it, but it doesn't happen instantly. This might be misdiagnosed - worth another look? 
+* https://github.com/Islandora/islandora/pull/854 (Issue may be related to https://www.drupal.org/project/drupal/issues/2949017 - you can't delete a file entity unless you own it. One way to approach this differently is to remove usages and let Drupal take care of it, but it doesn't happen instantly. This might be misdiagnosed - worth another look? Danny is dealing with this with a client as well, so will respond.
 
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
 1. Access Control round 2 (now with Danny?)
