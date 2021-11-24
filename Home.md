@@ -29,7 +29,7 @@ We hold regular virtual meetings to come together to discuss Islandora 8. The Te
 
 Calendar Invitations: Contact community@islandora.ca to receive a recurring calendar invitation to these meetings.
 
-#### Islandora 8 Tech Calls
+#### Islandora Tech Calls
 - [[2015]]
 - [[2016]]
 - [[2017]]
@@ -38,7 +38,7 @@ Calendar Invitations: Contact community@islandora.ca to receive a recurring cale
 - [[2020]]
 - [2021](https://github.com/Islandora/documentation/wiki/Tech-Call-2021)
 
-#### Islandora 8 User Calls
+#### Islandora User Calls
 - [2020](https://github.com/Islandora/documentation/wiki/User-Call-2020)
 - [2021](https://github.com/Islandora/documentation/wiki/User-Call-2021)
 
@@ -46,4 +46,4 @@ Calendar Invitations: Contact community@islandora.ca to receive a recurring cale
 - http://composer.json.jolicode.com/
 - http://befused.com/drupal/first-drupal8-module
 - https://getcomposer.org/doc/articles/troubleshooting.md
-- [Setting up Islandora 8 Vagrant with xDebug](https://github.com/Islandora/documentation/wiki/Setting-up-CLAW-Vagrant-w-Xdebug)
+- [Setting up Islandora Vagrant with xDebug](https://github.com/Islandora/documentation/wiki/Setting-up-CLAW-Vagrant-w-Xdebug)
