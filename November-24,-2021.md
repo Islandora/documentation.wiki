@@ -39,13 +39,13 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Minutes
 
-No new issues.
-
-Pull requests:
+### Pull requests:
 
 * https://github.com/Islandora/controlled_access_terms/pull/75 (Danny will review but somebody else needs to merge)
 * https://github.com/Islandora/islandora/pull/854 (Issue may be related to https://www.drupal.org/project/drupal/issues/2949017 - you can't delete a file entity unless you own it. One way to approach this differently is to remove usages and let Drupal take care of it, but it doesn't happen instantly. This might be misdiagnosed - worth another look? Danny is dealing with this with a client as well, so will respond.
+* https://github.com/Islandora/islandora_defaults/pull/60 Eli made this one - caused possibly by a change from Islandora defaults. Removed the dependency from the field. Kristina remembers: that was part of the MIG sprint and was removed. Lets user enable the module. 
 
-1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
-1. Access Control round 2 (now with Danny?)
+### Access Control
+
+
 1. Reminder: [Register for the sprint meeting](https://utoronto.zoom.us/meeting/register/tZcvdu6rrTgiHNVQrSaQeMMCnZUmR4gCu1AN) 
