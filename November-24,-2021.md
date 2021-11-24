@@ -14,7 +14,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Attendees
 
-* Kirsta, Eli, Nat, Alex, Danny, Jordan, Kristina, Melissa, Yamil, Adam, Kyle
+* Kirsta, Eli, Nat, Alex, Danny, Jordan, Kristina, Melissa, Yamil, Adam, Kyle, Rosie
 
 ## Agenda
 
@@ -47,5 +47,9 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ### Access Control
 
+There is a recording.
+Remaining issues with Views integration (but performance issues are resolved almost immediately)
+Eli uses groups with different configuration. Do items inherit access? Danny: No, because we don't have use cases. 
+Conclusion: Some portion of the Access Control team will work on a module for Groups Access Control based on Danny's work. Need to make sure interactions and implications are well documented. 
 
 1. Reminder: [Register for the sprint meeting](https://utoronto.zoom.us/meeting/register/tZcvdu6rrTgiHNVQrSaQeMMCnZUmR4gCu1AN) 
