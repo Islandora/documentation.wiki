@@ -49,4 +49,3 @@
 - [[December 8, 2021]]
 - [[December 15, 2021]]
 - [[December 22, 2021]]
-- ~December 29, 2021~
