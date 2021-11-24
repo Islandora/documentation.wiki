@@ -14,7 +14,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Attendees
 
-* Kirsta, Eli, Nat, Alex, Danny, Jordan, Kristina, Melissa, Yamil, Adam
+* Kirsta, Eli, Nat, Alex, Danny, Jordan, Kristina, Melissa, Yamil, Adam, Kyle
 
 ## Agenda
 
@@ -38,3 +38,11 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Deprecation workflow
 
 ## Minutes
+
+No new issues.
+
+PR from Seth.
+
+1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
+1. Access Control round 2 (now with Danny?)
+1. Reminder: [Register for the sprint meeting](https://utoronto.zoom.us/meeting/register/tZcvdu6rrTgiHNVQrSaQeMMCnZUmR4gCu1AN) 
