@@ -41,7 +41,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 No new issues.
 
-PR from Seth.
+Pull requests:
+
+* https://github.com/Islandora/controlled_access_terms/pull/75 (Danny will review but somebody else needs to merge)
+* https://github.com/Islandora/islandora/pull/854 
 
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
 1. Access Control round 2 (now with Danny?)
