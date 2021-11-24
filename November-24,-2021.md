@@ -17,19 +17,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Agenda
 
-1. 🦃 
-1. Issue Roundup 
-1. PR Roundup
-1. ... Please feel free to add more...
-
-## Topics Backlog
-## Agenda
-
 1. [Issue Roundup](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
+1. Access Control round 2 (now with Danny?)
+1. Reminder: [Register for the sprint meeting](https://utoronto.zoom.us/meeting/register/tZcvdu6rrTgiHNVQrSaQeMMCnZUmR4gCu1AN) 
 
-
-## Topics Roster (Backlog of issues to discuss)
+## Topics Backlog
 
 * Who are current maintainers
 * Fix Chair Rota?
