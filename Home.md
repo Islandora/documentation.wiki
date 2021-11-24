@@ -1,6 +1,6 @@
-## Welcome to the Islandora 8 (previously CLAW) wiki!
+## Welcome to the Islandora wiki
 
-This wiki contains agendas and notes from the Islandora 8 community calls. Documentation for the Islandora 8 project, and the agendas and notes from interest group calls, can be found under "Resources".
+This wiki contains agendas and notes from Islandora community calls. Documentation for the Islandora project, and the agendas and notes from interest group calls, can be found under "Resources".
 
 ### Resources 
 * Islandora Mailing List:  
@@ -8,17 +8,17 @@ This wiki contains agendas and notes from the Islandora 8 community calls. Docum
 * Islandora Development Mailing List:  
   * http://groups.google.com/group/islandora-dev 
 * Islandora Slack:
-    * Join the #islandora8 or #support chat rooms via [Slack](https://islandora.slack.com) channel. Use the [signup form](https://docs.google.com/forms/d/1oV38f6yLEc7MkbQPjHxtjEV6QOTLSZE_R3S702L-_2E) to join.
+    * Join the #islandora or #support chat rooms via [Slack](https://islandora.slack.com) channel. Use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6)to join.
 * Islandora Homepage:  
   * https://islandora.ca/islandora8
-* Islandora 8 Documentation 
+* Islandora Documentation 
   * https://islandora.github.io/documentation/
 * Islandora Interest Groups
   * https://github.com/islandora-interest-groups/
 * Use Case Template
   * https://github.com/Islandora/documentation/wiki/Use-Case-template
 * [Proposed Technical Roadmap](https://github.com/Islandora/documentation/wiki/Proposed-Technical-Roadmap)
-* [Islandora 8 Committers](https://github.com/Islandora/documentation/blob/master/docs/contributing/committers.md)
+* [Islandora Committers](https://github.com/Islandora/documentation/blob/master/docs/contributing/committers.md)
 * [Pilot Projects](https://github.com/Islandora/documentation/wiki/Islandora-8-Pilot-Projects)
 
 ***
