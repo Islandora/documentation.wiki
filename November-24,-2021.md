@@ -43,7 +43,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * https://github.com/Islandora/controlled_access_terms/pull/75 (Danny will review but somebody else needs to merge)
 * https://github.com/Islandora/islandora/pull/854 (Issue may be related to https://www.drupal.org/project/drupal/issues/2949017 - you can't delete a file entity unless you own it. One way to approach this differently is to remove usages and let Drupal take care of it, but it doesn't happen instantly. This might be misdiagnosed - worth another look? Danny is dealing with this with a client as well, so will respond.
-* https://github.com/Islandora/islandora_defaults/pull/60 Eli made this one - caused possibly by a change from Islandora defaults. Removed the dependency from the field. Kristina remembers: that was part of the MIG sprint and was removed. Lets user enable the module. 
+* https://github.com/Islandora/islandora_defaults/pull/60 Eli made this one - caused possibly by a change from Islandora defaults. Removed the dependency from the field. Kristina remembers: that was part of the MIG sprint and was removed. Lets user enable the module. Field Access Control is still in Islandora Defaults and should be removed. Eli to edit and then Danny will merge. 
 
 ### Access Control
 
