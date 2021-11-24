@@ -38,7 +38,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
 * Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 * Islandora Labs needs cleaning
-* How we should break up [Islandora Defaults](https://github.com/Islandora/islandora_defaults/)
+* How we should break up [Islandora Defaults](https://github.com/Islandora/islandora_defaults/) - [Document on this](https://docs.google.com/document/d/1ilcAqFJmV1tJeLbwUkajdr9I6OBlQ-6JVFMzcPpFPNA/edit)
 * Protecting default/main branches
    - [Github's docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches)
 * Deprecation workflow
