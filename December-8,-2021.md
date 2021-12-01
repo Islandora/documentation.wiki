@@ -22,7 +22,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Don Richards: Adding Statuses for things that are waiting for review and pulling
 1 .For information: [Sprint Planning Document](https://docs.google.com/document/d/1ekVh4ZppRrFnaGvpWhNk8QFHetXyo2jZFWwTr2tmk_0/edit#)
 1. (from Roster) Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) 
-1. (from Roster) Who are current maintainers
+1. (from Roster) Review maintainers. [Current maintainers](https://docs.google.com/spreadsheets/d/1E7W0VNcBDsi8xM58KBa5UxvMgJoFNlrWLToFmFcHM2o/edit#gid=0)
 1. Anything you want to add...
 
 ## Topics Backlog
