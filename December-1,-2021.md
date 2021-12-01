@@ -19,10 +19,11 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. [Issue Roundup](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
-1. Don Richards: Adding Statuses for things that are waiting for review and pulling
+1. Access Control Module - questions for Danny for how to package.
+1. Don Richards: Adding Statuses for things that are 'waiting for review' in Github. 
 1  For information: [Sprint Planning Document](https://docs.google.com/document/d/1ekVh4ZppRrFnaGvpWhNk8QFHetXyo2jZFWwTr2tmk_0/edit#) - have decided to move the issues after December 15th to minimize confusion.
 1. Can we cancel December 22nd's Open Tech Call?
-1. What is the chair roster next year? Can TAG decide this? Is TAG meeting?
+1. What is the chair roster next year? Can TAG decide this in their next meeting?
 
 ## Topics Backlog
 
