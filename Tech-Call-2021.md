@@ -48,4 +48,4 @@
 - [[December 1, 2021]]
 - [[December 8, 2021]]
 - [[December 15, 2021]]
-- [[December 22, 2021]]
+- [[December 22, 2021]] - cancelled for holidays, see you in [[2022]]!
