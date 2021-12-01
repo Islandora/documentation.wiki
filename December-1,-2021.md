@@ -25,6 +25,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. have decided to move the issues after December 15th to minimize confusion.
 1. Can we cancel December 22nd's Open Tech Call?
 1. What is the chair roster next year? Can TAG decide this in their next meeting?
+1. Anything from Topics Backlog?
 
 ## Topics Backlog
 
@@ -47,4 +48,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Access Control Module - questions for Danny for how to package. He says absolutely can be pulled into module. Will post snippets in 
 1. Don Richards: Adding Statuses for things that are 'waiting for review' in Github project for sprint - done
-1. Issues will move to individual repositories. 
+1. Issues will move to individual repositories after the sprint. Issues that you don't know where they go will still go into documentation.
+1. We will cancel the December 22nd meeting.
