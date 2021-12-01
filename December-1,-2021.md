@@ -39,14 +39,15 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * How we should break up [Islandora Defaults](https://github.com/Islandora/islandora_defaults/) - [Document on this](https://docs.google.com/document/d/1ilcAqFJmV1tJeLbwUkajdr9I6OBlQ-6JVFMzcPpFPNA/edit)
 * Protecting default/main branches
    - [Github's docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches)
-* Deprecation workflow
+* Profile Update - from Nat
 
 
 (Last 10 Minutes): Roundtable
 
 ## Minutes
 
-1. Access Control Module - questions for Danny for how to package. He says absolutely can be pulled into module. Will post snippets in 
-1. Don Richards: Adding Statuses for things that are 'waiting for review' in Github project for sprint - done
-1. Issues will move to individual repositories after the sprint. Issues that you don't know where they go will still go into documentation.
-1. We will cancel the December 22nd meeting.
+* Access Control Module - questions for Danny for how to package. He says absolutely can be pulled into module. Will post snippets in 
+* Don Richards: Adding Statuses for things that are 'waiting for review' in Github project for sprint - done
+* Issues will move to individual repositories after the sprint. Issues that you don't know where they go will still go into documentation.
+* We will cancel the December 22nd meeting.
+* Profile Update - from Nat - we have had conversation about install profile. We are seeking a method to facilitate testing and provide an out of the box experience. Have identified challenges: Install profile (difficult to pull upstream changes if configs have been overridden by profile). We want the default experience to reflect the latest core and supplementary modules. The install profile is a snapshot of sorts, and a little more involved when it comes to updating (if update hooks are not in modules). We want to push install profile changes to islandora core, defaults, or separate modules and there are some decisions that have to be made. For example: in the install profile, the resource type is driving behaviour but it is not required. Perhaps it can be merged with Islandora Model. Hopefully this will give us a default experience will reasonable setup that will allow us to pull the latest. We have also developed sample digital objects. 
