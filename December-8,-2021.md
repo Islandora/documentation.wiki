@@ -37,3 +37,4 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Protecting default/main branches
    - [Github's docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches)
 * Deprecation workflow
+* Should we be testing against a single deployment method? (From Bethany)
