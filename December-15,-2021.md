@@ -19,20 +19,22 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. [Issue Roundup](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
-1. Don Richards: Adding Statuses for things that are waiting for review and pulling
-1 .For information: [Sprint Planning Document](https://docs.google.com/document/d/1ekVh4ZppRrFnaGvpWhNk8QFHetXyo2jZFWwTr2tmk_0/edit#)
+1. Conclusion of the Sprint
+1. Text to replace maintainers: "This is a 'core' Islandora module, which means that it is very important to the community (and not that you have to use it to run Islandora). It is maintained by the community. If you add an issue to the queue, please attend a Tech call meeting or [join us on Slack to discuss](https://join.slack.com/t/islandora/shared_invite/zt-x7e0jj1x-C1pNzKrR7Fvs4QdQziPZ~g). 
 1. Anything from Roster?
 
 ## Topics Backlog
 
-* Who are current maintainers
 * Fix Chair Rota?
 * What are workflows around releases that ensure testing, RCs, documentation, etc.
 * Drupal.org - when and how?
 * From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
-* Review [DevOps Repo descriptions/dependencies](https://docs.google.com/spreadsheets/d/1aE_7whAM1SYvjpwF14eBcrqv3I1uH5OwBNGj5vKvIAM/edit#gid=0) Rosie made this sheet to sort out DevOps
 * Islandora Labs needs cleaning
 * How we should break up [Islandora Defaults](https://github.com/Islandora/islandora_defaults/) - [Document on this](https://docs.google.com/document/d/1ilcAqFJmV1tJeLbwUkajdr9I6OBlQ-6JVFMzcPpFPNA/edit)
 * Protecting default/main branches
    - [Github's docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches)
 * Deprecation workflow
+* Should we be testing against a single deployment method? (From Bethany)
+* https://github.com/Islandora/documentation/issues/1941
+
+## Minutes
