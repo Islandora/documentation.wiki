@@ -55,12 +55,10 @@ Abstracting out the newspaper views. Next steps: 1. Testing (Seth will test!) 2.
 
 Has an artifact file leftover from the editor (.swp binary file) needs to be stripped out (Nat will do it). Composer info file should include dependency and Nat will make required PRs - Info yaml in Islandora defaults will need to be changed. 
 
-1. Conclusion of the Sprint
-* What needs a documentation ticket? 
+1. Conclusion of the Sprint - What needs a documentation ticket?  The [Backlog](https://github.com/orgs/Islandora/projects/6/views/1 ) reflects work completed during sprint (we believe). If you have completed sprint work that is not captured, please reach out to Kirsta 
 
-Backlog reflects work completed during sprint: https://github.com/orgs/Islandora/projects/6/views/1 
+1. Following up on last week's discussion about maintainers. 
 
-
-1. Text to replace maintainers: "This is a 'core' Islandora module, which means that it is very important to the community (and not that you have to use it to run Islandora). It is maintained by the community. If you add an issue to the queue, please attend a [Tech call meeting](https://github.com/Islandora/documentation/wiki#islandora-8-tech-calls) or [join us on Slack to discuss](https://join.slack.com/t/islandora/shared_invite/zt-x7e0jj1x-C1pNzKrR7Fvs4QdQziPZ~g). 
+ "This module is maintained by the Islandora community. If you add an issue to the queue, please attend a [Tech call meeting](https://github.com/Islandora/documentation/wiki#islandora-8-tech-calls) or [join us on Slack to discuss](https://join.slack.com/t/islandora/shared_invite/zt-x7e0jj1x-C1pNzKrR7Fvs4QdQziPZ~g). 
 1. Support for D8 - [Proposal from TAG](https://docs.google.com/document/d/1vNhGkjMKTUSlSmSc59McG2SgrIuqoVkP4vXWvA8FaZs/edit)
 1. Anything from Roster?
