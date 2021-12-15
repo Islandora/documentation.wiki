@@ -40,6 +40,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Deprecation workflow
 * Should we be testing against a single deployment method? (From Bethany)
 * https://github.com/Islandora/documentation/issues/1941
+* Handling EOL in the testing matrix (point to major rather than point versions)
+* D10 requires PhP 8. What do with PhP dependencies in the stack. 
 
 ## Minutes
 
