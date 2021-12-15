@@ -45,7 +45,15 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * Advanced Search Issue (Do you want a PR?)- https://github.com/Islandora/documentation/issues/2001 
 
-UTSC has abstracted Advanced Search into a top-level module. Would need a pull request to remove as a child module. Kyle asks for evaluation and comment. Discussion if LSAP is required, and the consensus is that it is not required as this was existing code that is abstracted out. Do we transfer ownership now or later? Should this live in Drupal.org. Had a Drupal organization. 
+UTSC has abstracted Advanced Search into a top-level module. Would need a pull request to remove as a child module. Kyle asks for evaluation and comment. Discussion if LSAP is required, and the consensus is that it is not required as this was existing code that is abstracted out. Do we transfer ownership now or later? Should this live in Drupal.org? 
+
+Open Questions for later:
+
+Who maintains the issue queue?
+How hard is it to clone things over?
+Where does the community want to be developing?
+
+Re: Advanced search next steps: 1. Testing (Alex will test!) 2. Bring repo to Islandora org on Github 3. Pull out submodule if it's good 4. discuss mirroring and moving forward later. 
 
 * Newspaper - https://github.com/Islandora/islandora_defaults/pull/63
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
