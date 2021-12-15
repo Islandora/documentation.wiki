@@ -72,3 +72,5 @@ Next steps: Kirsta to make a ticket with the text and https://docs.google.com/sp
 ### Support for D8 
 
 [Proposal from TAG](https://docs.google.com/document/d/1vNhGkjMKTUSlSmSc59McG2SgrIuqoVkP4vXWvA8FaZs/edit)
+
+Gentle approach to removing 8 on a module-by-module basis. Approach was outlined as in the document. 
