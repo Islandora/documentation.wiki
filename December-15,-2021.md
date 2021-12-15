@@ -31,7 +31,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 * Fix Chair Rota?
 * What are workflows around releases that ensure testing, RCs, documentation, etc.
-* Drupal.org - when and how?
+* Drupal.org - when and how? Who maintains the issue queue? How hard is it to clone things over? Where does the community want to be developing? Can we license everything the way Drupal.org wants it licensed?
 * From Adam - Automatically create box? https://stackoverflow.com/questions/66261101/using-vagrant-on-github-actions-ideally-incl-virtualbox/66261102#66261102
 * Islandora Labs needs cleaning
 * How we should break up [Islandora Defaults](https://github.com/Islandora/islandora_defaults/) - [Document on this](https://docs.google.com/document/d/1ilcAqFJmV1tJeLbwUkajdr9I6OBlQ-6JVFMzcPpFPNA/edit)
@@ -47,16 +47,12 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 UTSC has abstracted Advanced Search into a top-level module. Would need a pull request to remove as a child module. Kyle asks for evaluation and comment. Discussion if LSAP is required, and the consensus is that it is not required as this was existing code that is abstracted out. Do we transfer ownership now or later? Should this live in Drupal.org? 
 
-Open Questions for later:
-
-Who maintains the issue queue?
-How hard is it to clone things over?
-Where does the community want to be developing?
-
 Re: Advanced search next steps: 1. Testing (Alex will test!) 2. Bring repo to Islandora org on Github 3. Pull out submodule if it's good 4. discuss mirroring and moving forward later. 
 
 * Newspaper - https://github.com/Islandora/islandora_defaults/pull/63
-1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
+
+Abstracting out the newspaper views. Next steps: 1. Testing (Seth will test!) 2. Bring repo to Islandora org on Github 3. Pull out submodule if it's good 4. discuss mirroring and moving forward later. 
+
 1. Conclusion of the Sprint
 * What needs a documentation ticket? 
 1. Text to replace maintainers: "This is a 'core' Islandora module, which means that it is very important to the community (and not that you have to use it to run Islandora). It is maintained by the community. If you add an issue to the queue, please attend a [Tech call meeting](https://github.com/Islandora/documentation/wiki#islandora-8-tech-calls) or [join us on Slack to discuss](https://join.slack.com/t/islandora/shared_invite/zt-x7e0jj1x-C1pNzKrR7Fvs4QdQziPZ~g). 
