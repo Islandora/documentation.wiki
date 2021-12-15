@@ -83,3 +83,5 @@ Need to update testing matrix as lots of end of life happening (9.1 eol this mon
 ### Docker PR and memory leak
 
 See here: https://github.com/Islandora-Devops/isle-dc/pull/201
+
+https://github.com/Islandora/documentation/discussions <-- Kirsta to migrate the topics roster here and then add a link to the new year agenda items. See you January 5th!
