@@ -19,6 +19,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. [Issue Roundup](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
 * Advanced Search Issue (Do you want a PR?)- https://github.com/Islandora/documentation/issues/2001 
+* Newspaper - https://github.com/Islandora/islandora_defaults/pull/63
 1. [PR Roundup](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
 1. Conclusion of the Sprint
 * What needs a documentation ticket? 
