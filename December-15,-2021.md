@@ -43,24 +43,32 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Minutes
 
-* Advanced Search Issue (Do you want a PR?)- https://github.com/Islandora/documentation/issues/2001 
+### Advanced Search Issue 
+
+(Do you want a PR?)- https://github.com/Islandora/documentation/issues/2001 
 
 UTSC has abstracted Advanced Search into a top-level module. Would need a pull request to remove as a child module. Kyle asks for evaluation and comment. Discussion if LSAP is required, and the consensus is that it is not required as this was existing code that is abstracted out. Do we transfer ownership now or later? Should this live in Drupal.org? 
 
 Re: Advanced search next steps: 1. Testing (Alex will test!) 2. Bring repo to Islandora org on Github 3. Pull out submodule if it's good 4. discuss mirroring and moving forward later. 
 
-* Newspaper - https://github.com/Islandora/islandora_defaults/pull/63
+### Newspaper 
+
+https://github.com/Islandora/islandora_defaults/pull/63
 
 Abstracting out the newspaper views. Next steps: 1. Testing (Seth will test!) 2. Bring repo to Islandora org on Github 3. Pull out submodule if it's good 4. discuss mirroring and moving forward later. 
 
 Has an artifact file leftover from the editor (.swp binary file) needs to be stripped out (Nat will do it). Composer info file should include dependency and Nat will make required PRs - Info yaml in Islandora defaults will need to be changed. 
 
-1. Conclusion of the Sprint - What needs a documentation ticket?  The [Backlog](https://github.com/orgs/Islandora/projects/6/views/1 ) reflects work completed during sprint (we believe). If you have completed sprint work that is not captured, please reach out to Kirsta 
+### Conclusion of the Sprint 
 
-1. Following up on last week's discussion about maintainers. Kirsta wrote some text and it was edited:
+What needs a documentation ticket?  The [Backlog](https://github.com/orgs/Islandora/projects/6/views/1 ) reflects work completed during sprint (we believe). If you have completed sprint work that is not captured, please reach out to Kirsta 
+
+### Maintainers
 
  "This module is maintained by the Islandora community. If you add an issue to the queue, please attend a [Tech call meeting](https://github.com/Islandora/documentation/wiki#islandora-8-tech-calls) or [join us on Slack to discuss](https://join.slack.com/t/islandora/shared_invite/zt-x7e0jj1x-C1pNzKrR7Fvs4QdQziPZ~g). We thank xxxx for previously maintaining this module."
 
 Next steps: Kirsta to make a ticket with the text and https://docs.google.com/spreadsheets/d/1E7W0VNcBDsi8xM58KBa5UxvMgJoFNlrWLToFmFcHM2o/edit#gid=0 - Kristina will do some of this; Seth will help.  Ticket is here: https://github.com/Islandora/documentation/issues/2010
 
-1. Support for D8 - [Proposal from TAG](https://docs.google.com/document/d/1vNhGkjMKTUSlSmSc59McG2SgrIuqoVkP4vXWvA8FaZs/edit)
+### Support for D8 
+
+[Proposal from TAG](https://docs.google.com/document/d/1vNhGkjMKTUSlSmSc59McG2SgrIuqoVkP4vXWvA8FaZs/edit)
