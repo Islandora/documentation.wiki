@@ -53,7 +53,7 @@ Re: Advanced search next steps: 1. Testing (Alex will test!) 2. Bring repo to Is
 
 Abstracting out the newspaper views. Next steps: 1. Testing (Seth will test!) 2. Bring repo to Islandora org on Github 3. Pull out submodule if it's good 4. discuss mirroring and moving forward later. 
 
-Has an artifact file leftover from the editor (.swp binary file) needs to be stripped out (Nat will do it)
+Has an artifact file leftover from the editor (.swp binary file) needs to be stripped out (Nat will do it). Composer info file should include dependency and Nat will make required PRs - Info yaml in Islandora defaults will need to be changed. 
 
 1. Conclusion of the Sprint
 * What needs a documentation ticket? 
