@@ -53,6 +53,8 @@ Re: Advanced search next steps: 1. Testing (Alex will test!) 2. Bring repo to Is
 
 Abstracting out the newspaper views. Next steps: 1. Testing (Seth will test!) 2. Bring repo to Islandora org on Github 3. Pull out submodule if it's good 4. discuss mirroring and moving forward later. 
 
+Has an artifact file leftover from the editor (.swp binary file) needs to be stripped out (Nat will do it)
+
 1. Conclusion of the Sprint
 * What needs a documentation ticket? 
 1. Text to replace maintainers: "This is a 'core' Islandora module, which means that it is very important to the community (and not that you have to use it to run Islandora). It is maintained by the community. If you add an issue to the queue, please attend a [Tech call meeting](https://github.com/Islandora/documentation/wiki#islandora-8-tech-calls) or [join us on Slack to discuss](https://join.slack.com/t/islandora/shared_invite/zt-x7e0jj1x-C1pNzKrR7Fvs4QdQziPZ~g). 
