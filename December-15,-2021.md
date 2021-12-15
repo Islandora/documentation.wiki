@@ -13,7 +13,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
       * Eli 
 
 ## Attendees
-* 
+* Willow, Kirsta, Melissa, Seth, Rosie, Kristina, Nat, Jordan, Jared, Don, Adam, Matthew Lincoln, Alex, Kyle
 
 ## Agenda
 
