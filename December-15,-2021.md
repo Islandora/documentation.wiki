@@ -79,3 +79,7 @@ Gentle approach to removing 8 on a module-by-module basis. Approach was outlined
 The approach should be reviewed by interested parties and will be discussed in the new year. This should go out on the list for review - Rosie will send the email blast. 
 
 Need to update testing matrix as lots of end of life happening (9.1 eol this month). For matrix we do major version rather than point version. Search API Solr does a good job and is an example to follow (Jordan's suggestion) 
+
+### Docker PR and memory leak
+
+See here: https://github.com/Islandora-Devops/isle-dc/pull/201
