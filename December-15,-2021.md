@@ -73,4 +73,7 @@ Next steps: Kirsta to make a ticket with the text and https://docs.google.com/sp
 
 [Proposal from TAG](https://docs.google.com/document/d/1vNhGkjMKTUSlSmSc59McG2SgrIuqoVkP4vXWvA8FaZs/edit)
 
-Gentle approach to removing 8 on a module-by-module basis. Approach was outlined as in the document. 
+Gentle approach to removing 8 on a module-by-module basis. Approach was outlined as in the document.
+The approach should be reviewed by interested parties and will be discussed in the new year. This should go out on the list for review - Rosie will send the email blast. 
+
+Need to update testing matrix as lots of end of life happening (9.1 eol this month). For matrix we do major version rather than point version. Search API Solr does a good job and is an example to follow (Jordan's suggestion) 
