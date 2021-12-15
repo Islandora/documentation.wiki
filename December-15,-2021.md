@@ -61,7 +61,6 @@ Has an artifact file leftover from the editor (.swp binary file) needs to be str
 
  "This module is maintained by the Islandora community. If you add an issue to the queue, please attend a [Tech call meeting](https://github.com/Islandora/documentation/wiki#islandora-8-tech-calls) or [join us on Slack to discuss](https://join.slack.com/t/islandora/shared_invite/zt-x7e0jj1x-C1pNzKrR7Fvs4QdQziPZ~g). We thank xxxx for previously maintaining this module."
 
-Next steps: Kirsta to make a ticket with the text and https://docs.google.com/spreadsheets/d/1E7W0VNcBDsi8xM58KBa5UxvMgJoFNlrWLToFmFcHM2o/edit#gid=0 - Kristina will do some of this.  
+Next steps: Kirsta to make a ticket with the text and https://docs.google.com/spreadsheets/d/1E7W0VNcBDsi8xM58KBa5UxvMgJoFNlrWLToFmFcHM2o/edit#gid=0 - Kristina will do some of this; Seth will help.  Ticket is here: https://github.com/Islandora/documentation/issues/2010
 
 1. Support for D8 - [Proposal from TAG](https://docs.google.com/document/d/1vNhGkjMKTUSlSmSc59McG2SgrIuqoVkP4vXWvA8FaZs/edit)
-1. Anything from Roster?
