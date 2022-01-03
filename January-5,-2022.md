@@ -12,6 +12,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. [Issue Roundup - Link sorted by date](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
 1. [PR Roundup- Link sorted by date](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
-1.[Islandora Discussions](https://github.com/Islandora/documentation/discussions) - should be announcement to the community that we're using this? 
+1. [Islandora Discussions](https://github.com/Islandora/documentation/discussions) - should be announcement to the community that we're using this? 
 
 ## Minutes
