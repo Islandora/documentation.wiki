@@ -1,0 +1,17 @@
+## Time/Place
+
+This meeting is held virtually via Zoom, with an open channel for chatter on Slack. Anyone is welcome to join. Here is the info:
+* Time: 1:00pm Eastern Time US (UTC-5)
+* Zoom link: https://zoom.us/j/97345581392
+* Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
+
+## Attendees
+* 
+
+## Agenda
+
+1. Issue Roundup 
+1. PR Roundup
+1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
+
+## Minutes
