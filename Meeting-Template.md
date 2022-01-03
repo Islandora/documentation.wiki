@@ -12,8 +12,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 1. Issue Roundup 
 1. PR Roundup
-1. ... Please feel free to add more...
-
-(Last 10 Minutes): Roundtable
+1. Feel free to add more, or add something from [Topics Roster](https://github.com/Islandora/documentation/wiki/Topics-Backlog)
 
 ## Minutes
