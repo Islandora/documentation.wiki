@@ -6,7 +6,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Join us on the Slack Islandora 8 Channel https://islandora.slack.com/archives/CM5PPAV28
 
 ## Attendees
-* 
+* Isabella, Kirsta, Kristina, Nat, Don, Adam, Alex, Kyle, Yamil
 
 ## Agenda
 
@@ -26,3 +26,12 @@ Something like:
 * Is there any documentation where people can go for additional information?
 
 ## Minutes
+
+* Welcome Isabella!
+* https://github.com/Islandora/documentation/issues/2010 Kristina while reviewing the READMEs of various repo found repeating/common info in the repos.  It would be easy to document that info in a single document, then link to it. 
+* https://github.com/Islandora/controlled_access_terms/pull/76 - How to test this is not clear.Please provide instructions for a new person coming to this issue to reproduce and test this PR.  
+* Tech Call Backlog topics have been moved to [Islandora Discussions](https://github.com/Islandora/documentation/discussions).  If these topics get discussed in the meeting, the notes can be added to the discussion threads.  Part of the motivation is to provide asynchronous way to provide input.
+* Log4j Memo - The guidance on this issue is not clear. Sometimes, misleading. Updated notes can be found in this ticket: https://github.com/Islandora/documentation/issues/2007
+
+
+ 
