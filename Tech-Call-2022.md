@@ -1,1 +1,2 @@
-Sorry, we put these meetings [here](https://github.com/Islandora/documentation/wiki/2022)
+* [[January 5, 2022]]
+* [[Meeting Template]]
