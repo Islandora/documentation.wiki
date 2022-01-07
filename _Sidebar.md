@@ -7,7 +7,7 @@
 - [[2019]]
 - [[2020]]
 - [2021](https://github.com/Islandora/documentation/wiki/Tech-Call-2021)
-- [[2022]]
+- [2022](https://github.com/Islandora/documentation/wiki/Tech-Call-2022)
 
 # Islandora User Calls
 
