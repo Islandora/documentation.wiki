@@ -30,7 +30,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Discussed https://github.com/Islandora/documentation/discussions/2028 and killed a very old Claw repository for Islandora
 * Jared asks for somebody to look and merge 
 * Alex will do something to make a better landing page for the 'forked from' that goes to his account
-* https://github.com/Islandora/islandora_ci/pull/7 will be reviewed by Alex. Jared will review Alex's playbook pull request. 
+* https://github.com/Islandora/islandora_ci/pull/7 will be reviewed by Alex. Jared will review Alex's playbook pull request (https://github.com/Islandora-Devops/islandora-playbook/pull/209) 
 
 
 
