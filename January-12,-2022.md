@@ -16,9 +16,13 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
 
 
+
 ## Minutes
 
 * Seth is going on parental leave soon and won't be around for 6 weeks (everybody cheers! congratulations to Seth!)
 * Seth added additional details to https://github.com/Islandora/controlled_access_terms/pull/76 as per comments
 * Alan - with a fresh installation you cannot do a reinstall of the Islandora module due to mediatracks field. Seth suggests: can we combine audio and video into a single submodule and then park the field setting in there. Currently in config/install but could be moved to config/optional. Will post something for review.
+* TAG will consider how to make a call for membership to increase core members
+* Kirsta will update the chairs roster to contain current core TAG members: Don, Jared, Seth, and Rosie. Kirsta and Isabella will be added for the next while just to fill in the cracks until we get a more robust TAG core group.
+* Discussions provide us with an opportunity to be more transparent and better organized about our discussions.
 
