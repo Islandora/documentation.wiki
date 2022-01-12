@@ -31,3 +31,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 We discussed an automatic .ova: https://github.com/Islandora/documentation/discussions/2021
 
+Note: Travis CI is deprecated - Github Actions is the infrastructure now. 
+
