@@ -18,3 +18,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Minutes
 
+* Seth added additional details to https://github.com/Islandora/controlled_access_terms/pull/76 as per comments
+* Alan - with a fresh installation you cannot do a reinstall of the Islandora module due to mediatracks field. Seth suggests: can we combine audio and video into a single submodule and then park the field setting in there. Currently in config/install but could be moved to config/optional.  
+
