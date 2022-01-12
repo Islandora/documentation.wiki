@@ -26,7 +26,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Kirsta will update the chairs roster to contain current core TAG members: Don, Jared, Seth, and Rosie. Kirsta and Isabella will be added for the next while just to fill in the cracks until we get a more robust TAG core group.
 * Discussions provide us with an opportunity to be more transparent and better organized about our discussions.
 * We discussed an automatic .ova: https://github.com/Islandora/documentation/discussions/2021 Note: Travis CI is deprecated - Github Actions is the infrastructure now. 
-* Discussed https://github.com/Islandora-Devops/isle-dc/pull/204
+* Discussed https://github.com/Islandora-Devops/isle-dc/pull/204 and Alan will put notes up there.
 
 
 
