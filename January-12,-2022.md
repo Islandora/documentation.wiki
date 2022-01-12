@@ -25,4 +25,5 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * TAG will consider how to make a call for membership to increase core members
 * Kirsta will update the chairs roster to contain current core TAG members: Don, Jared, Seth, and Rosie. Kirsta and Isabella will be added for the next while just to fill in the cracks until we get a more robust TAG core group.
 * Discussions provide us with an opportunity to be more transparent and better organized about our discussions.
+* We discussed an automatic .ova: https://github.com/Islandora/documentation/discussions/2021
 
