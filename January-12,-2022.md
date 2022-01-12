@@ -6,7 +6,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Join us on the Slack Islandora Channel https://islandora.slack.com/archives/CM5PPAV28
 
 ## Attendees
-* 
+* Alan, Don, Seth (Chair), Alex, Daniel, Drew, Jared, Kristina, Kyle, Melissa, Nat, Yamil, Kirsta (notes)
 
 ## Agenda
 
@@ -17,3 +17,4 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 
 ## Minutes
+
