@@ -4,7 +4,7 @@
 | Arizona State University | Institutional Repository, Digital Collections. Drupal 9 running in production. | 2020 | [IR Link](https://keep.lib.asu.edu/) [Digital Collections link](https://prism.lib.asu.edu)|
 | Boise State University |   | early 2021| No Link |
 | Canada Writing Research Collaboratory (CWRC) | Digital Humanities | 2021 | No Link|
-| Carnegie Mellon University | Digital Collections | 2020 | No Link|
+| Carnegie Mellon University | Digital Collections | 2020 | [Link](https://digitalcollections.library.cmu.edu/)|
 | Centre for Digital Humanities, Eötvös Loránd University | Knowledge Base of Hungarian Philosophy and Research Journals of the Faculty of Humanities | Fall 2019 | No Link |
 | Christchurch City Libraries |  Digital Heritage Repository | October 2019 | [Link](https://canterburystories.nz/)|
 | Johns Hopkins University | Special Collections and Archives | 2020 | No Link|
