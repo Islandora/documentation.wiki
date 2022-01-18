@@ -7,6 +7,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Chair Roster
 
+These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
+
 * Don 🪑
 * Jared
 * Seth
@@ -17,6 +19,8 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * 
 
 ## Agenda
+
+Note that links are to the document repository only. New issues in other repositories or organizations will not appear in this list, and should be added by interested parties directly to the agenda.
 
 1. [Issue Roundup - Link sorted by date](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
 1. [PR Roundup- Link sorted by date](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
