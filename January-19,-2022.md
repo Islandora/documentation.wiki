@@ -1,0 +1,28 @@
+## Time/Place
+
+This meeting is held virtually via Zoom, with an open channel for chatter on Slack. Anyone is welcome to join. Here is the info:
+* Time: 1:00pm Eastern Time US (UTC-5)
+* Zoom link: https://zoom.us/j/97345581392
+* Join us on the Slack Islandora Channel https://islandora.slack.com/archives/CM5PPAV28
+
+## Chair Roster
+
+Note that KS and Isabella can backfill if nobody here is available. 
+
+* Don 🪑
+* Jared
+* Seth
+* Rosie
+* Willow
+
+## Attendees
+* 
+
+## Agenda
+
+1. [Issue Roundup - Link sorted by date](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
+1. [PR Roundup- Link sorted by date](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
+1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
+
+
+## Minutes
