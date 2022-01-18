@@ -5,6 +5,14 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Zoom link: https://zoom.us/j/97345581392
 * Join us on the Slack Islandora Channel https://islandora.slack.com/archives/CM5PPAV28
 
+## Chair Roster
+
+* Don
+* Jared
+* Seth
+* Rosie
+* Willow
+
 ## Attendees
 * 
 
