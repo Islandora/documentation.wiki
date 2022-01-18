@@ -7,7 +7,7 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 ## Chair Roster
 
-* Don
+* Don 🪑
 * Jared
 * Seth
 * Rosie
