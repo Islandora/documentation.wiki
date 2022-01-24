@@ -24,6 +24,7 @@ Note that links are to the document repository only. New issues in other reposit
 
 1. [Issue Roundup - Link sorted by date](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+)
 1. [PR Roundup- Link sorted by date](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr)
+1. Kirsta: Islandora 7 box hosted at UPEI (sandbox.islandora.ca) <-- move to deprecate unless folks feel we really need it and can devote time to migration into DigitalOcean.
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
 
 
