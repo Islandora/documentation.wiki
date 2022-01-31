@@ -9,8 +9,6 @@ This wiki contains agendas and notes from Islandora community calls. Documentati
   * http://groups.google.com/group/islandora-dev 
 * Islandora Slack:
     * Join the #islandora or #support chat rooms via [Slack](https://islandora.slack.com) channel. Use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6)to join.
-* Islandora Homepage:  
-  * https://islandora.ca/islandora8
 * Islandora Documentation 
   * https://islandora.github.io/documentation/
 * Islandora Interest Groups
