@@ -25,9 +25,9 @@ This wiki contains agendas and notes from Islandora community calls. Documentati
 
 ### Community Calls
 
-We hold regular virtual meetings to come together to discuss Islandora 8. The Tech Call is focused more on the development of Islandora 8 and the User call is focused more on using and working with the platform, but both calls are open for anyone to join and welcome to technical and non-technical users alike. 
+We hold regular virtual meetings to come together to discuss Islandora. The Tech Call is focused more on the development of Islandora and the User call is focused more on using and working with the platform, but both calls are open for anyone to join and welcome to technical and non-technical users alike. 
 
-Calendar Invitations: Contact community@islandora.ca to receive a recurring calendar invitation to these meetings.
+Information for how to join is in the meeting agenda.
 
 #### Islandora Tech Calls
 - [[2015]]
