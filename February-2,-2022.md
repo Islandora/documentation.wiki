@@ -16,7 +16,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow
 
 ## Attendees
-* 
+* Kirsta (Chair), Alan, Adam, Alex, Don, Jordan, Kristina, Kyle, Melissa, Nat, Yamil, Isabella (notes)
 
 ## Agenda
 
@@ -32,3 +32,12 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+* https://github.com/Islandora/documentation/issues/1859 Validation currently defined in the widget, which isn't accessible in scenarios outlined. This could belong in the constraint logic of field storage settings but sometimes this is not flexible. There needs to be a guide for devs to instruct how to change these settings. Where should this documentation go?
+* https://github.com/Islandora/islandora/pull/862 Alex implemented a fix for a whitescreen error and Nat will review.
+* https://github.com/Islandora-Devops/islandora_install_profile_demo/pull/10 This is a test by Nat, he will review this test and then delete the PR.
+* https://github.com/Islandora-Devops/isle-dc/pull/214 Don to follow up on this.
+* Improvements to admin UI: https://github.com/Islandora-Devops/isle-dc/pull/207 To be moved to sandbox after completed.
+* Discussion around deleting the Islandora dev google group: it isn't in use, and in this meeting it was decided it should be deprecated.
+* The intention behind new Islandora community repo is to have a centralized place to find meeting notes, terms of reference, and other wikis lost in github docs.
+* Discussion around bringing together the dev and documentation repositories; this will need to be investigated further. What possibilities exist within Github for the integration of devops into the new repository? How will this affect links? Can the links redirect to the original repository? 
+
