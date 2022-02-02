@@ -25,7 +25,8 @@ Note that links are to the document repository only. New issues in other reposit
 1. [Issue Roundup - Link sorted by date](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops)
 1. [PR Roundup- Link sorted by date](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops+is%3Apr+draft%3Afalse)
 1. Retiring islandora-dev Google group (not very active, and we have Slack) - from Kirsta
-1. New 'community' repository instead of things in documentation wiki and main module wiki?- from Kirsta
+1. New ['community' repository](https://github.com/Islandora/islandora-community/wiki) instead of things in documentation wiki and main module wiki?- from Kirsta. Repo is set to private - if you can't see I can screenshare.
+1. Reminder: Nat will not be the point person for sandbox.islandora.ca after the initial release; working on who will be the next person.
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
 
 
