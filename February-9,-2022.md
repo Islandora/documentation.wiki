@@ -25,6 +25,7 @@ Note that links are to the document repository only. New issues in other reposit
 1. [Issue Roundup - Link sorted by date](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops)
 1. [PR Roundup- Link sorted by date](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops+is%3Apr+draft%3Afalse)
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
+1. Kirsta: What is left here to do, and plausible to do before August? https://github.com/Islandora/documentation/wiki/Proposed-Technical-Roadmap. I have been taking notes about things people have been talking about doing here: https://docs.google.com/document/d/16uYNdfAmhxfxw5tU12UfZLmRn3_NNFEQRemcgLhhHG8/edit#
 
 
 ## Minutes
