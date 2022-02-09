@@ -16,7 +16,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow
 
 ## Attendees
-* 
+* Rosie (Chair), Don, Kirsta, Kristina, Alan, Alex, Melissa, Adam, Jared, Nat, Yamil, Kyle, Isabella (notes)
 
 ## Agenda
 
@@ -30,3 +30,14 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+* https://github.com/Islandora/islandora_ci/pull/9 This is blocking several other PRs. There was an update to PHP coder standards and paths have changed. This is a bandaid solution and there may be a more robust approach with specifications like "any version greater than", "any version less than". This PR is merged and closed.
+* https://github.com/Islandora-Devops/isle-buildkit/issues/186 A PR has been drafted to address this issue, Kristina to review.
+* https://github.com/Islandora-Devops/isle-buildkit/issues/184 This issue may require further discussion (github discussion)? Need further understanding of how this work would be resourced - is ISLE group still operating?
+* https://github.com/Islandora-Devops/isle-dc/issues/221 This refactoring change would improve organization. It could affect dependencies so this needs to be checked and tested.
+* https://github.com/Islandora/documentation/issues/2046 Kristina created an "orphan media view" - all those without nodes can be displayed for cleanup. Kristina will create a PR to address the issue.
+* https://github.com/Islandora/documentation/issues/2045 Another improvement for media view usability from Kristina, she will create a corresponding PR.
+* https://github.com/Islandora/documentation/issues/2047 Might be a UI visibility issue, Alex to take this on.
+* https://github.com/Islandora/documentation/issues/2043 Discussion around this issue raised the idea of "purge object" as another explicit action.
+* https://github.com/Islandora/documentation/issues/2042 Rosie to take this on.
+* Additional architecture discussion from Alex: Proposed solution for extracting Fitz data is a post save hook
