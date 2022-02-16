@@ -25,6 +25,7 @@ Note that links are to the document repository only. New issues in other reposit
 1. [Issue Roundup - Link sorted by date](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops)
 1. Convene a 30-minute ISLE tech call after every other regular Islandora Tech Call (bi-weekly) to coordinate activity and ensure progress. Recommending that Danny, Willow and Gavin all be on the call? Gavin may not be able to answer all questions as the Release manager. Also we should rope in Nigel, Don and Tom?
 1. [PR Roundup- Link sorted by date](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops+is%3Apr+draft%3Afalse)
+1. Can we talk about what Islandora Defaults would morph into in an ideal world? (Added by Kirsta) https://github.com/Islandora/documentation/discussions/2023
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
 
 
