@@ -16,7 +16,14 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow
 
 ## Attendees
-* 
+* Jared Whiklo
+* Don Richards
+* Alan Stanley
+* Willow Gillingham
+* Rosie Le Faive
+* Yamil Suarez
+* Adam Vessey
+* Alexander O'Neill
 
 ## Agenda
 
