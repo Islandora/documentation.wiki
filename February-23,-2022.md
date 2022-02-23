@@ -25,6 +25,7 @@ Note that links are to the document repository only. New issues in other reposit
 1. [Issue Roundup - Link sorted by date](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops)
 1. [PR Roundup- Link sorted by date](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops+is%3Apr+draft%3Afalse)
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
+1. Changes to [Isle-dc's Wiki](https://github.com/Islandora-Devops/isle-dc/wiki)
 1. From Kirsta: Note that these meeting notes will move in the next couple of weeks! When we make the switch to the new Wiki, we'll send Google messages out and Slack messages out. 
 
 
