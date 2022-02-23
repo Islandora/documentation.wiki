@@ -16,7 +16,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow
 
 ## Attendees
-* Jared Whiklo
+* Jared Whiklo (Chair)
 * Don Richards
 * Alan Stanley
 * Willow Gillingham
@@ -24,6 +24,10 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Yamil Suarez
 * Adam Vessey
 * Alexander O'Neill
+* Melissa Anez
+* Kristina Spurgin
+* Kyle 
+* Isabella Nikolaidis (notes)
 
 ## Agenda
 
@@ -38,3 +42,10 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+* https://github.com/Islandora-Devops/islandora-sandbox/issues/8 There is a module PDF.JS and a library PDF.JS. Don investigated and it looks like the library is missing, and adding the library to the composer file may fix this. Added to Willow's queue.
+* https://github.com/Islandora/controlled_access_terms/pull/78 The constraint affects things going in via the forms and also in migration. Wider than widget configuration. Need some EDTF knowledge to test - Rosie will take a look at testing.
+* https://github.com/Islandora/islandora_defaults/pull/64 This takes out requirements for some odd access terms which were taken out before, but didn't get erased from this submodule. This PR targets the Mirador code. Jared to test.
+* https://github.com/Islandora/documentation/discussions/2049 Don welcoming feedback on this approach to create a install profile for IR that is a branch of the current install profile. Blocker is feedback needed for the install profile PR.
+  * Alan created a skeleton IR for one of his clients - one of the issues he ran into was there is an ISLE install - cannot put LDAP in 
+if you do a new fresh build with a new container. IR is gonna need LDAP - it's in the buildkit but not showing up. LDAP module requires PHP's LDAP. This needs to be added to the buildkit but appears not to propagate through, though there have been fresh builds since then. Alan will post in the slack channel, but it's a blocker currently. With Docker, lack of flexibility can be an issue.
+* https://github.com/Islandora-Devops/isle-dc/wiki Don created an ISLE DC wiki to organize information on ISLE DC - need to make sure this information is easily accessible from the new community wiki.
