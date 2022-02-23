@@ -27,6 +27,7 @@ Note that links are to the document repository only. New issues in other reposit
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
 1. Changes to [Isle-dc's Wiki](https://github.com/Islandora-Devops/isle-dc/wiki)
 1. From Kirsta: Note that these meeting notes will move in the next couple of weeks! When we make the switch to the new Wiki, we'll send Google messages out and Slack messages out. 
+1. From last week: Can we talk about what Islandora Defaults would morph into in an ideal world? (Added by Kirsta) https://github.com/Islandora/documentation/discussions/2023 
 
 
 ## Minutes
