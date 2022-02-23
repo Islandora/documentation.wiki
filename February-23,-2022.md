@@ -26,7 +26,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Alexander O'Neill
 * Melissa Anez
 * Kristina Spurgin
-* Kyle 
+* Kyle Huynh
 * Isabella Nikolaidis (notes)
 
 ## Agenda
