@@ -15,7 +15,6 @@ This wiki contains agendas and notes from Islandora community calls. Documentati
   * https://github.com/islandora-interest-groups/
 * Use Case Template
   * https://github.com/Islandora/documentation/wiki/Use-Case-template
-* [Proposed Technical Roadmap](https://github.com/Islandora/documentation/wiki/Proposed-Technical-Roadmap)
 * [Islandora Committers](https://github.com/Islandora/documentation/blob/master/docs/contributing/committers.md)
 * [Pilot Projects](https://github.com/Islandora/documentation/wiki/Islandora-8-Pilot-Projects)
 
