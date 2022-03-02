@@ -1,3 +1,5 @@
+## We are the process of migrating all information from this wiki to https://github.com/Islandora/islandora-community/wiki 
+
 ## Welcome to the Islandora wiki
 
 This wiki contains agendas and notes from Islandora community calls. Documentation for the Islandora project, and the agendas and notes from interest group calls, can be found under "Resources".
