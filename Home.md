@@ -22,7 +22,7 @@ This wiki contains agendas and notes from Islandora community calls. Documentati
 
 ***
 
-### Community Calls
+### Archived Community Calls Minutes - for new Meeting Minutes navigate to the [community-islandora](https://github.com/Islandora/islandora-community/wiki) wiki!
 
 We hold regular virtual meetings to come together to discuss Islandora. The Tech Call is focused more on the development of Islandora and the User call is focused more on using and working with the platform, but both calls are open for anyone to join and welcome to technical and non-technical users alike. 
 
