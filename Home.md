@@ -19,9 +19,11 @@ This wiki contains agendas and notes from PAST Islandora community calls. To fin
 
 ***
 
-### :warning: :warning: :warning: ARCHIVED Community Calls Minutes - for current Meeting Minutes navigate to the [community-islandora](https://github.com/Islandora/islandora-community/wiki) wiki!
+### :warning: ARCHIVED Meeting Minutes
 
-We hold regular virtual meetings to come together to discuss Islandora. The Tech Call is focused on the development of Islandora, and is open for anyone to join - **both technical and non-technical users are welcome!** Below are the Tech Call Meeting Minutes for past meetings, **for current meeting minutes** [**please click here.**](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022)
+For current Meeting Minutes, navigate to the [community-islandora](https://github.com/Islandora/islandora-community/wiki) wiki!
+
+Tech Calls focus on the development of Islandora. Current Tech Call Meeting Mnutes can be found in the [islandora-community wiki](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022)).
 
 #### ARCHIVED Islandora Tech Calls 
 - [[2015]]
@@ -32,8 +34,6 @@ We hold regular virtual meetings to come together to discuss Islandora. The Tech
 - [[2020]]
 - [2021](https://github.com/Islandora/documentation/wiki/Tech-Call-2021)
 - [2022](https://github.com/Islandora/documentation/wiki/Tech-Call-2022)
-
-
 
 User Calls are not currently scheduled, but past meeting minutes can be found below. These calls were focused specifically on using and working with the platform.
 
