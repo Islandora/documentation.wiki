@@ -2,26 +2,16 @@
 
 ## Welcome to the Islandora Documentation wiki
 
-This wiki contains agendas and notes from Islandora community calls. Documentation for the Islandora project, and the agendas and notes from interest group calls, can be found under "Resources".
+This wiki contains agendas and notes from PAST Islandora community calls. To find current meeting minutes, please visit the [islandora-community wiki](https://github.com/Islandora/islandora-community/wiki)!
 
-### Resources 
-* Islandora Mailing List:  
-  * http://groups.google.com/group/islandora  
-* Islandora Development Mailing List:  
-  * http://groups.google.com/group/islandora-dev 
-* Islandora Slack:
-    * Join the #islandora or #support chat rooms via [Slack](https://islandora.slack.com) channel. Use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6)to join.
-* Islandora Documentation 
-  * https://islandora.github.io/documentation/
-* Islandora Interest Groups
-  * https://github.com/islandora-interest-groups/
+#### Resources 
 * Use Case Template
   * https://github.com/Islandora/documentation/wiki/Use-Case-template
 * [Islandora Committers](https://github.com/Islandora/documentation/blob/master/docs/contributing/committers.md)
 * [Pilot Projects](https://github.com/Islandora/documentation/wiki/Islandora-8-Pilot-Projects)
 
 
-### Developer Resources
+#### Developer Resources
 - http://composer.json.jolicode.com/
 - http://befused.com/drupal/first-drupal8-module
 - https://getcomposer.org/doc/articles/troubleshooting.md
