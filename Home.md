@@ -2,7 +2,7 @@
 
 ## Welcome to the Islandora Documentation wiki
 
-**This wiki contains agendas and notes from PAST Islandora community calls**. To find **current** meeting minutes, please **visit the** [**islandora-community wiki**](https://github.com/Islandora/islandora-community/wiki)!
+This islandora documentation wiki **contains meeting minutes and agendas and notes from PAST Islandora community calls**. To find **current information and current meeting minutes**, please **visit the** [**islandora-community wiki**](https://github.com/Islandora/islandora-community/wiki)!
 
 #### Resources 
 * Use Case Template
@@ -17,8 +17,6 @@
 ***
 
 ### :warning: ARCHIVED Meeting Minutes
-
-This islandora documentation wiki houses past meeting minutes from previous years. For current information, and minutes from new meetings, please navigate to the [community-islandora](https://github.com/Islandora/islandora-community/wiki) wiki!
 
 Tech Calls focus on the development of Islandora. Current Tech Call Meeting Mnutes can be found in the [islandora-community wiki](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022).
 
