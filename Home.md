@@ -4,16 +4,6 @@
 
 This islandora documentation wiki **contains meeting minutes and agendas and notes from PAST Islandora community calls**. To find **current information and current meeting minutes**, please **visit the** [**islandora-community wiki**](https://github.com/Islandora/islandora-community/wiki)!
 
-#### Resources 
-* Use Case Template
-  * https://github.com/Islandora/documentation/wiki/Use-Case-template
-* [Islandora Committers](https://github.com/Islandora/documentation/blob/master/docs/contributing/committers.md)
-* [Pilot Projects](https://github.com/Islandora/documentation/wiki/Islandora-8-Pilot-Projects)
-
-
-#### Developer Resources
-- [Setting up Islandora Vagrant with xDebug](https://github.com/Islandora/documentation/wiki/Setting-up-CLAW-Vagrant-w-Xdebug)
-
 ***
 
 ### :warning: ARCHIVED Meeting Minutes
@@ -30,7 +20,7 @@ Tech Calls focus on the development of Islandora. Current Tech Call Meeting Mnut
 - [2021](https://github.com/Islandora/documentation/wiki/Tech-Call-2021)
 - [2022](https://github.com/Islandora/documentation/wiki/Tech-Call-2022)
 
-User Calls are not currently scheduled, but past meeting minutes can be found below. These calls were focused specifically on using and working with the platform.
+User Calls are not currently scheduled, but past meeting minutes can be found below. These calls were focused specifically on using and working with the islandora platform.
 
 #### ARCHIVED Islandora User Calls
 - [2020](https://github.com/Islandora/documentation/wiki/User-Call-2020)
