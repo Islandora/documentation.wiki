@@ -2,7 +2,7 @@
 
 ## Welcome to the Islandora Documentation wiki
 
-This wiki contains agendas and notes from PAST Islandora community calls. To find current meeting minutes, please visit the [islandora-community wiki](https://github.com/Islandora/islandora-community/wiki)!
+**This wiki contains agendas and notes from PAST Islandora community calls**. To find **current** meeting minutes, please **visit the** [**islandora-community wiki**](https://github.com/Islandora/islandora-community/wiki)!
 
 #### Resources 
 * Use Case Template
@@ -12,9 +12,6 @@ This wiki contains agendas and notes from PAST Islandora community calls. To fin
 
 
 #### Developer Resources
-- http://composer.json.jolicode.com/
-- http://befused.com/drupal/first-drupal8-module
-- https://getcomposer.org/doc/articles/troubleshooting.md
 - [Setting up Islandora Vagrant with xDebug](https://github.com/Islandora/documentation/wiki/Setting-up-CLAW-Vagrant-w-Xdebug)
 
 ***
