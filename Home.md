@@ -1,8 +1,8 @@
-## We are the process of migrating all information from this wiki to https://github.com/Islandora/islandora-community/wiki 
-
 ## Welcome to the Islandora Documentation wiki
 
-This islandora documentation wiki **contains meeting minutes and agendas and notes from PAST Islandora community calls**. To find **current information and current meeting minutes**, please **visit the** [**islandora-community wiki**](https://github.com/Islandora/islandora-community/wiki)!
+This islandora documentation wiki **contains meeting minutes and agendas and notes from PAST Islandora community calls**. 
+
+To find **current information and current meeting minutes**, please **visit the** [**islandora-community wiki**](https://github.com/Islandora/islandora-community/wiki)!
 
 ***
 
