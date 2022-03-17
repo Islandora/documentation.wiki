@@ -10,7 +10,7 @@ To find **current information and current meeting minutes**, please **visit the*
 
 #### ARCHIVED Islandora Tech Calls 
 
-Tech Calls focus on the development of Islandora. Current Tech Call Meeting Mnutes can be found in the [islandora-community wiki](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022).
+Tech Calls focus on the development of Islandora. **For current Tech Call Meeting Minutes, click** [**here**](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022).
 
 - [[2015]]
 - [[2016]]
