@@ -1,6 +1,6 @@
 ## Welcome to the HISTORICAL islandora documentation wiki!
 
-This islandora documentation wiki **contains meeting minutes and agendas and notes from PAST Islandora community calls**. 
+This islandora documentation wiki contains meeting minutes and agendas and notes from **PAST** Islandora community calls. 
 
 To find **current information and current meeting minutes**, please **visit the** [**islandora-community wiki**](https://github.com/Islandora/islandora-community/wiki)!
 
